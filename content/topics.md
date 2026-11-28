@@ -57,10 +57,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] nike-pegasus-alternatives: Nike Pegasus alternatives | shoes | similar daily trainers by price and feel
 - [x] hoka-clifton-alternatives: Hoka Clifton alternatives | shoes | soft daily trainers that cost less or fit wider
 - [x] brooks-ghost-alternatives: Brooks Ghost alternatives | shoes | safe neutral trainers compared
-- [ ] Running shoes under $100 that hold up | shoes | the budget tier that lasts
-- [ ] What stack height means and the 40mm rule | shoes, race-day | World Athletics limits explained
-- [ ] Should you run in your race shoes before race day? | shoes, race-day | break-in, durability, the two-run rule
-- [ ] How to clean running shoes without wrecking the foam | shoes, gear | no dryer, no washer myths
+- [x] running-shoes-under-100-that-hold-up: Running shoes under $100 that hold up | shoes | the budget tier that lasts
+- [x] what-stack-height-means-and-the-40mm-rule: What stack height means and the 40mm rule | shoes, race-day | World Athletics limits explained
+- [x] should-you-run-in-your-race-shoes-before-race-day: Should you run in your race shoes before race day? | shoes, race-day | break-in, durability, the two-run rule
+- [x] how-to-clean-running-shoes: How to clean running shoes without wrecking the foam | shoes, gear | no dryer, no washer myths
 - [ ] Running shoe weight: how much does an ounce cost you? | shoes | what the studies estimate per 100 g
 - [ ] Rocker shoes explained | shoes | Hoka's meta-rocker and similar geometries
 
