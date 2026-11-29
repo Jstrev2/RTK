@@ -61,14 +61,14 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] what-stack-height-means-and-the-40mm-rule: What stack height means and the 40mm rule | shoes, race-day | World Athletics limits explained
 - [x] should-you-run-in-your-race-shoes-before-race-day: Should you run in your race shoes before race day? | shoes, race-day | break-in, durability, the two-run rule
 - [x] how-to-clean-running-shoes: How to clean running shoes without wrecking the foam | shoes, gear | no dryer, no washer myths
-- [ ] Running shoe weight: how much does an ounce cost you? | shoes | what the studies estimate per 100 g
-- [ ] Rocker shoes explained | shoes | Hoka's meta-rocker and similar geometries
+- [x] running-shoe-weight-how-much-does-an-ounce-cost-you: Running shoe weight: how much does an ounce cost you? | shoes | what the studies estimate per 100 g
+- [x] rocker-running-shoes-explained: Rocker shoes explained | shoes | Hoka's meta-rocker and similar geometries
 
 ## Music
 - [x] how-to-find-your-running-cadence: How to find your running cadence and pick songs to match | music, training | count steps for 30 seconds; BPM ranges by pace
 - [x] 170-bpm-running-songs: 170 BPM running songs and why 170 keeps coming up | music | the cadence myth and what is actually useful
-- [ ] 180 steps per minute: where the number came from and who it fits | music, training | Daniels' 1984 Olympic count; what raising cadence changes about stride
-- [ ] Running to music vs running without: what studies found | music | performance and perceived effort research
+- [x] 180-steps-per-minute-running-cadence: 180 steps per minute: where the number came from and who it fits | music, training | Daniels' 1984 Olympic count; what raising cadence changes about stride
+- [x] running-with-music-vs-without-what-studies-found: Running to music vs running without: what studies found | music | performance and perceived effort research
 - [ ] Half-time songs: why 85 BPM tracks work at 170 steps | music | how beat matching actually works
 - [ ] Building a tempo run playlist | music, training | steady BPM, rising energy, no slow bridges
 - [ ] Long run playlists: pacing music across two hours | music, training | warm-up, middle miles, late lift

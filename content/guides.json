@@ -1,7 +1,55 @@
 {
-  "generated": "2026-11-28T23:06:05.194Z",
-  "count": 59,
+  "generated": "2026-11-29T11:06:21.429Z",
+  "count": 63,
   "guides": [
+    {
+      "slug": "180-steps-per-minute-running-cadence",
+      "title": "180 Steps Per Minute: Where the Number Came From",
+      "excerpt": "The 180 figure comes from Jack Daniels counting elite runners at the 1984 Olympics. Most recreational runners at an easy pace land well below it, and that is normal.",
+      "tags": [
+        "music",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-11-29T11:06:00Z",
+      "body": "**Short answer:** 180 steps per minute comes from elite runners at race pace, counted at the 1984 Olympics. Most runners at an easy pace are lower, in the 150s to 170s, and don't need to chase it.\n\n## The number is a count of elite runners\n\nJack Daniels, the coach and exercise physiologist, counted the steps of distance runners at the 1984 Olympic Games. As the count is usually reported, 46 athletes were counted and only one took fewer than 180 steps a minute, at 176.\n\nThose were Olympians at race speed. The sample was a count of what they did, not a test of what would make anyone faster. Daniels also counted steps, though the number is often quoted as strides.\n\n## Your own rate depends on your speed\n\nCadence rises with pace. The same runner might take 160 steps on a recovery jog and 175 on a tempo run, so a single number can't fit every day.\n\n- Slower paces: fewer, longer steps.\n- Faster paces: more steps at a similar length.\n- Taller runners: often lower at the same pace.\n\nTo find yours, follow [how to find your running cadence](/rundown/how-to-find-your-running-cadence). Count at an easy pace and again at a faster one.\n\n## 180 is a fine target only if you are already near it\n\nRaising a rate of 175 to 180 is a small change. Raising 155 to 180 is a 16% jump and a different gait. The [170 BPM guide](/rundown/170-bpm-running-songs) covers why 170 became the popular compromise.\n\nIf you want to change cadence, move 3 to 5% from your own count and hold it for a few runs. At 160, that is 165 to 168. The [pace calculator](/tools/pace-calculator) gives the pace to hold while you do it.\n\n## Matching music to the number\n\nSongs at your cadence make the beat fall on your footstep. Pick the BPM page that matches your count, such as [180 BPM songs](/music/bpm/180) or [170 BPM songs](/music/bpm/170), or let the [Music Finder](/tools/music) pick from your pace.\n\nHalf-time works too. A track at 90 BPM fits 180 steps if one foot lands on each beat and the other falls between.\n\nWrong for: runners who hit a wall at 180 and slow down. If your natural rate at pace is 168, the song should be 168."
+    },
+    {
+      "slug": "running-with-music-vs-without-what-studies-found",
+      "title": "Running With Music vs Without: What Studies Found",
+      "excerpt": "A 2019 meta-analysis of 139 studies found music gives a small boost to performance and a smaller drop in perceived effort. It helps most at easy to moderate effort.",
+      "tags": [
+        "music",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-11-29T11:06:00Z",
+      "body": "**Short answer:** Music helps a little: a meta-analysis of 139 studies found a small performance gain and a smaller drop in perceived effort. Use it on easy and steady runs, and skip it where you need to hear traffic.\n\n## The effect is real and small\n\nA 2019 meta-analysis in Psychological Bulletin (Terry, Karageorghis and colleagues) pooled 139 studies with 3,599 participants. Music had a small positive effect on physical performance (g = 0.31) and a smaller one on perceived exertion (g = 0.22). The authors called the effects small.\n\nFaster music beat slow-to-medium music. Effects were larger in exercise settings than in sport. These are averages across many activities, not only running, so one runner will see less or more.\n\n## It fades at high effort\n\nA 2012 review by Karageorghis and Priest, in International Review of Sport and Exercise Psychology, found that music lowers perceived effort during repetitive endurance work. It also found music seems ineffective at reducing exertion past the anaerobic threshold. Roughly, that is hard efforts such as a 5K race or fast intervals.\n\nSo the payoff is on easy runs, long runs and warm-ups, where effort feels lower for the same pace. At race pace the breathing and legs dominate, and a playlist does little to change that.\n\nThe studies measured effort ratings and performance, so they say nothing about whether a run is more enjoyable. If music makes the run easier to start, that is reason enough to bring it.\n\n## Use music on these runs\n\n- Easy runs: pick a playlist near your cadence. See the [easy run playlist](/music/workout/easy-run).\n- Long runs: a [long run playlist](/music/workout/long-run) keeps energy steady for two hours.\n- Intervals: the [interval playlist](/music/workout/intervals) matches fast reps.\n- Tempo runs: the [tempo run playlist](/music/workout/tempo-run) holds one beat rate.\n\nSongs near your own step rate are the easiest to run with. The [Music Finder](/tools/music) builds a list from your pace.\n\n## Skip it in these cases\n\n- Roads with traffic, where you need to hear a car.\n- Races that restrict headphones. Check the event rules before race day.\n- Runs where you are testing pace by feel.\n\nWrong for: runners who find the beat distracting. The studies show averages, and a quiet run is a fine choice."
+    },
+    {
+      "slug": "rocker-running-shoes-explained",
+      "title": "Rocker Running Shoes Explained: What the Curved Sole Does",
+      "excerpt": "A rocker is a curved sole that rolls your foot forward. Most max-cushion trainers have one, and the Hoka Clifton 11 at $150 is the default pick for easy miles.",
+      "tags": [
+        "shoes",
+        "gear"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-11-29T11:05:00Z",
+      "body": "**Short answer:** A rocker is a sole that curves up at the toe and heel so the shoe rolls forward through each step. For easy miles the [Hoka Clifton 11](/shoes/hoka-clifton-11) at $150 is the default.\n\n## A rocker is a curve, and brands name their own\n\nThe curve is built into the midsole, not a separate part. Hoka calls its version MetaRocker. Brooks calls its version GlideRoll. The names differ, and the idea is the same: a smoother roll from landing to push-off.\n\nOur shoe descriptions mention a rocker on trainers and racers alike. Tall, soft midsoles tend to carry one.\n\n## Rockered trainers in our data\n\n- Hoka Rincon 5: $125, 9.7 oz, 36 mm stack, 5 mm drop. The cheapest entry.\n- [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, 42 mm stack, 8 mm drop.\n- Brooks Ghost Max 3: $160, 10.4 oz, 39 mm stack, 6 mm drop.\n- [Brooks Glycerin Max 2](/shoes/brooks-glycerin-max-2): $200, 11.0 oz, 45 mm stack, 6 mm drop.\n- Hoka Skyward X 2: $225, 11.0 oz, 48 mm stack, 5 mm drop.\n\nThe more stack, the more the shoe relies on the curve to roll.\n\nThe [Hoka Clifton Pro](/shoes/hoka-clifton-pro) is the same family with a more aggressive MetaRocker, per our data. It is $165 and 10.4 oz, so it costs $15 and 0.7 oz more than the Clifton 11. Pick it only if the plain Clifton feels flat to you.\n\n## The race versions are far more aggressive\n\nOur data calls the [Hoka Cielo X1 3.0](/shoes/hoka-cielo-x1-3-0) ($275, 7.9 oz) extreme in rocker. The [Hoka Rocket X 3](/shoes/hoka-rocket-x-3) ($250, 7.4 oz) is described as unusually stable by comparison, for runners who find the Cielo line unstable.\n\nA strong rocker rewards a steady pace, because the shoe wants to keep rolling. At a jog it can feel like falling forward. Read more in [marathon race shoe: plated, unplated, or your trainer](/rundown/marathon-race-shoe-plated-unplated-or-trainer).\n\n## Who a rocker is wrong for\n\n- Runners who want ground feel and a firm, low platform. Try a flat such as the Adidas Adizero Adios 9 instead.\n- Runners who find tall shoes wobbly on turns or trails. The [shoe selector](/tools/shoe-selector) filters by stability.\n\nIf a foot or leg hurts when you run, see a doctor or physical therapist, not a different sole shape."
+    },
+    {
+      "slug": "running-shoe-weight-how-much-does-an-ounce-cost-you",
+      "title": "Running Shoe Weight: How Much Does an Ounce Cost You?",
+      "excerpt": "In one 2016 study, each 100 g added to a shoe cost about 1% in running economy. That works out to roughly 0.3% per ounce per shoe, and it matters less than foam and fit.",
+      "tags": [
+        "shoes",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-11-29T11:05:00Z",
+      "body": "**Short answer:** Each extra ounce on each shoe costs about 0.3% in energy use and about 0.2% in race time, going by one 2016 study. A 3-ounce difference between shoes is under 1% on paper, so weight is a tiebreaker, not a reason to buy.\n\n## One ounce per shoe is about 0.3% of effort\n\nA 2016 study in Medicine & Science in Sports & Exercise tested 18 men who ran a 5K in under 20 minutes. Researchers taped 100 g and 300 g onto identical shoes. Each 100 g per shoe raised energy cost by 1.11% and slowed a 3000 m time trial by 0.78%.\n\nAn ounce is 28.35 g, so our arithmetic from those numbers is:\n\n- 0.31% more energy per ounce, per shoe.\n- 0.22% slower per ounce, per shoe.\n- 3 ounces per shoe: about 0.9% energy and 0.7% time.\n\nThe runners were fast, young and male, and the test was 3000 m on a treadmill. Treat the figures as a size, not a promise.\n\n## A 3-ounce gap is about 20 seconds in a 10K\n\nAt 9:00 a mile, a 10K takes about 55:55. A 0.6% gain is about 20 seconds. That is what the study's per-ounce number predicts for the [Saucony Kinvara 16](/shoes/saucony-kinvara-16) (7.0 oz, $130) against the [Brooks Ghost 18](/shoes/brooks-ghost-18) (9.8 oz, $150).\n\nReal shoes also differ in foam, stack and fit, and the study held those fixed. The Ghost's extra cushion may help on the last miles of a long run, and the study doesn't measure that. So the 20 seconds is a ceiling on what weight alone does, not a forecast.\n\n## Race shoes show the range\n\nOur data puts the [Nike Vaporfly 4](/shoes/nike-vaporfly-4) at 6.0 oz and $260. The [Nike Pegasus 42](/shoes/nike-pegasus-42) is 9.8 oz and $145, a 3.8 oz gap. The heaviest shoe in our data, the [Brooks Beast GTS 26](/shoes/brooks-beast-gts-26), is 12.4 oz.\n\nFoam and plate design change cost far more than weight in the super shoes, so the Vaporfly's edge is not a weight story. Compare plated and unplated options in [carbon plate shoes for non-elite runners](/rundown/carbon-plate-shoes-for-non-elite-runners).\n\n## Pick by use, then by weight\n\n- Easy and long runs: choose cushion and fit first. A 10 oz shoe is fine.\n- Tempo runs and short races: under 8.5 oz is worth looking for, as in [lightweight trainers for faster days](/rundown/lightweight-trainers-for-faster-days).\n- Race day: weight matters most when everything else is equal.\n\nWrong for: runners who hold weight up as a reason to pick a thin, hard shoe for daily miles. The [shoe selector](/tools/shoe-selector) filters by weight range along with use and fit."
+    },
     {
       "slug": "how-to-clean-running-shoes",
       "title": "How to Clean Running Shoes Without Wrecking the Foam",
