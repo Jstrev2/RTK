@@ -69,10 +69,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] 170-bpm-running-songs: 170 BPM running songs and why 170 keeps coming up | music | the cadence myth and what is actually useful
 - [x] 180-steps-per-minute-running-cadence: 180 steps per minute: where the number came from and who it fits | music, training | Daniels' 1984 Olympic count; what raising cadence changes about stride
 - [x] running-with-music-vs-without-what-studies-found: Running to music vs running without: what studies found | music | performance and perceived effort research
-- [ ] Half-time songs: why 85 BPM tracks work at 170 steps | music | how beat matching actually works
-- [ ] Building a tempo run playlist | music, training | steady BPM, rising energy, no slow bridges
-- [ ] Long run playlists: pacing music across two hours | music, training | warm-up, middle miles, late lift
-- [ ] Interval playlists: matching songs to reps | music, training | short bursts, recovery songs
+- [x] half-time-running-songs-85-bpm-for-170-steps: Half-time songs: why 85 BPM tracks work at 170 steps | music | how beat matching actually works
+- [x] tempo-run-playlist-steady-bpm-rising-energy: Building a tempo run playlist | music, training | steady BPM, rising energy, no slow bridges
+- [x] long-run-playlist-pacing-music-across-two-hours: Long run playlists: pacing music across two hours | music, training | warm-up, middle miles, late lift
+- [x] interval-playlists-matching-songs-to-reps: Interval playlists: matching songs to reps | music, training | short bursts, recovery songs
 - [ ] Easy run music: why slower songs keep easy runs easy | music, training | heart rate drift and tempo
 - [ ] Race day music: rules, earbuds, and when to go without | music, race-day | event rules, safety, situational awareness
 - [ ] Best running songs by genre: hip-hop, pop, rock, EDM | music | link to our genre pages
