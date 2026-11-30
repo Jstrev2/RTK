@@ -77,10 +77,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] race-day-music-rules-earbuds-and-when-to-go-without: Race day music: rules, earbuds, and when to go without | music, race-day | event rules, safety, situational awareness
 - [x] best-running-songs-by-genre: Best running songs by genre: hip-hop, pop, rock, EDM | music | link to our genre pages
 - [x] podcasts-vs-music-for-running: Podcasts vs music for running | music | when talk works and when it drags you down
-- [ ] Running with headphones safely | music, gear | volume, open-ear options, traffic
-- [ ] Treadmill playlists that make the belt bearable | music, training | energy over BPM indoors
-- [ ] Beginner running playlist: songs for run-walk intervals | music, beginners | pace changes with the music
-- [ ] Songs for a 10-minute mile | music | cadence range and picks
+- [x] running-with-headphones-safely: Running with headphones safely | music, gear | volume, open-ear options, traffic
+- [x] treadmill-running-playlist: Treadmill playlists that make the belt bearable | music, training | energy over BPM indoors
+- [x] run-walk-playlist-for-beginners: Beginner running playlist: songs for run-walk intervals | music, beginners | pace changes with the music
+- [x] songs-for-a-10-minute-mile: Songs for a 10-minute mile | music | cadence range and picks
 - [ ] Songs for an 8-minute mile | music | cadence range and picks
 - [ ] Songs for a 9-minute mile | music | cadence range and picks
 - [ ] Songs for a 12-minute mile | music, beginners | cadence range and picks
