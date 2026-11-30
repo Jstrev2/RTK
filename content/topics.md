@@ -73,10 +73,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] tempo-run-playlist-steady-bpm-rising-energy: Building a tempo run playlist | music, training | steady BPM, rising energy, no slow bridges
 - [x] long-run-playlist-pacing-music-across-two-hours: Long run playlists: pacing music across two hours | music, training | warm-up, middle miles, late lift
 - [x] interval-playlists-matching-songs-to-reps: Interval playlists: matching songs to reps | music, training | short bursts, recovery songs
-- [ ] Easy run music: why slower songs keep easy runs easy | music, training | heart rate drift and tempo
-- [ ] Race day music: rules, earbuds, and when to go without | music, race-day | event rules, safety, situational awareness
-- [ ] Best running songs by genre: hip-hop, pop, rock, EDM | music | link to our genre pages
-- [ ] Podcasts vs music for running | music | when talk works and when it drags you down
+- [x] easy-run-music-slower-songs-keep-easy-runs-easy: Easy run music: why slower songs keep easy runs easy | music, training | heart rate drift and tempo
+- [x] race-day-music-rules-earbuds-and-when-to-go-without: Race day music: rules, earbuds, and when to go without | music, race-day | event rules, safety, situational awareness
+- [x] best-running-songs-by-genre: Best running songs by genre: hip-hop, pop, rock, EDM | music | link to our genre pages
+- [x] podcasts-vs-music-for-running: Podcasts vs music for running | music | when talk works and when it drags you down
 - [ ] Running with headphones safely | music, gear | volume, open-ear options, traffic
 - [ ] Treadmill playlists that make the belt bearable | music, training | energy over BPM indoors
 - [ ] Beginner running playlist: songs for run-walk intervals | music, beginners | pace changes with the music
