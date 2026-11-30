@@ -1,0 +1,37 @@
+---
+slug: songs-for-a-10-minute-mile
+title: Songs for a 10-Minute Mile: BPM Range and Where to Find Them
+excerpt: Our Music Finder estimates 162 steps per minute at a 10:00 mile. Look for songs from 160 to 164 BPM, or half-time songs near 81, and count your own cadence to check.
+tags: music
+author: Runner Toolkit
+published_at: 2026-11-30T23:05:00Z
+---
+**Short answer:** A 10:00 mile works out to about 162 steps per minute in our Music Finder. Look for songs at 160 to 164 BPM, or half-time songs near 81 BPM, and check against your own step count.
+
+## 162 BPM is an estimate, not a rule
+
+The Music Finder turns pace into cadence with a simple formula, and at 10:00 per mile it gives 162 steps a minute. People of different heights and strides land well above and below that at the same pace. So the number is a starting point, not a target.
+
+Count your own steps on an easy 10:00 run. The [cadence guide](/rundown/how-to-find-your-running-cadence) takes 30 seconds, and the result tells you which BPM page to open.
+
+## Where to find the songs
+
+- The [160 BPM songs](/music/bpm/160) page is the low end of the range. The pages for 161 to 164 sit beside it in the same format.
+- The [10:00 mile pace page](/music/pace/10-00-min-mile) lists songs picked for that pace.
+- The [Music Finder](/tools/music) builds a full playlist from a pace of 10:00.
+
+If a 162 BPM song feels too quick or slow, go up or down two or three BPM. A song a few BPM off still works as a rhythm.
+
+## Half-time songs widen the pool
+
+A song at 81 BPM matches 162 steps if one foot lands on each beat, so slower songs fit too. R&B and hip-hop have many tracks near that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) shows which styles to try.
+
+## Keep the 10:00 pace easy
+
+At this pace many runners are on an easy or long run, where a steady beat is enough. Slower songs help hold the pace down, as the [easy run music guide](/rundown/easy-run-music-slower-songs-keep-easy-runs-easy) shows. Save faster songs for intervals.
+
+## Who this is wrong for
+
+Runners whose natural cadence is far from 162 should use their own count, not ours. If you run 10:00 miles at 175, the [170 BPM songs](/rundown/170-bpm-running-songs) are your range.
+
+A song list is a rhythm aid and cannot set your pace. Run the first mile by feel, then check your watch against the music. If the two disagree, trust the watch and swap the song, not the pace.
