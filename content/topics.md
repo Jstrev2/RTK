@@ -81,10 +81,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] treadmill-running-playlist: Treadmill playlists that make the belt bearable | music, training | energy over BPM indoors
 - [x] run-walk-playlist-for-beginners: Beginner running playlist: songs for run-walk intervals | music, beginners | pace changes with the music
 - [x] songs-for-a-10-minute-mile: Songs for a 10-minute mile | music | cadence range and picks
-- [ ] Songs for an 8-minute mile | music | cadence range and picks
-- [ ] Songs for a 9-minute mile | music | cadence range and picks
-- [ ] Songs for a 12-minute mile | music, beginners | cadence range and picks
-- [ ] Hill running music: when to ignore the beat | music, training | effort over cadence on climbs
+- [x] songs-for-an-8-minute-mile: Songs for an 8-minute mile | music | cadence range and picks
+- [x] songs-for-a-9-minute-mile: Songs for a 9-minute mile | music | cadence range and picks
+- [x] songs-for-a-12-minute-mile: Songs for a 12-minute mile | music, beginners | cadence range and picks
+- [x] hill-running-music-when-to-ignore-the-beat: Hill running music: when to ignore the beat | music, training | effort over cadence on climbs
 
 ## Fuel
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans
