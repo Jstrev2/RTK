@@ -1,7 +1,53 @@
 {
-  "generated": "2026-11-30T23:05:24.555Z",
-  "count": 75,
+  "generated": "2026-12-01T11:05:09.958Z",
+  "count": 79,
   "guides": [
+    {
+      "slug": "hill-running-music-when-to-ignore-the-beat",
+      "title": "Hill Running Music: When to Ignore the BPM and Run by Effort",
+      "excerpt": "BPM matching works on flat ground. On a climb, pace slows and cadence usually shifts, so pick songs by energy and let effort set your steps.",
+      "tags": [
+        "music",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-01T11:05:01Z",
+      "body": "**Short answer:** Use BPM matching on flat ground and run hills by effort. Pick songs for energy on climbs, and keep the steady-BPM songs for the flat sections.\n\n## Our BPM numbers assume flat ground\n\nThe Music Finder estimates cadence from pace, for example 162 steps at 10:00 and 168 at 8:00. That fit comes from cadence studies of runners on level ground. On a climb, pace drops while effort rises, so the pace-based number stops describing what your legs are doing.\n\nA song picked for 8:00 pace will not fit an 8:00 effort on a hill. Pace and effort are no longer the same thing.\n\n## Pick songs by energy on climbs\n\n- Choose songs with a strong build or a clear chorus for the climb.\n- Skip slow bridges and long quiet intros, which leave you with nothing to follow.\n- Expect no beat match, and stay content with that.\n\nThe [interval playlist guide](/rundown/interval-playlists-matching-songs-to-reps) covers song order for hard efforts.\n\n## Use the beat on the flats and descents\n\nOn the flat parts of a hilly route, the normal BPM rules apply. The [cadence guide](/rundown/how-to-find-your-running-cadence) shows how to find your number, and the [Music Finder](/tools/music) turns it into a playlist. A steady-BPM song works as a metronome there.\n\nFor repeats up a hill, treat each climb as an interval and each jog down as recovery. A song that lasts about as long as the climb gives a clear start and finish.\n\n## Hills are the wrong place to chase pace\n\nWatch pace is a poor guide on climbs. Run by breathing and effort, and use the [pace calculator](/tools/pace-calculator) for flat-ground targets only.\n\nMusic also matters less as effort climbs, as [the music and no-music studies](/rundown/running-with-music-vs-without-what-studies-found) show. If a song pulls you away from your effort, skip it.\n\n## A simple plan for a hilly route\n\n- Flat start: steady-BPM songs matched to your easy cadence.\n- Climbs: high-energy songs, no beat matching.\n- Descents: let the song ride and keep the stride short.\n\nPlan the playlist around the route, and use shuffle only on a flat route, where any order works."
+    },
+    {
+      "slug": "songs-for-a-12-minute-mile",
+      "title": "Songs for a 12-Minute Mile: BPM Range and Run-Walk Picks",
+      "excerpt": "Our Music Finder estimates 159 steps per minute at a 12:00 mile. Look for songs from 157 to 161 BPM, or half-time songs near 80, and use your own count to check.",
+      "tags": [
+        "music",
+        "beginners"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-01T11:05:01Z",
+      "body": "**Short answer:** A 12:00 mile works out to 159 steps per minute in our Music Finder. Look for songs at 157 to 161 BPM, or half-time songs near 80 BPM, and check against your own step count.\n\n## 159 BPM is the estimate at 12:00\n\nThe Music Finder turns pace into cadence with a fit to published cadence studies of recreational runners. At 12:00 per mile it gives 159 steps a minute. Beginners often run a few steps either side of that, so treat it as a starting point.\n\nCount your steps for 30 seconds on a steady 12:00 run and double it. The [cadence guide](/rundown/how-to-find-your-running-cadence) shows how.\n\n## Where to find the songs\n\n- The [159 BPM songs](/music/bpm/159) page is the middle of the range. The pages for 157, 158, 160 and 161 use the same format.\n- The [12:30 mile pace page](/music/pace/12-30-min-mile) is the closest pace page we have, and it lists songs picked for that pace.\n- The [Music Finder](/tools/music) builds a full playlist from a pace of 12:00.\n\nA song two or three BPM off still works. A bigger gap makes the beat hard to follow.\n\n## Half-time songs fit well here\n\nA song at 80 BPM matches 160 steps if each foot lands on one beat. Many R&B, soul and reggae tracks sit close to that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) points to styles to try.\n\n## Run-walk changes the plan\n\n- Pick songs near 159 BPM for the running blocks.\n- Use a slower track or a gap for the walking blocks.\n- Change song at each interval so the music marks the switch.\n\nThe [run-walk playlist guide](/rundown/run-walk-playlist-for-beginners) builds this out.\n\n## Who this is wrong for\n\nRunners who find the beat distracting should drop it and run by effort. Short walk breaks also break any beat match, so a steady BPM matters less on run-walk days.\n\n## Test a song on a short stretch\n\nPlay the song for a few minutes at your normal pace and count footfalls for 15 seconds. If the count lands within 3 steps of the song's BPM, it fits. Otherwise move one BPM page up or down. Doing this on a short loop costs nothing."
+    },
+    {
+      "slug": "songs-for-a-9-minute-mile",
+      "title": "Songs for a 9-Minute Mile: BPM Range and Where to Find Them",
+      "excerpt": "Our Music Finder estimates 165 steps per minute at a 9:00 mile. Look for songs from 163 to 167 BPM, or half-time songs near 82 to 83, and check against your own cadence.",
+      "tags": [
+        "music"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-01T11:05:01Z",
+      "body": "**Short answer:** A 9:00 mile works out to 165 steps per minute in our Music Finder. Look for songs at 163 to 167 BPM, or half-time songs at 82 or 83 BPM, and check against your own step count.\n\n## 165 BPM is the estimate at 9:00\n\nThe Music Finder turns pace into cadence with a fit to published cadence studies of recreational runners. At 9:00 per mile it gives 165 steps a minute, 3 more than at 10:00 and 3 fewer than at 8:00. Your own stride can shift that by several steps.\n\nCount your steps for 30 seconds on a steady 9:00 run and double it. The [cadence guide](/rundown/how-to-find-your-running-cadence) shows how.\n\n## Where to find the songs\n\n- The [165 BPM songs](/music/bpm/165) page is the middle of the range. The pages for 163, 164, 166 and 167 sit beside it.\n- The [9:00 mile pace page](/music/pace/9-00-min-mile) lists songs picked for that pace.\n- The [Music Finder](/tools/music) builds a full playlist from a pace of 9:00.\n\nA song two or three BPM off still works. If it feels rushed, move down a page.\n\n## Half-time songs widen the pool\n\nA song at 82 or 83 BPM matches 165 steps if each foot lands on one beat. Slower hip-hop, R&B and reggae often sit there. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) points to styles to try.\n\n## Keep easy days easy\n\nA 9:00 mile is an easy or long-run pace for many runners. The [easy run music guide](/rundown/easy-run-music-slower-songs-keep-easy-runs-easy) explains why slower songs help hold the pace down. Save faster tracks for intervals.\n\n## Who this is wrong for\n\nRunners who cover 9:00 miles at 172 or at 158 steps should skip our number and use their own count. The estimate is an average across recreational runners.\n\nThe watch sets pace, not the playlist. If the song and the watch disagree, change the song.\n\n## Test a song before a long run\n\nPlay the song on a short easy stretch and count footfalls for 15 seconds. If the count lands within 3 steps of the song's BPM, it fits. Otherwise move one BPM page up or down. Do this before race day, not during it."
+    },
+    {
+      "slug": "songs-for-an-8-minute-mile",
+      "title": "Songs for an 8-Minute Mile: BPM Range and Where to Find Them",
+      "excerpt": "Our Music Finder estimates 168 steps per minute at an 8:00 mile. Look for songs from 166 to 170 BPM, or half-time songs near 84, and check against your own cadence.",
+      "tags": [
+        "music"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-01T11:05:01Z",
+      "body": "**Short answer:** An 8:00 mile works out to 168 steps per minute in our Music Finder. Look for songs at 166 to 170 BPM, or half-time songs near 84 BPM, and check against your own step count.\n\n## 168 BPM is the estimate at 8:00\n\nThe Music Finder turns pace into cadence with a fit to published cadence studies of recreational runners. At 8:00 per mile it gives 168 steps a minute. Height and stride move the real number a few steps either way.\n\nCount your steps for 30 seconds during a steady 8:00 run and double it. The [cadence guide](/rundown/how-to-find-your-running-cadence) walks through the count.\n\n## Where to find the songs\n\n- The [168 BPM songs](/music/bpm/168) page is the middle of the range. The pages for 166, 167, 169 and 170 use the same format.\n- The [8:00 mile pace page](/music/pace/8-00-min-mile) lists songs picked for that pace.\n- The [Music Finder](/tools/music) builds a full playlist from a pace of 8:00.\n\nA song two or three BPM off still works as a rhythm. Past five, the beat starts to pull you off pace.\n\n## Half-time songs double the pool\n\nA song at 84 BPM matches 168 steps if each foot lands on one beat. Hip-hop and R&B have many tracks near that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting.\n\nThe [170 BPM guide](/rundown/170-bpm-running-songs) covers the nearby range and why 170 shows up so often.\n\n## Match the song to the run type\n\nAt 8:00 many runners are on a tempo run or a steady long run. A tempo wants a narrow BPM band with no slow bridges, which the [tempo playlist guide](/rundown/tempo-run-playlist-steady-bpm-rising-energy) covers. An easy run at 8:00 can take slower songs.\n\n## Who this is wrong for\n\nRunners whose natural cadence at 8:00 is 175 or higher should use their own count and open the pages above it. Our formula is an average, not a measurement of you.\n\nA playlist is a rhythm aid and cannot set pace. Check the first mile on the watch, and swap the song if the two disagree.\n\n## Check the song against your run\n\nPlay the song while running and count footfalls for 15 seconds. If the count lands within 3 steps of the song's BPM, it fits. If you keep drifting ahead or behind, move one BPM page up or down."
+    },
     {
       "slug": "run-walk-playlist-for-beginners",
       "title": "Run-Walk Playlist for Beginners: One Song, One Interval",
