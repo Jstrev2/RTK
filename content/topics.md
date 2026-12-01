@@ -89,15 +89,15 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 ## Fuel
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans
 - [x] how-many-gels-for-a-half-marathon: How many gels for a half marathon? | fueling, race-day | under 90 minutes vs over
-- [ ] Carbs per hour explained: 30, 60, 90 grams | fueling | who needs which and how to build up
+- [x] carbs-per-hour-for-runners-30-60-90-grams: Carbs per hour explained: 30, 60, 90 grams | fueling | who needs which and how to build up
 - [ ] Caffeine gels: timing, dose, and how much is too much | fueling, race-day | mg per kg and stomach limits
 - [ ] Sodium and electrolytes for runners | fueling | sweat rate, heat, and what gels already carry
-- [ ] Gels vs chews vs drink mix | fueling | delivery, carbs per serving, convenience
-- [ ] Real food fueling for long runs | fueling, nutrition | dates, bars, potatoes compared with gels
+- [x] gels-vs-chews-vs-drink-mix-for-running: Gels vs chews vs drink mix | fueling | delivery, carbs per serving, convenience
+- [x] real-food-vs-gels-on-long-runs: Real food fueling for long runs | fueling, nutrition | dates, bars, potatoes compared with gels
 - [ ] What to eat before a long run | fueling, nutrition | timing and portions by start time
 - [ ] Carb loading for a marathon: grams per kg and a sample day | fueling, race-day, nutrition | 2-3 days, not one pasta dinner
 - [ ] Race morning breakfast | fueling, race-day | 2-4 hours out, familiar foods
-- [ ] Do you need gels for a 10K? | fueling | almost never; when it helps
+- [x] do-you-need-gels-for-a-10k: Do you need gels for a 10K? | fueling | almost never; when it helps
 - [ ] Hydration for long runs: how much water per hour | fueling | thirst, sweat rate test, overdrinking risk
 - [ ] How to calculate your sweat rate | fueling | weigh before and after
 - [ ] Fueling in hot weather | fueling, race-day | more fluid and sodium, same carbs
