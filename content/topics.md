@@ -91,7 +91,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] how-many-gels-for-a-half-marathon: How many gels for a half marathon? | fueling, race-day | under 90 minutes vs over
 - [x] carbs-per-hour-for-runners-30-60-90-grams: Carbs per hour explained: 30, 60, 90 grams | fueling | who needs which and how to build up
 - [x] caffeine-before-a-race-how-much-and-when: Caffeine gels: timing, dose, and how much is too much | fueling, race-day | mg per kg and stomach limits
-- [ ] Sodium and electrolytes for runners | fueling | sweat rate, heat, and what gels already carry
+- [x] do-you-need-electrolytes-on-a-one-hour-run: (already covered by this guide, the sweat rate guide and the high-sodium gel page) Sodium and electrolytes for runners | fueling | sweat rate, heat, and what gels already carry
 - [x] gels-vs-chews-vs-drink-mix-for-running: Gels vs chews vs drink mix | fueling | delivery, carbs per serving, convenience
 - [x] real-food-vs-gels-on-long-runs: Real food fueling for long runs | fueling, nutrition | dates, bars, potatoes compared with gels
 - [x] what-to-eat-before-a-long-run: What to eat before a long run | fueling, nutrition | timing and portions by start time
@@ -100,10 +100,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] do-you-need-gels-for-a-10k: Do you need gels for a 10K? | fueling | almost never; when it helps
 - [x] how-much-water-per-hour-on-long-runs: Hydration for long runs: how much water per hour | fueling | thirst, sweat rate test, overdrinking risk
 - [x] how-to-calculate-your-sweat-rate: How to calculate your sweat rate | fueling | weigh before and after
-- [ ] Fueling in hot weather | fueling, race-day | more fluid and sodium, same carbs
-- [ ] Glucose-fructose gels and the 2:1 ratio | fueling | why mixed sugars absorb more
-- [ ] Gels with no caffeine | fueling | when and why to skip caffeine
-- [ ] Why gels upset your stomach, and what to change in your fuel plan | fueling | concentration, timing, fiber and fat before the run; low-concentration gels from our table
+- [x] how-to-fuel-a-run-in-hot-weather: Fueling in hot weather | fueling, race-day | more fluid and sodium, same carbs
+- [x] glucose-fructose-gels-and-the-2-1-ratio: Glucose-fructose gels and the 2:1 ratio | fueling | why mixed sugars absorb more
+- [x] caffeine-free-gels-when-to-skip-caffeine: Gels with no caffeine | fueling | when and why to skip caffeine
+- [x] why-gels-upset-your-stomach-and-what-to-change: Why gels upset your stomach, and what to change in your fuel plan | fueling | concentration, timing, fiber and fat before the run; low-concentration gels from our table
 - [ ] How to take a gel while running | fueling, race-day | open, sip, water, toss responsibly
 - [ ] Ultramarathon fueling basics | fueling | hours, savory food, variety
 - [ ] Post-run recovery food: the first hour | nutrition | carbs and protein, real amounts
