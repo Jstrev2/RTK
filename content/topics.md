@@ -90,16 +90,16 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans
 - [x] how-many-gels-for-a-half-marathon: How many gels for a half marathon? | fueling, race-day | under 90 minutes vs over
 - [x] carbs-per-hour-for-runners-30-60-90-grams: Carbs per hour explained: 30, 60, 90 grams | fueling | who needs which and how to build up
-- [ ] Caffeine gels: timing, dose, and how much is too much | fueling, race-day | mg per kg and stomach limits
+- [x] caffeine-before-a-race-how-much-and-when: Caffeine gels: timing, dose, and how much is too much | fueling, race-day | mg per kg and stomach limits
 - [ ] Sodium and electrolytes for runners | fueling | sweat rate, heat, and what gels already carry
 - [x] gels-vs-chews-vs-drink-mix-for-running: Gels vs chews vs drink mix | fueling | delivery, carbs per serving, convenience
 - [x] real-food-vs-gels-on-long-runs: Real food fueling for long runs | fueling, nutrition | dates, bars, potatoes compared with gels
-- [ ] What to eat before a long run | fueling, nutrition | timing and portions by start time
-- [ ] Carb loading for a marathon: grams per kg and a sample day | fueling, race-day, nutrition | 2-3 days, not one pasta dinner
-- [ ] Race morning breakfast | fueling, race-day | 2-4 hours out, familiar foods
+- [x] what-to-eat-before-a-long-run: What to eat before a long run | fueling, nutrition | timing and portions by start time
+- [x] what-to-eat-the-night-before-a-marathon: Carb loading for a marathon: grams per kg and a sample day | fueling, race-day, nutrition | 2-3 days, not one pasta dinner
+- [x] race-morning-breakfast: Race morning breakfast | fueling, race-day | 2-4 hours out, familiar foods
 - [x] do-you-need-gels-for-a-10k: Do you need gels for a 10K? | fueling | almost never; when it helps
-- [ ] Hydration for long runs: how much water per hour | fueling | thirst, sweat rate test, overdrinking risk
-- [ ] How to calculate your sweat rate | fueling | weigh before and after
+- [x] how-much-water-per-hour-on-long-runs: Hydration for long runs: how much water per hour | fueling | thirst, sweat rate test, overdrinking risk
+- [x] how-to-calculate-your-sweat-rate: How to calculate your sweat rate | fueling | weigh before and after
 - [ ] Fueling in hot weather | fueling, race-day | more fluid and sodium, same carbs
 - [ ] Glucose-fructose gels and the 2:1 ratio | fueling | why mixed sugars absorb more
 - [ ] Gels with no caffeine | fueling | when and why to skip caffeine
@@ -108,6 +108,12 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Ultramarathon fueling basics | fueling | hours, savory food, variety
 - [ ] Post-run recovery food: the first hour | nutrition | carbs and protein, real amounts
 - [ ] Best gels for sensitive stomachs | fueling | low-concentration and hydrogel options from our database
+- [ ] Tailwind vs Skratch Labs vs Maurten drink mix | fueling | carbs and sodium per serving from our data
+- [ ] How many carbs in a Maurten gel vs a GU gel | fueling | per-packet carbs, sodium and price per gram from our data
+- [ ] Gels with the most sodium | fueling | high-sodium picks and who needs them
+- [ ] Energy waffles vs gels | fueling | carbs and sodium per waffle from our data
+- [ ] How long before a run to take a gel | fueling, race-day | 15 to 30 minutes and what to drink with it
+- [ ] Marathon fueling for a 5:00 finish | fueling, race-day | gel count and spacing from our plans
 - [ ] Maurten vs GU vs SiS | fueling | how the big gel styles differ in carbs, texture and price
 
 ## Training and race day
