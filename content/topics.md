@@ -109,10 +109,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] post-run-recovery-food: Post-run recovery food: the first hour | nutrition | carbs and protein, real amounts
 - [x] why-gels-upset-your-stomach-and-what-to-change: (already covered by this guide) Best gels for sensitive stomachs | fueling | low-concentration and hydrogel options from our database
 - [x] tailwind-vs-skratch-labs-vs-maurten-drink-mix: Tailwind vs Skratch Labs vs Maurten drink mix | fueling | carbs and sodium per serving from our data
-- [ ] How many carbs in a Maurten gel vs a GU gel | fueling | per-packet carbs, sodium and price per gram from our data
-- [ ] Gels with the most sodium | fueling | high-sodium picks and who needs them
-- [ ] Energy waffles vs gels | fueling | carbs and sodium per waffle from our data
-- [ ] How long before a run to take a gel | fueling, race-day | 15 to 30 minutes and what to drink with it
+- [x] maurten-vs-gu-gel-carbs-and-sodium: How many carbs in a Maurten gel vs a GU gel | fueling | per-packet carbs, sodium and price per gram from our data
+- [x] gels-with-the-most-sodium: Gels with the most sodium | fueling | high-sodium picks and who needs them
+- [x] energy-waffles-vs-gels: Energy waffles vs gels | fueling | carbs and sodium per waffle from our data
+- [x] how-long-before-a-run-to-take-a-gel: How long before a run to take a gel | fueling, race-day | 15 to 30 minutes and what to drink with it
 - [ ] Marathon fueling for a 5:00 finish | fueling, race-day | gel count and spacing from our plans
 - [ ] Maurten vs GU vs SiS | fueling | how the big gel styles differ in carbs, texture and price
 - [ ] Gels with 40 g of carbs or more | fueling | big-packet gels from our table and who needs them

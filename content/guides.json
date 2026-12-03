@@ -1,7 +1,52 @@
 {
-  "generated": "2026-12-03T11:06:31.534Z",
-  "count": 95,
+  "generated": "2026-12-03T23:05:09.777Z",
+  "count": 99,
   "guides": [
+    {
+      "slug": "energy-waffles-vs-gels",
+      "title": "Energy Waffles vs Gels: Carbs, Sodium and When Each Works",
+      "excerpt": "An energy waffle gives 16 to 20 g of carbs and 130 to 150 calories. A gel gives 22 to 25 g for 100 calories, so a waffle takes more eating for less fuel.",
+      "tags": [
+        "fueling"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-03T23:04:54Z",
+      "body": "**Short answer:** Waffles hold 16 to 20 g of carbs each, so 60 g an hour takes about 3. Use waffles on slow long runs and gels when racing.\n\n## Per serving, gels win on carbs\n\n- [GU Energy Waffle](/fuel/gels/gu-energy-waffle): 19 g carbs, 70 mg sodium, 130 calories.\n- [Honey Stinger Classic Waffle](/fuel/gels/honey-stinger-energy-waffle): 19 g carbs, 80 mg sodium, 140 calories.\n- [Näak Ultra Waffle 140](/fuel/gels/naak-ultra-waffle-140): 18 g carbs, 140 mg sodium, 140 calories.\n- [UnTapped Maple Waffle](/fuel/gels/untapped-maple-waffle): 20 g carbs, 60 mg sodium, 140 calories.\n- [GU Energy Gel](/fuel/gels/gu-original-energy-gel): 23 g carbs, 60 mg sodium, 100 calories.\n\nAt 60 g of carbs an hour, that is 3.2 GU Waffles or 2.6 GU gels.\n\n## Waffles add fat and need chewing\n\nThe GU Waffle has 5 to 6 g of fat and the Näak and UnTapped waffles carry 6 g. Fat slows digestion, which is fine at an easy pace and a problem when you are working hard. The Honey Stinger Nut Butter Waffle drops to 16 g of carbs for 150 calories.\n\nChewing also slows you down. A gel takes one swallow and a sip of water, and a waffle needs several bites and the water to go with them.\n\nA waffle is 30 g and fits a pocket, but a runner at 60 g an hour carries three of them for each hour of running. Count the pockets before the long run, not at mile 10.\n\n## Use each where it fits\n\n- Long runs at easy pace: waffles are a reasonable way to eat solid food.\n- Races and hard sessions: gels, where the carbs arrive faster and the stomach has less to do.\n- Runs where you want to eat something that feels like food: a waffle, eaten in small bites.\n\nThe [real food vs gels guide](/rundown/real-food-vs-gels-on-long-runs) goes further, and the [gels vs chews vs drink mix guide](/rundown/gels-vs-chews-vs-drink-mix-for-running) covers the other formats.\n\n## Wrong for this advice\n\nRunners who dislike the texture of gels can use waffles for a whole marathon at 3 an hour, but they should practice that count in training. Our [bars and waffles page](/fuel/best/energy-bars-and-waffles) lists every option with its numbers."
+    },
+    {
+      "slug": "gels-with-the-most-sodium",
+      "title": "Gels With the Most Sodium: The High-Sodium Picks",
+      "excerpt": "The Carbs Fuel Salted Original gel has 450 mg of sodium in a 50 g packet, the most of any gel in our table. Most other high-sodium gels land at 200 to 245 mg.",
+      "tags": [
+        "fueling"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-03T23:04:54Z",
+      "body": "**Short answer:** The Carbs Fuel Salted Original 50g gel has the most sodium of any gel in our table, 450 mg per packet. The next tier is 200 to 245 mg, and plain gels carry 0 to 60 mg.\n\n## One gel clears 400 mg, the rest sit at 200 to 245\n\n- [Carbs Fuel Salted Original 50g](/fuel/gels/carbs-fuel-salted-original-50g-gel): 450 mg sodium, 50 g carbs.\n- Huma Ultra Energy Gel: 245 mg, 40 g carbs.\n- Huma Chia Energy Gel Plus: 240 mg, 24 g carbs.\n- Spring Energy Peach Cobbler XL: 240 mg, 50 g carbs.\n- PowerBar PowerGel Original: 210 mg, 26 g carbs.\n- Neversecond C30: 200 mg, 30 g carbs.\n- SiS Beta Fuel + Electrolyte: 200 mg, 40 g carbs.\n- UCAN Edge Gel + Electrolytes: 200 mg, 20 g carbs.\n\nThe PowerGel figure is the Tropical Fruit panel and may differ by flavor.\n\n## Sodium per carb differs more than sodium per gel\n\nThe Huma Chia Plus and the UCAN gel both carry 200 mg or more on about 20 to 24 g of carbs. That is the most sodium for each gram of fuel. The Spring Energy XL packs 240 mg into 50 g, so it is mostly a carb gel with a little salt.\n\nFor comparison, [Maurten Gel 100](/fuel/gels/maurten-gel-100) has 20 mg and GU Energy Gel has 60 mg. The full list is on the [high-sodium gels page](/fuel/best/high-sodium-gels).\n\n## Who needs a salty gel\n\nSodium loss rises with sweat, so a heavy sweater on a long hot run is the runner these gels are for. A one-hour run does not need any of this, as the [electrolytes on a one-hour run guide](/rundown/do-you-need-electrolytes-on-a-one-hour-run) explains.\n\nMeasure before buying. The [sweat rate guide](/rundown/how-to-calculate-your-sweat-rate) shows the weigh-in test. Salty gels also work in the heat, where the [hot-weather fueling guide](/rundown/how-to-fuel-a-run-in-hot-weather) raises sodium and fluid.\n\n## Wrong for these runners\n\nA gel with 450 mg of sodium in one packet is concentrated. Taken without enough water it can upset the stomach, and the [stomach guide](/rundown/why-gels-upset-your-stomach-and-what-to-change) covers the fixes. If you run short or cool, a plain gel and water is enough."
+    },
+    {
+      "slug": "how-long-before-a-run-to-take-a-gel",
+      "title": "How Long Before a Run to Take a Gel: 15 to 30 Minutes",
+      "excerpt": "Take one gel 15 to 30 minutes before the start if breakfast was more than 3 hours ago. Research found the timing changed blood sugar early on but not performance.",
+      "tags": [
+        "fueling",
+        "race-day"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-03T23:04:54Z",
+      "body": "**Short answer:** Take the gel 15 to 30 minutes before the start, with a few sips of water. It only helps if breakfast was more than 3 hours ago or you are skipping breakfast.\n\n## Timing barely changed performance in the research\n\nJeukendrup and Killer reviewed the evidence in 2010 (Annals of Nutrition and Metabolism). They concluded that advice to avoid carbohydrate in the hour before exercise is unfounded. Some people do report a blood sugar dip after eating 30 to 60 minutes out.\n\nA 2003 cycling study by Moseley, Lancaster and Jeukendrup (European Journal of Applied Physiology) varied the timing. Glucose and insulin differences faded within 10 minutes of exercise, and performance did not change (one study, trained cyclists, not runners).\n\n## Our default is 15 to 30 minutes\n\nThat window is our planning default, not a study result. It leaves time to swallow the gel and settle, and it keeps carbs in the system when the gun goes.\n\n- Breakfast 2 to 3 hours before: skip the gel.\n- Breakfast more than 3 hours before: one gel at 15 to 30 minutes out.\n- No breakfast: one gel at 15 to 30 minutes out, then the first race gel at 30 to 45 minutes.\n\nThe [race morning breakfast guide](/rundown/race-morning-breakfast) covers what to eat earlier.\n\n## Pick a gel you have already used\n\nA [Maurten Gel 100](/fuel/gels/maurten-gel-100) is 25 g of carbs and 20 mg of sodium. A [GU Energy Gel](/fuel/gels/gu-original-energy-gel) is 23 g and 60 mg. Either works, and so does any gel you have taken in training.\n\nSkip caffeinated flavors unless you planned them, since the [caffeine guide](/rundown/caffeine-before-a-race-how-much-and-when) gives the dose and timing. Stop sipping water at the start line.\n\n## If your legs feel shaky early\n\nSome runners feel light-headed in the first 10 minutes after a gel. If that happens, move the gel to 5 minutes before the start or take it at minute 15 instead. That adjustment is ours and untested.\n\nWrong for this advice: runs under 60 minutes that follow a meal, which need no gel at all. The [how to take a gel guide](/rundown/how-to-take-a-gel-while-running) covers the motion, and the [fuel finder](/tools/fueling) builds the race schedule."
+    },
+    {
+      "slug": "maurten-vs-gu-gel-carbs-and-sodium",
+      "title": "Maurten vs GU Gel: Carbs, Sodium and Packet Size",
+      "excerpt": "Maurten Gel 100 has 25 g of carbs and 20 mg of sodium, and GU Energy Gel has 23 g and 60 mg. Sodium and packet size are the real differences.",
+      "tags": [
+        "fueling"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-03T23:04:54Z",
+      "body": "**Short answer:** Both give about 25 g of carbs per gel, so the count is nearly the same. GU has three times the sodium (60 mg vs 20 mg); Maurten's Gel 160 packs 40 g into one sachet.\n\n## The two standard gels are close on carbs\n\nThe [Maurten Gel 100](/fuel/gels/maurten-gel-100) has 25 g of carbs, 20 mg of sodium and 100 calories in a 40 g sachet. The [GU Energy Gel](/fuel/gels/gu-original-energy-gel) has 23 g of carbs, 60 mg of sodium and 100 calories in a 32 g packet.\n\nAt 60 g of carbs an hour, that is 2.4 Maurten gels or 2.6 GU gels. In practice both mean one gel every 23 to 25 minutes.\n\n## GU gives you more sodium, Maurten gives you bigger options\n\n- Maurten Gel 100: 25 g carbs, 20 mg sodium, no caffeine.\n- Maurten Gel 100 CAF 100: 25 g carbs, 22 mg sodium, 100 mg caffeine.\n- [Maurten Gel 160](/fuel/gels/maurten-gel-160): 40 g carbs, 30 mg sodium, 160 calories.\n- GU Energy Gel: 23 g carbs, 60 mg sodium.\n- GU Roctane Energy Gel: 21 g carbs, 125 mg sodium.\n- GU Liquid Energy Gel: 24 g carbs, 75 mg sodium.\n\nOur table lists no caffeine in the plain versions of either brand. GU's caffeinated gels carry 20 to 40 mg, so check the flavor.\n\n## Bigger packets mean fewer stops\n\nA 4:00 marathon at 60 g an hour from minute 30 needs 210 g of carbs. That is 5 Gel 160 sachets (200 g), against 9 GU Energy Gels (207 g). Fewer packets means fewer pockets to open and fewer water stops spent on gels.\n\nLarger gels also deliver more sugar per swallow, so test them in training. Our [gut training guide](/rundown/train-your-gut-race-fueling) covers how to build up.\n\n## Pick by sodium and count\n\nChoose GU if you sweat heavily and want sodium in the gel itself. Choose Maurten Gel 160 if you want fewer packets and get sodium from a drink.\n\nWrong for this advice: anyone who has not practiced the gel before. Price is on each product page and not in this comparison. The [fuel finder](/tools/fueling) builds a schedule for a finish time, and the [marathon gel guide](/rundown/how-many-gels-for-a-marathon) gives counts by pace."
+    },
     {
       "slug": "how-to-take-a-gel-while-running",
       "title": "How to Take a Gel While Running: Steps and Timing",
