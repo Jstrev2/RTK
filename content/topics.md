@@ -104,17 +104,20 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] glucose-fructose-gels-and-the-2-1-ratio: Glucose-fructose gels and the 2:1 ratio | fueling | why mixed sugars absorb more
 - [x] caffeine-free-gels-when-to-skip-caffeine: Gels with no caffeine | fueling | when and why to skip caffeine
 - [x] why-gels-upset-your-stomach-and-what-to-change: Why gels upset your stomach, and what to change in your fuel plan | fueling | concentration, timing, fiber and fat before the run; low-concentration gels from our table
-- [ ] How to take a gel while running | fueling, race-day | open, sip, water, toss responsibly
-- [ ] Ultramarathon fueling basics | fueling | hours, savory food, variety
-- [ ] Post-run recovery food: the first hour | nutrition | carbs and protein, real amounts
-- [ ] Best gels for sensitive stomachs | fueling | low-concentration and hydrogel options from our database
-- [ ] Tailwind vs Skratch Labs vs Maurten drink mix | fueling | carbs and sodium per serving from our data
+- [x] how-to-take-a-gel-while-running: How to take a gel while running | fueling, race-day | open, sip, water, toss responsibly
+- [x] ultramarathon-fueling-basics: Ultramarathon fueling basics | fueling | hours, savory food, variety
+- [x] post-run-recovery-food: Post-run recovery food: the first hour | nutrition | carbs and protein, real amounts
+- [x] why-gels-upset-your-stomach-and-what-to-change: (already covered by this guide) Best gels for sensitive stomachs | fueling | low-concentration and hydrogel options from our database
+- [x] tailwind-vs-skratch-labs-vs-maurten-drink-mix: Tailwind vs Skratch Labs vs Maurten drink mix | fueling | carbs and sodium per serving from our data
 - [ ] How many carbs in a Maurten gel vs a GU gel | fueling | per-packet carbs, sodium and price per gram from our data
 - [ ] Gels with the most sodium | fueling | high-sodium picks and who needs them
 - [ ] Energy waffles vs gels | fueling | carbs and sodium per waffle from our data
 - [ ] How long before a run to take a gel | fueling, race-day | 15 to 30 minutes and what to drink with it
 - [ ] Marathon fueling for a 5:00 finish | fueling, race-day | gel count and spacing from our plans
 - [ ] Maurten vs GU vs SiS | fueling | how the big gel styles differ in carbs, texture and price
+- [ ] Gels with 40 g of carbs or more | fueling | big-packet gels from our table and who needs them
+- [ ] Best chews for running | fueling | carbs and sodium per serving from our chew data
+- [ ] Gels with caffeine: which has the most | fueling, race-day | mg per gel from our table and a dose plan
 
 ## Training and race day
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
@@ -135,3 +138,6 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Running a sub-2 half marathon | training | 9:09 pace and what it takes
 - [ ] Running a sub-4 marathon | training, race-day | 9:09 pace, fueling and shoes
 - [ ] Race week checklist | race-day | shoes, fuel, playlist, logistics
+- [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling
+- [ ] Running a sub-50 10K | training | 8:03 pace and the 5K marker that predicts it
+- [ ] How to run a negative split | race-day, training | first half slower, from the pace calculator
