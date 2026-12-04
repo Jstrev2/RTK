@@ -113,21 +113,28 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] gels-with-the-most-sodium: Gels with the most sodium | fueling | high-sodium picks and who needs them
 - [x] energy-waffles-vs-gels: Energy waffles vs gels | fueling | carbs and sodium per waffle from our data
 - [x] how-long-before-a-run-to-take-a-gel: How long before a run to take a gel | fueling, race-day | 15 to 30 minutes and what to drink with it
-- [ ] Marathon fueling for a 5:00 finish | fueling, race-day | gel count and spacing from our plans
-- [ ] Maurten vs GU vs SiS | fueling | how the big gel styles differ in carbs, texture and price
+- [x] how-many-gels-for-a-marathon: (already covered by this guide) Marathon fueling for a 5:00 finish | fueling, race-day | gel count and spacing from our plans
+- [x] maurten-vs-gu-gel-carbs-and-sodium: (already covered by this guide) Maurten vs GU vs SiS | fueling | how the big gel styles differ in carbs, texture and price
 - [x] gels-with-40-grams-of-carbs-or-more: Gels with 40 g of carbs or more | fueling | big-packet gels from our table and who needs them
 - [x] best-chews-for-running: Best chews for running | fueling | carbs and sodium per serving from our chew data
 - [x] gels-with-the-most-caffeine: Gels with caffeine: which has the most | fueling, race-day | mg per gel from our table and a dose plan
 - [x] caffeinated-gels-with-sodium: Gels with caffeine and sodium together | fueling | caffeinated gels that also carry 100 mg or more sodium, from our table
-- [ ] Best gels under 100 calories | fueling | low-calorie gels and their carbs per packet from our data
-- [ ] How many carbs in a Honey Stinger gel vs a GU gel | fueling | per-packet carbs and sodium from our data
-- [ ] Maurten Gel 160 vs Gel 100 | fueling | 40 g vs 25 g carbs, sodium and packet counts for a marathon
-- [ ] Näak vs Neversecond vs SiS Beta Fuel gels | fueling | 30 to 40 g gels compared on carbs, sodium and caffeine
-- [ ] Gels with no sodium | fueling | zero-sodium gels from our table and what to pair them with
+- [x] best-gels-under-100-calories: Best gels under 100 calories | fueling | low-calorie gels and their carbs per packet from our data
+- [x] honey-stinger-vs-gu-gel-carbs-and-sodium: How many carbs in a Honey Stinger gel vs a GU gel | fueling | per-packet carbs and sodium from our data
+- [x] maurten-vs-gu-gel-carbs-and-sodium: (already covered by this guide) Maurten Gel 160 vs Gel 100 | fueling | 40 g vs 25 g carbs, sodium and packet counts for a marathon
+- [x] naak-vs-neversecond-vs-sis-beta-fuel-gels: Näak vs Neversecond vs SiS Beta Fuel gels | fueling | 30 to 40 g gels compared on carbs, sodium and caffeine
+- [x] gels-with-no-sodium: Gels with no sodium | fueling | zero-sodium gels from our table and what to pair them with
 - [ ] Chews with caffeine: which has the most | fueling | mg per serving from our chew data and a dose plan
 - [ ] Best energy bars for long runs | fueling | carbs per bar from our bar data and when a bar beats a gel
 - [ ] Best drink mixes by carbs per serving | fueling | high-carb drink mixes from our drink data
 - [ ] Gels under 25 g of carbs | fueling | small-packet gels from our table and when they suit a half marathon
+
+- [ ] Best gels for a 10K or 5K | fueling | one gel or none, with 25 g options from our table
+- [ ] Gels with the least sugar per packet | fueling | carbs and calories per gel from our data
+- [ ] Vegan gels and chews for running | fueling | options in our data and what to check on the label
+- [ ] Salted vs unsalted gels: which one for a long run | fueling | sodium per gel from our table and when it matters
+- [ ] SiS Beta Fuel vs Maurten Gel 160 | fueling | 40 g gels compared on carbs, sodium and packet counts
+- [ ] Best gels for a 3:30 marathon | fueling, race-day | 210 g plan and the packet counts from our data
 
 ## Training and race day
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
@@ -151,3 +158,5 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling
 - [ ] Running a sub-50 10K | training | 8:03 pace and the 5K marker that predicts it
 - [ ] How to run a negative split | race-day, training | first half slower, from the pace calculator
+- [ ] Marathon pace for a 3:30 finish | race-day, training | 8:00 pace and the splits from the pace calculator
+- [ ] Running a sub-3:30 marathon | training, race-day | weekly miles, pace and fueling
