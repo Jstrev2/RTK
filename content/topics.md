@@ -115,14 +115,19 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] how-long-before-a-run-to-take-a-gel: How long before a run to take a gel | fueling, race-day | 15 to 30 minutes and what to drink with it
 - [ ] Marathon fueling for a 5:00 finish | fueling, race-day | gel count and spacing from our plans
 - [ ] Maurten vs GU vs SiS | fueling | how the big gel styles differ in carbs, texture and price
-- [ ] Gels with 40 g of carbs or more | fueling | big-packet gels from our table and who needs them
-- [ ] Best chews for running | fueling | carbs and sodium per serving from our chew data
-- [ ] Gels with caffeine: which has the most | fueling, race-day | mg per gel from our table and a dose plan
-- [ ] Gels with caffeine and sodium together | fueling | caffeinated gels that also carry 100 mg or more sodium, from our table
+- [x] gels-with-40-grams-of-carbs-or-more: Gels with 40 g of carbs or more | fueling | big-packet gels from our table and who needs them
+- [x] best-chews-for-running: Best chews for running | fueling | carbs and sodium per serving from our chew data
+- [x] gels-with-the-most-caffeine: Gels with caffeine: which has the most | fueling, race-day | mg per gel from our table and a dose plan
+- [x] caffeinated-gels-with-sodium: Gels with caffeine and sodium together | fueling | caffeinated gels that also carry 100 mg or more sodium, from our table
 - [ ] Best gels under 100 calories | fueling | low-calorie gels and their carbs per packet from our data
 - [ ] How many carbs in a Honey Stinger gel vs a GU gel | fueling | per-packet carbs and sodium from our data
 - [ ] Maurten Gel 160 vs Gel 100 | fueling | 40 g vs 25 g carbs, sodium and packet counts for a marathon
 - [ ] Näak vs Neversecond vs SiS Beta Fuel gels | fueling | 30 to 40 g gels compared on carbs, sodium and caffeine
+- [ ] Gels with no sodium | fueling | zero-sodium gels from our table and what to pair them with
+- [ ] Chews with caffeine: which has the most | fueling | mg per serving from our chew data and a dose plan
+- [ ] Best energy bars for long runs | fueling | carbs per bar from our bar data and when a bar beats a gel
+- [ ] Best drink mixes by carbs per serving | fueling | high-carb drink mixes from our drink data
+- [ ] Gels under 25 g of carbs | fueling | small-packet gels from our table and when they suit a half marathon
 
 ## Training and race day
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
