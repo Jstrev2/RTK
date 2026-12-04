@@ -43,7 +43,7 @@ In a hot race, a salted gel covers part of your sodium. In a cool race, the low-
 
 ## Who should skip them
 
-A 40 g gel is a thick dose at once. Runners who get cramps or nausea from 25 g gels should not move up, because the problem is usually the amount taken in one go.
+A 40 g gel is a thick dose at once. Runners who get cramps or nausea from 25 g gels should not move up, since a 40 g gel is a larger dose at once.
 
 - Anyone who has never taken 60 grams an hour in training
 - 10K and half marathon runners, who need 0 to 2 gels in total
