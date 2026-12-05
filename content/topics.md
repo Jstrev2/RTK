@@ -124,10 +124,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] maurten-vs-gu-gel-carbs-and-sodium: (already covered by this guide) Maurten Gel 160 vs Gel 100 | fueling | 40 g vs 25 g carbs, sodium and packet counts for a marathon
 - [x] naak-vs-neversecond-vs-sis-beta-fuel-gels: Näak vs Neversecond vs SiS Beta Fuel gels | fueling | 30 to 40 g gels compared on carbs, sodium and caffeine
 - [x] gels-with-no-sodium: Gels with no sodium | fueling | zero-sodium gels from our table and what to pair them with
-- [ ] Chews with caffeine: which has the most | fueling | mg per serving from our chew data and a dose plan
-- [ ] Best energy bars for long runs | fueling | carbs per bar from our bar data and when a bar beats a gel
-- [ ] Best drink mixes by carbs per serving | fueling | high-carb drink mixes from our drink data
-- [ ] Gels under 25 g of carbs | fueling | small-packet gels from our table and when they suit a half marathon
+- [x] caffeinated-chews-which-has-the-most-caffeine: Chews with caffeine: which has the most | fueling | mg per serving from our chew data and a dose plan
+- [x] best-energy-bars-for-long-runs: Best energy bars for long runs | fueling | carbs per bar from our bar data and when a bar beats a gel
+- [x] best-drink-mixes-by-carbs-per-serving: Best drink mixes by carbs per serving | fueling | high-carb drink mixes from our drink data
+- [x] gels-under-25-grams-of-carbs: Gels under 25 g of carbs | fueling | small-packet gels from our table and when they suit a half marathon
 
 - [ ] Best gels for a 10K or 5K | fueling | one gel or none, with 25 g options from our table
 - [ ] Gels with the least sugar per packet | fueling | carbs and calories per gel from our data
@@ -135,6 +135,11 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Salted vs unsalted gels: which one for a long run | fueling | sodium per gel from our table and when it matters
 - [ ] SiS Beta Fuel vs Maurten Gel 160 | fueling | 40 g gels compared on carbs, sodium and packet counts
 - [ ] Best gels for a 3:30 marathon | fueling, race-day | 210 g plan and the packet counts from our data
+- [ ] Best gels for a 4:00 marathon | fueling, race-day | packet counts from our data at 60 g an hour
+- [ ] Drink mixes with caffeine: which has the most | fueling | mg per serving from our drink data
+- [ ] Drink mixes with the most sodium | fueling | sodium per serving from our drink data and who needs it
+- [ ] Best bars and waffles for a 10K or half marathon | fueling | when solid food is worth it, with carbs from our data
+- [ ] Chews with the most sodium | fueling | mg per serving from our chew data
 
 ## Training and race day
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
@@ -160,3 +165,5 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] How to run a negative split | race-day, training | first half slower, from the pace calculator
 - [ ] Marathon pace for a 3:30 finish | race-day, training | 8:00 pace and the splits from the pace calculator
 - [ ] Running a sub-3:30 marathon | training, race-day | weekly miles, pace and fueling
+- [ ] Running a sub-1:30 half marathon | training, race-day | 6:52 pace and weekly miles
+- [ ] Running a sub-25 5K | training | 8:03 pace and the plan
