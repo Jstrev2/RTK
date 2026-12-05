@@ -132,10 +132,10 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Best gels for a 10K or 5K | fueling | one gel or none, with 25 g options from our table
 - [ ] Gels with the least sugar per packet | fueling | carbs and calories per gel from our data
 - [ ] Vegan gels and chews for running | fueling | options in our data and what to check on the label
-- [ ] Salted vs unsalted gels: which one for a long run | fueling | sodium per gel from our table and when it matters
-- [ ] SiS Beta Fuel vs Maurten Gel 160 | fueling | 40 g gels compared on carbs, sodium and packet counts
-- [ ] Best gels for a 3:30 marathon | fueling, race-day | 210 g plan and the packet counts from our data
-- [ ] Best gels for a 4:00 marathon | fueling, race-day | packet counts from our data at 60 g an hour
+- [x] salted-vs-unsalted-gels-for-a-long-run: Salted vs unsalted gels: which one for a long run | fueling | sodium per gel from our table and when it matters
+- [x] sis-beta-fuel-vs-maurten-gel-160: SiS Beta Fuel vs Maurten Gel 160 | fueling | 40 g gels compared on carbs, sodium and packet counts
+- [x] best-gels-for-a-3-30-marathon: Best gels for a 3:30 marathon | fueling, race-day | 210 g plan and the packet counts from our data
+- [x] best-gels-for-a-4-00-marathon: Best gels for a 4:00 marathon | fueling, race-day | packet counts from our data at 60 g an hour
 - [ ] Drink mixes with caffeine: which has the most | fueling | mg per serving from our drink data
 - [ ] Drink mixes with the most sodium | fueling | sodium per serving from our drink data and who needs it
 - [ ] Best bars and waffles for a 10K or half marathon | fueling | when solid food is worth it, with carbs from our data
