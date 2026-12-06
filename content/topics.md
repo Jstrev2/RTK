@@ -140,12 +140,18 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] drink-mixes-with-the-most-sodium: Drink mixes with the most sodium | fueling | sodium per serving from our drink data and who needs it
 - [x] best-energy-bars-for-long-runs: (already covered by this guide and energy-waffles-vs-gels) Best bars and waffles for a 10K or half marathon | fueling | when solid food is worth it, with carbs from our data
 - [x] chews-with-the-most-sodium: Chews with the most sodium | fueling | mg per serving from our chew data
-- [ ] Electrolyte tablets and capsules with the most sodium | fueling | mg per tablet or capsule from our electrolyte data and who needs a high dose
-- [ ] Electrolyte products with caffeine: which has the most | fueling, race-day | mg per serving from our electrolyte data, with SaltStick, Nuun and Hammer compared
-- [ ] Drink mixes with the least sodium | fueling | zero and near-zero mixes from our drink data and what to pair them with
-- [ ] Energy chews with the most carbs per serving | fueling | grams per serving from our chew data, with the PowerBar and SiS packs against the 24 g chews
+- [x] electrolyte-tablets-and-capsules-with-the-most-sodium: Electrolyte tablets and capsules with the most sodium | fueling | mg per tablet or capsule from our electrolyte data and who needs a high dose
+- [x] electrolyte-products-with-caffeine-which-has-the-most: Electrolyte products with caffeine: which has the most | fueling, race-day | mg per serving from our electrolyte data, with SaltStick, Nuun and Hammer compared
+- [x] drink-mixes-with-the-least-sodium: Drink mixes with the least sodium | fueling | zero and near-zero mixes from our drink data and what to pair them with
+- [x] energy-chews-with-the-most-carbs-per-serving: Energy chews with the most carbs per serving | fueling | grams per serving from our chew data, with the PowerBar and SiS packs against the 24 g chews
 - [ ] Bars and waffles with the most sodium | fueling | mg per bar from our bar data and when a salty bar replaces a drink
 - [ ] Drink mixes with the fewest calories per serving | fueling, nutrition | calories and carbs from our drink data for short runs
+
+- [ ] Energy bars with the least sodium | fueling | mg per bar from our bar data and what to pair them with
+- [ ] Electrolyte mixes with the most carbs | fueling, nutrition | Tailwind Rapid Hydration and Infinit Hydrate against the zero-carb tablets
+- [ ] Cheapest electrolyte capsules and tablets per 100 mg of sodium | fueling | price per serving from our electrolyte data
+- [ ] Energy chews that cost the least per 25 g of carbs | fueling | price per serving and carbs from our chew data
+- [ ] Drink mixes with the most carbs per serving | fueling | grams per sachet from our drink data at 60 and 90 g an hour
 
 ## Training and race day
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
