@@ -129,17 +129,23 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] best-drink-mixes-by-carbs-per-serving: Best drink mixes by carbs per serving | fueling | high-carb drink mixes from our drink data
 - [x] gels-under-25-grams-of-carbs: Gels under 25 g of carbs | fueling | small-packet gels from our table and when they suit a half marathon
 
-- [ ] Best gels for a 10K or 5K | fueling | one gel or none, with 25 g options from our table
-- [ ] Gels with the least sugar per packet | fueling | carbs and calories per gel from our data
-- [ ] Vegan gels and chews for running | fueling | options in our data and what to check on the label
+- [x] do-you-need-gels-for-a-10k: (already covered by this guide) Best gels for a 10K or 5K | fueling | one gel or none, with 25 g options from our table
+- [x] best-gels-under-100-calories: (already covered by this guide and gels-under-25-grams-of-carbs; our data has no sugar field) Gels with the least sugar per packet | fueling | carbs and calories per gel from our data
+- [x] skipped: (our data has no vegan field, so it can't be answered from our numbers) Vegan gels and chews for running | fueling | options in our data and what to check on the label
 - [x] salted-vs-unsalted-gels-for-a-long-run: Salted vs unsalted gels: which one for a long run | fueling | sodium per gel from our table and when it matters
 - [x] sis-beta-fuel-vs-maurten-gel-160: SiS Beta Fuel vs Maurten Gel 160 | fueling | 40 g gels compared on carbs, sodium and packet counts
 - [x] best-gels-for-a-3-30-marathon: Best gels for a 3:30 marathon | fueling, race-day | 210 g plan and the packet counts from our data
 - [x] best-gels-for-a-4-00-marathon: Best gels for a 4:00 marathon | fueling, race-day | packet counts from our data at 60 g an hour
-- [ ] Drink mixes with caffeine: which has the most | fueling | mg per serving from our drink data
-- [ ] Drink mixes with the most sodium | fueling | sodium per serving from our drink data and who needs it
-- [ ] Best bars and waffles for a 10K or half marathon | fueling | when solid food is worth it, with carbs from our data
-- [ ] Chews with the most sodium | fueling | mg per serving from our chew data
+- [x] drink-mixes-with-caffeine-which-has-the-most: Drink mixes with caffeine: which has the most | fueling | mg per serving from our drink data
+- [x] drink-mixes-with-the-most-sodium: Drink mixes with the most sodium | fueling | sodium per serving from our drink data and who needs it
+- [x] best-energy-bars-for-long-runs: (already covered by this guide and energy-waffles-vs-gels) Best bars and waffles for a 10K or half marathon | fueling | when solid food is worth it, with carbs from our data
+- [x] chews-with-the-most-sodium: Chews with the most sodium | fueling | mg per serving from our chew data
+- [ ] Electrolyte tablets and capsules with the most sodium | fueling | mg per tablet or capsule from our electrolyte data and who needs a high dose
+- [ ] Electrolyte products with caffeine: which has the most | fueling, race-day | mg per serving from our electrolyte data, with SaltStick, Nuun and Hammer compared
+- [ ] Drink mixes with the least sodium | fueling | zero and near-zero mixes from our drink data and what to pair them with
+- [ ] Energy chews with the most carbs per serving | fueling | grams per serving from our chew data, with the PowerBar and SiS packs against the 24 g chews
+- [ ] Bars and waffles with the most sodium | fueling | mg per bar from our bar data and when a salty bar replaces a drink
+- [ ] Drink mixes with the fewest calories per serving | fueling, nutrition | calories and carbs from our drink data for short runs
 
 ## Training and race day
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
@@ -163,7 +169,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling
 - [ ] Running a sub-50 10K | training | 8:03 pace and the 5K marker that predicts it
 - [ ] How to run a negative split | race-day, training | first half slower, from the pace calculator
-- [ ] Marathon pace for a 3:30 finish | race-day, training | 8:00 pace and the splits from the pace calculator
+- [x] marathon-pace-for-a-3-30-finish: Marathon pace for a 3:30 finish | race-day, training | 8:00 pace and the splits from the pace calculator
 - [ ] Running a sub-3:30 marathon | training, race-day | weekly miles, pace and fueling
 - [ ] Running a sub-1:30 half marathon | training, race-day | 6:52 pace and weekly miles
 - [ ] Running a sub-25 5K | training | 8:03 pace and the plan
