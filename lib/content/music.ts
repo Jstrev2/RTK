@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { cache } from "react";
 import { getLibrary } from "@/lib/music/library";
+import { memo } from "@/lib/memo";
 import { CADENCE_MAX, CADENCE_MIN, GENRES, clock, genreName, stepsFor, type LibSong } from "@/lib/music/shared";
 import { SITE_URL } from "@/lib/seo";
 
@@ -146,7 +147,10 @@ const artistGroups = (songs: LibSong[]) => {
 
 const coversOf = (songs: LibSong[], n = 4) => [...new Set(songs.map((s) => s.i).filter((c): c is string => Boolean(c)))].slice(0, n);
 
-export const getMusicIndex = cache(async (): Promise<MusicIndex> => {
+// Every artist's songs, grouped once per library load instead of on every artist page.
+const getArtistGroups = cache(memo(async () => artistGroups(await getLibrary())));
+
+export const getMusicIndex = cache(memo(async (): Promise<MusicIndex> => {
   const songs = await getLibrary();
   const bpms: MusicIndex["bpms"] = [];
   for (let bpm = CADENCE_MIN; bpm <= CADENCE_MAX; bpm += 1) {
@@ -170,7 +174,7 @@ export const getMusicIndex = cache(async (): Promise<MusicIndex> => {
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   const popular = songs.filter((s) => stepsFor(s.b)).slice(0, 24);
   return { total: songs.length, bpms, paces, workouts, genres, artists, popular };
-});
+}));
 
 /* ---------- Pages ---------- */
 
@@ -313,7 +317,7 @@ export async function getGenrePage(slug: string): Promise<MusicPageModel | null>
 }
 
 export async function getArtistPage(slug: string): Promise<MusicPageModel | null> {
-  const group = artistGroups(await getLibrary()).get(slug);
+  const group = (await getArtistGroups()).get(slug);
   if (!group || group.songs.length < 5) return null;
   const songs = [...group.songs].sort(byPopularity);
   const fits = songs.filter((s) => stepsFor(s.b));

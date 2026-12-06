@@ -30,10 +30,12 @@ import {
 } from "@/lib/content/shoes";
 import "@/components/shoes.css";
 
-export const revalidate = 86400;
+// A week (December 5, 2026): these were the site's biggest server cost, re-rendered for crawlers
+// every day, while a pair only changes when the shoe catalog does (audited weekly).
+export const revalidate = 604800;
 export const dynamicParams = true;
 
-// Over a thousand pairs: render on first request, then cache for a day.
+// Over a thousand pairs: render on first request, then cache for a week.
 export async function generateStaticParams(): Promise<{ pair: string }[]> {
   return [];
 }

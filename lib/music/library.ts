@@ -1,5 +1,6 @@
 import { cache } from "react";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
+import { memo } from "@/lib/memo";
 import { packCover, type EnergyLevel, type LibSong } from "./shared";
 import { audienceMarket, genreSlug } from "./catalog-rules";
 
@@ -85,5 +86,5 @@ export async function readLibrary(): Promise<LibSong[]> {
     .sort((a, b) => b.p - a.p);
 }
 
-/** One read per server request, shared by metadata and page. */
-export const getLibrary = cache(readLibrary);
+/** One read per server instance every few minutes (lib/memo.ts), shared by every page it renders. */
+export const getLibrary = cache(memo(readLibrary));

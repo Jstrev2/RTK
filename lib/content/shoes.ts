@@ -4,6 +4,7 @@ import { shoes as fallbackShoes } from "@/lib/data";
 import type { Shoe } from "@/lib/data";
 import { displayName, mapDbShoe, modelFamily, type DbShoe } from "@/lib/shoe-utils";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
+import { memo } from "@/lib/memo";
 import { SITE_URL } from "@/lib/seo";
 
 /*
@@ -38,10 +39,10 @@ const toContentShoe = (shoe: Shoe, updatedAt: string | null): ContentShoe => ({
 });
 
 /**
- * Every active, already released shoe. One query per request (React cache);
- * the pages themselves are ISR, so this runs about once a day per URL.
+ * Every active, already released shoe. One query per server instance every
+ * few minutes (lib/memo.ts), shared by every page that instance renders.
  */
-export const loadContentShoes = cache(async (): Promise<ContentShoe[]> => {
+export const loadContentShoes = cache(memo(async (): Promise<ContentShoe[]> => {
   const today = new Date().toISOString().slice(0, 10);
   const released = (date?: string | null) => !date || date.slice(0, 10) <= today;
 
@@ -65,7 +66,7 @@ export const loadContentShoes = cache(async (): Promise<ContentShoe[]> => {
   return fallbackShoes
     .filter((shoe) => released(shoe.releaseDate))
     .map((shoe) => toContentShoe(shoe, null));
-});
+}));
 
 // ---------------------------------------------------------------------------
 // Formatting helpers (shared with the pages)
@@ -756,10 +757,10 @@ const buildCollections = (shoes: ContentShoe[], now: number): CollectionIndex =>
   return { list, bySlug, bySignature, facets };
 };
 
-export const getCollectionIndex = cache(async (): Promise<CollectionIndex> => {
+export const getCollectionIndex = cache(memo(async (): Promise<CollectionIndex> => {
   const shoes = await loadContentShoes();
   return buildCollections(shoes, Date.now());
-});
+}));
 
 export const getCollection = async (slug: string) =>
   (await getCollectionIndex()).bySlug.get(slug);
@@ -1154,10 +1155,10 @@ const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
   };
 };
 
-export const getComparisonIndex = cache(async (): Promise<ComparisonIndex> => {
+export const getComparisonIndex = cache(memo(async (): Promise<ComparisonIndex> => {
   const shoes = await loadContentShoes();
   return buildComparisons(shoes);
-});
+}));
 
 /** Comparison pages that include this shoe, closest match first. */
 export const getComparisonsForShoe = async (id: string) => {
