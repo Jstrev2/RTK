@@ -71,8 +71,11 @@ Rules:
   carbs a serving is always `electrolyte`).
 - Numbers per one serving as the brand defines it. Flagship flavor when they
   vary; say the range in `notes` (one short sentence) if it matters.
-- `price_usd`: one serving at the brand's US list price (box price / count),
-  or null.
+- `price_usd`: one serving at the brand's US list price (box price / count).
+  When the brand has no US price because it sells in the US through one
+  store (The Feed, thefeed.com, for Enervit, Styrkr and PowerBar), use that
+  store's box price and say so in `nutrition_source` ("price $44.99 / 12 at
+  The Feed (US)"). Null only when neither exists.
 - `image_source`: the brand's own photo of one packet/sleeve/bar (the page's
   og:image or the first Shopify product image), or null to let the site find
   the page's og:image itself. Change it only when the packaging changed.

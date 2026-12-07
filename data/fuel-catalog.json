@@ -216,12 +216,12 @@
     "flavors": [
       "Brownie"
     ],
-    "price_usd": null,
+    "price_usd": 2.77,
     "product_url": "https://www.enervit.com/us/the-carbo-bar-c-2-1-pro-brownie.html",
     "image_source": "https://www.enervit.com/media/catalog/product/b/a/bar-brownie_1.png",
     "notes": "Page text says 30 g carbs per bar; the US label reads 37 g total carbohydrate.",
     "release_note": null,
-    "nutrition_source": "enervit.com/us nutrition facts; no US price on the brand site (it links to TheFeed.com)"
+    "nutrition_source": "enervit.com/us nutrition facts; no US price on the brand site (it links to TheFeed.com); price $83.00 / 30 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "enervit-carbo-drink-mix-c2-1pro",
@@ -236,12 +236,12 @@
     "flavors": [
       "Lemon"
     ],
-    "price_usd": null,
+    "price_usd": 1.79,
     "product_url": "https://www.enervit.com/us/products/isocarb-c-2-1-pro.html",
     "image_source": "https://www.enervit.com/media/catalog/product/i/s/isocarb_1_2.png",
     "notes": "Page text says 60 g carbs per serving; the US label reads 43 g total carbohydrate.",
     "release_note": null,
-    "nutrition_source": "enervit.com/us nutrition facts (Isocarb C2:1PRO, 650 g jar, about 14 servings); no US price on the brand site"
+    "nutrition_source": "enervit.com/us nutrition facts (Isocarb C2:1PRO, 650 g jar, about 14 servings); no US price on the brand site; price $24.99 / 14 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "enervit-carbo-gel-c2-1pro",
@@ -256,12 +256,12 @@
     "flavors": [
       "Mango"
     ],
-    "price_usd": null,
+    "price_usd": 3.75,
     "product_url": "https://www.enervit.com/us/products/carbo-gel-c-2-1-pro-mango.html",
     "image_source": "https://www.enervit.com/media/catalog/product/g/e/gel_citus_1_1.png",
     "notes": "Other flavors exist at The Feed (Lime, Citrus Orange); a Neutral version with sodium lists 200 mg.",
     "release_note": null,
-    "nutrition_source": "enervit.com/us Mango nutrition facts; no US price on the brand site (it links to TheFeed.com)"
+    "nutrition_source": "enervit.com/us Mango nutrition facts; no US price on the brand site (it links to TheFeed.com); price $44.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "enervit-liquid-gel",
@@ -276,12 +276,12 @@
     "flavors": [
       "Orange"
     ],
-    "price_usd": null,
+    "price_usd": 3.75,
     "product_url": "https://www.enervit.com/us/products/liquid-gel-orange.html",
     "image_source": "https://www.enervit.com/media/catalog/product/l/i/liquid-gel-orange_1_.png",
     "notes": null,
     "release_note": null,
-    "nutrition_source": "enervit.com/us nutrition facts; no US price on the brand site (it links to TheFeed.com)"
+    "nutrition_source": "enervit.com/us nutrition facts; no US price on the brand site (it links to TheFeed.com); price $44.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "gatorade-endurance-energy-chews",
@@ -320,12 +320,12 @@
       "Lemon-Lime",
       "Watermelon"
     ],
-    "price_usd": null,
+    "price_usd": 1.01,
     "product_url": "https://www.gatorade.com/powders/endurance-formula/lemon-lime-single-serve-sticks",
     "image_source": "https://www.datocms-assets.com/101859/1691771609-endurance_powders_lemonlime_pdpwhat_desktop.png?auto=format&fit=max&w=1200",
     "notes": "Brand page also prints 42 g carbs and 600 mg sodium for a full packet (24 oz); numbers here are per 12 fl oz.",
     "release_note": null,
-    "nutrition_source": "gatorade.com Endurance Formula page text (22 g carbs, 310-320 mg sodium per 12 fl oz; calories from the page's '90 calories from carbohydrates'); product temporarily out of stock, no price"
+    "nutrition_source": "gatorade.com Endurance Formula page text (22 g carbs, 310-320 mg sodium per 12 fl oz; calories from the page's '90 calories from carbohydrates'); price $48.50 / 48 half-stick servings (24 sticks) at gatorade.com, Dec 2026"
   },
   {
     "item_key": "gu-energy-chews",
@@ -1977,12 +1977,12 @@
     "flavors": [
       "Green Apple"
     ],
-    "price_usd": null,
+    "price_usd": 2.71,
     "product_url": "https://thefeed.com/products/powerbar-powergel-original",
     "image_source": "https://cdn.shopify.com/s/files/1/1515/2714/files/powerbar_powergel_og_greenapple_ss.png?v=1742252020",
     "notes": "Carbs, sodium and calories are the Tropical Fruit panel values, not read for Green Apple.",
     "release_note": null,
-    "nutrition_source": "US retailer thefeed.com (caffeine from option label; macros assumed from same formula)"
+    "nutrition_source": "US retailer thefeed.com (caffeine from option label; macros assumed from same formula); price $64.99 / 24 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "powerbar-powergel-original",
@@ -2000,12 +2000,12 @@
       "Vanilla",
       "Strawberry Banana"
     ],
-    "price_usd": null,
+    "price_usd": 2.71,
     "product_url": "https://thefeed.com/products/powerbar-powergel-original",
     "image_source": "https://cdn.shopify.com/s/files/1/1515/2714/files/powerbar_powergel_og_tropfruit_ss.png?v=1762198464",
     "notes": "No PowerBar US store found; numbers are the Tropical Fruit panel on a US retailer and may differ by flavor.",
     "release_note": null,
-    "nutrition_source": "US retailer thefeed.com nutrition panel (Tropical Fruit); gram weight from retailer listings"
+    "nutrition_source": "US retailer thefeed.com nutrition panel (Tropical Fruit); gram weight from retailer listings; price $64.99 / 24 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "powerbar-powergel-shots",
@@ -2020,12 +2020,12 @@
     "flavors": [
       "Raspberry"
     ],
-    "price_usd": null,
+    "price_usd": 3.12,
     "product_url": "https://thefeed.com/products/powerbar-powergel-shots",
     "image_source": "https://cdn.shopify.com/s/files/1/1515/2714/files/powerbar_powergel_shot_variety.png?v=1763058201",
     "notes": "Orange flavor caffeine was not stated; no PowerBar US store found.",
     "release_note": null,
-    "nutrition_source": "US retailer thefeed.com (Raspberry panel)"
+    "nutrition_source": "US retailer thefeed.com (Raspberry panel); price $74.99 / 24 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "powerbar-powergel-shots-caffeinated",
@@ -2040,12 +2040,12 @@
     "flavors": [
       "Cola"
     ],
-    "price_usd": null,
+    "price_usd": 3.12,
     "product_url": "https://thefeed.com/products/powerbar-powergel-shots",
     "image_source": "https://cdn.shopify.com/s/files/1/1515/2714/files/powerbar_powergel_shot_variety.png?v=1763058201",
     "notes": "Macros are the Raspberry panel values, not read for Cola.",
     "release_note": null,
-    "nutrition_source": "US retailer thefeed.com (caffeine from listing; macros assumed from Raspberry)"
+    "nutrition_source": "US retailer thefeed.com (caffeine from listing; macros assumed from Raspberry); price $74.99 / 24 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "precision-fuel-carb-electrolyte-drink-mix",
@@ -2918,12 +2918,12 @@
       "Apple, Cinnamon & Caramel",
       "Date, Almond & Sea Salt"
     ],
-    "price_usd": null,
+    "price_usd": 2.33,
     "product_url": "https://styrkr.com/products/bar30-chocolate-chip-energy-bar",
     "image_source": "https://styrkr.com/cdn/shop/files/BAR30DC_1200x1200.jpg?v=1745488818",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Sodium is converted from label salt (0.38 g) and runs 32 to 160 mg by flavor.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table (Dark Chocolate Chip); sodium = salt x 400"
+    "nutrition_source": "brand page nutrition table (Dark Chocolate Chip); sodium = salt x 400; price $27.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-bar50",
@@ -2940,12 +2940,12 @@
       "Apple Cinnamon Caramel & Sultana",
       "Date Almond & Sea Salt"
     ],
-    "price_usd": null,
+    "price_usd": 3.33,
     "product_url": "https://styrkr.com/products/bar50-dark-chocolate-chip",
     "image_source": "https://styrkr.com/cdn/shop/files/BAR50DCProductImageryRefresh-1_1200x1200.jpg?v=1762795833",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Sodium is converted from label salt (0.6 g); calories run 249 to 273 by flavor.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table (Dark Chocolate Chip); sodium = salt x 400"
+    "nutrition_source": "brand page nutrition table (Dark Chocolate Chip); sodium = salt x 400; price $39.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-gel30",
@@ -2960,12 +2960,12 @@
     "flavors": [
       "Berry"
     ],
-    "price_usd": null,
+    "price_usd": 3.33,
     "product_url": "https://styrkr.com/products/gel30-dual-carb-gel",
     "image_source": "https://styrkr.com/cdn/shop/files/GEL_30_BOX_1200x1200.png?v=1760543314",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Label lists salt as 0 g; contains L-citrulline and L-arginine.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table"
+    "nutrition_source": "brand page nutrition table; price $39.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-gel30-caffeine",
@@ -2980,12 +2980,12 @@
     "flavors": [
       "Cola"
     ],
-    "price_usd": null,
+    "price_usd": 3.33,
     "product_url": "https://styrkr.com/products/gel30-dual-carb-gel-caffeine",
     "image_source": "https://styrkr.com/cdn/shop/files/GEL30_CAFF_BOX_1200x1200.jpg?v=1760543428",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Label lists salt as 0 g.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table and 150 mg caffeine claim"
+    "nutrition_source": "brand page nutrition table and 150 mg caffeine claim; price $39.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-gel50",
@@ -3001,12 +3001,12 @@
       "Citrus Fruits",
       "Mixed Berry"
     ],
-    "price_usd": null,
+    "price_usd": 3.75,
     "product_url": "https://styrkr.com/products/gel50-dual-carb-energy-gel-citrus-fruits",
     "image_source": "https://styrkr.com/cdn/shop/files/GEL50CitrusProductImageryRefresh-1_1_1200x1200.jpg?v=1761747284",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Label lists salt as 0 g.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table"
+    "nutrition_source": "brand page nutrition table; price $44.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-mix60",
@@ -3021,12 +3021,12 @@
     "flavors": [
       "Unflavoured"
     ],
-    "price_usd": null,
+    "price_usd": 2.92,
     "product_url": "https://styrkr.com/products/mix60-dual-carb-drink",
     "image_source": "https://styrkr.com/cdn/shop/files/MIX60_BOX_83b1d5a4-d320-4025-9377-626ab6ab55ff_1200x1200.jpg?v=1760543694",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Sodium is converted from label salt (0.14 g).",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table; sodium = salt x 400"
+    "nutrition_source": "brand page nutrition table; sodium = salt x 400; price $34.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-mix90",
@@ -3041,12 +3041,12 @@
     "flavors": [
       "Unflavoured"
     ],
-    "price_usd": null,
+    "price_usd": 3.33,
     "product_url": "https://styrkr.com/products/mix90-dual-carb-drink",
     "image_source": "https://styrkr.com/cdn/shop/files/MIX90_1_1200x1200.jpg?v=1760544419",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Sodium is converted from label salt (0.2 g).",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table; sodium = salt x 400"
+    "nutrition_source": "brand page nutrition table; sodium = salt x 400; price $39.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-mix90-caffeine",
@@ -3082,12 +3082,12 @@
       "Orange",
       "Berry & Lime"
     ],
-    "price_usd": null,
+    "price_usd": 1.33,
     "product_url": "https://styrkr.com/products/slt-orange-electrolyte-supplement",
     "image_source": "https://styrkr.com/cdn/shop/files/SLT_OrangeImageRefresh-2_1_1200x1200.jpg?v=1763991527",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Box of 30 sachets; Berry & Lime lists 0.9 g carbs.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table"
+    "nutrition_source": "brand page nutrition table; price $39.99 / 30 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-slt07-berry",
@@ -3102,12 +3102,12 @@
     "flavors": [
       "Berry"
     ],
-    "price_usd": null,
+    "price_usd": 1.08,
     "product_url": "https://styrkr.com/products/slt07-hydration-tablets-mild-berry-500mg",
     "image_source": "https://styrkr.com/cdn/shop/files/1._SLT07_Mild_Berry_Front_1200x1200.png?v=1790167293",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Effervescent tablet, tube of 12.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table and 500 mg sodium claim"
+    "nutrition_source": "brand page nutrition table and 500 mg sodium claim; price $12.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "styrkr-slt07-citrus",
@@ -3122,12 +3122,12 @@
     "flavors": [
       "Citrus"
     ],
-    "price_usd": null,
+    "price_usd": 1.08,
     "product_url": "https://styrkr.com/products/slt07-hydration-tablets-mild-citrus",
     "image_source": "https://styrkr.com/cdn/shop/files/1._SLT07_Front_1200x1200.jpg?v=1790166918",
     "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Effervescent tablet, tube of 12.",
     "release_note": null,
-    "nutrition_source": "brand page nutrition table and 1,000 mg sodium claim"
+    "nutrition_source": "brand page nutrition table and 1,000 mg sodium claim; price $12.99 / 12 at The Feed (US), Dec 2026"
   },
   {
     "item_key": "tailwind-endurance-fuel",
