@@ -5,6 +5,7 @@ excerpt: Tailwind High Carb Fuel has the most sodium of any drink mix with carbs
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-06T11:05:41Z
+photo: toast-breakfast
 ---
 **Short answer:** Tailwind High Carb Fuel carries the most sodium of any carb drink mix in our table: 680 mg with 90 g of carbs per pouch. For a one-hour run, Näak Ultra Drink Mix 250 gives 400 mg with 55 g.
 

@@ -5,6 +5,7 @@ excerpt: No. Wear your regular daily trainer on a treadmill. Shoes with weak wet
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-27T23:05:32Z
+photo: shoe-fitting
 ---
 **Short answer:** You don't need a treadmill-specific shoe. Wear your regular daily trainer, and save any shoe with weak wet grip for the belt, where grip never gets tested by rain.
 

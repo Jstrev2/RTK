@@ -5,6 +5,7 @@ excerpt: Most running shoes last 300 to 500 miles. Check them at 300 and replace
 tags: shoes
 author: Runner Toolkit
 published_at: 2026-11-23T17:16:00Z
+photo: elite-stride
 ---
 **Short answer:** Most running shoes last 300 to 500 miles. Check them at 300 and replace them when the midsole creases deep, the outsole wears through to foam or easy runs start to feel harsh.
 

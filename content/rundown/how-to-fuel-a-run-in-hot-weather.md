@@ -5,6 +5,7 @@ excerpt: Keep carbs at 30 to 60 grams an hour, the same as a cool day, and raise
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-02T23:06:46Z
+photo: aid-cups-berlin
 ---
 **Short answer:** Keep carbs at 30 to 60 grams an hour, the same as a cool day. Change the fluid and sodium: choose fuel with 200 mg or more of sodium per serving, and test your sweat rate in the heat.
 

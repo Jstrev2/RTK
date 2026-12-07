@@ -5,6 +5,7 @@ excerpt: Maurten Gel 100 has 25 g of carbs and 20 mg of sodium, and GU Energy Ge
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-03T23:04:54Z
+photo: granola-bar
 ---
 **Short answer:** Both give about 25 g of carbs per gel, so the count is nearly the same. GU has three times the sodium (60 mg vs 20 mg); Maurten's Gel 160 packs 40 g into one sachet.
 

@@ -5,6 +5,7 @@ excerpt: Stack height is the foam between your foot and the ground. World Athlet
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-28T23:06:00Z
+photo: elite-stride-2
 ---
 **Short answer:** Stack height is the thickness of the sole under your foot, in millimeters. World Athletics caps road racing shoes at 40 mm, so the tallest legal super shoes sit at 39 or 40.
 

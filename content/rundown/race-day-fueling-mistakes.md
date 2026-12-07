@@ -5,6 +5,7 @@ excerpt: Most race-day fueling problems come from a new gel, a late first gel, g
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-03-08T12:00:00+00:00
+photo: finish-bottle-medal
 ---
 **Short answer:** Most marathon fueling problems come from five habits: a new gel on race day, a late first gel, gels without water, no extra sodium in the heat and a first half run too fast. Each fix can be rehearsed on a long run.
 

@@ -5,6 +5,7 @@ excerpt: Nuun Sport + Caffeine has the most caffeine of any electrolyte product 
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-06T23:10:00Z
+photo: aid-volunteer-paris
 ---
 **Short answer:** Nuun Sport + Caffeine has the most caffeine of any electrolyte product in our table: 40 mg per tablet, with 300 mg of sodium. Three others carry 15 to 30 mg, so none replaces a caffeinated gel.
 

@@ -5,6 +5,7 @@ excerpt: Take 1 to 2 full days off a week at 5 or 6 runs, and keep 3 to 4 days o
 tags: training, beginners
 author: Runner Toolkit
 published_at: 2026-11-25T11:05:24Z
+photo: marathon-street
 ---
 **Short answer:** Take 1 to 2 full days off a week if you run 5 or 6 days. Run 3 or 4 days and you already have 3 or 4 days off.
 

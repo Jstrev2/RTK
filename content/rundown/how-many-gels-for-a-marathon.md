@@ -5,6 +5,7 @@ excerpt: Plan on 60 grams of carbs an hour from 30 minutes in. With 25-gram gels
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-11-23T17:14:00Z
+photo: toast-breakfast
 ---
 **Short answer:** Plan on 60 grams of carbs an hour from 30 minutes in. With 25-gram gels that's 7 gels for a 3:30 marathon, 8 for 4:00 and 11 for 5:00.
 

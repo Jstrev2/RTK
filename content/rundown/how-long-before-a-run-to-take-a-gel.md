@@ -5,6 +5,7 @@ excerpt: Take one gel 15 to 30 minutes before the start if breakfast was more th
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-03T23:04:54Z
+photo: water-bottles-table
 ---
 **Short answer:** Take the gel 15 to 30 minutes before the start, with a few sips of water. It only helps if breakfast was more than 3 hours ago or you are skipping breakfast.
 

@@ -5,6 +5,7 @@ excerpt: Both gels carry 40 g of carbs and 160 calories. Maurten Gel 160 has 30 
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-05T23:05:13Z
+photo: finish-bottle-medal
 ---
 **Short answer:** The two gels match on carbs and calories, so pick by sodium and by which one your stomach has handled in training. Choose Beta Fuel + Electrolyte if you want 200 mg of sodium in the gel.
 

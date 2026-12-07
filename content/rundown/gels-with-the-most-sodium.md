@@ -5,6 +5,7 @@ excerpt: The Carbs Fuel Salted Original gel has 450 mg of sodium in a 50 g packe
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-03T23:04:54Z
+photo: finish-bottle
 ---
 **Short answer:** The Carbs Fuel Salted Original 50g gel has the most sodium of any gel in our table, 450 mg per packet. The next tier is 200 to 245 mg, and plain gels carry 0 to 60 mg.
 

@@ -10,9 +10,12 @@ Runner Toolkit publishes on its own. Nobody imports, merges or deploys by hand.
    - Fuel: `/fuel/gels/*`, `/fuel/compare/*`, `/fuel/plan/<race>/<finish>`, `/fuel/best/*` (`lib/content/fuel.ts`).
    Every page has a minimum-data rule and 404s below it. When the catalog grows,
    new pages appear by themselves and enter the sitemap.
-2. **Guides** (`content/rundown/*.md`): written twice a day by the scheduled
-   Claude routine **"Runner Toolkit guide writer"** (claude.ai, routines), four
-   per run, from the backlog in `content/topics.md`.
+2. **Guides** (`content/rundown/*.md`): written once a day (11:00 UTC) by the
+   scheduled Claude routine **"Runner Toolkit guide writer"** (claude.ai,
+   routines; prompt in `scripts/rundown/ROUTINE-guides.md`), two per run from
+   two different sections of the backlog in `content/topics.md`. Until
+   December 7, 2026 it wrote eight a day; Jon slowed it after a run of
+   near-identical fuel lists.
 
 ## How a guide goes live
 
@@ -38,6 +41,25 @@ exported November 23, 2026).
 
 The sync only adds and updates; it never unpublishes. To take a guide down,
 delete its row in Supabase (`articles`) and its file in `content/rundown/`.
+
+## Guide photos
+
+Every guide shows one photo from `public/photos` (Wikimedia Commons, licenses
+that allow commercial use; each is credited under the photo and on /credits).
+`lib/photo-credits.json` lists them with alt text and the guide topics each
+suits (63 on December 7, 2026). `check-guides.mjs --write` gives each guide
+without one the photo of its first tag that was used longest ago and writes
+`photo: <key>` into its frontmatter, so neighbours on the guide index differ
+and a guide keeps its photo. The sync stores it in `articles.cover_image` as
+`/photos/<key>.webp` (a photo-only change refreshes the page without
+touching `updated_at`).
+
+New photos: the monthly routine **"Monthly guide photos"** (prompt in
+`scripts/photos/ROUTINE-photos.md`) adds four to six. By hand:
+`node scripts/photos/find.mjs <dir> "<search>"` (contact sheets of candidates),
+`node scripts/photos/add.mjs <picks.json>` (download, license check, WebP,
+credits entry), `node scripts/photos/check-photos.mjs`. Never remove or rename
+a photo: guides point at it by key.
 
 ## Accounts
 

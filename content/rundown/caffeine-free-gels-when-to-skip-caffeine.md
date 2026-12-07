@@ -5,6 +5,7 @@ excerpt: Use caffeine-free gels on easy runs, evening runs and any day your stom
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-02T23:06:46Z
+photo: bottle-finish-clock
 ---
 **Short answer:** Use caffeine-free gels on easy runs, evening runs and days your stomach is touchy. 44 of the 68 gels in our table have no caffeine, with 12 to 50 grams of carbs.
 

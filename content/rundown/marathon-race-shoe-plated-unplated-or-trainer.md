@@ -5,6 +5,7 @@ excerpt: For most marathoners the plated Saucony Endorphin Speed 6 at $175 is th
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-27T11:05:00Z
+photo: dusty-trail-shoe
 ---
 **Short answer:** Race the marathon in a plated shoe once you've run two long runs in it, such as the $175 Saucony Endorphin Speed 6. Without that practice, wear your daily trainer.
 

@@ -5,6 +5,7 @@ excerpt: SiS Beta Fuel + Nootropics has 200 mg of caffeine, the most of any gel 
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-04T11:04:00Z
+photo: bottle-finish-clock
 ---
 **Short answer:** SiS Beta Fuel + Nootropics has the most caffeine of any gel in our table at 200 mg. A 70 kg runner aiming for 3 mg per kg needs 210 mg, so that one gel nearly covers the dose.
 

@@ -44,6 +44,8 @@ export type BundledGuide = {
   author: string;
   published_at: string | null;
   body: string;
+  /** Key of the guide's photo in public/photos (frontmatter `photo:`). */
+  photo?: string | null;
 };
 
 type GuideDb = {
@@ -58,9 +60,14 @@ export type GuideSyncResult = {
   total: number;
   added: string[];
   updated: string[];
+  /** Guides whose only change was their photo: refreshed, not re-announced. */
+  rephotographed: string[];
 };
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+/** The stored cover for a guide's photo key, or null when it has none. */
+const coverFor = (guide: BundledGuide) => (guide.photo && SLUG.test(guide.photo) ? `/photos/${guide.photo}.webp` : null);
 
 function valid(guide: BundledGuide) {
   return (
@@ -73,7 +80,7 @@ function valid(guide: BundledGuide) {
 }
 
 export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<GuideSyncResult> {
-  const result: GuideSyncResult = { ok: false, dryRun, total: 0, added: [], updated: [] };
+  const result: GuideSyncResult = { ok: false, dryRun, total: 0, added: [], updated: [], rephotographed: [] };
 
   const response = await fetch(await bundleUrl(), { cache: "no-store" });
   if (!response.ok) return { ...result, error: `guide bundle fetch failed: HTTP ${response.status}` };
@@ -90,19 +97,20 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
 
   const { data: existing, error: readError } = await db
     .from("articles")
-    .select("id, slug, title, excerpt, body, tags, published_at");
+    .select("id, slug, title, excerpt, body, tags, published_at, cover_image");
   if (readError) return { ...result, error: `articles read failed: ${readError.message}` };
 
-  const bySlug = new Map<string, { id: string; title: string; excerpt: string | null; body: string; tags: string[]; published_at: string | null }>(
-    ((existing ?? []) as { id: string; slug: string; title: string; excerpt: string | null; body: string; tags: string[]; published_at: string | null }[]).map((row) => [row.slug, row])
-  );
+  type Row = { id: string; slug: string; title: string; excerpt: string | null; body: string; tags: string[]; published_at: string | null; cover_image: string | null };
+  const bySlug = new Map<string, Row>(((existing ?? []) as Row[]).map((row) => [row.slug, row]));
 
   const now = new Date().toISOString();
   const inserts: Record<string, unknown>[] = [];
   const updates: { id: string; row: Record<string, unknown>; slug: string }[] = [];
+  const photoUpdates: { id: string; slug: string; cover_image: string }[] = [];
 
   for (const guide of guides) {
     const current = bySlug.get(guide.slug);
+    const cover = coverFor(guide);
     const row = {
       slug: guide.slug,
       title: guide.title,
@@ -110,7 +118,9 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
       body: guide.body,
       tags: guide.tags,
       author: guide.author || "Runner Toolkit",
-      is_published: true
+      is_published: true,
+      // A bundle without a photo leaves the stored one alone.
+      ...(cover ? { cover_image: cover } : {})
     };
     if (!current) {
       inserts.push({ ...row, published_at: guide.published_at ?? now, updated_at: now });
@@ -122,6 +132,8 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
       current.body !== guide.body ||
       (current.tags ?? []).join(",") !== guide.tags.join(",");
     if (changed) updates.push({ id: current.id, slug: guide.slug, row: { ...row, updated_at: now } });
+    // A new photo alone isn't an edit: keep updated_at, so the page doesn't claim one.
+    else if (cover && current.cover_image !== cover) photoUpdates.push({ id: current.id, slug: guide.slug, cover_image: cover });
   }
 
   if (inserts.length > MAX_NEW_PER_RUN) {
@@ -130,6 +142,7 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
 
   result.added = inserts.map((row) => row.slug as string);
   result.updated = updates.map((update) => update.slug);
+  result.rephotographed = photoUpdates.map((update) => update.slug);
   if (dryRun) return { ...result, ok: true };
 
   if (inserts.length) {
@@ -139,6 +152,15 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
   for (const update of updates) {
     const { error } = await db.from("articles").update(update.row).eq("id", update.id);
     if (error) return { ...result, error: `update of ${update.slug} failed: ${error.message}` };
+  }
+  // Ten at a time: the first run after photos arrived touches every guide.
+  for (let i = 0; i < photoUpdates.length; i += 10) {
+    const batch = photoUpdates.slice(i, i + 10);
+    const results = await Promise.all(
+      batch.map((update) => db.from("articles").update({ cover_image: update.cover_image }).eq("id", update.id))
+    );
+    const failed = results.findIndex((r: { error: { message: string } | null }) => r.error);
+    if (failed >= 0) return { ...result, error: `photo update of ${batch[failed].slug} failed: ${results[failed].error.message}` };
   }
   return { ...result, ok: true };
 }

@@ -5,6 +5,7 @@ excerpt: In one 2016 study, each 100 g added to a shoe cost about 1% in running 
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-29T11:05:00Z
+photo: race-shoes-stride
 ---
 **Short answer:** Each extra ounce on each shoe costs about 0.3% in energy use and about 0.2% in race time, going by one 2016 study. A 3-ounce difference between shoes is under 1% on paper, so weight is a tiebreaker, not a reason to buy.
 

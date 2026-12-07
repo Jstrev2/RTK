@@ -5,6 +5,7 @@ excerpt: The GU Energy Gel is the default small packet at 23 g of carbs and 60 m
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-05T11:23:00Z
+photo: finish-bottle
 ---
 **Short answer:** The GU Energy Gel is the default small gel: 23 g of carbs, 60 mg of sodium and 100 calories in a 32 g packet. Two of them (46 g) cover most half marathons, and three (69 g) cover a slow one.
 

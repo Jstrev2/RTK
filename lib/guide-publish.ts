@@ -12,10 +12,14 @@ export async function runGuideSync(): Promise<[Record<string, unknown>, { status
   const guides = await syncGuides(supabase);
   let indexNow: Awaited<ReturnType<typeof submitToIndexNow>> | null = null;
   const touched = [...guides.added, ...guides.updated];
-  if (guides.ok && touched.length) {
-    for (const slug of touched) revalidatePath(`/rundown/${slug}`);
+  const refreshed = [...touched, ...(guides.rephotographed ?? [])];
+  if (guides.ok && refreshed.length) {
+    for (const slug of refreshed) revalidatePath(`/rundown/${slug}`);
     revalidatePath("/rundown");
+    revalidatePath("/rundown/tag/[tag]", "page");
     revalidatePath("/");
+  }
+  if (guides.ok && touched.length) {
     revalidatePath("/sitemap.xml");
     indexNow = await submitToIndexNow([`${SITE_URL}/rundown`, ...touched.map((slug) => `${SITE_URL}/rundown/${slug}`)]).catch(() => null);
   }

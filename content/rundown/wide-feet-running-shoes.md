@@ -5,6 +5,7 @@ excerpt: Our data lists 39 of 339 shoes with a wide or extra-wide toe box, and 1
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-25T23:12:00Z
+photo: muddy-trail-shoe
 ---
 **Short answer:** Start with the Altra Torin 9 at $150, or the Saucony Echelon 11 at $155 if your feet are very wide. Our data lists only 39 of 339 shoes with a wide or extra-wide toe box.
 

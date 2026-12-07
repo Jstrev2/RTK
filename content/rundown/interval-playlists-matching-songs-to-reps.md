@@ -5,6 +5,7 @@ excerpt: Match song length to the rep: one song per 3 to 4 minute rep, a fast tr
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-29T23:05:11Z
+photo: reservoir-skyline
 ---
 **Short answer:** For reps of 3 to 4 minutes, use one fast song per rep and one slow song per recovery. Reps under 2 minutes need a watch, not a song.
 

@@ -5,6 +5,7 @@ excerpt: A 3:30 marathon is 8:01 a mile, or 4:58 a kilometer. Run 8:00 a mile an
 tags: race-day, training
 author: Runner Toolkit
 published_at: 2026-12-06T11:05:41Z
+photo: dublin-pair
 ---
 **Short answer:** A 3:30 marathon needs 8:01 a mile, or 4:58 a kilometer. Hold 8:00 a mile for the full distance and you finish at 3:29:45.
 

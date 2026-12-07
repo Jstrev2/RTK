@@ -5,6 +5,7 @@ excerpt: Eat 1 to 4 g of carbs per kg of body weight, 1 to 4 hours before. A 70 
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-02T11:05:40Z
+photo: aid-bananas
 ---
 **Short answer:** Eat low-fiber carbs 1 to 4 hours before, 1 to 4 g per kg of body weight, and scale the amount to the clock. A 70 kg runner can eat 140 g of carbs 3 hours out or 70 g one hour out.
 

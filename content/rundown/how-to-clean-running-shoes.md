@@ -5,6 +5,7 @@ excerpt: Hand wash with a soft brush and mild soap, then air dry away from heat.
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-28T23:08:00Z
+photo: trail-shoe-log
 ---
 **Short answer:** Brush off the dirt, hand wash with mild soap and water, and air dry away from heat. Skip the washing machine and the dryer: Brooks and ASICS both advise against them.
 

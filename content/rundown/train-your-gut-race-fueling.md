@@ -5,6 +5,7 @@ excerpt: Your gut adapts to carbs taken while running. Fuel every long run for s
 tags: fueling, training, race-day
 author: Runner Toolkit
 published_at: 2026-08-07T16:30:00+00:00
+photo: aid-bananas
 ---
 **Short answer:** Your gut adapts to carbs taken while running. Fuel every long run for six to eight weeks, building from 30 to 60 grams an hour with the exact gels you'll race with.
 

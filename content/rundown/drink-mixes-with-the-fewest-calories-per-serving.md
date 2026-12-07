@@ -5,6 +5,7 @@ excerpt: Skratch Labs Hydration and UnTapped Mapleaid have the fewest calories o
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-07T11:04:00Z
+photo: cup-drink-boston
 ---
 **Short answer:** Skratch Labs Hydration Sport Drink Mix and UnTapped Mapleaid are the lowest-calorie drink mixes in our table at 80 calories a serving. Skratch has 19 g of carbs and 400 mg of sodium, so it suits runs under 90 minutes.
 

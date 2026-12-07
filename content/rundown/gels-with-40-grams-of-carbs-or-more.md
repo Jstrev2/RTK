@@ -5,6 +5,7 @@ excerpt: Ten gels in our table carry 40 to 90 grams of carbs per packet. They cu
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-04T11:04:00Z
+photo: aid-bananas
 ---
 **Short answer:** Ten gels in our table carry 40 grams of carbs or more. The [Maurten Gel 160](/fuel/gels/maurten-gel-160) is the default at 40 g, and only runners already taking 60 grams an hour should switch.
 

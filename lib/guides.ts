@@ -1,6 +1,6 @@
 import { cache } from "react";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
-import { allPhotos, photoForGuide } from "@/lib/photos";
+import { allPhotos, guidePhoto } from "@/lib/photos";
 
 export interface GuideSummary {
   slug: string;
@@ -73,7 +73,7 @@ export function photoChoices(): { src: string; alt: string }[] {
 
 export function toCards(guides: GuideSummary[]): GuideCard[] {
   return guides.map((guide) => {
-    const photo = photoForGuide(guide.tags, guide.slug);
+    const photo = guidePhoto(guide);
     return {
       slug: guide.slug,
       title: guide.title,

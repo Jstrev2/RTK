@@ -5,6 +5,7 @@ excerpt: Plan on about 3 mg of caffeine per kg of body weight, taken around an h
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-11-25T11:05:24Z
+photo: aid-handoff-paris
 ---
 **Short answer:** Take about 3 mg of caffeine per kg of body weight, around an hour before the start. A 70 kg runner needs 210 mg, which is two 100 mg gels or a strong coffee.
 

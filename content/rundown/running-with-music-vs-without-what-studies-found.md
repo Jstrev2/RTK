@@ -5,6 +5,7 @@ excerpt: A 2019 meta-analysis of 139 studies found music gives a small boost to 
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-29T11:06:00Z
+photo: finish-joy
 ---
 **Short answer:** Music helps a little: a meta-analysis of 139 studies found a small performance gain and a smaller drop in perceived effort. Use it on easy and steady runs, and skip it where you need to hear traffic.
 

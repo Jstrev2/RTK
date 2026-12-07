@@ -5,6 +5,7 @@ excerpt: Leave half to a full thumb's width in front of your longest toe, which 
 tags: shoes, beginners
 author: Runner Toolkit
 published_at: 2026-11-26T11:13:00Z
+photo: trail-shoe-log
 ---
 **Short answer:** Leave half to a full thumb's width between your longest toe and the end of the shoe. For most runners that is a half size up from their street shoe size.
 

@@ -5,6 +5,7 @@ excerpt: Drink to thirst, and use your sweat rate to set a ceiling. Most runners
 tags: fueling, training
 author: Runner Toolkit
 published_at: 2026-12-02T11:05:40Z
+photo: granola-bar
 ---
 **Short answer:** Drink to thirst. If you want a number, measure your sweat rate (our guide shows how) and replace no more than that per hour, which for many runners is a few sips every 15 to 20 minutes.
 

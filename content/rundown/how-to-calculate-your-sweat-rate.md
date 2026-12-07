@@ -5,6 +5,7 @@ excerpt: Weigh yourself before and after a one-hour run, add what you drank, and
 tags: fueling, training
 author: Runner Toolkit
 published_at: 2026-12-02T11:05:40Z
+photo: water-stop-toulouse
 ---
 **Short answer:** Sweat rate in liters per hour equals weight lost in kg, plus fluid drunk in liters, divided by hours run. Lose 1 kg, drink 0.4 L in 1 hour, and your sweat rate is 1.4 L an hour.
 

@@ -5,6 +5,7 @@ excerpt: The 180 figure comes from Jack Daniels counting elite runners at the 19
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-29T11:06:00Z
+photo: misty-park-run
 ---
 **Short answer:** 180 steps per minute comes from elite runners at race pace, counted at the 1984 Olympics. Most runners at an easy pace are lower, in the 150s to 170s, and don't need to chase it.
 

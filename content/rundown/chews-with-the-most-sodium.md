@@ -5,6 +5,7 @@ excerpt: Clif Bloks Sours lead our chew table at 105 mg of sodium per 3 pieces. 
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-06T11:05:41Z
+photo: aid-bananas
 ---
 **Short answer:** Clif Bloks Sours have the most sodium of any chew in our table: 105 mg per serving of 3 pieces, with 21 g of carbs. Chews are a low-sodium format, so a salty run still needs a drink or capsule.
 

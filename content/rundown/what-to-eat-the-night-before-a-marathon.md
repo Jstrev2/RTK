@@ -5,6 +5,7 @@ excerpt: Eat familiar, low-fiber carbs at a normal dinner, and treat it as the l
 tags: fueling, race-day, nutrition
 author: Runner Toolkit
 published_at: 2026-11-24T23:05:08Z
+photo: aid-volunteer-paris
 ---
 **Short answer:** Eat a normal-sized dinner of familiar, low-fiber carbs. The carb load is the 2 days before, not one pasta dinner.
 

@@ -5,6 +5,7 @@ excerpt: A super trainer is a daily trainer with race-style foam, sometimes with
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-26T11:11:00Z
+photo: elite-stride-2
 ---
 **Short answer:** A super trainer pairs a tall stack of race-style foam with trainer durability. Most runners should stay in a regular daily trainer, and the Adizero Evo SL ($150, 7.9 oz) is the value entry if you want one.
 

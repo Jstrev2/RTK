@@ -5,6 +5,7 @@ excerpt: Most first-time marathoners run 25 to 35 miles a week at peak, with one
 tags: training, beginners, race-day
 author: Runner Toolkit
 published_at: 2026-11-24T11:05:44Z
+photo: park-path-jog
 ---
 **Short answer:** Peak at 25 to 35 miles a week to finish your first marathon, with a longest run of 18 to 20 miles. Aim for 35 to 50 if you have a time goal.
 

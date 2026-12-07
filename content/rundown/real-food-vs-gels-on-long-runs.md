@@ -5,6 +5,7 @@ excerpt: Raisins matched sport chews in 11 runners, and potato matched gels in 1
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-01T23:05:59Z
+photo: water-bottles-table
 ---
 **Short answer:** Real food can replace gels on easy long runs: raisins matched chews in runners and potato matched gels in cyclists. Both studies were small and food is bulkier, so use gels at race effort.
 

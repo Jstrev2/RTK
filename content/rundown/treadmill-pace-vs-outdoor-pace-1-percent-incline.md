@@ -5,6 +5,7 @@ excerpt: A 1% incline was proposed in 1996 to match outdoor effort. A 2015 study
 tags: training, beginners
 author: Runner Toolkit
 published_at: 2026-11-24T11:05:44Z
+photo: hill-group
 ---
 **Short answer:** Set the treadmill to 0 or 1% and run by effort, not by the number on the belt. The 1% rule dates to 1996, and a 2015 study found even 1% felt harder than outdoors.
 

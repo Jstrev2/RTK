@@ -7,7 +7,7 @@ import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import JsonLd from "@/components/json-ld";
 import { SITE_URL } from "@/lib/seo";
 import { GUIDE_TOPICS, getGuides, photoChoices, readingMinutes, splitShortAnswer, toCards, topicChips } from "@/lib/guides";
-import { photoForGuide } from "@/lib/photos";
+import { guidePhoto } from "@/lib/photos";
 import { GuideCards } from "../guide-browser";
 
 export const revalidate = 3600;
@@ -59,7 +59,7 @@ export async function generateMetadata({
   if (!article) return { title: "Not Found" };
 
   const description = article.excerpt ?? `${article.title}, from Runner Guides by Runner Toolkit`;
-  const image = article.cover_image ?? photoForGuide(article.tags, article.slug).src;
+  const image = guidePhoto(article).src;
 
   return {
     title: article.title,
@@ -177,7 +177,7 @@ export default async function ArticlePage({
   const topics = GUIDE_TOPICS.filter((topic) => tags.includes(topic.tag));
 
   const allGuides = await getGuides().catch(() => []);
-  const photo = photoForGuide(tags, article.slug);
+  const photo = guidePhoto(article);
   const related = allGuides
     .filter((guide) => guide.slug !== article.slug)
     .map((guide) => ({ guide, shared: guide.tags.filter((tag) => tags.includes(tag.toLowerCase())).length }))
@@ -201,7 +201,7 @@ export default async function ArticlePage({
       name: "Runner Toolkit",
       logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` },
     },
-    image: article.cover_image ?? `${SITE_URL}${photo.src}`,
+    image: `${SITE_URL}${photo.src}`,
   };
 
   const breadcrumbs = {

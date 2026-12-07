@@ -5,6 +5,7 @@ excerpt: A daily trainer is a moderately cushioned shoe built to take most of yo
 tags: shoes, beginners
 author: Runner Toolkit
 published_at: 2026-11-26T11:10:00Z
+photo: elite-stride
 ---
 **Short answer:** A daily trainer is a durable, moderately cushioned shoe for easy runs and long runs. Most runners need one pair, and ours is the Brooks Ghost 18 ($150, 9.8 oz, 36 mm stack, 12 mm drop).
 

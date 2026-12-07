@@ -3,7 +3,8 @@
  * into content/guides.json, which the live site syncs from.
  *
  *   node scripts/rundown/check-guides.mjs            check only
- *   node scripts/rundown/check-guides.mjs --write    check, then write the bundle
+ *   node scripts/rundown/check-guides.mjs --write    check, give any guide without a
+ *                                                    photo one, then write the bundle
  *   node scripts/rundown/check-guides.mjs --pr       also check the branch's diff
  *                                                    against origin/main (the
  *                                                    routine's merge gate)
@@ -29,8 +30,17 @@ const SITE = "https://runnertoolkit.com";
 // its page stays up. Every guide still needs one of the topic tags.
 const TAGS = new Set(["shoes", "gear", "music", "fueling", "training", "race-day", "beginners", "nutrition"]);
 const SPECIAL_TAGS = new Set(["news"]);
-const MAX_NEW_PER_PR = 8;
+// One routine run a day writes two guides (Jon, Dec 7 2026: slow the cadence).
+const MAX_NEW_PER_PR = 3;
 const PR_ALLOWED = [/^content\/rundown\/[a-z0-9-]+\.md$/, /^content\/guides\.json$/, /^content\/topics\.md$/, /^content\/site-paths\.txt$/];
+
+// Guide photos: lib/photo-credits.json (key = file name in public/photos).
+const PHOTO_TOPICS = new Map(
+  JSON.parse(fs.readFileSync(path.join(ROOT, "lib", "photo-credits.json"), "utf8")).map((c) => [
+    c.file.replace(/^\/photos\//, "").replace(/\.webp$/, ""),
+    c.topics ?? []
+  ])
+);
 
 const WORDS = { min: 350, max: 900 };
 const SHORT_ANSWER = { maxWords: 50, maxSentences: 2 };
@@ -136,6 +146,7 @@ function parse(raw, file) {
     tags: (meta.tags ?? "").split(",").map((t) => t.trim().toLowerCase()).filter(Boolean),
     author: meta.author || "Runner Toolkit",
     published_at: meta.published_at || null,
+    photo: meta.photo || null,
     body: match[2].trim()
   };
 }
@@ -340,8 +351,52 @@ function checkGuide(guide, file, known, slugs) {
     if (!TAGS.has(tag) && !SPECIAL_TAGS.has(tag)) fail(file, `tag "${tag}" is not one of ${[...TAGS, ...SPECIAL_TAGS].join(", ")}`);
   }
   if (!guide.published_at || Number.isNaN(Date.parse(guide.published_at))) fail(file, "published_at must be a date");
+  if (guide.photo && !PHOTO_TOPICS.has(guide.photo)) fail(file, `photo "${guide.photo}" is not in lib/photo-credits.json`);
+  else if (guide.photo && !fs.existsSync(path.join(ROOT, "public", "photos", `${guide.photo}.webp`))) fail(file, `photo "${guide.photo}" has no file in public/photos`);
   checkVoice(guide, file);
   checkBody(guide, file, known, slugs);
+}
+
+/**
+ * Give each guide without a photo the one from its first tag's photos that
+ * was used longest ago (never used counts as oldest), walking the guides in
+ * publish order. Neighbours on the guide index then show different photos,
+ * and a photo added to the set goes to the next guides on its topics. A guide
+ * keeps its photo once it has one.
+ */
+function assignPhotos(guides) {
+  const order = [...guides].sort((a, b) => (a.published_at ?? "").localeCompare(b.published_at ?? "") || a.slug.localeCompare(b.slug));
+  const keys = [...PHOTO_TOPICS.keys()].sort();
+  const lastUsed = new Map();
+  const assigned = [];
+  order.forEach((guide, i) => {
+    if (guide.photo) {
+      lastUsed.set(guide.photo, i);
+      return;
+    }
+    const tag = guide.tags.find((t) => keys.some((key) => PHOTO_TOPICS.get(key).includes(t)));
+    const pool = tag ? keys.filter((key) => PHOTO_TOPICS.get(key).includes(tag)) : keys;
+    let h = 0;
+    for (const ch of guide.slug) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    let best = null;
+    for (let k = 0; k < pool.length; k += 1) {
+      const key = pool[(k + h) % pool.length];
+      if (best === null || (lastUsed.get(key) ?? -1) < (lastUsed.get(best) ?? -1)) best = key;
+    }
+    guide.photo = best;
+    lastUsed.set(best, i);
+    assigned.push(guide);
+  });
+  return assigned;
+}
+
+/** Add `photo: <key>` as the last frontmatter line of a guide file. */
+function writePhoto(file, photo) {
+  const raw = fs.readFileSync(file, "utf8");
+  const eol = raw.includes("\r\n") ? "\r\n" : "\n";
+  const updated = raw.replace(/^(---\r?\n[\s\S]*?)(\r?\n---\r?\n)/, (_, head, close) => `${head}${eol}photo: ${photo}${close}`);
+  if (updated === raw) throw new Error(`could not add a photo line to ${file}`);
+  fs.writeFileSync(file, updated);
 }
 
 function checkDiff(existingFiles) {
@@ -367,6 +422,7 @@ function checkDiff(existingFiles) {
 const files = fs.readdirSync(GUIDE_DIR).filter((f) => f.endsWith(".md")).sort();
 const known = await knownPaths();
 const guides = [];
+const fileOf = new Map(); // guide -> its file, for writing a photo line
 const slugs = new Set(files.map((f) => path.basename(f, ".md")));
 for (const name of files) {
   const file = `content/rundown/${name}`;
@@ -374,12 +430,22 @@ for (const name of files) {
   if (!guide) continue;
   checkGuide(guide, file, known, slugs);
   guides.push(guide);
+  fileOf.set(guide, path.join(GUIDE_DIR, name));
 }
 const titles = new Map();
 for (const guide of guides) {
   const key = guide.title.toLowerCase();
   if (titles.has(key)) errors.push(`${guide.slug}: same title as ${titles.get(key)}`);
   titles.set(key, guide.slug);
+}
+
+if (args.has("--write")) {
+  for (const guide of assignPhotos(guides)) {
+    writePhoto(fileOf.get(guide), guide.photo);
+    console.log(`Photo for ${guide.slug}: ${guide.photo}`);
+  }
+} else {
+  for (const guide of guides) if (!guide.photo) errors.push(`${guide.slug}: no photo yet; run with --write to give it one`);
 }
 
 if (args.has("--write") && !errors.length) {

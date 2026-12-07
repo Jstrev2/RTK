@@ -5,6 +5,7 @@ excerpt: Our Music Finder estimates 165 steps per minute at a 9:00 mile. Look fo
 tags: music
 author: Runner Toolkit
 published_at: 2026-12-01T11:05:01Z
+photo: night-run-party
 ---
 **Short answer:** A 9:00 mile works out to 165 steps per minute in our Music Finder. Look for songs at 163 to 167 BPM, or half-time songs at 82 or 83 BPM, and check against your own step count.
 

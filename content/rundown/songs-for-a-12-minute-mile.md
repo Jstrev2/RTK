@@ -5,6 +5,7 @@ excerpt: Our Music Finder estimates 159 steps per minute at a 12:00 mile. Look f
 tags: music, beginners
 author: Runner Toolkit
 published_at: 2026-12-01T11:05:01Z
+photo: headphones-wood
 ---
 **Short answer:** A 12:00 mile works out to 159 steps per minute in our Music Finder. Look for songs at 157 to 161 BPM, or half-time songs near 80 BPM, and check against your own step count.
 

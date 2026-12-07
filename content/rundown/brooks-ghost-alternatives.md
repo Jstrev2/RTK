@@ -5,6 +5,7 @@ excerpt: The Mizuno Wave Rider 30 is the closest Ghost 18 alternative: $145, 9.8
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-28T11:33:00Z
+photo: dusty-trail-shoe
 ---
 **Short answer:** The Mizuno Wave Rider 30 is the closest Brooks Ghost 18 alternative: $145, 9.8 oz and the same 12 mm drop. The Saucony Ride 19 is lighter at 9.3 oz.
 

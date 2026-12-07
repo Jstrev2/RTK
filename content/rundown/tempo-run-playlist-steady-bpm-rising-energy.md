@@ -5,6 +5,7 @@ excerpt: Pick songs within 5 BPM of your tempo cadence, keep them all in that ba
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-29T23:05:11Z
+photo: headphones-wood
 ---
 **Short answer:** Build a tempo playlist from songs within 5 BPM of your tempo cadence, ordered from lower energy to higher. A 20 minute tempo needs about six songs.
 

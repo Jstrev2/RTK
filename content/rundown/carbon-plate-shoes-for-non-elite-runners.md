@@ -5,6 +5,7 @@ excerpt: The 4% saving behind carbon plate shoes was measured on runners who rac
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-25T23:11:00Z
+photo: city-race
 ---
 **Short answer:** Possibly, but the proof is for fast runners: the best-known study measured a 4% saving in men who ran 10Ks under 31 minutes. At a 9-minute pace, spend $160 on a plated shoe and no more.
 

@@ -5,6 +5,7 @@ excerpt: Buy a racing shoe once you're training for a time, not just a finish. S
 tags: shoes, gear, race-day
 author: Runner Toolkit
 published_at: 2026-03-10T09:00:00+00:00
+photo: shoe-fitting
 ---
 **Short answer:** Buy a racing shoe once you're training for a time, not just a finish. The Saucony Endorphin Speed 6 ($175) is the forgiving first pick; carbon super shoes start at $250.
 

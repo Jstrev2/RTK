@@ -5,6 +5,7 @@ excerpt: Nathan Martin, a substitute teacher and high school coach from Michigan
 tags: race-day, news
 author: Runner Toolkit
 published_at: 2026-03-10T14:00:00+00:00
+photo: medal-smile
 ---
 **Short answer:** Nathan Martin, a substitute teacher and high school coach from Jackson, Michigan, won the 2026 Los Angeles Marathon by 0.01 seconds. Priscah Cherono, a 45-year-old mother of three, won the women's race and the Marathon Chase bonus.
 

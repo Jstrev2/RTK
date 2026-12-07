@@ -5,6 +5,7 @@ excerpt: Buy a soft, stable daily trainer with 36 to 43 mm of stack. The Hoka Cl
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-25T11:05:24Z
+photo: race-shoes-stride
 ---
 **Short answer:** Buy a cushioned daily trainer, not a racer. The [Hoka Clifton 11](/shoes/hoka-clifton-11) is 50 and 9.7 oz with a 42 mm stack, and our data notes it works for walking and standing all day.
 

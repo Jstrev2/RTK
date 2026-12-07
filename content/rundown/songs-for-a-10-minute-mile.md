@@ -5,6 +5,7 @@ excerpt: Our Music Finder estimates 162 steps per minute at a 10:00 mile. Look f
 tags: music
 author: Runner Toolkit
 published_at: 2026-11-30T23:05:00Z
+photo: night-street-race
 ---
 **Short answer:** A 10:00 mile works out to about 162 steps per minute in our Music Finder. Look for songs at 160 to 164 BPM, or half-time songs near 81 BPM, and check against your own step count.
 

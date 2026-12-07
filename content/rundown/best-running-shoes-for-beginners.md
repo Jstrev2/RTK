@@ -5,6 +5,7 @@ excerpt: Your first pair should be a neutral daily trainer that fits the day you
 tags: shoes, beginners
 author: Runner Toolkit
 published_at: 2026-11-23T17:10:00Z
+photo: muddy-trail-shoe
 ---
 **Short answer:** Buy a neutral daily trainer that fits the day you try it on. The Brooks Ghost 18 ($150) is our default, the Nike Winflo 12 ($110) the cheaper pick and the Hoka Clifton 11 ($150) the softer one.
 

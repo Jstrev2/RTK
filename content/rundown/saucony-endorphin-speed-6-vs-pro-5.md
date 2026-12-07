@@ -5,6 +5,7 @@ excerpt: The Speed 6 is $175 and 8.2 oz with a nylon plate, the Pro 5 is $230 an
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-23T23:12:00Z
+photo: trail-shoe-log
 ---
 **Short answer:** Buy the Endorphin Speed 6 unless you are racing a marathon for time. It costs $55 less than the Pro 5 and works for tempos, long runs and races.
 

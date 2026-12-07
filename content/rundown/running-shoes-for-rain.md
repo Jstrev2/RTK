@@ -5,6 +5,7 @@ excerpt: Buy for outsole grip, not the upper. The Puma Velocity Nitro 5 is $140 
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-27T23:05:32Z
+photo: trail-shoe-log
 ---
 **Short answer:** Buy a shoe with proven wet-road grip. The Puma Velocity Nitro 5 is $140 and 8.1 oz, and our notes list "great grip in the wet".
 

@@ -5,6 +5,7 @@ excerpt: A recovery shoe is soft and stable and doesn't need to be light. The Sa
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-26T23:33:00Z
+photo: city-race
 ---
 **Short answer:** Pick a soft, stable shoe with a 37 mm or taller stack for recovery days. The Saucony Triumph 24 is $170 and 9.7 oz, and our data lists it as "excellent for long easy miles".
 

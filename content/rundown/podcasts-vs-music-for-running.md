@@ -5,6 +5,7 @@ excerpt: Music has the research behind it and suits easy to steady runs. Podcast
 tags: music
 author: Runner Toolkit
 published_at: 2026-11-30T11:33:00Z
+photo: treadmill-silhouette
 ---
 **Short answer:** Use music when pace matters and a podcast when you want distraction. Music has the research behind it, and neither one helps much at hard efforts.
 

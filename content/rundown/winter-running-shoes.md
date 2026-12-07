@@ -5,6 +5,7 @@ excerpt: Buy a shoe with proven wet grip and avoid foams that firm up in the col
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-27T23:05:32Z
+photo: race-shoes-stride
 ---
 **Short answer:** For cold roads, buy a shoe with proven wet grip, since winter is wet. The Puma Velocity Nitro 5 is $140 and 8.1 oz, with "great grip in the wet".
 

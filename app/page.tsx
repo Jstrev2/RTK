@@ -3,7 +3,7 @@ import Link from "next/link";
 import Newsletter from "@/components/newsletter";
 import SiteSearch from "@/components/site-search";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
-import { PHOTOS, allPhotos, photoForGuide } from "@/lib/photos";
+import { PHOTOS, allPhotos, guidePhoto } from "@/lib/photos";
 import { loadShoeCards, rankPopularity } from "@/lib/shoe-catalog";
 import { getMusicIndex } from "@/lib/content/music";
 
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 type Shoe = { item_key: string; name: string; brand: string; price: number | null; image_url: string | null; weight_mens: number | null; drop: number | null };
-type Guide = { slug: string; title: string; excerpt: string | null; tags: string[] };
+type Guide = { slug: string; title: string; excerpt: string | null; tags: string[]; cover_image: string | null };
 type Fresh = { label: string; href: string };
 
 async function getHomeData() {
@@ -38,7 +38,7 @@ async function getHomeData() {
       .limit(8),
     supabase
       .from("articles")
-      .select("slug,title,excerpt,tags")
+      .select("slug,title,excerpt,tags,cover_image")
       .eq("is_published", true)
       .order("published_at", { ascending: false })
       .limit(12),
@@ -79,7 +79,7 @@ export default async function HomePage() {
   const pool = allPhotos().filter((p) => p.src !== hero.src);
   const used = new Set<string>();
   const guidePhotos = data.guides.map((guide) => {
-    let photo = photoForGuide(guide.tags, guide.slug);
+    let photo = guidePhoto(guide);
     for (let step = 0, at = pool.findIndex((p) => p.src === photo.src); used.has(photo.src) && step < pool.length; step += 1) {
       at = (at + 1) % pool.length;
       photo = pool[at];

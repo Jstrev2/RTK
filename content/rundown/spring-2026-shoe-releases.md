@@ -5,6 +5,7 @@ excerpt: The shoes that shipped from February to May 2026, with price and weight
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-03-05T10:00:00+00:00
+photo: trail-shoe-log
 ---
 **Short answer:** Spring 2026's biggest releases were the Hoka Mach 7, ASICS Superblast 3, Brooks Ghost 18 and Nike Pegasus 42. Most racing shoes tipped for spring arrived later, between June and October.
 

@@ -5,6 +5,7 @@ excerpt: A 2:00 half marathon is 9:09 per mile or 5:41 per kilometer. A 59:20 10
 tags: race-day, training
 author: Runner Toolkit
 published_at: 2026-11-24T11:05:44Z
+photo: dublin-marathon
 ---
 **Short answer:** A 2:00 half marathon is 9:09 per mile, or 5:41 per kilometer. A 10K run in about 59:20 predicts it.
 

@@ -5,7 +5,13 @@
     "author": "ArnoldReinhold",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Runners_at_Mile_19_Boston_Marathon_2021.agr.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Runners_at_Mile_19_Boston_Marathon_2021.agr.jpg",
+    "alt": "Runners on a tree-lined marathon course",
+    "topics": [
+      "training",
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/city-race.webp",
@@ -13,7 +19,13 @@
     "author": "Jim.henderson",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:NYC_Half_Marathon_passes_PABT_jeh.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:NYC_Half_Marathon_passes_PABT_jeh.jpg",
+    "alt": "Runners racing through a city street",
+    "topics": [
+      "shoes",
+      "training"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/elite-stride-2.webp",
@@ -21,7 +33,13 @@
     "author": "William Murphy from Dublin, Ireland",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Feyisa_Lilisa_from_Ethiopia_won_the_Dublin_City_Marathon_today._(4047270102).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Feyisa_Lilisa_from_Ethiopia_won_the_Dublin_City_Marathon_today._(4047270102).jpg",
+    "alt": "An elite runner pushing the pace",
+    "topics": [
+      "shoes",
+      "gear"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/elite-stride.webp",
@@ -29,7 +47,13 @@
     "author": "William Murphy from Dublin, Ireland",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Feyisa_Lilisa_from_Ethiopia_won_the_Dublin_City_Marathon_today._(4047264468).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Feyisa_Lilisa_from_Ethiopia_won_the_Dublin_City_Marathon_today._(4047264468).jpg",
+    "alt": "An elite runner mid-stride on a city road",
+    "topics": [
+      "shoes",
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/trail-ridge.webp",
@@ -37,7 +61,12 @@
     "author": "Robeter at English Wikipedia",
     "license": "Public domain",
     "licenseUrl": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Runner-1-.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Runner-1-.jpg",
+    "alt": "A trail runner on a grassy ridge",
+    "topics": [
+      "training"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/mountain-run.webp",
@@ -45,7 +74,12 @@
     "author": "Rollopack",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mountain_Runner_on_Becca_d%27Aver.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_Runner_on_Becca_d%27Aver.jpg",
+    "alt": "A runner climbing a mountain ridge",
+    "topics": [
+      "training"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/finish-arch.webp",
@@ -53,7 +87,12 @@
     "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Tucker M. Yates",
     "license": "Public domain",
     "licenseUrl": null,
-    "source": "https://commons.wikimedia.org/wiki/File:US_Navy_100411-N-9860Y-008_Lt._Zachary_Scheetz_crosses_the_finish_line_as_he_completes_a_half-marathon_at_Windjammer_Park_during_the_9th_Annual_Whidbey_Island_Marathon-Half-Marathon.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:US_Navy_100411-N-9860Y-008_Lt._Zachary_Scheetz_crosses_the_finish_line_as_he_completes_a_half-marathon_at_Windjammer_Park_during_the_9th_Annual_Whidbey_Island_Marathon-Half-Marathon.jpg",
+    "alt": "A runner crossing a finish arch with the race clock",
+    "topics": [
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/finish-joy.webp",
@@ -61,7 +100,13 @@
     "author": "Shixart1985",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Runner_celebrates_achievement_at_finish_line_of_local_race_event_in_city_park_on_sunny_day.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Runner_celebrates_achievement_at_finish_line_of_local_race_event_in_city_park_on_sunny_day.jpg",
+    "alt": "A runner celebrating after the finish",
+    "topics": [
+      "music",
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/medal-bite.webp",
@@ -69,7 +114,12 @@
     "author": "Shixart1985",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Runner_finishes_race_and_smiles_while_holding_medal_at_the_finish_line_during_a_city_event_in_the_afternoon.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Runner_finishes_race_and_smiles_while_holding_medal_at_the_finish_line_during_a_city_event_in_the_afternoon.jpg",
+    "alt": "A finisher biting his medal",
+    "topics": [
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/finish-clock.webp",
@@ -77,7 +127,12 @@
     "author": "Whoisjohngalt",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Female_Runner_Female_Runner_Clermont_Victory_Pointe.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Female_Runner_Female_Runner_Clermont_Victory_Pointe.jpg",
+    "alt": "A runner approaching the finish clock",
+    "topics": [
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/finish-thumbs.webp",
@@ -85,7 +140,13 @@
     "author": "Shixart1985",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Man_celebrates_finishing_a_race_at_a_local_event_with_a_crowd_in_the_background_during_daytime.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Man_celebrates_finishing_a_race_at_a_local_event_with_a_crowd_in_the_background_during_daytime.jpg",
+    "alt": "A runner giving a thumbs up with a medal",
+    "topics": [
+      "music",
+      "beginners"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/medal-smile.webp",
@@ -93,7 +154,13 @@
     "author": "Shixart1985",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Runner_smiles_after_finishing_race_at_local_event_in_bright_sunlight_with_orange_banners_in_background_and_crowd_cheering.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Runner_smiles_after_finishing_race_at_local_event_in_bright_sunlight_with_orange_banners_in_background_and_crowd_cheering.jpg",
+    "alt": "A smiling finisher with her medal",
+    "topics": [
+      "beginners",
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/marathon-overhead.webp",
@@ -101,7 +168,12 @@
     "author": "Acabashi",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_01.jpg",
+    "alt": "Marathon runners filling a city street, seen from above",
+    "topics": [
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/marathon-pack.webp",
@@ -109,7 +181,12 @@
     "author": "Acabashi",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_04.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_04.jpg",
+    "alt": "A dense pack of marathon runners",
+    "topics": [
+      "race-day"
+    ],
+    "added": "2026-11-23"
   },
   {
     "file": "/photos/marathon-road.webp",
@@ -117,6 +194,674 @@
     "author": "Acabashi",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_07.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:2026_London_Marathon_Upper_Thames_Street_from_Blackfriars_Bridge_07.jpg",
+    "alt": "Marathon runners spread across a sunny road",
+    "topics": [
+      "shoes",
+      "training"
+    ],
+    "added": "2026-11-23"
+  },
+  {
+    "file": "/photos/aid-cups-berlin.webp",
+    "title": "Berlin marathon kilometer 34 Tauentzien 25.09.2011 11-31-07.jpg",
+    "author": "Dirk Ingo Franke",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_marathon_kilometer_34_Tauentzien_25.09.2011_11-31-07.jpg",
+    "alt": "A volunteer holds out a cup of water at kilometer 34 of the Berlin Marathon",
+    "topics": [
+      "fueling",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/aid-volunteer-paris.webp",
+    "title": "Marathon de Paris 2007 n2.jpg",
+    "author": "Nelson Minar from San Francisco, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marathon_de_Paris_2007_n2.jpg",
+    "alt": "A volunteer hands a cup of water to runners at the Paris Marathon",
+    "topics": [
+      "fueling"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/aid-handoff-paris.webp",
+    "title": "Marathon de Paris 2007 n3.jpg",
+    "author": "Nelson Minar from San Francisco, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marathon_de_Paris_2007_n3.jpg",
+    "alt": "Runners take cups from volunteers at a Paris Marathon water table",
+    "topics": [
+      "fueling"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/water-stop-toulouse.webp",
+    "title": "Marathon de Toulouse 2014 - 3148 - Water stop.jpg",
+    "author": "Pierre-Selim Huard",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marathon_de_Toulouse_2014_-_3148_-_Water_stop.jpg",
+    "alt": "Runners crowd a water stop with cups and orange slices at the Toulouse Marathon",
+    "topics": [
+      "fueling",
+      "nutrition"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/bottle-finish-clock.webp",
+    "title": "Japanese, US soldiers run in annual race 130921-A-ER359-474.jpg",
+    "author": "Staff Sgt. Mark Miranda",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese,_US_soldiers_run_in_annual_race_130921-A-ER359-474.jpg",
+    "alt": "A runner drinks from a water bottle under the race clock",
+    "topics": [
+      "fueling",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/cup-drink-boston.webp",
+    "title": "Marathon 8 (6938063518).jpg",
+    "author": "BU Interactive News",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marathon_8_(6938063518).jpg",
+    "alt": "A marathoner drinks from a paper cup as volunteers hold out more",
+    "topics": [
+      "fueling",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/water-bottles-table.webp",
+    "title": "Marathon 3 (7084137689).jpg",
+    "author": "BU Interactive News",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marathon_3_(7084137689).jpg",
+    "alt": "A hand takes a water bottle from a table lined with bottles",
+    "topics": [
+      "fueling"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/checkpoint-mountain.webp",
+    "title": "2008 Welsh 3000 Peaks Race 002 9826 DxO (2561033490).jpg",
+    "author": "Denis Egan from Bangor, Gwynedd, North Wales",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Welsh_3000_Peaks_Race_002_9826_DxO_(2561033490).jpg",
+    "alt": "A mountain runner reaches a checkpoint staffed by marshals",
+    "topics": [
+      "fueling",
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/finish-bottle.webp",
+    "title": "Runner finishes race and shares moment with other participants at local running event in the city during the day.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Runner_finishes_race_and_shares_moment_with_other_participants_at_local_running_event_in_the_city_during_the_day.jpg",
+    "alt": "A runner holds a water bottle after finishing a city race",
+    "topics": [
+      "fueling",
+      "nutrition"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/finish-bottle-medal.webp",
+    "title": "Runner stands with a water bottle at a race event in a busy outdoor area during the day.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Runner_stands_with_a_water_bottle_at_a_race_event_in_a_busy_outdoor_area_during_the_day.jpg",
+    "alt": "A smiling finisher with her medal and a water bottle",
+    "topics": [
+      "nutrition",
+      "race-day",
+      "fueling"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/aid-bananas.webp",
+    "title": "Joint Base Andrews Half Marathon 130121-F-ZE674-328.jpg",
+    "author": "Staff Sgt. Brittany Jones",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Joint_Base_Andrews_Half_Marathon_130121-F-ZE674-328.jpg",
+    "alt": "Bananas and bottled water laid out at a half marathon aid table",
+    "topics": [
+      "nutrition",
+      "fueling"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/toast-breakfast.webp",
+    "title": "Avocado Toast and Peanut Butter Toast with Strawberries and Bananas.jpg",
+    "author": "Tony Webster",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Avocado_Toast_and_Peanut_Butter_Toast_with_Strawberries_and_Bananas.jpg",
+    "alt": "Toast with peanut butter, banana and berries beside avocado toast",
+    "topics": [
+      "nutrition",
+      "fueling"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/oatmeal-bowls.webp",
+    "title": "Banana Oatmeal Breakfast Bowl (44302857265).jpg",
+    "author": "Ella Olsson from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana_Oatmeal_Breakfast_Bowl_(44302857265).jpg",
+    "alt": "Two bowls of oatmeal topped with banana",
+    "topics": [
+      "nutrition"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/banana-bunch.webp",
+    "title": "Lakatan banana bunch (Philippines) 01.jpg",
+    "author": "Obsidian Soul",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakatan_banana_bunch_(Philippines)_01.jpg",
+    "alt": "A bunch of ripe bananas on a wooden table",
+    "topics": [
+      "nutrition",
+      "fueling"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/granola-bar.webp",
+    "title": "Two LUNA Bars.jpg",
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_LUNA_Bars.jpg",
+    "alt": "A granola bar broken in two on a plate",
+    "topics": [
+      "fueling",
+      "nutrition"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/bagel-coffee.webp",
+    "title": "Enjoying a quiet moment with sesame bagels, fresh juice, and coffee at a cozy workspace in the morning.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Enjoying_a_quiet_moment_with_sesame_bagels,_fresh_juice,_and_coffee_at_a_cozy_workspace_in_the_morning.jpg",
+    "alt": "A sesame bagel with coffee and orange juice",
+    "topics": [
+      "nutrition",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/penne-dinner.webp",
+    "title": "RITCrossroadsYinYangPastaBowl.jpg",
+    "author": "DanielPenfield",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RITCrossroadsYinYangPastaBowl.jpg",
+    "alt": "A bowl of penne with tomato sauce",
+    "topics": [
+      "nutrition",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/feet-pack.webp",
+    "title": "Feet of marathon runners (34th Marine Corps Marathon, 2009) 091025-M-1318S-1544 (4044128385).jpg",
+    "author": "Marines from Arlington, VA, United States",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Feet_of_marathon_runners_(34th_Marine_Corps_Marathon,_2009)_091025-M-1318S-1544_(4044128385).jpg",
+    "alt": "Runners' feet in a marathon pack",
+    "topics": [
+      "shoes",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/trail-shoe-log.webp",
+    "title": "První krok je těžký, ale stojí za to!.jpg",
+    "author": "Fit stezky",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prvn%C3%AD_krok_je_t%C4%9B%C5%BEk%C3%BD,_ale_stoj%C3%AD_za_to!.jpg",
+    "alt": "A runner's shoe on a log beside a grassy path",
+    "topics": [
+      "shoes",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/muddy-trail-shoe.webp",
+    "title": "MudRun.jpg",
+    "author": "Jada Bloom",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:MudRun.jpg",
+    "alt": "A mud-covered trail shoe on a rock",
+    "topics": [
+      "shoes",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/shoe-fitting.webp",
+    "title": "Altra Running Shoes Demo 2019.jpg",
+    "author": "Whoisjohngalt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Altra_Running_Shoes_Demo_2019.jpg",
+    "alt": "A runner tries on shoes with help from a running store employee",
+    "topics": [
+      "shoes",
+      "beginners"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/dusty-trail-shoe.webp",
+    "title": "Trail running shoe.jpg",
+    "author": "Jean-Yves Couput",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trail_running_shoe.jpg",
+    "alt": "A dusty trail running shoe in sand",
+    "topics": [
+      "shoes",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/race-shoes-stride.webp",
+    "title": "Human running gait - terminal swing to heel strike (runner with Asics Metaspeed Edge Paris - 2024 Ljubljana Marathon).jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Human_running_gait_-_terminal_swing_to_heel_strike_(runner_with_Asics_Metaspeed_Edge_Paris_-_2024_Ljubljana_Marathon).jpg",
+    "alt": "A runner's legs mid-stride in bright racing shoes",
+    "topics": [
+      "shoes",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/night-run-party.webp",
+    "title": "Marine Corps Air Station Iwakuni 2025 Neon Night Run (9289649).jpg",
+    "author": "U.S. Marine Corps photo by Lance Cpl. Isaac De Leon",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Marine_Corps_Air_Station_Iwakuni_2025_Neon_Night_Run_(9289649).jpg",
+    "alt": "A runner in neon cheers at a night race",
+    "topics": [
+      "music",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/night-run-wave.webp",
+    "title": "CFAY Hosts MWR Hosts Night Run (9873957).jpg",
+    "author": "U.S. Navy photo by Sheryl Sullivan",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:CFAY_Hosts_MWR_Hosts_Night_Run_(9873957).jpg",
+    "alt": "Two runners wave during a night race",
+    "topics": [
+      "music",
+      "beginners"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/night-street-race.webp",
+    "title": "Runners - Dodicesima Legnano Night Run, 09-09-2016 Piazza Giuseppe Frua, Legnano MI.jpg",
+    "author": "Mænsard vokser",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Runners_-_Dodicesima_Legnano_Night_Run,_09-09-2016_Piazza_Giuseppe_Frua,_Legnano_MI.jpg",
+    "alt": "Runners race down a city street at night",
+    "topics": [
+      "music",
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/headphones-wood.webp",
+    "title": "Black brown headphones wired.jpg",
+    "author": "Marcus-richardson",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_brown_headphones_wired.jpg",
+    "alt": "Over-ear headphones on a plain background",
+    "topics": [
+      "music",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/avenue-solo.webp",
+    "title": "New York City Jogger Runs Down An Empty Park Ave COVID19.jpg",
+    "author": "Anthony Quintano",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_City_Jogger_Runs_Down_An_Empty_Park_Ave_COVID19.jpg",
+    "alt": "A runner alone on a wide city avenue lined with blossoming trees",
+    "topics": [
+      "music",
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/misty-park-run.webp",
+    "title": "Jogger in morning mist 7th Brigade Park Chermside P1060534.jpg",
+    "author": "John Robert McPherson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jogger_in_morning_mist_7th_Brigade_Park_Chermside_P1060534.jpg",
+    "alt": "A runner in a hoodie on a misty park path at sunrise",
+    "topics": [
+      "music",
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/snow-city-run.webp",
+    "title": "Running through the snow in shorts with Chicago Fire filming.jpg",
+    "author": "Marlin Keesler",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Running_through_the_snow_in_shorts_with_Chicago_Fire_filming.jpg",
+    "alt": "A runner on a snowy city street under elevated train tracks",
+    "topics": [
+      "training",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/snow-park-run.webp",
+    "title": "Jan 25 snowstorm 2026 snow joggers.jpg",
+    "author": "Wil540 art",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_25_snowstorm_2026_snow_joggers.jpg",
+    "alt": "Two runners in a snowy park",
+    "topics": [
+      "training",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/rain-bridge-run.webp",
+    "title": "Running on BP Bridge (9764240674).jpg",
+    "author": "Marlin Keesler from Streamwood, IL",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Running_on_BP_Bridge_(9764240674).jpg",
+    "alt": "A runner crosses a rain-soaked bridge",
+    "topics": [
+      "training",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/hill-trail-snow.webp",
+    "title": "2026-01-24 Trail running along the slopes of Mtatsminda (2).jpg",
+    "author": "Yuri Samoylov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2026-01-24_Trail_running_along_the_slopes_of_Mtatsminda_(2).jpg",
+    "alt": "Runners climb a narrow trail on a snowy hillside",
+    "topics": [
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/track-team-dusk.webp",
+    "title": "Night Run (5663010874).jpg",
+    "author": "Phil Roeder from Des Moines, IA, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Night_Run_(5663010874).jpg",
+    "alt": "A women's team lined up on the track at dusk",
+    "topics": [
+      "training",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/parkrun-lake.webp",
+    "title": "Parkrun start in Tsujido Seaside Park, Japan.jpg",
+    "author": "Yoshi Canopus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parkrun_start_in_Tsujido_Seaside_Park,_Japan.jpg",
+    "alt": "Runners at a weekend 5K by a lake",
+    "topics": [
+      "beginners"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/smiling-pair.webp",
+    "title": "Runners participate in the Take Back the Night Run (8988717).jpg",
+    "author": "U.S. Army photo by Pfc. Seu Chan",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Runners_participate_in_the_Take_Back_the_Night_Run_(8988717).jpg",
+    "alt": "Two runners smile at a community run",
+    "topics": [
+      "beginners"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/park-path-jog.webp",
+    "title": "Jogger 7th Brigade Park Chermside IMGP1209.jpg",
+    "author": "John Robert McPherson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jogger_7th_Brigade_Park_Chermside_IMGP1209.jpg",
+    "alt": "A man jogs on a park path",
+    "topics": [
+      "beginners",
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/park-road-runner.webp",
+    "title": "Running in a park in Brussels - 2023 - P060598-547251.jpg",
+    "author": "European Commission (Christophe Licoppe)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Running_in_a_park_in_Brussels_-_2023_-_P060598-547251.jpg",
+    "alt": "A runner on an empty park road",
+    "topics": [
+      "training",
+      "beginners"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/dublin-marathon.webp",
+    "title": "Dublin Marathon - October 2011 (6301048126).jpg",
+    "author": "William Murphy from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dublin_Marathon_-_October_2011_(6301048126).jpg",
+    "alt": "Marathoners race past spectators in Dublin",
+    "topics": [
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/dublin-pair.webp",
+    "title": "Dublin Marathon - October 2011 (6300863780).jpg",
+    "author": "William Murphy from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dublin_Marathon_-_October_2011_(6300863780).jpg",
+    "alt": "Two marathoners run side by side",
+    "topics": [
+      "race-day",
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/treadmill-feet.webp",
+    "title": "Running-on-treadmills-motion-blur.jpg",
+    "author": "Brandon.wiggins",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Running-on-treadmills-motion-blur.jpg",
+    "alt": "Runners' feet on treadmill belts",
+    "topics": [
+      "training",
+      "gear"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/treadmill-silhouette.webp",
+    "title": "Exercise Treadmill Convey Motion.jpg",
+    "author": "Larry D. Moore",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exercise_Treadmill_Convey_Motion.jpg",
+    "alt": "A runner on a treadmill in black and white",
+    "topics": [
+      "training",
+      "music"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/hill-group.webp",
+    "title": "Running up \"insult hill\" (6985646263).jpg",
+    "author": "Marlin Keesler from Streamwood, IL",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Running_up_%22insult_hill%22_(6985646263).jpg",
+    "alt": "A group runs up a grassy hill",
+    "topics": [
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/track-sprint.webp",
+    "title": "Warrior Games training - Day 1 160404-F-oc707-379.jpg",
+    "author": "Samuel King Jr.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Warrior_Games_training_-_Day_1_160404-F-oc707-379.jpg",
+    "alt": "Runners sprint down a track",
+    "topics": [
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/reservoir-skyline.webp",
+    "title": "Central Park jogging.jpg",
+    "author": "Gruban / Patrick Gruban from Munich, Germany",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Park_jogging.jpg",
+    "alt": "Runners on the Central Park Reservoir path with the skyline behind",
+    "topics": [
+      "training",
+      "music"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/parkrun-start.webp",
+    "title": "The start at the first instance of Judarskogen parkrun Bromma Stockholm Sweden.jpg",
+    "author": "R. Henrik Nilsson",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_start_at_the_first_instance_of_Judarskogen_parkrun_Bromma_Stockholm_Sweden.jpg",
+    "alt": "Runners set off at the start of a parkrun",
+    "topics": [
+      "beginners",
+      "race-day"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/coast-path-5k.webp",
+    "title": "Amager strandpark parkrun Copenhagen Denmark 5June2023.jpg",
+    "author": "R. Henrik Nilsson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amager_strandpark_parkrun_Copenhagen_Denmark_5June2023.jpg",
+    "alt": "Runners on a coastal path in a weekend 5K",
+    "topics": [
+      "beginners",
+      "training"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/park-jog-pair.webp",
+    "title": "Jogging couple.jpg",
+    "author": "Ed Yourdon",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jogging_couple.jpg",
+    "alt": "Two people jog past park benches",
+    "topics": [
+      "beginners"
+    ],
+    "added": "2026-12-07"
   }
 ]

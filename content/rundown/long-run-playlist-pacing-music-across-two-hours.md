@@ -5,6 +5,7 @@ excerpt: A two-hour long run takes about 30 songs. Keep the first 20 minutes nea
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-29T23:05:11Z
+photo: finish-thumbs
 ---
 **Short answer:** Plan about 30 songs for two hours, at 4 minutes each. Keep the first 20 minutes slow and the middle flat, then put your loudest tracks in the final 20.
 

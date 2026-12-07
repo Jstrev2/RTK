@@ -5,6 +5,7 @@ excerpt: Our Music Finder estimates 168 steps per minute at an 8:00 mile. Look f
 tags: music
 author: Runner Toolkit
 published_at: 2026-12-01T11:05:01Z
+photo: night-run-wave
 ---
 **Short answer:** An 8:00 mile works out to 168 steps per minute in our Music Finder. Look for songs at 166 to 170 BPM, or half-time songs near 84 BPM, and check against your own step count.
 

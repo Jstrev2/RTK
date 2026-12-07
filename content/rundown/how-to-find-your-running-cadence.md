@@ -5,6 +5,7 @@ excerpt: Count your right foot for 30 seconds and multiply by four. Then pick so
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-23T17:12:00Z
+photo: night-run-wave
 ---
 **Short answer:** Count how many times your right foot lands in 30 seconds and multiply by four. Pick songs at that BPM, and if you want a higher cadence, raise it 3 to 5% at a time.
 

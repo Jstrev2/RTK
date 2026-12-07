@@ -5,6 +5,7 @@ excerpt: Most runners don't need a stability shoe. A 2014 study of 927 beginners
 tags: shoes, beginners, gear
 author: Runner Toolkit
 published_at: 2026-11-23T17:11:00+00:00
+photo: dusty-trail-shoe
 ---
 **Short answer:** Start in a neutral daily trainer and switch to a stability shoe only with a reason, such as feeling unsteady late in long runs. Arch shape and pronation don't predict who needs support.
 

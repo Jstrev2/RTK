@@ -5,6 +5,7 @@ excerpt: Peak your long run at 10 to 12 miles, or about 2 hours for slower runne
 tags: training, race-day, beginners
 author: Runner Toolkit
 published_at: 2026-11-24T23:05:08Z
+photo: treadmill-silhouette
 ---
 **Short answer:** Peak at 10 to 12 miles, and stop at about 2 hours on your feet if you're slower than 10:00 a mile. The race supplies the last 1 to 3 miles.
 

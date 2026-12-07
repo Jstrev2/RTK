@@ -5,6 +5,7 @@ excerpt: Drink mix servings run from 19 g to 90 g of carbs. Styrkr MIX90 and Tai
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-05T11:22:00Z
+photo: cup-drink-boston
 ---
 **Short answer:** Pick a 60 g mix and drink one serving an hour: Näak Boost Drink Mix 60 gives 60 g of carbs and 250 mg of sodium. The two 90 g mixes, Styrkr MIX90 and Tailwind High Carb Fuel, are for runners already taking 90 g an hour.
 

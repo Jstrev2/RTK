@@ -5,6 +5,7 @@ excerpt: For a 5K or 10K, buy a light, firm shoe under 7 oz. The ASICS Hyper Spe
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-27T23:05:32Z
+photo: feet-pack
 ---
 **Short answer:** Buy a light, firm racing flat for a 5K or 10K. The ASICS Hyper Speed 6 is $95 and 6.6 oz, and our data calls it the cheapest true speed shoe in its lineup.
 

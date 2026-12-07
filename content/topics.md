@@ -1,9 +1,15 @@
 # Guide topic backlog
 
-The guide routine takes the first unchecked topics, writes them, and marks
-each `- [x]` with the slug it published. When fewer than 30 remain unchecked
-it adds new ones at the bottom (searches runners actually make, not already
-covered by a guide or a data page). Format: `- [ ] Working title | tags | angle`.
+The guide routine writes two guides a day, each from a different section,
+and marks each `- [x]` with the slug it published. When fewer than 30 remain
+unchecked, or a section has fewer than five, it adds new ones at the bottom
+of that section (searches runners actually make, not already covered by a
+guide or a data page). Format: `- [ ] Working title | tags | angle`.
+
+One guide per question. No variations of a guide that exists: the same list
+for another product type, most instead of least, or another price or carb
+cutoff (December 2026: a run of near-identical "most sodium" and "least
+sodium" lists is why this rule exists).
 
 No injury or pain treatment topics (shin splints, plantar fasciitis, runner's
 knee and the like): the site covers gear, fuel, music and training, and a
@@ -149,15 +155,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 
 - [x] energy-bars-with-the-least-sodium: Energy bars with the least sodium | fueling | mg per bar from our bar data and what to pair them with
 - [x] electrolyte-mixes-with-the-most-carbs: Electrolyte mixes with the most carbs | fueling, nutrition | Tailwind Rapid Hydration and Infinit Hydrate against the zero-carb tablets
-- [ ] Cheapest electrolyte capsules and tablets per 100 mg of sodium | fueling | price per serving from our electrolyte data
-- [ ] Energy chews that cost the least per 25 g of carbs | fueling | price per serving and carbs from our chew data
-- [ ] Drink mixes with the most carbs per serving | fueling | grams per sachet from our drink data at 60 and 90 g an hour
-- [ ] Energy bars and waffles with the most carbs per serving | fueling | grams per bar from our bar data and how many make a 60 g hour
-- [ ] Energy chews with the least sodium | fueling | mg per serving from our chew data and what to pair them with
 - [ ] Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data
-- [ ] Energy bars and waffles that cost the least per 20 g of carbs | fueling | price and carbs per serving from our bar data
-- [ ] Energy chews with the fewest calories per serving | fueling, nutrition | calories and carbs from our chew data
-- [ ] Drink mixes that cost the least per 25 g of carbs | fueling | price per serving and carbs from our drink data
 
 ## Training and race day
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
@@ -175,7 +173,6 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Cadence drills to raise your steps per minute | training, music | small changes, metronome or playlists
 - [ ] Strides: the 20-second habit that makes you faster | training | how and when
 - [ ] Running a 5K under 30 minutes | training, beginners | pace and plan
-- [ ] Running a sub-2 half marathon | training | 9:09 pace and what it takes
 - [ ] Running a sub-4 marathon | training, race-day | 9:09 pace, fueling and shoes
 - [ ] Race week checklist | race-day | shoes, fuel, playlist, logistics
 - [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling

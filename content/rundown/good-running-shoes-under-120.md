@@ -5,6 +5,7 @@ excerpt: The Nike Winflo 12 at $110 is the default under $120. Cheaper shoes giv
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-08-07T17:00:00+00:00
+photo: marathon-road
 ---
 **Short answer:** The Nike Winflo 12 ($110) is the default under $120. Cheaper shoes give up the newest bouncy foams, not fit, durability or weight.
 

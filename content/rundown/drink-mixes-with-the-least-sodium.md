@@ -5,6 +5,7 @@ excerpt: Science in Sport Beta Fuel 80 has the least sodium of any carb drink mi
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-06T23:10:00Z
+photo: aid-cups-berlin
 ---
 **Short answer:** Science in Sport Beta Fuel 80 has the least sodium of any carb drink mix in our table: 4 mg with 80 g of carbs per sachet. Styrkr MIX60 follows at 56 mg, so both need a separate salt source on a long run.
 

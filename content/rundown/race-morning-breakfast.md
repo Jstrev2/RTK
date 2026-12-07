@@ -5,6 +5,7 @@ excerpt: Eat a familiar low-fiber breakfast 2 to 4 hours before the start, about
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-02T11:05:40Z
+photo: finish-bottle-medal
 ---
 **Short answer:** Eat the same low-fiber, carb-heavy breakfast you used before long runs, 2 to 4 hours before the start. Aim for 1 to 2 g of carbs per kg of body weight, so 70 to 140 g at 70 kg.
 
