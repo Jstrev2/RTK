@@ -39,10 +39,30 @@ key events so they show up as conversions.
 ## Bots
 
 The first two weeks of data were about 90% automated traffic (one crawler in
-Singapore, zero engagement). The tag now skips browsers that report
-`navigator.webdriver`, which removes most headless crawlers. If a country
-still dominates with 0% engagement, filter it in the report instead of
-trusting the totals.
+Singapore, zero engagement). The tag skips browsers that report
+`navigator.webdriver`, but that crawler hid it and kept coming: on December 7,
+2026 it was 1,954 of 2,591 GA4 users in 28 days (75%) with one engaged
+session. It was a Tencent Cloud Singapore scraper (AS132203, rotating
+43.172-43.173.x.x IPs, fake Chrome user agents, one TLS fingerprint
+`t13d131100_f57a46bbacb6_f50d94e863eb`), about 4,600 requests a day.
+
+### Vercel Firewall (project `fun-run`, set December 7, 2026)
+
+Bots are stopped at Vercel's edge, before the page or the GA4 tag loads.
+Dashboard: Vercel > fun-run > Firewall (Bot Management shows the split).
+
+| Setting | What it does |
+| ------- | ------------ |
+| Bot Protection: **Challenge** | Non-browser clients and fake browsers get a JavaScript check (curl sees HTTP 429). Verified bots skip it: Googlebot, Bingbot, OAI-SearchBot, PerplexityBot, Applebot, Meta. |
+| AI Bots: **Allow** | Kept open on purpose: ChatGPT and Perplexity search send visitors. |
+| Rule "Scheduled jobs skip bot checks": **Bypass** | `/api/cron/*` and `/api/guides/sync` (the Vercel scheduler and the build step's curl). Both routes check auth and throttle themselves. Any new server-to-server route goes in this rule, or it gets challenged. |
+| Rule "Block Tencent Cloud scraper": **Deny** | AS132203. |
+
+Before the change, Vercel counted 84% of requests as bots: 42% verified
+crawlers, 29% unknown scrapers and headless browsers. No Cloudflare in front:
+Vercel's Bot Protection does not work behind a reverse proxy. GA4 history
+can't be cleaned; for dates before December 7, 2026, exclude Singapore and
+China in a comparison.
 
 ## Search Console and IndexNow
 
