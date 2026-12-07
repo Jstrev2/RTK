@@ -188,9 +188,16 @@
   }
 }
 
-/* Six run types sit in two even rows of three instead of five and one. */
+/* Six run types: one row of six on desktop, two rows of three on tablets,
+   instead of five and a lone sixth. */
 @media (min-width: 521px) {
   .tiles:has(> :nth-child(6):last-child) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .tiles:has(> :nth-child(6):last-child) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
