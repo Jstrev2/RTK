@@ -19,18 +19,22 @@ export function FuelJsonLd({ crumbs, product }: { crumbs: Crumb[]; product?: Fue
       }))
     }
   ];
-  if (product) {
+  // Google accepts a Product only with an offer, review or rating, and an
+  // offer needs an image. The offer is the per-serving price shown on the page
+  // ("$2.00 each"); a product without a price or photo gets breadcrumbs only.
+  // Schema.org has no nutrition property on Product, so the numbers stay in
+  // the page text.
+  if (product && product.priceUsd != null && product.imageUrl) {
     graph.push({
       "@type": "Product",
       name: product.display,
       brand: { "@type": "Brand", name: product.brand },
-      ...(product.imageUrl ? { image: product.imageUrl } : {}),
-      nutrition: {
-        "@type": "NutritionInformation",
-        carbohydrateContent: `${product.carbs} g`,
-        sodiumContent: `${product.sodiumMg} mg`,
-        calories: `${product.calories} calories`,
-        ...(product.servingSize ? { servingSize: product.servingSize } : {})
+      image: product.imageUrl,
+      offers: {
+        "@type": "Offer",
+        price: product.priceUsd.toFixed(2),
+        priceCurrency: "USD",
+        ...(product.productUrl ? { url: product.productUrl } : {})
       }
     });
   }

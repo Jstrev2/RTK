@@ -118,25 +118,34 @@ export default async function ComparisonPage({ params }: Props) {
   const others = (shoe: ContentShoe) => otherComparisons(comparisons, shoe.id, slug).slice(0, OTHER_LINKS);
   const lead = shortParagraphs([comparisonLead(a, b)], 2)[0];
 
-  const product = (shoe: ContentShoe) => ({
-    "@type": "Product",
-    name: shoeName(shoe),
-    brand: { "@type": "Brand", name: shoe.brand },
-    url: `${SITE_URL}/shoes/${shoe.id}`,
-    ...(shoe.description ? { description: shoe.description } : {}),
-    ...(shoe.imageUrl ? { image: shoe.imageUrl } : {}),
-    ...(shoe.price
-      ? {
-          offers: {
-            "@type": "Offer",
-            price: shoe.price,
-            priceCurrency: "USD",
-            availability: "https://schema.org/InStock",
-            url: `${SITE_URL}/shoes/${shoe.id}`
-          }
+  // A shoe with a price and a photo is listed as a Product. Without both,
+  // Google rejects the Product (an offer needs an image; a Product needs an
+  // offer), so that shoe is listed by name and link only.
+  const listItem = (shoe: ContentShoe, position: number) => {
+    const url = `${SITE_URL}/shoes/${shoe.id}`;
+    if (!shoe.price || !shoe.imageUrl) {
+      return { "@type": "ListItem", position, name: shoeName(shoe), url };
+    }
+    return {
+      "@type": "ListItem",
+      position,
+      item: {
+        "@type": "Product",
+        name: shoeName(shoe),
+        brand: { "@type": "Brand", name: shoe.brand },
+        url,
+        ...(shoe.description ? { description: shoe.description } : {}),
+        image: shoe.imageUrl,
+        offers: {
+          "@type": "Offer",
+          price: shoe.price,
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url
         }
-      : {})
-  });
+      }
+    };
+  };
 
   return (
     <div>
@@ -156,7 +165,7 @@ export default async function ComparisonPage({ params }: Props) {
               "@type": "ItemList",
               name: title,
               numberOfItems: 2,
-              itemListElement: [a, b].map((shoe, i) => ({ "@type": "ListItem", position: i + 1, item: product(shoe) }))
+              itemListElement: [a, b].map((shoe, i) => listItem(shoe, i + 1))
             }
           ]
         }}

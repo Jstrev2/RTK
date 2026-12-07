@@ -16,6 +16,12 @@ const DICKS_WRAP = process.env.NEXT_PUBLIC_DICKS_LINK_PREFIX ?? "";
 const wrap = (prefix: string, url: string) =>
   prefix ? `${prefix}${encodeURIComponent(url)}` : url;
 
+// Running Warehouse retired /searchresults.html (it 404s, checked December
+// 7, 2026). search-mens.html is their live search; despite the name it
+// returns women's models too.
+const runningWarehouseSearch = (query: string) =>
+  `https://www.runningwarehouse.com/search-mens.html?searchtext=${query}`;
+
 /**
  * Build retailer search links for a shoe. Search URLs (rather than stored
  * product URLs) keep every shoe monetizable without per-shoe curation and
@@ -30,7 +36,7 @@ export const getRetailerLinks = (shoe: {
   const amazon = `https://www.amazon.com/s?k=${query}+running+shoes${
     AMAZON_TAG ? `&tag=${AMAZON_TAG}` : ""
   }`;
-  const runningWarehouse = `https://www.runningwarehouse.com/searchresults.html?searchterms=${query}`;
+  const runningWarehouse = runningWarehouseSearch(query);
   const fleetFeet = `https://www.fleetfeet.com/search?q=${query}`;
   const dicks = `https://www.dickssportinggoods.com/search/SearchDisplay?searchTerm=${query}`;
 
@@ -74,7 +80,11 @@ export const getFuelRetailerLinks = (product: {
   const amazon = `https://www.amazon.com/s?k=${query}${
     AMAZON_TAG ? `&tag=${AMAZON_TAG}` : ""
   }`;
-  const runningWarehouse = `https://www.runningwarehouse.com/searchresults.html?searchterms=${query}`;
+  // Running Warehouse search matches whole product names, and our variant
+  // suffixes ("Energy Gel (Caffeinated)") are flavors on their side, so the
+  // suffix turns a hit into "no matches".
+  const baseName = product.name.replace(/\s*\([^)]*\)/g, "").trim();
+  const runningWarehouse = runningWarehouseSearch(encodeURIComponent(`${product.brand} ${baseName}`));
   const fleetFeet = `https://www.fleetfeet.com/search?q=${query}`;
 
   return [

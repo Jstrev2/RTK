@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
-import JsonLd from "@/components/json-ld";
-import { pageMetadata, SITE_URL } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 const description =
   "Pick your race and finish time, from elite to walking pace. See when to take each gel, how many carbs an hour and how many to pack, with real products from every major brand.";
@@ -12,21 +11,7 @@ export const metadata = pageMetadata({
 });
 
 export default function Layout({ children }: { children: ReactNode }) {
-  return (
-    <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "WebApplication",
-          name: "Fuel Finder",
-          url: `${SITE_URL}/tools/fueling`,
-          description,
-          applicationCategory: "HealthApplication",
-          operatingSystem: "Any",
-          offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }
-        }}
-      />
-      {children}
-    </>
-  );
+  // No WebApplication JSON-LD: Google treats it as a software app, which
+  // needs a user rating or review, and this tool has none to show.
+  return <>{children}</>;
 }

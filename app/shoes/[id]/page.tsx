@@ -157,15 +157,19 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
 
   const pageUrl = `${SITE_URL}/shoes/${shoe.id}`;
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: title,
-    url: pageUrl,
-    brand: { "@type": "Brand", name: shoe.brand },
-    description: shoe.description || `${title} running shoe`,
-    ...(shoe.price
+  // Google only accepts a Product block with an offer (here, the price), and an
+  // offer needs an image. A shoe missing either gets breadcrumbs only, rather
+  // than a block that fails validation.
+  const jsonLd =
+    shoe.price && shoe.imageUrl
       ? {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          name: title,
+          url: pageUrl,
+          brand: { "@type": "Brand", name: shoe.brand },
+          description: shoe.description || `${title} running shoe`,
+          image: shoe.imageUrl,
           offers: {
             "@type": "Offer",
             price: shoe.price,
@@ -175,9 +179,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
             url: pageUrl,
           },
         }
-      : {}),
-    ...(shoe.imageUrl ? { image: shoe.imageUrl } : {}),
-  };
+      : null;
 
   const breadcrumbs = {
     "@context": "https://schema.org",
@@ -212,7 +214,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
 
   return (
     <div>
-      <JsonLd data={jsonLd} />
+      {jsonLd ? <JsonLd data={jsonLd} /> : null}
       <JsonLd data={breadcrumbs} />
 
       <section className="container shoe-detail-top">
