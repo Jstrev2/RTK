@@ -2001,379 +2001,387 @@
       "title": "Saucony Kinvara 15",
       "page": "https://www.6pm.com/p/saucony-kinvara-15-shadow/product/9961602/color/5151",
       "bytes": 45964
-    }
-  },
-  "missing": {
-    "adidas-adizero-adios-9": {
-      "name": "Adidas Adizero Adios 9",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:40.602Z"
-    },
-    "adidas-adizero-adios-pro-evo-2": {
-      "name": "Adidas Adizero Adios Pro Evo 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:41.970Z"
-    },
-    "adidas-adizero-adios-pro-evo-3": {
-      "name": "Adidas Adizero Adios Pro Evo 3",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:43.487Z"
-    },
-    "adidas-adizero-prime-x-evo": {
-      "name": "Adidas Adizero Prime X Evo",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:44.969Z"
-    },
-    "adidas-adizero-takumi-sen-10": {
-      "name": "Adidas Adizero Takumi Sen 10",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:46.382Z"
-    },
-    "adidas-adizero-takumi-sen-11": {
-      "name": "Adidas Adizero Takumi Sen 11",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:47.796Z"
-    },
-    "adidas-supernova-prima": {
-      "name": "Adidas Supernova Prima",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:51.842Z"
-    },
-    "adidas-supernova-prima-2": {
-      "name": "Adidas Supernova Prima 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:53.553Z"
-    },
-    "adidas-supernova-solution-3": {
-      "name": "Adidas Supernova Solution 3",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:55.391Z"
-    },
-    "adidas-supernova-stride": {
-      "name": "Adidas Supernova Stride",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:56.827Z"
     },
     "altra-vanish-carbon-3": {
       "name": "Altra Vanish Carbon 3",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:58.495Z"
-    },
-    "asics-gt-1000-13": {
-      "name": "ASICS GT-1000 13",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:05:59.912Z"
-    },
-    "asics-hyper-speed-3": {
-      "name": "ASICS Hyper Speed 3",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:01.559Z"
-    },
-    "asics-hyper-speed-4": {
-      "name": "ASICS Hyper Speed 4",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:03.068Z"
-    },
-    "asics-hyper-speed-5": {
-      "name": "ASICS Hyper Speed 5",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:04.451Z"
-    },
-    "asics-hyper-speed-6": {
-      "name": "ASICS Hyper Speed 6",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:05.909Z"
+      "source": "shopify",
+      "title": "Men's Altra Vanish Carbon 3",
+      "page": "https://www.pacersrunning.com/products/mens-altra-vanish-carbon-3-white-silver-white",
+      "bytes": 17570
     },
     "asics-magic-speed-5": {
       "name": "ASICS Magic Speed 5",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:07.463Z"
+      "source": "shopify",
+      "title": "Men's Magic Speed 5",
+      "page": "https://www.sportsbasement.com/products/magic-speed-6",
+      "bytes": 60420
     },
     "asics-nimbus-mirai": {
       "name": "ASICS Nimbus Mirai",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:08.838Z"
-    },
-    "asics-noosa-tri-15": {
-      "name": "ASICS Noosa Tri 15",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:10.347Z"
-    },
-    "asics-noosa-tri-17": {
-      "name": "ASICS Noosa Tri 17",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:11.735Z"
-    },
-    "brooks-hyperion-elite-4": {
-      "name": "Brooks Hyperion Elite 4",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:13.451Z"
-    },
-    "brooks-hyperion-elite-4-pb": {
-      "name": "Brooks Hyperion Elite 4 PB",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:15.133Z"
-    },
-    "brooks-revel-7": {
-      "name": "Brooks Revel 7",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:16.671Z"
-    },
-    "craft-atmosfar-1": {
-      "name": "Craft Atmosfar 1",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:18.082Z"
-    },
-    "craft-kype-pro": {
-      "name": "Craft Kype Pro",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:19.496Z"
-    },
-    "craft-pacer": {
-      "name": "Craft Pacer",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:20.880Z"
-    },
-    "diadora-frequenza": {
-      "name": "Diadora Frequenza",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:22.339Z"
-    },
-    "diadora-gara-carbon": {
-      "name": "Diadora Gara Carbon",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:23.839Z"
-    },
-    "diadora-gara-carbon-2": {
-      "name": "Diadora Gara Carbon 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:25.322Z"
-    },
-    "diadora-vigore-v": {
-      "name": "Diadora Vigore V",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:26.845Z"
-    },
-    "hoka-kawana-2": {
-      "name": "Hoka Kawana 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:28.303Z"
-    },
-    "hoka-kawana-3": {
-      "name": "Hoka Kawana 3",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:29.853Z"
-    },
-    "hoka-rincon-4": {
-      "name": "Hoka Rincon 4",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:31.211Z"
-    },
-    "mizuno-hyperwarp-pure": {
-      "name": "Mizuno Hyperwarp Pure",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:32.615Z"
-    },
-    "mizuno-wave-rebellion-pro-3-low": {
-      "name": "Mizuno Wave Rebellion Pro 3 Low",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:34.019Z"
-    },
-    "new-balance-fresh-foam-680-v8": {
-      "name": "New Balance Fresh Foam 680 v8",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:35.461Z"
+      "source": "shopify",
+      "title": "Unisex ASICS Nimbus Mirai",
+      "page": "https://www.pacersrunning.com/products/unisex-asics-nimbus-mirai-white-white",
+      "bytes": 31768
     },
     "new-balance-fresh-foam-x-balos": {
       "name": "New Balance Fresh Foam X Balos",
+      "source": "page",
+      "title": "New Balance Fresh Foam X Balos Men's Running Shoes",
+      "page": "https://www.sportsshoes.com/product/new696090/new-balance-fresh-foam-x-balos-men's-running-shoes",
+      "bytes": 29906
+    },
+    "puma-fast-r-nitro-elite-2": {
+      "name": "Puma Fast-R Nitro Elite 2",
+      "source": "page",
+      "title": "FAST-R NITRO™ Elite 2 Men's Running Shoes",
+      "page": "https://us.puma.com/us/en/pd/fast-r-nitro-elite-2-mens-running-shoes/310217",
+      "bytes": 35170
+    },
+    "reebok-floatride-energy-6": {
+      "name": "Reebok Floatride Energy 6",
+      "source": "page",
+      "title": "Floatride Energy 6 Road Running Shoes - Men's",
+      "page": "https://www.thelasthunt.com/p/reebok-floatride-energy-6-running-shoes-mens-rbk-100210002",
+      "bytes": 17256
+    },
+    "reebok-floatzig-x1": {
+      "name": "Reebok FloatZig X1",
+      "source": "page",
+      "title": "Floatzig X1 Running Shoes",
+      "page": "https://www.reebok.eu/products/floatzig-x1-shoes-100248000-1929",
+      "bytes": 54812
+    },
+    "salomon-aero-glide-2": {
+      "name": "Salomon Aero Glide 2",
+      "source": "page",
+      "title": "Salomon Aero Glide 2 Running Shoes",
+      "page": "https://www.sportsshoes.com/product/sal6426/salomon-aero-glide-2-running-shoes",
+      "bytes": 24036
+    },
+    "salomon-s-lab-phantasm-2": {
+      "name": "Salomon S/Lab Phantasm 2",
+      "source": "page",
+      "title": "Salomon S/LAB Phantasm 2 Men's Running Shoes - AW25",
+      "page": "https://www.sportsshoes.com/product/sal6172/salomon-s%2flab-phantasm-2-men's-running-shoes---aw25",
+      "bytes": 19194
+    },
+    "salomon-spectur-2": {
+      "name": "Salomon Spectur 2",
+      "source": "page",
+      "title": "Salomon Spectur 2 Running Shoes - AW24",
+      "page": "https://www.sportsshoes.com/product/sal6455/salomon-spectur-2-running-shoes---aw24",
+      "bytes": 36874
+    },
+    "skechers-gorun-razor-5": {
+      "name": "Skechers GOrun Razor 5",
+      "source": "page",
+      "title": "GO RUN RAZOR 5",
+      "page": "https://www.skechers.in/go-run-razor-5/246090.html",
+      "bytes": 37664
+    },
+    "topo-athletic-magnifly-5": {
+      "name": "Topo Athletic Magnifly 5",
+      "source": "page",
+      "title": "Magnifly 5",
+      "page": "https://www.marathonsports.com/products/topo-mens-magnifly-5?sku=7483182809149",
+      "bytes": 47480
+    },
+    "under-armour-infinite-elite-2": {
+      "name": "Under Armour Infinite Elite 2",
+      "source": "page",
+      "title": "Under Armour Infinite Elite 2 Men's Running Shoes",
+      "page": "https://www.sportsshoes.com/product/und9487/under-armour-infinite-elite-2-men's-running-shoes",
+      "bytes": 25758
+    },
+    "under-armour-infinite-pro": {
+      "name": "Under Armour Infinite Pro",
+      "source": "page",
+      "title": "Under Armour Infinite Pro Running Shoes - AW24",
+      "page": "https://www.sportsshoes.com/product/und9338/under-armour-infinite-pro-running-shoes---aw24",
+      "bytes": 22692
+    },
+    "under-armour-infinite-pro-2": {
+      "name": "Under Armour Infinite Pro 2",
+      "source": "page",
+      "title": "INFINITE PRO 2 - Road running shoes - black/anthracite/white",
+      "page": "https://en.zalando.de/under-armour-infinite-pro-2-neutral-running-shoes-blackanthracitewhite-un242a0nd-q11.html",
+      "bytes": 28684
+    },
+    "under-armour-sonic-7": {
+      "name": "Under Armour Sonic 7",
+      "source": "page",
+      "title": "Under Armour Men's Sonic 7 Running Shoes",
+      "page": "https://www.johnlewis.com/under-armour-mens-sonic-7-running-shoes/p113055713",
+      "bytes": 31278
+    },
+    "under-armour-velociti-elite-3": {
+      "name": "Under Armour Velociti Elite 3",
+      "source": "page",
+      "title": "Under Armour Velociti Elite 3 Running Shoes - AW26",
+      "page": "https://www.sportsshoes.com/product/und9616/under-armour-velociti-elite-3-running-shoes---aw26",
+      "bytes": 39478
+    },
+    "adidas-adizero-adios-9": {
+      "name": "Adidas Adizero Adios 9",
+      "source": "page",
+      "title": "adidas Adizero Adios 9 Men's Running Shoes - AW26",
+      "page": "https://www.sportsshoes.com/product/adi19499/adidas-adizero-adios-9-men's-running-shoes---aw26",
+      "bytes": 19058
+    },
+    "adidas-adizero-adios-pro-evo-2": {
+      "name": "Adidas Adizero Adios Pro Evo 2",
+      "source": "page",
+      "title": "adidas Adizero Adios Pro Evo 2 Running Shoes - AW26",
+      "page": "https://www.sportsshoes.com/product/adi17820/adidas-adizero-adios-pro-evo-2-running-shoes---aw26",
+      "bytes": 33432
+    },
+    "adidas-adizero-adios-pro-evo-3": {
+      "name": "Adidas Adizero Adios Pro Evo 3",
+      "source": "page",
+      "title": "adidas Adizero Adios Pro EVO 3",
+      "page": "https://www.fleetfeet.com/products/adidas-pro-evo-3",
+      "bytes": 40212
+    },
+    "adidas-adizero-prime-x-evo": {
+      "name": "Adidas Adizero Prime X Evo",
+      "source": "page",
+      "title": "adidas Adizero Prime X EVO Running Shoes - AW26",
+      "page": "https://www.sportsshoes.com/product/adi18684/adidas-adizero-prime-x-evo-running-shoes---aw26",
+      "bytes": 22712
+    },
+    "adidas-adizero-takumi-sen-10": {
+      "name": "Adidas Adizero Takumi Sen 10",
+      "source": "page",
+      "title": "adidas Adizero Takumi Sen 10 Running Shoes - SS24",
+      "page": "https://www.sportsshoes.com/product/adi16993/adidas-adizero-takumi-sen-10-running-shoes---ss24",
+      "bytes": 48018
+    },
+    "adidas-adizero-takumi-sen-11": {
+      "name": "Adidas Adizero Takumi Sen 11",
+      "source": "page",
+      "title": "adidas Adizero Takumi Sen 11 Men's Running Shoes",
+      "page": "https://www.sportsshoes.com/product/adi18285/adidas-adizero-takumi-sen-11-men's-running-shoes",
+      "bytes": 35948
+    },
+    "adidas-supernova-prima": {
+      "name": "Adidas Supernova Prima",
+      "source": "page",
+      "title": "adidas Supernova Prima Running Shoes - SS25",
+      "page": "https://www.sportsshoes.com/product/adi17257/adidas-supernova-prima-running-shoes---ss25",
+      "bytes": 71336
+    },
+    "adidas-supernova-prima-2": {
+      "name": "Adidas Supernova Prima 2",
+      "source": "page",
+      "title": "adidas Supernova Prima 2 Men's Running Shoes - AW26",
+      "page": "https://www.sportsshoes.com/product/adi18699/adidas-supernova-prima-2-men's-running-shoes---aw26",
+      "bytes": 62530
+    },
+    "adidas-supernova-solution-3": {
+      "name": "Adidas Supernova Solution 3",
+      "source": "page",
+      "title": "adidas Supernova Solution 3 Men's Running Shoes - AW26",
+      "page": "https://www.sportsshoes.com/product/adi18309/adidas-supernova-solution-3-men's-running-shoes---aw26",
+      "bytes": 23816
+    },
+    "adidas-supernova-stride": {
+      "name": "Adidas Supernova Stride",
+      "source": "page",
+      "title": "adidas Supernova Stride Running Shoes (Men's, Blue)",
+      "page": "https://zneakers.com/adidas-supernova-stride-running-shoes-mens-blue/",
+      "bytes": 47778
+    },
+    "asics-gt-1000-13": {
+      "name": "ASICS GT-1000 13",
+      "source": "page",
+      "title": "Asics GT-1000 13 Running Shoes - SS25",
+      "page": "https://www.sportsshoes.com/product/asi14856/asics-gt-1000-13-running-shoes---ss25",
+      "bytes": 49226
+    },
+    "asics-hyper-speed-3": {
+      "name": "ASICS Hyper Speed 3",
+      "source": "page",
+      "title": "ASICS Hyper Speed 3 Mens - 100",
+      "page": "https://www.vsathletics.com/store/asics-hyper-speed-3-mens-100.html",
+      "bytes": 51716
+    },
+    "asics-hyper-speed-4": {
+      "name": "ASICS Hyper Speed 4",
+      "source": "page",
+      "title": "ASICS Hyper Speed 4 Mens - 1011B874-750",
+      "page": "https://www.vsathletics.com/store/asics-hyper-speed-4-mens-1011b874-750.html",
+      "bytes": 46104
+    },
+    "asics-hyper-speed-5": {
+      "name": "ASICS Hyper Speed 5",
+      "source": "page",
+      "title": "ASICS Hyper Speed 5 Men's Running Shoes",
+      "page": "https://www.soccersportfitness.ca/en/products/asics-hyper-speed-5-men-running-shoes",
+      "bytes": 41094
+    },
+    "asics-hyper-speed-6": {
+      "name": "ASICS Hyper Speed 6",
+      "source": "page",
+      "title": "Hyper Speed 6",
+      "page": "https://gordsrunningstore.com/product/hyper-speed-6-u/",
+      "bytes": 23180
+    },
+    "under-armour-infinite-elite": {
+      "name": "Under Armour Infinite Elite",
+      "source": "page",
+      "title": "UA Infinite Elite",
+      "page": "https://www.underarmour.ae/en/mens-ua-infinite-elite-running-shoes/UA3027189-400.html",
+      "bytes": 39408
+    },
+    "under-armour-infinite-mega": {
+      "name": "Under Armour Infinite Mega",
+      "source": "page",
+      "title": "Unisex UA Infinite Mega Running Shoes",
+      "page": "https://www.underarmour.ae/en/unisex-ua-infinite-mega-running-shoes/UA3027767-002.html",
+      "bytes": 43272
+    },
+    "asics-noosa-tri-15": {
+      "name": "ASICS Noosa Tri 15",
+      "source": "page",
+      "title": "Noosa Tri 15",
+      "page": "https://www.marathonsports.com/products/asics-mens-noosa-tri-15",
+      "bytes": 54798
+    },
+    "brooks-hyperion-elite-4": {
+      "name": "Brooks Hyperion Elite 4",
+      "source": "page",
+      "title": "Brooks Hyperion Elite 4",
+      "page": "https://www.fleetfeet.com/products/brooks-hyperion-elite-4",
+      "bytes": 61132
+    },
+    "brooks-hyperion-elite-4-pb": {
+      "name": "Brooks Hyperion Elite 4 PB",
+      "source": "page",
+      "title": "Brooks Hyperion Elite 4 PB Running Shoes - SS25",
+      "page": "https://www.sportsshoes.com/product/bro3281/brooks-hyperion-elite-4-pb-running-shoes---ss25",
+      "bytes": 52480
+    },
+    "brooks-revel-7": {
+      "name": "Brooks Revel 7",
+      "source": "page",
+      "title": "Men's | Brooks Revel 7",
+      "page": "https://www.fleetfeet.com/products/mens-brooks-revel-7",
+      "bytes": 31830
+    },
+    "craft-atmosfar-1": {
+      "name": "Craft Atmosfar 1",
+      "source": "page",
+      "title": "Men's Atmosfar 1 Running Shoe - Asphalt/Contrast White",
+      "page": "https://www.craftsports.us/products/mens-atmosfar-1-running-shoe-asphalt-contrast-white",
+      "bytes": 57846
+    },
+    "craft-kype-pro": {
+      "name": "Craft Kype Pro",
+      "source": "page",
+      "title": "Men's Kype Pro Running Shoe - White",
+      "page": "https://www.craftsports.us/products/mens-kype-pro-running-shoe-white",
+      "bytes": 36766
+    },
+    "craft-pacer": {
+      "name": "Craft Pacer",
+      "source": "page",
+      "title": "Men's Pacer Running Shoe - Black/White",
+      "page": "https://www.craftsports.us/products/mens-pacer-running-shoe-black-white",
+      "bytes": 49360
+    },
+    "diadora-frequenza": {
+      "name": "Diadora Frequenza",
+      "source": "page",
+      "title": "Men's | Diadora Frequenza",
+      "page": "https://www.fleetfeet.com/products/mens-diadora-frequenza",
+      "bytes": 47112
+    },
+    "diadora-gara-carbon": {
+      "name": "Diadora Gara Carbon",
+      "source": "page",
+      "title": "Diadora Gara Carbon",
+      "page": "https://www.fleetfeet.com/products/diadora-gara-carbon",
+      "bytes": 32680
+    },
+    "diadora-gara-carbon-2": {
+      "name": "Diadora Gara Carbon 2",
+      "source": "page",
+      "title": "Diadora Gara Carbon 2",
+      "page": "https://www.fit2run.com/products/diadora-gara-carbon-2-unisex",
+      "bytes": 65470
+    },
+    "diadora-vigore-v": {
+      "name": "Diadora Vigore V",
+      "source": "page",
+      "title": "Diadora Mythos Blushield Vigore V",
+      "page": "https://www.fit2run.com/products/diadora-mythos-blushield-vigore-v-mens",
+      "bytes": 46792
+    },
+    "hoka-kawana-2": {
+      "name": "Hoka Kawana 2",
+      "source": "page",
+      "title": "Hoka Kawana 2 Men's Running Shoes",
+      "page": "https://www.sportsshoes.com/product/hok3489/hoka-kawana-2-men's-running-shoes",
+      "bytes": 61412
+    },
+    "hoka-kawana-3": {
+      "name": "Hoka Kawana 3",
+      "source": "page",
+      "title": "Hoka Kawana 3 Men's Shoes - $109.99 - Free shipping for Prime members",
+      "page": "https://sport.woot.com/offers/hoka-kawana-3-mens-shoes-5",
+      "bytes": 36444
+    },
+    "hoka-rincon-4": {
+      "name": "Hoka Rincon 4",
+      "source": "page",
+      "title": "Hoka Rincon 4 Men's Running Shoes",
+      "page": "https://www.sportsshoes.com/product/hok3501/hoka-rincon-4-men%27s-running-shoes",
+      "bytes": 60934
+    },
+    "mizuno-hyperwarp-pure": {
+      "name": "Mizuno Hyperwarp Pure",
+      "source": "page",
+      "title": "Hyperwarp Pure Running Shoe",
+      "page": "https://usa.mizuno.com/running-hyperwarp-pure-running-shoe/",
+      "bytes": 19582
+    },
+    "mizuno-wave-rebellion-pro-3-low": {
+      "name": "Mizuno Wave Rebellion Pro 3 Low",
+      "source": "page",
+      "title": "Wave Rebellion Pro 3 Lo Running Shoe",
+      "page": "https://usa.mizuno.com/running-wave-rebellion-pro-3-lo-unisex/",
+      "bytes": 19308
+    },
+    "new-balance-fresh-foam-680-v8": {
+      "name": "New Balance Fresh Foam 680 v8",
+      "source": "page",
+      "title": "New Balance Men's Fresh Foam 680 v8 Running Shoes",
+      "page": "https://www.academy.com/p/new-balance-mens-fresh-foam-680-v8-shoes",
+      "bytes": 36330
+    }
+  },
+  "missing": {
+    "asics-noosa-tri-17": {
+      "name": "ASICS Noosa Tri 17",
       "tried": [
+        "shopify",
+        "sitemaps",
+        "zappos",
+        "brand",
         "6pm"
       ],
-      "at": "2026-11-23T19:06:36.849Z"
+      "at": "2026-12-07T21:27:58.102Z"
     },
     "on-cloudboom-strike-lightspray": {
       "name": "On Cloudboom Strike LightSpray",
       "tried": [
+        "shopify",
+        "sitemaps",
+        "zappos",
+        "brand",
         "6pm"
       ],
-      "at": "2026-11-23T19:06:38.122Z"
-    },
-    "puma-fast-r-nitro-elite-2": {
-      "name": "Puma Fast-R Nitro Elite 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:39.880Z"
-    },
-    "reebok-floatride-energy-6": {
-      "name": "Reebok Floatride Energy 6",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:41.301Z"
-    },
-    "reebok-floatzig-x1": {
-      "name": "Reebok FloatZig X1",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:47.143Z"
-    },
-    "salomon-aero-glide-2": {
-      "name": "Salomon Aero Glide 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:48.529Z"
-    },
-    "salomon-s-lab-phantasm-2": {
-      "name": "Salomon S/Lab Phantasm 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:49.925Z"
-    },
-    "salomon-spectur-2": {
-      "name": "Salomon Spectur 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:51.478Z"
-    },
-    "skechers-gorun-razor-5": {
-      "name": "Skechers GOrun Razor 5",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:55.770Z"
-    },
-    "topo-athletic-magnifly-5": {
-      "name": "Topo Athletic Magnifly 5",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:57.184Z"
-    },
-    "under-armour-infinite-elite": {
-      "name": "Under Armour Infinite Elite",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:06:58.532Z"
-    },
-    "under-armour-infinite-elite-2": {
-      "name": "Under Armour Infinite Elite 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:07:00.127Z"
-    },
-    "under-armour-infinite-mega": {
-      "name": "Under Armour Infinite Mega",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:07:01.767Z"
-    },
-    "under-armour-infinite-pro": {
-      "name": "Under Armour Infinite Pro",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:07:03.362Z"
-    },
-    "under-armour-infinite-pro-2": {
-      "name": "Under Armour Infinite Pro 2",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:07:04.922Z"
-    },
-    "under-armour-sonic-7": {
-      "name": "Under Armour Sonic 7",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:07:06.418Z"
-    },
-    "under-armour-velociti-elite-3": {
-      "name": "Under Armour Velociti Elite 3",
-      "tried": [
-        "6pm"
-      ],
-      "at": "2026-11-23T19:07:07.881Z"
+      "at": "2026-12-07T21:31:37.056Z"
     }
   },
   "summary": {

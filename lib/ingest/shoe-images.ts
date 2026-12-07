@@ -95,12 +95,15 @@ const BRAND_FILLER: Record<string, string[]> = {
   "new balance": ["fresh", "foam", "fuelcell", "x", "v"],
   asics: ["gel"],
   adidas: ["adizero"],
+  diadora: ["mythos", "blushield"],
   mizuno: ["wave"],
   "under armour": ["ua"]
 };
 
 const SYNONYMS: Record<string, string> = {
   supercomp: "sc",
+  lightspray: "ls",
+  lo: "low",
   ii: "2",
   iii: "3",
   iv: "4"
@@ -266,7 +269,11 @@ export const SHOPIFY_STORES = [
   "www.runnersplus.com",
   "www.gazellesports.com",
   "www.lukeslocker.com",
-  "www.holabirdsports.com"
+  "www.holabirdsports.com",
+  // Added December 7, 2026: between them they listed three of the 53 shoes
+  // the stores above had dropped (Vanish Carbon 3, Nimbus Mirai, Magic Speed 5).
+  "www.pacersrunning.com",
+  "www.sportsbasement.com"
 ];
 
 const BRAND_STORES: Record<string, string> = {

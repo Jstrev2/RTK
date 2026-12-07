@@ -78,7 +78,13 @@ The weekly routine "Weekly shoe catalog audit" (prompt in
 the file into `shoe_models` and fetches photos for up to three shoes a day that
 have none (`lib/ingest/shoe-images.ts`). The one-time backfill and any re-run is
 `node scripts/catalog/backfill-shoe-images.mjs`; `node scripts/catalog/sync-local.mjs`
-applies a local copy of the catalog file with the same limits.
+applies a local copy of the catalog file with the same limits. For a shoe
+the finders can't match (older models the shops have dropped), find its
+product page by hand and run `node scripts/catalog/shoe-image-from-page.mjs
+picks.json` (same name check; `--list` and `#photo=N` pick one photo). Look
+at what it stored: the side-view check lets some sole shots through. On
+December 7, 2026 this filled 48 of the 53 shoes left without a photo, and
+two shops added to the finder that day found 3 more.
 
 ## Fuel catalog
 
