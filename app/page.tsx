@@ -3,7 +3,9 @@ import Link from "next/link";
 import Newsletter from "@/components/newsletter";
 import SiteSearch from "@/components/site-search";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
-import { PHOTOS, photoForGuide } from "@/lib/photos";
+import { PHOTOS, allPhotos, photoForGuide } from "@/lib/photos";
+import { loadShoeCards, rankPopularity } from "@/lib/shoe-catalog";
+import { getMusicIndex } from "@/lib/content/music";
 
 export const revalidate = 1800;
 
@@ -23,14 +25,10 @@ async function getHomeData() {
   const empty = { shoes: [] as Shoe[], guides: [] as Guide[], fresh: [] as Fresh[], counts: { shoes: 0, songs: 0, fuel: 0 } };
   if (!supabase) return empty;
 
-  const [popular, newest, guides, shoeCount, songCount, fuelCount] = await Promise.all([
-    supabase
-      .from("shoe_models")
-      .select("item_key,name,brand,price,image_url,weight_mens,drop")
-      .eq("is_active", true)
-      .lte("release_date", new Date().toISOString().slice(0, 10))
-      .order("popularity", { ascending: false })
-      .limit(24),
+  // Same ranking and song total as /shoes and /music, so the numbers agree.
+  const [cards, music, newest, guides, shoeCount, fuelCount] = await Promise.all([
+    loadShoeCards().catch(() => []),
+    getMusicIndex().catch(() => null),
     supabase
       .from("shoe_models")
       .select("item_key,name,release_date")
@@ -45,11 +43,15 @@ async function getHomeData() {
       .order("published_at", { ascending: false })
       .limit(12),
     supabase.from("shoe_models").select("*", { count: "exact", head: true }).eq("is_active", true),
-    supabase.from("music_songs").select("*", { count: "exact", head: true }).not("bpm", "is", null),
     supabase.from("fuel_gels").select("*", { count: "exact", head: true }).eq("is_active", true)
   ]);
 
-  const shoes = ((popular.data as Shoe[]) ?? []).sort((a, b) => Number(Boolean(b.image_url)) - Number(Boolean(a.image_url))).slice(0, 8);
+  const shoes: Shoe[] = [...cards]
+    .sort((a, b) => rankPopularity(b) - rankPopularity(a) || (b.released ?? "").localeCompare(a.released ?? ""))
+    .slice(0, 24)
+    .sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)))
+    .slice(0, 8)
+    .map((c) => ({ item_key: c.id, name: c.name, brand: c.brand, price: c.price, image_url: c.image, weight_mens: c.weight, drop: c.drop }));
   const guideRows = ((guides.data as Guide[]) ?? []).filter((g) => !g.tags.map((t) => t.toLowerCase()).includes("news"));
   const fresh: Fresh[] = [
     ...((newest.data as { item_key: string; name: string }[]) ?? []).map((s) => ({ label: `New shoe: ${s.name}`, href: `/shoes/${s.item_key}` })),
@@ -60,7 +62,7 @@ async function getHomeData() {
     shoes,
     guides: guideRows.slice(0, 6),
     fresh,
-    counts: { shoes: shoeCount.count ?? 0, songs: songCount.count ?? 0, fuel: fuelCount.count ?? 0 }
+    counts: { shoes: shoeCount.count ?? 0, songs: music?.total ?? 0, fuel: fuelCount.count ?? 0 }
   };
 }
 
@@ -73,6 +75,18 @@ const TOOLS = [
 export default async function HomePage() {
   const data = await getHomeData();
   const hero = PHOTOS.home();
+  // Each guide keeps its own photo unless an earlier card already shows it.
+  const pool = allPhotos().filter((p) => p.src !== hero.src);
+  const used = new Set<string>();
+  const guidePhotos = data.guides.map((guide) => {
+    let photo = photoForGuide(guide.tags, guide.slug);
+    for (let step = 0, at = pool.findIndex((p) => p.src === photo.src); used.has(photo.src) && step < pool.length; step += 1) {
+      at = (at + 1) % pool.length;
+      photo = pool[at];
+    }
+    used.add(photo.src);
+    return photo;
+  });
 
   return (
     <div>
@@ -190,8 +204,8 @@ export default async function HomePage() {
             <Link className="btn" href="/rundown">All guides</Link>
           </div>
           <div className="guide-cards">
-            {data.guides.map((guide) => {
-              const photo = photoForGuide(guide.tags, guide.slug);
+            {data.guides.map((guide, i) => {
+              const photo = guidePhotos[i];
               return (
                 <Link key={guide.slug} href={`/rundown/${guide.slug}`} className="guide-card2">
                   <span className="guide-card2-photo">

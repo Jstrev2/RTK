@@ -187,3 +187,10 @@
     margin: 28px 0;
   }
 }
+
+/* Six run types sit in two even rows of three instead of five and one. */
+@media (min-width: 521px) {
+  .tiles:has(> :nth-child(6):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

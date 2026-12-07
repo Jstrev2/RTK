@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://runnertoolkit.com";
 export const SITE_NAME = "Runner Toolkit";
-export const OG_IMAGE = "/og.jpg";
+export const OG_IMAGE = "/og-race-day.jpg";
 
 /**
  * Standard metadata for a static page: title (run through the root template),

@@ -34,7 +34,9 @@ export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: 
       try {
         const res = await fetch(`/api/search?q=${encodeURIComponent(q.trim())}`, { signal: controller.signal });
         setResults(await res.json());
-        setOpen(true);
+        // On /search the page already lists results for the starting query:
+        // open the dropdown only once the visitor types something new.
+        if (q.trim() !== initial.trim()) setOpen(true);
       } catch {
         // typing again cancels the last request
       }
@@ -43,7 +45,7 @@ export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: 
       clearTimeout(timer);
       controller.abort();
     };
-  }, [q]);
+  }, [q, initial]);
 
   useEffect(() => {
     const close = (event: MouseEvent) => {

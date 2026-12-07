@@ -1392,3 +1392,63 @@ a.bib:hover {
   padding-left: 20px;
   line-height: 1.8;
 }
+
+/* ---------- Layout fixes (Dec 2026 review) ---------- */
+
+/* Short pages (sign-in, 404): the footer sits at the bottom of the window,
+   not halfway up with empty page below it. */
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > main {
+  flex: 1 0 auto;
+}
+
+/* A headline word too long for a phone breaks instead of running off screen. */
+h1 {
+  overflow-wrap: break-word;
+}
+
+/* A row of exactly three cards (top 3 picks) fills the row instead of
+   leaving an empty fourth slot. */
+@media (min-width: 601px) {
+  .bib-grid:has(> :nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Breadcrumbs read "All shoes / Hoka", like the music and fuel pages. */
+nav.shoe-detail-crumbs {
+  gap: 6px 8px;
+}
+
+nav.shoe-detail-crumbs > * + *::before {
+  content: "/";
+  margin-right: 8px;
+  color: var(--line-strong);
+  font-weight: 400;
+}
+
+/* Pace calculator: the splits table fits its card, the form card doesn't
+   stretch to the results' height, and phones get two results per row. */
+.tool-page-pace .grid-2 {
+  align-items: start;
+}
+
+.tool-page-pace .results-table {
+  min-width: 0;
+}
+
+.tool-page-pace .results-table td:first-child {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .tool-page-pace .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

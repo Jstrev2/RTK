@@ -26,7 +26,7 @@
   ],
   "headers": [
     {
-      "source": "/(og\\.jpg|og\\.png|icon\\.svg)",
+      "source": "/(og\\.jpg|og\\.png|og-race-day\\.jpg|icon\\.svg|icon-512\\.png)",
       "headers": [
         {
           "key": "Cache-Control",

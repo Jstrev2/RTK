@@ -141,7 +141,8 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
                     <span className="split">
                       <b>{song.b}</b> BPM
                     </span>
-                    {fit?.half ? (
+                    {/* The footer already shows the step count when no target pace is set. */}
+                    {fit?.half && steps ? (
                       <span className="split">
                         <b>{fit.steps}</b> steps
                       </span>

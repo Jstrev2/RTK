@@ -5,11 +5,14 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Runner Toolkit",
     short_name: "Runner Toolkit",
     description:
-      "Free tools to find running shoes, build a run playlist, and plan race fuel, plus adaptive training when your schedule changes.",
+      "Find running shoes that fit how you run, a playlist that matches your pace and a fuel plan for race day.",
     start_url: "/",
     display: "browser",
-    background_color: "#f4f0e7",
-    theme_color: "#f4f0e7",
-    icons: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml" }],
+    background_color: "#f7f5f0",
+    theme_color: "#121212",
+    icons: [
+      { src: "/icon.svg", sizes: "any", type: "image/svg+xml" },
+      { src: "/icon-512.png", sizes: "512x512", type: "image/png" }
+    ],
   };
 }

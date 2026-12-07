@@ -19,7 +19,7 @@ export default function AboutPage() {
         </p>
       </section>
       <section className="section container prose-block">
-        <h2 className="section-title">Run smarter. Guess less.</h2>
+        <h2 className="section-title">Free, with no account needed.</h2>
         <p>
           Everything here is free and open, no account needed. A free account
           only keeps what you save.

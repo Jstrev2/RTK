@@ -1091,3 +1091,10 @@
 .strip[data-dense="2"] .bubble {
   border-width: 2px;
 }
+
+/* Exactly three kit picks fill the row instead of leaving an empty slot. */
+@media (min-width: 601px) {
+  .picks:has(> :nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

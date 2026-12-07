@@ -37,7 +37,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Runner Toolkit: Run Smarter. Guess Less.",
+    default: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted",
     template: "%s | Runner Toolkit"
   },
   description:
@@ -48,17 +48,17 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     siteName: "Runner Toolkit",
-    title: "Runner Toolkit: Run Smarter. Guess Less.",
+    title: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted",
     description:
       "Find shoes that fit how you run, build music for the workout, and plan fuel for the distance.",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Runner Toolkit: Run smarter. Guess less." }],
+    images: [{ url: "/og-race-day.jpg", width: 1200, height: 630, alt: "Runner Toolkit: Shoes. Songs. Gels. Sorted." }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Runner Toolkit: Run Smarter. Guess Less.",
+    title: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted",
     description:
       "Find shoes that fit how you run, build music for the workout, and plan fuel for the distance.",
-    images: ["/og.jpg"],
+    images: ["/og-race-day.jpg"],
   },
   robots: {
     index: true,
@@ -97,7 +97,7 @@ export default function RootLayout({
                 "@id": `${SITE_URL}/#org`,
                 name: "Runner Toolkit",
                 url: SITE_URL,
-                logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` }
+                logo: { "@type": "ImageObject", url: `${SITE_URL}/icon-512.png` }
               }
             ]
           }}

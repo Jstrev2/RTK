@@ -13,19 +13,22 @@ const distances = [
   { id: "custom", label: "Custom", miles: 0 },
 ];
 
-const formatTime = (totalSeconds: number): string => {
-  if (!Number.isFinite(totalSeconds) || totalSeconds <= 0) return "--";
+// Round to whole seconds first so a time never reads "24:60".
+const formatTime = (rawSeconds: number): string => {
+  if (!Number.isFinite(rawSeconds) || rawSeconds <= 0) return "--";
+  const totalSeconds = Math.round(rawSeconds);
   const h = Math.floor(totalSeconds / 3600);
   const m = Math.floor((totalSeconds % 3600) / 60);
-  const s = Math.round(totalSeconds % 60);
+  const s = totalSeconds % 60;
   if (h > 0) return `${h}:${m.toString().padStart(2, "0")}:${s.toString().padStart(2, "0")}`;
   return `${m}:${s.toString().padStart(2, "0")}`;
 };
 
-const formatPace = (secondsPerMile: number): string => {
-  if (!Number.isFinite(secondsPerMile) || secondsPerMile <= 0) return "--";
+const formatPace = (rawSeconds: number): string => {
+  if (!Number.isFinite(rawSeconds) || rawSeconds <= 0) return "--";
+  const secondsPerMile = Math.round(rawSeconds);
   const m = Math.floor(secondsPerMile / 60);
-  const s = Math.round(secondsPerMile % 60);
+  const s = secondsPerMile % 60;
   return `${m}:${s.toString().padStart(2, "0")}`;
 };
 
@@ -90,14 +93,16 @@ export default function PaceCalculatorPage() {
     return list;
   }, [result]);
 
+  // Riegel's formula: time grows with distance to the power 1.06, so each
+  // doubling of distance adds about 4% to the pace.
   const predictions = useMemo(() => {
     if (!result) return [];
-    const { pacePerMile } = result;
+    const { totalSec, miles: from } = result;
     return distances
       .filter((d) => d.id !== "custom" && d.miles !== miles)
       .map((d) => ({
         label: d.label,
-        time: formatTime(pacePerMile * d.miles),
+        time: formatTime(totalSec * Math.pow(d.miles / from, 1.06)),
       }));
   }, [result, miles]);
 
@@ -222,7 +227,7 @@ export default function PaceCalculatorPage() {
                 <div className="stack">
                   <strong>Race predictions</strong>
                   <p className="brand-sub">
-                    Estimated finish times at the same effort level.
+                    Equal efforts at other distances: about 4% slower per mile each time the distance doubles.
                   </p>
                   <div className="stat-grid">
                     {predictions.map((p) => (
@@ -288,11 +293,11 @@ export default function PaceCalculatorPage() {
         </p>
         <h2>Why race predictions are estimates</h2>
         <p>
-          The predictions hold your pace flat across distances. Real fitness
-          doesn&apos;t work that way. Most runners slow as the distance
-          doubles, so treat a marathon prediction from a 5K time as a ceiling,
-          not a promise. The longer the jump, the more training it takes to
-          make the number real. Our <Link href="/rundown">runner guides</Link> cover
+          The predictions use Peter Riegel&apos;s formula, which adds about 4%
+          to your pace each time the distance doubles. It fits best between
+          the mile and the half marathon. A marathon prediction from a 5K
+          time is a best case: it assumes the long runs and weekly mileage
+          are already there. Our <Link href="/rundown">runner guides</Link> cover
           how to close that gap.
         </p>
       </section>

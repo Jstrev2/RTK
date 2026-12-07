@@ -35,7 +35,7 @@ export default function MethodologyPage() {
     <div className="editorial-page">
       <section className="tool-hero container">
         <span className="eyebrow">Methodology</span>
-        <h1>Recommendations should make sense when you read them.</h1>
+        <h1>Every pick should make sense when you read it.</h1>
         <p>
           Runner Toolkit narrows decisions using the details you provide. We
           show the reasons, assumptions, and tradeoffs instead of hiding behind

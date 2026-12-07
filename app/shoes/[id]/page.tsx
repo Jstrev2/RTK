@@ -119,7 +119,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   )} support. ${shoe.stack ? `${shoe.stack}mm stack, ` : ""}${
     shoe.drop ? `${shoe.drop}mm drop, ` : ""
   }specs, pros & cons, and where to buy.`;
-  const image = shoe.imageUrl ?? "/og.jpg";
+  const image = shoe.imageUrl ?? "/og-race-day.jpg";
   return {
     title,
     description,
