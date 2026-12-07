@@ -32,7 +32,7 @@ Jog a few minutes in a supportive shoe and a neutral one with similar cushion. K
 
 If you switch types, run one or two easy runs in the new pair before a long run. The [shoe selector](/tools/shoe-selector) can filter by stability.
 
-## Who this is wrong for
+## Orthotics, a heavier build or foot pain need a different start
 
 - Runners who use prescribed orthotics. Check the fit with them in the shoe, and start with the Echelon 11.
 - Heavier runners who want a wider base. The [heavier runners guide](/rundown/running-shoes-for-heavier-runners) fits better.

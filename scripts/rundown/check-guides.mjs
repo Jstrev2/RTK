@@ -93,7 +93,10 @@ const BANNED = [
   "it's important to note", "it is important to note", "it's worth noting", "worth mentioning",
   "keep in mind", "bear in mind", "it's no secret", "whether you're", "whether you are",
   "moreover", "furthermore", "additionally", "notably", "importantly", "interestingly",
-  "strike a balance", "striking a balance", "may potentially", "could potentially"
+  "strike a balance", "striking a balance", "may potentially", "could potentially",
+  // stock section phrases: by December 7, 2026, 82 of 127 guides said "wrong for"
+  // and 49 had a "Who this is wrong for" heading
+  "wrong for"
 ];
 // Word stems banned in every form (navigates, unlocking, essentially...).
 const BANNED_STEMS = ["navigat", "unlock", "unleash", "empower", "supercharg", "delv", "embark", "journey",

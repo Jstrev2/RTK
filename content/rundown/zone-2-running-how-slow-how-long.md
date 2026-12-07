@@ -35,7 +35,7 @@ Seiler's 2010 review of elite endurance athletes (International Journal of Sport
 
 Check your cadence on these runs with the [cadence guide](/rundown/how-to-find-your-running-cadence). The [music tool](/tools/music) can set a playlist to a slow pace, and [slow songs help keep easy runs easy](/music).
 
-## Who this is wrong for
+## Races still need race-pace sessions
 
 Zone 2 is not a race-day plan. Racing takes harder work, and a runner with a 5K next week needs sessions at race pace too. Use the [pace calculator](/tools/pace-calculator) to find race pace, and keep the easy runs easy.
 

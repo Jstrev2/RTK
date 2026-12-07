@@ -36,4 +36,4 @@ Larger gels also deliver more sugar per swallow, so test them in training. Our [
 
 Choose GU if you sweat heavily and want sodium in the gel itself. Choose Maurten Gel 160 if you want fewer packets and get sodium from a drink.
 
-Wrong for this advice: anyone who has not practiced the gel before. Price is on each product page and not in this comparison. The [fuel finder](/tools/fueling) builds a schedule for a finish time, and the [marathon gel guide](/rundown/how-many-gels-for-a-marathon) gives counts by pace.
+Practice either gel before race day. Price is on each product page and not in this comparison. The [fuel finder](/tools/fueling) builds a schedule for a finish time, and the [marathon gel guide](/rundown/how-many-gels-for-a-marathon) gives counts by pace.

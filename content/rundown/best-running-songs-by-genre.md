@@ -36,6 +36,6 @@ Dance and electronic music is built around steady fast beats, which makes it eas
 
 Browse the [electronic page](/music/genre/electronic) for starting points, then cut any song that drifts from your range.
 
-## Who this is wrong for
+## If the beat distracts you, pick by mood
 
 Runners who find a steady beat distracting should pick by mood and ignore BPM. The research gain from music is small either way, as the [music studies summary](/rundown/running-with-music-vs-without-what-studies-found) shows.

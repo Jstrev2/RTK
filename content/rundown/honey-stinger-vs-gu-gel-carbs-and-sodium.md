@@ -36,4 +36,4 @@ Caffeinated GU Energy Gel has 20 mg, Roctane has 35 mg and GU Liquid has 40 mg. 
 
 Honey Stinger Classic is the plain default at 24 g and 50 mg. Pick GU Roctane if you sweat a lot and fuel with gels only.
 
-Both brands are wrong for anyone who wants one big packet instead of nine small ones. The [Honey Stinger page](/fuel/best/honey-stinger-gels) and [GU page](/fuel/best/gu-gels) list every flavor variant.
+If you want one big packet instead of nine small ones, neither brand fits. The [Honey Stinger page](/fuel/best/honey-stinger-gels) and [GU page](/fuel/best/gu-gels) list every flavor variant.

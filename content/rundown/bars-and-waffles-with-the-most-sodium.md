@@ -36,7 +36,7 @@ One hour of Maurten bars returns about 36% of that. It is a start, not a full re
 
 It has the most sodium and 41 g of carbs for $3, with only 3 g of fat. Eat half at a time on the run.
 
-It is wrong for runners who sweat heavily in heat, and for anyone who wants a pocket-sized snack. Those runners should add capsules, such as [SaltStick](/fuel/gels/saltstick-electrolyte-capsules) at 215 mg each, or use a mix from [drink mixes with the most sodium](/rundown/drink-mixes-with-the-most-sodium).
+Even the saltiest bar falls short for runners who sweat heavily in heat, and no bar fits a shorts pocket well. Add capsules, such as [SaltStick](/fuel/gels/saltstick-electrolyte-capsules) at 215 mg each, or use a mix from [drink mixes with the most sodium](/rundown/drink-mixes-with-the-most-sodium).
 
 ## Practice the bar before race day
 

@@ -35,6 +35,6 @@ A song with a 30-second quiet bridge drops the beat out for half a song. Skip tr
 
 Fast music also does more work. A 2019 meta-analysis in Psychological Bulletin (Terry, Karageorghis and colleagues, 139 studies) found fast music beat slow-to-medium music on performance. It averaged many activities, not only running.
 
-## Who this is wrong for
+## Hills, wind and headphone bans call for effort, not BPM
 
 Skip the playlist if you pace tempo runs by effort on hills or in wind, where the beat will not match your pace. Races that restrict headphones need a rehearsal without music. [The music and no-music studies](/rundown/running-with-music-vs-without-what-studies-found) show music matters less as effort climbs.

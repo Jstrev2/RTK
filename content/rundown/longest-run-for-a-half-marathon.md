@@ -38,9 +38,9 @@ Past 90 minutes, runs need carbs, and the long run is where you test them. Our [
 
 Practice the gel timing at your peak run. Two runs of 10 miles or more give you two tries.
 
-## Who this is wrong for
+## Build a base first, and stop if it hurts
 
-The plan above is for healthy runners building from a base of 10 or more miles a week. It is wrong for:
+The plan above is for healthy runners building from a base of 10 or more miles a week. Two groups should hold off:
 
 - Runners under 10 miles a week, who need a base block first. The [weekly mileage guide](/rundown/how-many-miles-a-week-to-train-for-a-marathon) covers the build rate.
 - Anyone in pain. See a doctor or physical therapist before adding miles.

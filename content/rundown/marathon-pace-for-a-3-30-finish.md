@@ -41,7 +41,7 @@ At 8:04 you miss 3:30 by 90 seconds. At 8:00 you hold 15 seconds in hand, so the
 
 The first miles are crowded and feel easy. Run miles 1 and 2 at 8:05 to 8:10, settle to 8:00 by mile 3, and hold it. This mirrors the plan in our [10K pacing guide](/rundown/how-to-pace-a-10k), scaled to a longer race. It is a planning default, not a result from one trial.
 
-It is wrong for a runner who has not held 8:00 a mile for a long tempo. That runner should pick a slower goal and use the [pace calculator](/tools/pace-calculator) to set it. The [half marathon pace guide](/rundown/pace-for-a-2-hour-half-marathon) shows the same method.
+If you have not held 8:00 a mile for a long tempo, pick a slower goal and use the [pace calculator](/tools/pace-calculator) to set it. The [half marathon pace guide](/rundown/pace-for-a-2-hour-half-marathon) shows the same method.
 
 ## Fuel and shoes for a 3:30
 

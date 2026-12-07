@@ -37,7 +37,7 @@ Short runs do not need to replace that. For a one-hour effort, see [whether elec
 
 At 80 g of carbs, one sachet in 500 ml or more covers a 60 to 80 g hour of a marathon. It suits cool weather, where sweat loss is lower.
 
-It is wrong for hot days and for salty sweaters. Those runners should use a mix from [drink mixes with the most sodium](/rundown/drink-mixes-with-the-most-sodium), or add capsules.
+On hot days, or if you sweat salt, use a mix from [drink mixes with the most sodium](/rundown/drink-mixes-with-the-most-sodium), or add capsules.
 
 ## Test the mix and the salt together
 

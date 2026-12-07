@@ -38,6 +38,6 @@ Most phones show a headphone level in the health or sound settings. A quick rule
 
 Race rules vary, and some events restrict headphones, so see [race day music rules](/rundown/race-day-music-rules-earbuds-and-when-to-go-without) before you buy a setup for one.
 
-## Who this is wrong for
+## Treadmills and closed tracks allow sealed earbuds
 
 Runners on a treadmill or a closed track can use sealed earbuds. If you have ringing or muffled hearing after runs, see a doctor. For the music itself, the [Music Finder](/tools/music) builds a list at your pace, and the [easy run playlist](/music/workout/easy-run) is a good first test of a new pair. The [music studies summary](/rundown/running-with-music-vs-without-what-studies-found) covers what music does for effort.

@@ -35,4 +35,4 @@ Torq and Enervit are closer to pure carbs. That makes them easier on the stomach
 
 Use it on runs of 60 to 120 minutes in mild weather, with water on the side. Eat it in small bites over 10 minutes, not all at once.
 
-It is wrong for hot days and heavy sweaters, who need the salty bars in [bars and waffles with the most sodium](/rundown/bars-and-waffles-with-the-most-sodium). It is also wrong for racing, where a gel is faster to eat. See [real food vs gels](/rundown/real-food-vs-gels-on-long-runs).
+Hot days and heavy sweaters call for the salty bars in [bars and waffles with the most sodium](/rundown/bars-and-waffles-with-the-most-sodium). For racing, a gel is faster to eat. See [real food vs gels](/rundown/real-food-vs-gels-on-long-runs).

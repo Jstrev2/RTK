@@ -31,7 +31,7 @@ Buy the Procyon Max instead if you want a second pair for $50 less. It is heavie
 
 The [ASICS Gel-Excite 11](/shoes/asics-gel-excite-11) is $90, 10.2 oz, 38 mm, and our notes say it is "comfortable for walking/easy miles". It also lists "heavy and basic foam" and "not built for serious mileage", so treat it as a short-run shoe.
 
-## Who this advice is wrong for
+## Low mileage, a forefoot strike or extra weight change the pick
 
 - Runners who run 3 days a week. One daily trainer is enough, so start with the [daily trainer guide](/rundown/what-is-a-daily-trainer).
 - Forefoot strikers who dislike a 10 mm drop. The Triumph 24 is 10 mm, and our Triumph 23 notes say the drop "won't suit forefoot strikers". The Ghost Max 4 at 6 mm is the alternative.

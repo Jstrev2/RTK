@@ -41,9 +41,9 @@ If you reach mile 5 with energy, pick up the pace at mile 5.5 or 6. If you don't
 
 For music, a song in the right range keeps cadence steady. The [8:00 mile playlist](/music/pace/8-00-min-mile) and [10:00 mile playlist](/music/pace/10-00-min-mile) list tracks by pace, and the [music tool](/tools/music) matches any goal.
 
-## Who this is wrong for
+## Even pacing has three exceptions
 
-Even pacing is the default for runners who have trained 8 or more weeks and know their fitness. It is wrong for:
+Even pacing is the default for runners who have trained 8 or more weeks and know their fitness. Run by effort or by the pack instead in these cases:
 
 - First-time 10K runners with no recent 5K, who should run by effort and talk in short sentences.
 - Hilly courses, where the effort rule beats the split rule.

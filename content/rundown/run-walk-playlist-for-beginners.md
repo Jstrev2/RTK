@@ -38,6 +38,6 @@ Walk songs have no BPM target. Half-time songs also work, since [half-time track
 
 The [warm-up list](/music/workout/warm-up) and [easy run list](/music/workout/easy-run) are ready-made starting points.
 
-## Who this is wrong for
+## Watch alerts can replace the playlist
 
 Runners who run by time on a watch with vibration alerts can skip it. Use one earbud or open-ear headphones near traffic; the [headphone safety guide](/rundown/running-with-headphones-safely) covers the setup. Pain during a run is a question for a doctor or physical therapist.

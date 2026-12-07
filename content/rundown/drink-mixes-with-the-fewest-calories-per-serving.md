@@ -34,7 +34,7 @@ One serving mixed in a bottle gives 400 mg of sodium and 19 g of carbs for $1.95
 
 Tailwind Endurance Fuel costs $0.86 a scoop, and two scoops give 50 g of carbs and 620 mg of sodium. It is the choice when the run is long enough to need real fuel.
 
-## Wrong for long runs and hard races
+## Long runs and hard races need more carbs
 
 Skip the low-calorie mixes for a marathon or a half. Use the [fueling planner](/tools/fueling) to set carbs per hour, then pick from the [high-carb drink mixes](/rundown/best-drink-mixes-by-carbs-per-serving).
 

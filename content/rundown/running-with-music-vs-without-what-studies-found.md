@@ -38,4 +38,4 @@ Songs near your own step rate are the easiest to run with. The [Music Finder](/t
 - Races that restrict headphones. Check the event rules before race day.
 - Runs where you are testing pace by feel.
 
-Wrong for: runners who find the beat distracting. The studies show averages, and a quiet run is a fine choice.
+If the beat distracts you, run without it. The studies show averages, and a quiet run is a fine choice.

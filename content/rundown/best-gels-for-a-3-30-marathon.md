@@ -35,6 +35,6 @@ If the sodium total worries you, a gel with more salt changes it. The [GU Roctan
 
 The [Maurten Gel 160](/fuel/gels/maurten-gel-160) and [SiS Beta Fuel](/fuel/gels/sis-beta-fuel-gel) cut the count to 4. Take one at minute 30, 70, 110 and 150. That is easier to carry and to remember, but each one is a bigger load on the stomach. Compare them in the Beta Fuel vs Maurten guide.
 
-Wrong for: runners who have never taken 40 g at once, and anyone using sports drink on the course, who can drop a packet for every 25 g they drink.
+Skip this plan if you have never taken 40 g at once. If you drink sports drink on the course, drop a packet for every 25 g of carbs it gives you.
 
 Open the [3:30 marathon fuel plan](/fuel/plan/marathon/3-30) for a schedule with miles filled in, or see the general [marathon gel count](/rundown/how-many-gels-for-a-marathon).

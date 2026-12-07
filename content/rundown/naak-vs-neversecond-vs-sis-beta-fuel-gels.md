@@ -36,4 +36,4 @@ The Näak caffeinated version drops the sodium to zero, so it suits a late-race 
 
 Neversecond C30 is the default for heavy sweaters who fuel with gels alone, because it carries 200 mg per gel at no cost to carbs. Pick SiS Beta Fuel if you want the fewest packets and take sodium from a drink.
 
-This is wrong for anyone new to 40 g gels, since a 30 g gel is a smaller step up from the standard 23 to 25 g packets. Build up with our [gut training guide](/rundown/train-your-gut-race-fueling), and see how the 40 g class compares in [gels with 40 g of carbs or more](/rundown/gels-with-40-grams-of-carbs-or-more).
+Runners new to 40 g gels should skip Beta Fuel at first, since a 30 g gel is a smaller step up from the standard 23 to 25 g packets. Build up with our [gut training guide](/rundown/train-your-gut-race-fueling), and see how the 40 g class compares in [gels with 40 g of carbs or more](/rundown/gels-with-40-grams-of-carbs-or-more).

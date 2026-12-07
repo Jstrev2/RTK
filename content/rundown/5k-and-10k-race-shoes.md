@@ -11,7 +11,7 @@ photo: feet-pack
 
 ## Short races need weight savings, not stack
 
-A 5K or 10K is over before cushion matters, so the shoes built for it are low and light. All five below weigh 7.1 oz or less and have a stack of 33 mm or lower. Their usual trade is a firm ride that gets harsh past 10K, which is why our notes flag most of them as wrong for longer races.
+A 5K or 10K is over before cushion matters, so the shoes built for it are low and light. All five below weigh 7.1 oz or less and have a stack of 33 mm or lower. Their usual trade is a firm ride that gets harsh past 10K, which is why our notes flag most of them for short races only.
 
 ## Five options from our data
 
@@ -27,7 +27,7 @@ It costs $35 less than the next cheapest option and is "durable enough to train 
 
 Pick the Takumi Sen 11 instead if you land on your midfoot or forefoot and want the most aggressive fit. Pick the Cyclone 3 if other racing flats pinch your toes and the race will be dry.
 
-## Who a racing flat is wrong for
+## Slower 10Ks and longer races need more shoe
 
 - Runners whose 10K takes over an hour. The firm ride gets harder to tolerate the longer you're on it, so a lightweight trainer is the safer fit.
 - Anyone racing a half marathon or longer. The [half marathon shoe guide](/rundown/half-marathon-shoes-what-to-wear-on-race-day) covers that.

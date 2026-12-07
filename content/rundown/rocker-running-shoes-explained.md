@@ -33,7 +33,7 @@ Our data calls the [Hoka Cielo X1 3.0](/shoes/hoka-cielo-x1-3-0) ($275, 7.9 oz) 
 
 A strong rocker rewards a steady pace, because the shoe wants to keep rolling. At a jog it can feel like falling forward. Read more in [marathon race shoe: plated, unplated, or your trainer](/rundown/marathon-race-shoe-plated-unplated-or-trainer).
 
-## Who a rocker is wrong for
+## Skip the rocker for ground feel or wobbly turns
 
 - Runners who want ground feel and a firm, low platform. Try a flat such as the Adidas Adizero Adios 9 instead.
 - Runners who find tall shoes wobbly on turns or trails. The [shoe selector](/tools/shoe-selector) filters by stability.

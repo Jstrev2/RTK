@@ -35,4 +35,4 @@ For a full fuel drink, see [drink mixes with the most sodium](/rundown/drink-mix
 
 Take a full packet in a bottle and add a gel only if the run goes past 90 minutes. Mix it in 20 oz of water or more, so the drink stays light and easy to sip.
 
-It is wrong for runners who already get 60 g an hour from gels or chews. They should use a zero-carb tablet or capsule, so the sodium dose does not change the carb count. The [tablets and capsules guide](/rundown/electrolyte-tablets-and-capsules-with-the-most-sodium) ranks them.
+If gels or chews already give you 60 g an hour, use a zero-carb tablet or capsule instead, so the sodium dose does not change the carb count. The [tablets and capsules guide](/rundown/electrolyte-tablets-and-capsules-with-the-most-sodium) ranks them.

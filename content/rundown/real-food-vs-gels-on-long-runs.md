@@ -32,8 +32,8 @@ Our [bar and waffle list](/fuel/best/energy-bars-and-waffles) covers the rest. F
 
 A workable split: eat real food or a bar on long runs run at easy effort, then switch to gels for the last third of the run and for the race. Practice with the gels, because the [gut training guide](/rundown/train-your-gut-race-fueling) shows the gut adapts to what it is given.
 
-- Wrong for real food: marathon-pace and tempo efforts, where a gel is easier to digest.
-- Wrong for gels only: runs of 3 hours or more, where flavor fatigue sets in and a bar or waffle gives a break.
-- Wrong for both: runs under 60 minutes, which need neither.
+- Marathon-pace and tempo efforts: gels, which are easier to digest.
+- Runs of 3 hours or more: add a bar or waffle, because flavor fatigue sets in on gels alone.
+- Runs under 60 minutes: neither.
 
 Count grams, not items. The [carbs per hour guide](/rundown/carbs-per-hour-for-runners-30-60-90-grams) gives the targets.

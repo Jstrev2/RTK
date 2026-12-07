@@ -33,7 +33,7 @@ Our [caffeine timing guide](/rundown/caffeine-before-a-race-how-much-and-when) p
 
 One sachet is 80 g of carbs, 245 mg of sodium and 100 mg of caffeine for 320 calories. One sachet an hour covers the carb target, with 100 mg of caffeine as a partial dose.
 
-It is wrong for runners who have not trained on 80 g of carbs an hour. They should start with the 30 g Torq, which also has 100 mg, and build up with the [gut training guide](/rundown/train-your-gut-race-fueling).
+Runners who have not trained on 80 g of carbs an hour should start with the 30 g Torq, which also has 100 mg, and build up with the [gut training guide](/rundown/train-your-gut-race-fueling).
 
 ## Count every source before race day
 

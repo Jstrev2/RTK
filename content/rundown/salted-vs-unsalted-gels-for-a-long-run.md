@@ -33,8 +33,8 @@ On a long run the unsalted gels leave a gap that a drink, tablet or capsule has 
 
 The simpler fix is a gel that carries it. The [GU Roctane gel](/fuel/gels/gu-roctane-energy-gel) has 125 mg on 21 g of carbs, which is 357 mg an hour at 60 g. The high-sodium gel list on our fuel pages ranks the rest.
 
-## Default pick, and who it's wrong for
+## Default: 100 to 210 mg of sodium per gel
 
 For runs over 90 minutes, take a gel in the 100 to 210 mg range and treat that as your baseline. Add a tablet only if you finish the run with white streaks on your shirt or you drink little.
 
-This is wrong for runners told by a doctor to limit sodium. It is also not a fix for cramps, which our data does not link to salt. Work out your own losses with the [sweat rate guide](/rundown/how-to-calculate-your-sweat-rate), and build a race plan in the [Fuel Finder](/tools/fueling).
+Runners told by a doctor to limit sodium should follow that advice instead. It is also not a fix for cramps, which our data does not link to salt. Work out your own losses with the [sweat rate guide](/rundown/how-to-calculate-your-sweat-rate), and build a race plan in the [Fuel Finder](/tools/fueling).

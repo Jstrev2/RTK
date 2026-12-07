@@ -35,6 +35,6 @@ A waffle is 30 g and fits a pocket, but a runner at 60 g an hour carries three o
 
 The [real food vs gels guide](/rundown/real-food-vs-gels-on-long-runs) goes further, and the [gels vs chews vs drink mix guide](/rundown/gels-vs-chews-vs-drink-mix-for-running) covers the other formats.
 
-## Wrong for this advice
+## Waffles can carry a whole marathon with practice
 
 Runners who dislike the texture of gels can use waffles for a whole marathon at 3 an hour, but they should practice that count in training. Our [bars and waffles page](/fuel/best/energy-bars-and-waffles) lists every option with its numbers.

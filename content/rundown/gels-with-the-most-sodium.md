@@ -34,6 +34,6 @@ Sodium loss rises with sweat, so a heavy sweater on a long hot run is the runner
 
 Measure before buying. The [sweat rate guide](/rundown/how-to-calculate-your-sweat-rate) shows the weigh-in test. Salty gels also work in the heat, where the [hot-weather fueling guide](/rundown/how-to-fuel-a-run-in-hot-weather) raises sodium and fluid.
 
-## Wrong for these runners
+## A 450 mg gel needs water with it
 
 A gel with 450 mg of sodium in one packet is concentrated. Taken without enough water it can upset the stomach, and the [stomach guide](/rundown/why-gels-upset-your-stomach-and-what-to-change) covers the fixes. If you run short or cool, a plain gel and water is enough.

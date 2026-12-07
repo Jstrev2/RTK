@@ -33,7 +33,7 @@ The Novablast 6 is the pick for most runners who want max cushion. It is $150, 9
 
 Its weakness is stability. If tall soft shoes feel wobbly on corners, the [Brooks Ghost Max 4](/shoes/brooks-ghost-max-4) has a wider base at $160, 10.3 oz and 6 mm drop. Browse the full [max cushion shoe list](/shoes/best/max-cushion-running-shoes) for more.
 
-## Who max cushion is wrong for
+## Max cushion suits easy miles, not tempo or ground feel
 
 - Runners who do most of their miles at tempo pace or faster. A moderate-stack trainer from the [shoe selector](/tools/shoe-selector) fits better.
 - Runners who want ground feel. Only 12 shoes in our data are minimal cushion.

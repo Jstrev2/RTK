@@ -32,8 +32,8 @@ It is the lightest and cheapest of the three, and its 37 mm stack suits easy and
 
 These are fine on dry roads, and the Cumulus 26 and Floatzig 2 are budget-friendly at \$140 and \$120. The Salomon Aero Blaze 3 is \$140 and 7.9 oz, and the Cyclone 3 is a light speed shoe at \$150. If you already own one, run it on the [treadmill](/rundown/treadmill-running-shoes) or save it for sunny days.
 
-## Who this is wrong for
+## A few rainy runs a year don't need new shoes
 
-Runners who only run in rain a few times a year. Keep your current daily trainer, since the difference only shows on wet pavement. Our data lists no waterproof shoe, so wet feet are likely in any of these.
+If you only run in rain a few times a year, keep your current daily trainer, since the difference only shows on wet pavement. Our data lists no waterproof shoe, so wet feet are likely in any of these.
 
 Filter by price and fit with the [Shoe Finder](/tools/shoe-selector).

@@ -32,9 +32,9 @@ It has a standard toe box, so it is the better fit of the two for feet that find
 
 Hoogkamer and colleagues (2018, Sports Medicine) measured a 4% average improvement in running economy, ranging from 2 to 6%, in 18 male runners who had each run a 10K in under 31 minutes. Nike funded it and the shoe was a Vaporfly prototype. A 4% economy gain does not mean a 4% faster race, and the study did not test slower runners.
 
-## Who each one is wrong for
+## Skip the Vaporfly for wide feet, the Alphafly for 5Ks
 
-- Vaporfly 4: wrong for wide feet and for runners who want maximum cushion over 26.2 miles.
-- Alphafly 4: wrong for 5K racing, for training runs and for anyone who prefers a light shoe.
+- Vaporfly 4: not for wide feet, or for runners who want maximum cushion over 26.2 miles.
+- Alphafly 4: not for 5K racing, training runs or anyone who prefers a light shoe.
 
 If you have never raced in a plated shoe, read [how to choose your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe). Set a target with the [pace calculator](/tools/pace-calculator) before you decide a $260 shoe is worth it.

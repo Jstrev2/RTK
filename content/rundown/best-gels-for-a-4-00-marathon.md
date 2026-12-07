@@ -38,8 +38,8 @@ Take the first at minute 30 and then one every 25 minutes: 30, 55, 80, 105, 130,
 
 Set a watch alert for each time.
 
-## Default pick, and who it's wrong for
+## Default pick: 8 Untapped Salted Citrus gels
 
 Take 8 packets of the [Untapped Salted Citrus](/fuel/gels/untapped-salted-citrus-energy-gel) (26 g, 100 mg sodium) for 800 mg, or 8 Maurten Gel 100 plus a sodium drink. The first is one product to carry, the second is easier on a stomach that dislikes salt.
 
-Wrong for: anyone who has not practiced 60 g an hour. Start with 40 g and build up using [training your gut for race fueling](/rundown/train-your-gut-race-fueling). The [4:00 marathon fuel plan](/fuel/plan/marathon/4-00) lays out the times.
+If you have not practiced 60 g an hour, start at 40 g and build up using [training your gut for race fueling](/rundown/train-your-gut-race-fueling). The [4:00 marathon fuel plan](/fuel/plan/marathon/4-00) lays out the times.

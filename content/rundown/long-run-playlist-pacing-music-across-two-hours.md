@@ -44,6 +44,6 @@ For a 90 minute run, drop the middle block to 14 songs. For three hours, add 15 
 
 A 2012 review by Karageorghis and Priest (International Review of Sport and Exercise Psychology) found music lowers perceived effort during repetitive endurance work. That fits easy and long runs. The studies say nothing about two-hour runs specifically.
 
-## Who this is wrong for
+## Leave the headphones off near traffic
 
 Skip the full playlist on roads with traffic, or when you are practicing fuel and pace for a race with no headphones. For fueling on a two-hour run, see [how many gels for a half marathon](/rundown/how-many-gels-for-a-half-marathon).

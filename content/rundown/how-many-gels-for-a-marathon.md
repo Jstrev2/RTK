@@ -43,7 +43,7 @@ For a schedule with times and miles filled in, open the [4:00 marathon fuel plan
 
 A stomach that has never taken 60 grams an hour at marathon pace often refuses it on race day. Build up over six to eight weeks of long runs, using the exact gel you'll race with. [Training your gut for race fueling](/rundown/train-your-gut-race-fueling) has the week-by-week build.
 
-This plan is wrong for two groups:
+Two groups need a different plan:
 
 - Half marathoners and 10K runners. Two gels at most cover a half, and a 10K needs none.
 - Runners with diabetes or another condition that changes how you handle carbs. Set the target with your doctor or a dietitian.

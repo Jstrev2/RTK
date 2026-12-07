@@ -31,7 +31,7 @@ A song at 82 or 83 BPM matches 165 steps if each foot lands on one beat. Slower 
 
 A 9:00 mile is an easy or long-run pace for many runners. The [easy run music guide](/rundown/easy-run-music-slower-songs-keep-easy-runs-easy) explains why slower songs help hold the pace down. Save faster tracks for intervals.
 
-## Who this is wrong for
+## Your own step count beats our estimate
 
 Runners who cover 9:00 miles at 172 or at 158 steps should skip our number and use their own count. The estimate is an average across recreational runners.
 

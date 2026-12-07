@@ -29,7 +29,7 @@ The [rain shoes guide](/rundown/running-shoes-for-rain) lists four to skip.
 
 It costs $5 more than the Velocity Nitro 5 and has a taller 38 mm stack. At 9.6 oz it is heavier, which does not matter at easy pace. Choose the Velocity Nitro 5 if you do faster runs in the cold.
 
-## Who this is wrong for
+## Road shoes can't handle snow or ice
 
 - Runners on snow or ice. Our data lists no shoe with snow or ice traction, and these are road shoes.
 - Anyone with one good daily pair. Keep it, and add a [second pair for rotation](/rundown/shoe-rotation-two-pairs) only if wet days wear it out.

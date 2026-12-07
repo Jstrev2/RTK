@@ -31,7 +31,7 @@ Our data flags durability for the top models. The [Nike Alphafly 4](/shoes/nike-
 
 A cheaper plated model, like the [ASICS Magic Speed 4](/shoes/asics-magic-speed-4) ($160), lists "durable enough for regular workouts" and can take more training miles.
 
-## Who this advice is wrong for
+## Training in them counts; a new pair days out does not
 
 - Runners racing in the shoe they train in. They already have the answer.
 - Runners switching to a brand-new model days before the race. Don't. A shoe you have not run in stays in the closet until the next race.

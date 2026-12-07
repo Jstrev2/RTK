@@ -35,6 +35,6 @@ Music also helps less at hard efforts. A 2012 review by Karageorghis and Priest 
 
 Streaming drops out in a crowd, and a dead phone ends the playlist. Download the list, set the phone to airplane mode and fully charge it the night before. The [Music Finder](/tools/music) builds a list from your goal pace, and the [pace calculator](/tools/pace-calculator) gives that pace.
 
-## Who this is wrong for
+## Racing for prizes means leaving the headphones home
 
 Anyone who plans to race for prizes should read the rule text and skip headphones if it is unclear. Runners who race by feel on tight courses are also better without them.

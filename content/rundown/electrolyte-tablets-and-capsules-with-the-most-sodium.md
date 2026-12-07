@@ -40,9 +40,9 @@ The range matters more than the average. At 18.2 mmol per liter the same hour co
 
 ## The default is SaltStick capsules
 
-At 215 mg and $0.25, four capsules give 860 mg for $1.00. They fit a shorts pocket and need no water measuring. They are wrong for anyone who dislikes swallowing capsules in motion. That runner should pick the PH 1500 tablet, which brings 750 mg per 500 ml bottle.
+At 215 mg and $0.25, four capsules give 860 mg for $1.00. They fit a shorts pocket and need no water measuring. If you dislike swallowing capsules on the move, pick the PH 1500 tablet, which brings 750 mg per 500 ml bottle.
 
-A high dose is wrong for most runs under an hour. In cool weather [water is enough on a one-hour run](/rundown/do-you-need-electrolytes-on-a-one-hour-run).
+Most runs under an hour don't need a high dose. In cool weather [water is enough on a one-hour run](/rundown/do-you-need-electrolytes-on-a-one-hour-run).
 
 ## Salt is not a reason to drink more
 

@@ -38,7 +38,7 @@ Skip very soft, tall shoes known for wobble, such as the Novablast 6, whose data
 
 Soft foam can compress under more load, as the Aero Blaze 3 note shows. If a shoe feels flat sooner than expected, the signs are in our [shoe lifespan guide](/rundown/how-long-do-running-shoes-last).
 
-## Who this advice is wrong for
+## Not for tempo days or heavy stability needs
 
 - Runners who want a light, fast shoe. Every pick above is over 10 oz, and none fits a tempo day.
 - Runners who need a heavy stability shoe. Our [stability and neutral guide](/rundown/stability-shoes-vs-neutral-do-you-need-support) covers who benefits.

@@ -35,7 +35,7 @@ A song at 80 BPM matches 160 steps if each foot lands on one beat. Many R&B, sou
 
 The [run-walk playlist guide](/rundown/run-walk-playlist-for-beginners) builds this out.
 
-## Who this is wrong for
+## Run by effort if the beat distracts you
 
 Runners who find the beat distracting should drop it and run by effort. Short walk breaks also break any beat match, so a steady BPM matters less on run-walk days.
 

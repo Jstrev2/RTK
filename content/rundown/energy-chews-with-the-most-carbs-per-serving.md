@@ -37,6 +37,6 @@ Pair a high-carb chew with a drink or capsule, as in [chews with the most sodium
 
 ## The default is the PF 60 Chew Bar for a 60 g hour
 
-One packet an hour is the simplest plan in the table. It is wrong for a runner who has not taken 60 g at once in training. A large dose in one go is the setup described in [why gels upset your stomach](/rundown/why-gels-upset-your-stomach-and-what-to-change).
+One packet an hour is the simplest plan in the table. Don't try it before you have taken 60 g at once in training. A large dose in one go is the setup described in [why gels upset your stomach](/rundown/why-gels-upset-your-stomach-and-what-to-change).
 
 That runner should take half a packet every 30 minutes, or start with [best chews for running](/rundown/best-chews-for-running). Carb numbers above 60 g an hour are covered in the [carbs per hour guide](/rundown/carbs-per-hour-for-runners-30-60-90-grams).

@@ -38,7 +38,7 @@ Keep protein and fat small. An egg or a spoon of peanut butter is plenty on a ba
 
 By our rule, runs of 60 minutes or less on a normal diet do not need a pre-run meal. Water and a small snack cover it, and an easy run on an empty stomach is a choice, not a mistake. The [gel guide for a 10K](/rundown/do-you-need-gels-for-a-10k) makes the same point for races.
 
-This pre-run rule is wrong for runners with diabetes or a medical diet, who should plan with a doctor or dietitian.
+Runners with diabetes or a medical diet should plan this with a doctor or dietitian instead.
 
 ## What to carry for the run itself
 

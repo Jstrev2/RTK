@@ -29,7 +29,7 @@ At $120 it is the cheapest of the three, and its listed use is easy miles. A sec
 
 Skip it if your treadmill runs are fast. For those, the Cyclone 3 is the lighter pick and the [lightweight trainers guide](/rundown/lightweight-trainers-for-faster-days) has more.
 
-## Who this is wrong for
+## Most runners can use their daily trainer
 
 - Runners with one pair. Wear your daily trainer, such as the [Brooks Ghost 18](/shoes/brooks-ghost-18) at $150 and 9.8 oz.
 - Runners who also lift. The Kawana 2 is the one to look at.

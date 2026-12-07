@@ -19,7 +19,7 @@ Every shoe below is a neutral daily trainer within $5 of it, unless noted.
 
 The [Ride 19](/shoes/saucony-ride-19) is $145 and 9.3 oz with a 35 mm stack and an 8 mm drop. It is the same kind of shoe: balanced cushion, durable outsole and upper, one pair for most of a training week.
 
-It is wrong for runners who like the Pegasus's 10 mm drop and want it kept.
+The one difference is drop: 8 mm against the Pegasus's 10 mm.
 
 ## Other neutral trainers that fit the same job
 

@@ -37,7 +37,7 @@ Four tablets would reach the low end, and four would also bring 1,200 mg of sodi
 
 Take one in a bottle at the start of a long run, or in the last bottle of a race. It adds 40 mg of caffeine and 300 mg of sodium without a second item to carry.
 
-It is wrong for evening runs if caffeine disturbs your sleep, and for anyone who already gets caffeine from gels and a pre-race coffee. Add the numbers before race day. The [caffeine timing guide](/rundown/caffeine-before-a-race-how-much-and-when) covers how much to plan.
+Leave it out of evening runs if caffeine disturbs your sleep. If gels and a pre-race coffee already give you caffeine, add the numbers before race day. The [caffeine timing guide](/rundown/caffeine-before-a-race-how-much-and-when) covers how much to plan.
 
 ## Low caffeine suits a long, steady run
 

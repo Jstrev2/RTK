@@ -28,7 +28,7 @@ Last year's model is where the savings are, because the changes between versions
 
 If you wear a 41 now, there is no reason to switch before it wears out. Our guide to [how long running shoes last](/rundown/how-long-do-running-shoes-last) gives the signs to watch.
 
-## Who the Pegasus is wrong for
+## The Pegasus is a trainer, not the softest or lightest
 
 - Runners who want maximum softness: the Hoka Clifton line is plusher. See [Clifton 11 vs Ghost 18](/rundown/hoka-clifton-11-vs-brooks-ghost-18).
 - Runners who want a very light ride: 9.8 oz is middle of the pack.

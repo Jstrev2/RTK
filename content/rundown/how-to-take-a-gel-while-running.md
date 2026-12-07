@@ -39,4 +39,4 @@ The [marathon gel guide](/rundown/how-many-gels-for-a-marathon) turns this into 
 
 ## Practice the motion before race day
 
-Take a gel on at least two long runs at race effort, with the same water routine. The first try should not be at mile 8 of a race. Wrong for this advice: runners finishing a 10K in under an hour, who usually need no gel at all (see the [10K gel guide](/rundown/do-you-need-gels-for-a-10k)).
+Take a gel on at least two long runs at race effort, with the same water routine. The first try should not be at mile 8 of a race. Runners finishing a 10K in under an hour usually need no gel at all (see the [10K gel guide](/rundown/do-you-need-gels-for-a-10k)).

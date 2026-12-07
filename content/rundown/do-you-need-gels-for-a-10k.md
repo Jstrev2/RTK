@@ -32,4 +32,4 @@ The [fuel finder](/tools/fueling) gives a schedule for any finish time. Longer r
 - Keep a gel in a pocket as a backup if the race runs long or the morning is hot.
 - Pace the first 5 km by the [10K pacing guide](/rundown/how-to-pace-a-10k), because starting too fast hurts more than skipping fuel.
 
-The [race-day fueling mistakes guide](/rundown/race-day-fueling-mistakes) lists the habits that cause most of the trouble. Wrong for this advice: anyone who ran a long hard session the day before, or started the morning with no breakfast. A gel at minute 30 is reasonable for them.
+The [race-day fueling mistakes guide](/rundown/race-day-fueling-mistakes) lists the habits that cause most of the trouble. The exception is a runner who ran a long hard session the day before or skipped breakfast. A gel at minute 30 is reasonable for them.

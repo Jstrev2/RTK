@@ -70,8 +70,7 @@ The body, in this order:
 2. Three to six `##` sections. Each heading states that section's answer (for
    example "A 4:00 marathon takes 8 gels"), never a label and never a question.
    No section over 230 words.
-3. At least one `- ` list (options, steps, finish-time rows, who it's wrong
-   for).
+3. At least one `- ` list (options, steps, finish-time rows).
 4. 350 to 900 words in all; aim for 450 to 700.
 5. 3 to 8 internal links on descriptive anchors inside sentences: the matching
    tool (/tools/shoe-selector, /tools/music, /tools/fueling,
@@ -79,7 +78,9 @@ The body, in this order:
 6. End on the last useful point. No summary paragraph, no conclusion section.
 
 Voice: dry, specific, plain. Numbers from our data stated as facts. One
-recommendation and who it's wrong for. No "I", "me" or "my", and no invented
+recommendation. If some runners should ignore it, say so in a sentence where
+it matters, never as its own section and never with the words "wrong for"
+(the check rejects them). No "I", "me" or "my", and no invented
 experience. No em dashes or en dashes anywhere (write "3 to 5"; never " - "
 as a dash). No exclamation marks, no questions in the body. None of the banned
 phrases in CONTENT_VOICE.md ("here's the thing", "let's", "the bottom line",

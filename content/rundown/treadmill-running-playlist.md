@@ -35,6 +35,6 @@ For a structured session, the [interval playlist guide](/rundown/interval-playli
 
 Indoors there is no traffic, so sealed earbuds are fine on a treadmill. A gym is another matter, and the [headphone safety guide](/rundown/running-with-headphones-safely) covers open-ear options. Use a speaker or TV audio at a low level if you share the room.
 
-## Who this is wrong for
+## Silence or a podcast works just as well
 
 Runners who zone out best in silence or with a podcast can skip the playlist. The belt speed is the same either way, and the [pace guide for treadmills](/rundown/treadmill-pace-vs-outdoor-pace-1-percent-incline) covers the incline setting that makes it match outdoor effort.

@@ -37,6 +37,6 @@ Reps of 200 meters last well under 90 seconds, which is shorter than any song. S
 
 A 2012 review by Karageorghis and Priest (International Review of Sport and Exercise Psychology) found music seems ineffective at reducing exertion past the anaerobic threshold. Hard reps are above that line, so music will not make them feel easier. It can still help the recovery jogs and the warm-up.
 
-## Who this is wrong for
+## A watch beep beats a song for exact reps
 
-Runners who time reps by watch and want to hear the beep. Song-based intervals also drift when you skip a track, so use a downloaded playlist.
+Runners who time reps by watch and want to hear the beep can skip the playlist. Song-based intervals also drift when you skip a track, so use a downloaded playlist.

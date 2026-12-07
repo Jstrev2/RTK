@@ -33,4 +33,4 @@ A few products in our data are made for long days. [Spring Energy Long Haul](/fu
 
 Practice the full plan on long runs of 3 hours or more, and raise carbs a little each week. The [gut training guide](/rundown/train-your-gut-race-fueling) gives a six to eight week build. Pick the drink mix and the gel, then check the amounts with the [fuel finder](/tools/fueling).
 
-For a 50K, the [fuel plan pages](/fuel/plan/50k/6-00) list carbs and products by finish time. Wrong for this advice: runners in a 50K under 4 hours, who can fuel like a marathoner and carry fewer items.
+For a 50K, the [fuel plan pages](/fuel/plan/50k/6-00) list carbs and products by finish time. Runners finishing a 50K under 4 hours can fuel like a marathoner and carry fewer items.

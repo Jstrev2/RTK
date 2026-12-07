@@ -37,4 +37,4 @@ Songs at your cadence make the beat fall on your footstep. Pick the BPM page tha
 
 Half-time works too. A track at 90 BPM fits 180 steps if one foot lands on each beat and the other falls between.
 
-Wrong for: runners who hit a wall at 180 and slow down. If your natural rate at pace is 168, the song should be 168.
+If forcing 180 slows you down, drop it. If your natural rate at pace is 168, the song should be 168.

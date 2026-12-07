@@ -34,7 +34,7 @@ Compare that with the $260 [Nike Vaporfly 4](/shoes/nike-vaporfly-4), which weig
 - $175: Saucony Endorphin Speed 6, nylon plate, for tempo runs and race day.
 - $260: Vaporfly 4, top-tier carbon, if the budget allows it.
 
-## Who plated shoes are wrong for
+## Skip the plate for wide feet, daily miles or an untested pair
 
 - Runners with wide feet. The Vaporfly 4 is a narrow fit. The [Altra Vanish Carbon 3](/shoes/altra-vanish-carbon-3) is $240 with a wide toe box.
 - Runners who would wear them every day. Save the plate for races and key workouts.

@@ -38,4 +38,4 @@ Calories per carb gram barely move, so a low-calorie gel does not let you carry 
 
 Honey Stinger Gold has the most carbs per packet of the ten. Pick the UCAN or SiS electrolyte versions if you want 100 to 200 mg of sodium in the gel itself.
 
-This list is wrong for anyone who needs high carbs per hour on a short packet count. The [fuel finder](/tools/fueling) turns a finish time into a gel count.
+Runners who need high carbs per hour from a few packets should look past this list. The [fuel finder](/tools/fueling) turns a finish time into a gel count.

@@ -31,7 +31,7 @@ So chews cover about a third of an average runner's loss. For a short run that i
 
 The Salted flavor has 24 g of carbs and 100 mg of sodium for 90 calories. Three pieces every 25 minutes gives about 58 g of carbs an hour.
 
-It is wrong for runners who find the texture hard to chew at pace. They should try a gel from [gels with the most sodium](/rundown/gels-with-the-most-sodium), which reaches higher per packet.
+If chewing at pace is hard for you, try a gel from [gels with the most sodium](/rundown/gels-with-the-most-sodium), which reaches higher per packet.
 
 ## Add salt without changing the chew
 

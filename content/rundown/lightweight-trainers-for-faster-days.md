@@ -32,7 +32,7 @@ Race-day pace is a separate question. Plated shoes are covered in the [carbon pl
 
 Several of the shoes above list thin outsole rubber or average durability in our data. Expect fewer miles from them than from a heavier daily trainer. The signs to watch are in our [shoe lifespan guide](/rundown/how-long-do-running-shoes-last).
 
-## Who this advice is wrong for
+## Not for stability needs, heavier runners or all-easy weeks
 
 - Runners who need stability. These five are neutral and light.
 - Heavier runners. Our data says the lightweight Aero Blaze 3 has a "midsole that compresses under heavier runners".

@@ -31,7 +31,7 @@ A song at 81 BPM matches 162 steps if one foot lands on each beat, so slower son
 
 At this pace many runners are on an easy or long run, where a steady beat is enough. Slower songs help hold the pace down, as the [easy run music guide](/rundown/easy-run-music-slower-songs-keep-easy-runs-easy) shows. Save faster songs for intervals.
 
-## Who this is wrong for
+## Use your own cadence if it is far from 162
 
 Runners whose natural cadence is far from 162 should use their own count, not ours. If you run 10:00 miles at 175, the [170 BPM songs](/rundown/170-bpm-running-songs) are your range.
 

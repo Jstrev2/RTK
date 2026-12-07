@@ -39,4 +39,4 @@ Foam and plate design change cost far more than weight in the super shoes, so th
 - Tempo runs and short races: under 8.5 oz is worth looking for, as in [lightweight trainers for faster days](/rundown/lightweight-trainers-for-faster-days).
 - Race day: weight matters most when everything else is equal.
 
-Wrong for: runners who hold weight up as a reason to pick a thin, hard shoe for daily miles. The [shoe selector](/tools/shoe-selector) filters by weight range along with use and fit.
+Weight is no reason to pick a thin, hard shoe for daily miles. The [shoe selector](/tools/shoe-selector) filters by weight range along with use and fit.

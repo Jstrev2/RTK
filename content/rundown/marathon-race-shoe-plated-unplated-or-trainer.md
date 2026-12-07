@@ -33,7 +33,7 @@ Run at least two long runs in the shoe, one of them with a stretch at goal pace.
 
 Plan fueling too: the [marathon gel guide](/rundown/how-many-gels-for-a-marathon) has the numbers.
 
-## Who this advice is wrong for
+## Wide feet and first marathons change the pick
 
 - Wide feet. The Vaporfly 4 is narrow, and the Endorphin Speed 6 is standard width.
 - First-time marathoners running to finish. Your trainer is the safest pick, as the [first racing shoe guide](/rundown/how-to-choose-your-first-racing-shoe) explains.

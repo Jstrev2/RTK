@@ -34,10 +34,10 @@ The cost is versatility. The foam is ordinary EVA at this price, and the shoe is
 
 The Ghost's 12 mm drop is 4 mm higher than the Clifton's 8 mm, so the move between them is small. If you're coming from a 4 mm shoe, our [heel drop guide](/rundown/heel-drop-explained-4mm-vs-10mm) explains how to ramp up.
 
-## Who each one is wrong for
+## Firmer Ghost, softer Clifton, and neither is a race shoe
 
-- Ghost 18: wrong for runners who want a plush, cushioned feel underfoot.
-- Clifton 11: wrong for runners who want a firmer, more connected ride or who mix in faster runs.
-- Both: wrong for race day. Use the [shoe selector](/tools/shoe-selector) to filter for a speed shoe.
+- Ghost 18: skip it if you want a plush, cushioned feel underfoot.
+- Clifton 11: skip it if you want a firmer, more connected ride or mix in faster runs.
+- Neither is a race-day shoe. Use the [shoe selector](/tools/shoe-selector) to filter for a speed shoe.
 
 Either one fits as the daily half of a [two-shoe rotation](/rundown/shoe-rotation-two-pairs). Plan to replace it at the point covered in [how long running shoes last](/rundown/how-long-do-running-shoes-last).

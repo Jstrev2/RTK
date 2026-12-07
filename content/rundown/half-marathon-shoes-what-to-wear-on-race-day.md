@@ -32,7 +32,7 @@ It is the cheapest full carbon plate in this list. It's also $15 under the Endor
 - A shoe you haven't run in. Do at least two tempo runs or one long run in the shoe first.
 - A new shoe in the week before the race. Pick it a month out.
 
-## Who this is wrong for
+## New runners, tight budgets and big budgets pick differently
 
 - Runners new to the distance. A daily trainer is the safer pick, and the [daily trainer guide](/rundown/what-is-a-daily-trainer) explains why.
 - Runners on a tight budget. The $95 ASICS Hyper Speed 6 is better at 5K and 10K, and our data says it isn't a marathon shoe for most.

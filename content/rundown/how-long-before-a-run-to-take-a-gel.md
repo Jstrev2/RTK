@@ -35,4 +35,4 @@ Skip caffeinated flavors unless you planned them, since the [caffeine guide](/ru
 
 Some runners feel light-headed in the first 10 minutes after a gel. If that happens, move the gel to 5 minutes before the start or take it at minute 15 instead. That adjustment is ours and untested.
 
-Wrong for this advice: runs under 60 minutes that follow a meal, which need no gel at all. The [how to take a gel guide](/rundown/how-to-take-a-gel-while-running) covers the motion, and the [fuel finder](/tools/fueling) builds the race schedule.
+Runs under 60 minutes that follow a meal need no gel at all. The [how to take a gel guide](/rundown/how-to-take-a-gel-while-running) covers the motion, and the [fuel finder](/tools/fueling) builds the race schedule.

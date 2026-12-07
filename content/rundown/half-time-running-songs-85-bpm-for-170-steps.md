@@ -39,6 +39,6 @@ Some tracks are tagged at 85 BPM when the real feel is 170, and some are tagged 
 - Run 2 minutes and count whether a foot lands on every hit or every other hit.
 - Keep the song if you can hold either pattern without thinking.
 
-## Who half-time is wrong for
+## Use full-time songs when you want the beat to push
 
 Skip it when you want the beat to push you. On a tempo run or a finish kick, a beat on every step is clearer, and the [tempo run playlist](/music/workout/tempo-run) and [finish kick playlist](/music/workout/finish-kick) list full-time tracks. Half-time also fails if you drift between beat patterns every few minutes.

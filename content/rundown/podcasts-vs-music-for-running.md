@@ -31,6 +31,6 @@ A beat gives a rhythm to hold, and a talker does not. Pick songs without long qu
 
 At high effort, breathing and legs dominate. Karageorghis and Priest (2012, International Review of Sport and Exercise Psychology) found music seems ineffective at lowering exertion past the anaerobic threshold. For a hard 5K or a set of fast reps, run without audio, or use a short music list you know by heart.
 
-## Who this is wrong for
+## Podcasts and traffic don't mix
 
 Skip podcasts on busy roads, because following a plot can mask traffic cues, and keep the volume low enough to hear a car. Runners who want to know what music does for effort can read the [research summary](/rundown/running-with-music-vs-without-what-studies-found), and the [Music Finder](/tools/music) matches songs to pace.

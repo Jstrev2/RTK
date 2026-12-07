@@ -43,6 +43,6 @@ The Cumulus 28, the [Novablast 6](/shoes/asics-novablast-6) and the Gel-Nimbus 2
 
 Buy Brooks if you want a firm, protective trainer and run fine at 10 to 12 mm drop. Buy Hoka if softness and standing comfort matter most. Buy ASICS if you want a lighter shoe or plan to own more than one model.
 
-Brooks is wrong for runners who want a soft, tall ride. Hoka is wrong for anyone who wants one shoe that also does workouts. ASICS is wrong for runners who want a roomy toe box, since most of its range is standard width.
+Skip Brooks if you want a soft, tall ride. Skip Hoka if one shoe has to handle workouts too. Skip ASICS if you need a roomy toe box, since most of its range is standard width.
 
 Our [heel drop guide](/rundown/heel-drop-explained-4mm-vs-10mm) covers switching between drops, and the [Shoe Finder](/tools/shoe-selector) filters all three brands by cushion and fit.

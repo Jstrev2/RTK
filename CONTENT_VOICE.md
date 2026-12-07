@@ -28,7 +28,7 @@ the guide; never loosen the check.
    never a question. Someone who reads only the headings should come away with
    the advice.
 4. **Lists where a list helps (checked: at least one).** Options, steps,
-   finish-time tables and "who it's wrong for" lines go in `- ` lists. Prose
+   finish-time tables and exceptions go in `- ` lists. Prose
    is for reasons.
 5. **Short paragraphs and sentences (checked).** Four sentences and 90 words
    per paragraph at most; no sentence over 35 words.
@@ -49,9 +49,13 @@ the numbers, not like a friend trying to be likable.
   beginners found pronation did not raise injury risk (one study, everyone in
   one shoe)." Never invent a study, a percentage or a minute count. If you
   can't name the source, leave the number out.
-- **One recommendation, and who it's wrong for.** Pick a default. Then say in
-  one line who should ignore it. Long lists of options are what the shoe
-  finder and the data pages are for.
+- **One recommendation.** Pick a default. If some runners should ignore it,
+  say so where it matters, in their terms: "If you race in the evening, take
+  the 25 mg chews." That is optional, and it never gets a section of its own.
+  This rule used to require a "who it's wrong for" line. By December 7, 2026,
+  82 of 127 guides said "wrong for" and 49 had a "Who this is wrong for"
+  heading, so they read as a template. The phrase is now banned. Long lists
+  of options are what the shoe finder and the data pages are for.
 - **No narrator (checked).** No "I", "me", "my". No invented experience: an AI
   writing "I've bonked at mile 22" is making up a life. "We" means Runner
   Toolkit only, for our data and tools ("our gel table lists 48 gels").
@@ -110,6 +114,9 @@ families.
   "importantly", "interestingly", "strike a balance", "may potentially".
 - **Framings:** "it's not X, it's Y", "X isn't Y. It's Z", "not just X, but
   Y", "less about X and more about Y", "the answer is simple".
+- **Stock section phrases:** "wrong for" (in any heading or sentence). Say
+  who should skip the advice in plain words instead: "Skip it if...", "If
+  you...", "Runners who... should...", and vary it.
 - **Rhetorical-question transitions:** "So what does this mean for your
   training?" (and any question in the body).
 - **Triplet adjective stacks:** "light, responsive, and versatile".

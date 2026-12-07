@@ -35,7 +35,7 @@ Check the release date in our shoe data too. The next version often lands about 
 
 Some updates swap the midsole, and then weight and price hide the real difference. Our Kinvara 16 note says "low energy return from dated foam", which tells you the foam did not move on. Read the pros and cons on the new shoe's page. If the headline pro is a new foam, the update is worth paying for.
 
-## Who this advice is wrong for
+## Loyal fans, fit fixes and close races change the plan
 
 - Runners who wore the old version and liked it. Buy a second pair of it now, before stock disappears.
 - Anyone with a fit problem in the old version that the update fixed. Our Arahi 9 note says "wider, roomier forefoot fit" over the Arahi 8.

@@ -42,5 +42,5 @@ Our [caffeine-free gel list](/fuel/best/caffeine-free-gels) has the full set.
 
 Many race plans use caffeine-free gels early and one caffeinated gel in the last third. That is common practice, not a tested protocol. The [caffeine guide](/rundown/caffeine-before-a-race-how-much-and-when) gives the dose by body weight.
 
-- Wrong for caffeine-free: runners who already get a benefit from caffeine at 3 mg per kg and tolerate it.
-- Wrong for caffeinated: anyone who has had jitters or stomach trouble in training. Check the [caffeinated list](/fuel/best/caffeinated-gels) only after a clean long run.
+- Keep the caffeine if it already helps you at 3 mg per kg and you tolerate it.
+- Stay caffeine-free if you have had jitters or stomach trouble in training. Check the [caffeinated list](/fuel/best/caffeinated-gels) only after a clean long run.

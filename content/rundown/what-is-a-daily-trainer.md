@@ -32,7 +32,7 @@ The four shoes are close enough that fit decides. A shoe that fits badly will no
 
 After fit, choose on ride. The Ghost 18 is the firmest of the four. The Novablast 6 has the most bounce, and our data lists its platform as not the most stable.
 
-## Who a daily trainer is wrong for
+## Racing, max softness and stability call for another shoe
 
 - Runners who race often: a lighter shoe helps on race day. See [how to choose your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe).
 - Runners who want maximum softness: the max-cushion models in our [guide](/rundown/max-cushion-running-shoes-who-they-help) have 43 mm or more of stack.

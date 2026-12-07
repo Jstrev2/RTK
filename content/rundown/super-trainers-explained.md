@@ -31,6 +31,6 @@ Foam, stack and weight decide most of the ride. Our data describes the Mach X 3 
 
 A super trainer makes sense for runners doing three or more runs a week with a weekly long run and tempo work, who want one shoe for all of it. It also suits runners whose goal race is a marathon and who want the race shoe's feel in training without wearing it out.
 
-It is wrong for beginners, who get more from a [regular daily trainer](/rundown/what-is-a-daily-trainer), and for runners on a budget. A $200 shoe on easy 3-mile days is a lot of price for a small gain.
+Beginners get more from a [regular daily trainer](/rundown/what-is-a-daily-trainer), and runners on a budget can skip it too. A $200 shoe on easy 3-mile days is a lot of price for a small gain.
 
 The Evo SL is the pick if price matters. The Superblast 3 is the pick if you want the most cushion.

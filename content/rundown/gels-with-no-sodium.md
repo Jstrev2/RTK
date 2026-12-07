@@ -40,4 +40,4 @@ Precision Fuel's own note pairs its gels with its drink or capsules. The [electr
 
 The 90 g PF 90 pouch is the extreme case: 360 calories in one 153 g pouch and no sodium in any of it. The 30 g gels are easier to space, and a 4:00 marathon then takes one gel about every 30 minutes after minute 30.
 
-A no-sodium gel suits a runner who already drinks a salty mix and wants carbs without more sodium. It also suits a short race where the plan is one or two gels and a bottle of electrolyte drink. It is wrong for a heavy sweater who relies on gels alone. [Gels with the most sodium](/rundown/gels-with-the-most-sodium) covers that case, and our [sweat rate guide](/rundown/how-to-calculate-your-sweat-rate) shows how to measure it.
+A no-sodium gel suits a runner who already drinks a salty mix and wants carbs without more sodium. It also suits a short race where the plan is one or two gels and a bottle of electrolyte drink. A heavy sweater who relies on gels alone needs the opposite. [Gels with the most sodium](/rundown/gels-with-the-most-sodium) covers that case, and our [sweat rate guide](/rundown/how-to-calculate-your-sweat-rate) shows how to measure it.

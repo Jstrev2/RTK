@@ -38,7 +38,7 @@ Buy the Aero Burst instead if $130 is the ceiling. Our data lists limited run-sp
 
 The [sizing guide](/rundown/running-shoe-sizing-half-size-up) explains the half size up.
 
-## Who this is wrong for
+## Tall, soft shoes don't suit every high arch
 
 - Runners who like ground feel. A tall, soft stack mutes it, and the [max cushion guide](/rundown/max-cushion-running-shoes-who-they-help) covers the trade.
 - Runners who feel unsteady in soft shoes. Try a mild stability trainer such as the [Brooks Ghost Max 4](/shoes/brooks-ghost-max-4).

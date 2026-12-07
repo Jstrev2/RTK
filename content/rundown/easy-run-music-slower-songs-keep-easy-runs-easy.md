@@ -34,6 +34,6 @@ A song at 83 BPM matches 166 steps if you land on every second beat. The mood st
 
 The [easy run playlist](/music/workout/easy-run) and the [Music Finder](/tools/music) filter by BPM and pace. The [pace calculator](/tools/pace-calculator) gives the easy pace to match.
 
-## Who this is wrong for
+## Running by heart rate makes BPM optional
 
 Runners who run easy by heart rate or breathing alone can ignore BPM, because the body sets the limit. If a song keeps pushing you faster, skip it. For races, see the [music research summary](/rundown/running-with-music-vs-without-what-studies-found).

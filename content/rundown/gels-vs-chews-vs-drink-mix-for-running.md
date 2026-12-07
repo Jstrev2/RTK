@@ -31,12 +31,12 @@ A drink mix delivers carbs and fluid in one bottle, with no chewing. The numbers
 
 The weakness is control. If a bottle is half empty, you do not know your carbs for the hour, and you need a bottle on the course. See the [drink mix list](/fuel/best/drink-mixes) for more.
 
-## One default and who it's wrong for
+## Default: gels for races, drink mix plus a gel for long runs
 
 For a road race, start with gels, because the count is easy and aid stations supply water. For long training runs, a bottle of drink mix plus one gel an hour spreads the load.
 
-- Wrong for gels: anyone who has had stomach trouble with them. Try chews or a low-concentration drink mix first.
-- Wrong for drink mix: runs with no place to refill.
-- Wrong for chews: fast races, where chewing slows you.
+- If gels have upset your stomach, try chews or a low-concentration drink mix first.
+- With no place to refill, skip the drink mix.
+- In fast races, skip chews, because chewing slows you.
 
 Whatever you pick, use the same product in training for six weeks before race day.

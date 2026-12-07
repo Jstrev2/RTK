@@ -44,6 +44,6 @@ Put the shoes on in the evening with the socks you run in. Check these:
 
 Jog in place or around a room for a few minutes. If anything rubs or pinches, send them back rather than waiting for them to break in.
 
-## Who this is wrong for
+## Unusual or wide feet: get the first pair fitted
 
 Runners with an unusual foot shape, or with wide feet, will do better in a store for the first pair. Our [wide feet guide](/rundown/wide-feet-running-shoes) lists models that run roomy. After that first fit, ordering online works.

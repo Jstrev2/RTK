@@ -39,4 +39,4 @@ The two high-carb options solve a different problem. Skratch Super High-Carb and
 
 Sodium needs vary by runner and by day. Heavy sweaters and hot races suit the saltier mixes, and cool, short runs suit the lower-salt Maurten and Skratch Super High-Carb. Our [sweat rate guide](/rundown/how-to-calculate-your-sweat-rate) shows how much you lose, and the [hot weather guide](/rundown/how-to-fuel-a-run-in-hot-weather) covers the adjustments.
 
-Wrong for this advice: runners who use drink mix only for water and take carbs from gels or chews. Compare all of them on the [drink mixes list](/fuel/best/drink-mixes), or see [gels vs chews vs drink mix](/rundown/gels-vs-chews-vs-drink-mix-for-running).
+If your bottle is only for water and your carbs come from gels or chews, this choice matters less. Compare all of them on the [drink mixes list](/fuel/best/drink-mixes), or see [gels vs chews vs drink mix](/rundown/gels-vs-chews-vs-drink-mix-for-running).

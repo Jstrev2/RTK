@@ -34,7 +34,7 @@ One 2024 randomized crossover study in Bioengineering gave 25 male marathon runn
 
 A common fit check is a thumbnail's width between your longest toe and the shoe's end. Your toes should sit clear of the sides after 30 minutes of running.
 
-## Who these are wrong for
+## Narrow heels, plated racing and support needs are harder
 
 - Runners with narrow heels. A roomy last can slip, so use the lacing to lock the heel.
 - Racers who want a carbon plate. The [Altra Vanish Carbon 3](/shoes/altra-vanish-carbon-3) is $240, and plated wide options are rare.

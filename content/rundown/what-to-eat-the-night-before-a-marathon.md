@@ -41,9 +41,9 @@ Eat dinner at the usual time, or 2 hours earlier than usual if the start is earl
 
 On race morning, eat a familiar breakfast 2 to 4 hours before the start. Our [marathon gel guide](/rundown/how-many-gels-for-a-marathon) covers fuel during the race, and the [marathon fuel plans](/fuel/plan/marathon/4-00) list gels by mile.
 
-## Who this is wrong for
+## Carb loading is for races of 3 hours or more
 
-This plan fits healthy runners racing 3 or more hours. It is wrong for:
+This plan fits healthy runners racing 3 or more hours. Leave it out for:
 
 - Anyone racing a 10K or half, who needs a normal dinner and no load.
 - Runners with a medical diet, who should check with a doctor or dietitian.

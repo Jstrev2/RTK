@@ -33,7 +33,7 @@ A single mix at 400 mg replaces less than half of that. The study measured athle
 
 Näak Ultra Drink Mix 250 has 55 g of carbs, 400 mg of sodium and 250 calories. One serving an hour gives a carb rate near the usual 60 g and more sodium than most mixes.
 
-It is wrong for runners who sweat little or run in cold weather. They need less sodium, and a lower mix such as Maurten Drink Mix 160, at 210 mg, is enough.
+Runners who sweat little or run in the cold need less. A lower mix such as Maurten Drink Mix 160, at 210 mg, is enough.
 
 ## Check the sweat rate before buying salt
 

@@ -28,9 +28,9 @@ The Pro 5 adds a carbon plate, a tall max-cushion stack and a rocker that suits 
 
 Research on carbon-plated shoes is mixed on who benefits. The best-known study found a 4% average running economy gain in 18 male runners who had run a 10K in under 31 minutes (Hoogkamer and colleagues, 2018, Sports Medicine). It was Nike funded and tested a Nike shoe, so it says little about a slower runner in a Saucony.
 
-## Who each one is wrong for
+## The Speed 6 trains, the Pro 5 races
 
-- Speed 6: wrong for runners who want a max-stack, carbon-plated racer.
-- Pro 5: wrong for wide feet, for daily training and for anyone watching the budget.
+- Speed 6: not the pick if you want a max-stack, carbon-plated racer.
+- Pro 5: not for wide feet, daily training or a tight budget.
 
 If you are weighing the older model, the [Pro 4 vs Pro 5](/shoes/compare/saucony-endorphin-pro-4-vs-saucony-endorphin-pro-5) page lists the changes. For picking a first racing shoe, see [how to choose your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe), and the [shoe selector](/tools/shoe-selector) filters by race distance.

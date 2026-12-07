@@ -33,7 +33,7 @@ The [170 BPM guide](/rundown/170-bpm-running-songs) covers the nearby range and 
 
 At 8:00 many runners are on a tempo run or a steady long run. A tempo wants a narrow BPM band with no slow bridges, which the [tempo playlist guide](/rundown/tempo-run-playlist-steady-bpm-rising-energy) covers. An easy run at 8:00 can take slower songs.
 
-## Who this is wrong for
+## Fast cadences should use their own count
 
 Runners whose natural cadence at 8:00 is 175 or higher should use their own count and open the pages above it. Our formula is an average, not a measurement of you.
 
