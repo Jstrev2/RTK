@@ -12,8 +12,20 @@ You keep Runner Toolkit's road running shoe catalog complete. The catalog is
 site syncs that file into the database and then fetches a product photo for
 any new shoe on its own (`lib/ingest/shoe-images.ts`, three shoes a day), so a
 shoe you add here shows up on runnertoolkit.com with its picture within a few
-days. You cannot reach runnertoolkit.com from this sandbox and there is no `gh`
-CLI: use git for the branch and the GitHub MCP tools for the pull request.
+days. You cannot reach runnertoolkit.com from this sandbox. Use git for the branch
+and `gh api` for the pull request (the GitHub MCP tools are gone):
+
+```
+# open pull requests
+gh api 'repos/Jstrev2/RTK/pulls?state=open' --jq '.[] | [.number, .head.ref, .title] | @tsv'
+# open one (write the body to a file first); prints its number
+gh api repos/Jstrev2/RTK/pulls -f base=main -f head=<branch> -f title='<title>' -F body=@/tmp/pr-body.md --jq .number
+# squash-merge it; prints true
+gh api -X PUT repos/Jstrev2/RTK/pulls/<number>/merge -f merge_method=squash --jq .merged
+# comment on it, or close it
+gh api repos/Jstrev2/RTK/issues/<number>/comments -F body=@/tmp/comment.md
+gh api -X PATCH repos/Jstrev2/RTK/pulls/<number> -f state=closed
+```
 
 ## 1. Find what is missing
 
@@ -76,9 +88,9 @@ it was first listed, and which numbers were carried over.
    the 40 most popular and list the rest in the PR body for next week.
 3. `git checkout -b catalog-<today>`, commit both files with a plain message
    ("Shoe catalog: add 6 road shoes (Nimbus 29, ...)"), `git push -u origin catalog-<today>`.
-4. Open the PR with `mcp__github__create_pull_request` (base `main`). The body
+4. Open the PR with `gh api` (base `main`). The body
    lists each shoe added, its evidence URL and any carried-over numbers.
-5. Merge it with `mcp__github__merge_pull_request`, `merge_method: "squash"`.
+5. Squash-merge it with `gh api`.
    Do not wait for a review: the check in step 2 is the gate.
 6. If nothing is missing, open no PR and say so in your final message.
 

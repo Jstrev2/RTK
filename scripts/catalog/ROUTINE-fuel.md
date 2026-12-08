@@ -15,9 +15,21 @@ buy from the brands runners actually use. Every number on the site's fuel pages
 and the Fuel Finder comes from this file, so a wrong number puts a wrong plan in
 front of a runner. Accuracy beats volume. Never guess a number.
 
-Your sandbox has no `gh` CLI and cannot reach runnertoolkit.com. Use the GitHub
-MCP tools for the PR (`mcp__github__create_pull_request`,
-`mcp__github__merge_pull_request`), and web fetch/search for brand pages.
+Your sandbox cannot reach runnertoolkit.com. Use web fetch/search for brand
+pages, git for the branch, and `gh api` for the pull request (the GitHub MCP
+tools are gone):
+
+```
+# open pull requests
+gh api 'repos/Jstrev2/RTK/pulls?state=open' --jq '.[] | [.number, .head.ref, .title] | @tsv'
+# open one (write the body to a file first); prints its number
+gh api repos/Jstrev2/RTK/pulls -f base=main -f head=<branch> -f title='<title>' -F body=@/tmp/pr-body.md --jq .number
+# squash-merge it; prints true
+gh api -X PUT repos/Jstrev2/RTK/pulls/<number>/merge -f merge_method=squash --jq .merged
+# comment on it, or close it
+gh api repos/Jstrev2/RTK/issues/<number>/comments -F body=@/tmp/comment.md
+gh api -X PATCH repos/Jstrev2/RTK/pulls/<number> -f state=closed
+```
 
 ## 1. Look for changes (brand pages only)
 
@@ -102,13 +114,13 @@ Read its warnings and fix any that are real.
 If nothing changed, stop and report "Fuel catalog current, no changes".
 
 Otherwise commit on a branch named `fuel-audit-YYYY-MM-DD`, push it, and open a
-PR with `mcp__github__create_pull_request` (base `main`). Title:
+PR with `gh api` (base `main`). Title:
 "Fuel catalog audit, <Month YYYY>". Body: one line per change in plain English
 ("Added Maurten Gel 100 CAF 100 Raspberry flavor", "Removed Clif Shot 100mg
 caffeine: discontinued", "SiS Beta Fuel sodium 50 -> 20 mg per label"), with the
 brand page link for each, then the check-fuel output.
 
-Then merge it with `mcp__github__merge_pull_request` (merge_method `squash`).
+Then squash-merge it with `gh api`.
 Merging is the publish: the daily cron syncs it within 24 hours and stores the
 photos of new products. If the merge fails because main moved, update the
 branch from main, rerun the check, and merge again.

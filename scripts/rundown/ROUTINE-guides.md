@@ -4,9 +4,20 @@ GitHub repo Jstrev2/RTK and squash-merging it. Publishing happens on merge:
 Vercel's ignore step calls /api/guides/sync, which loads content/guides.json
 into the site. You never deploy and never touch the database.
 
-Your sandbox has no gh CLI and cannot reach runnertoolkit.com. Use git for
-branches and commits, and the GitHub MCP tools (mcp__github__create_pull_request,
-mcp__github__merge_pull_request) for the pull request.
+Your sandbox cannot reach runnertoolkit.com. Use git for branches and commits,
+and `gh api` for pull requests (the GitHub MCP tools are gone):
+
+```
+# open pull requests
+gh api 'repos/Jstrev2/RTK/pulls?state=open' --jq '.[] | [.number, .head.ref, .title] | @tsv'
+# open one (write the body to a file first); prints its number
+gh api repos/Jstrev2/RTK/pulls -f base=main -f head=<branch> -f title='<title>' -F body=@/tmp/pr-body.md --jq .number
+# squash-merge it; prints true
+gh api -X PUT repos/Jstrev2/RTK/pulls/<number>/merge -f merge_method=squash --jq .merged
+# comment on it, or close it
+gh api repos/Jstrev2/RTK/issues/<number>/comments -F body=@/tmp/comment.md
+gh api -X PATCH repos/Jstrev2/RTK/pulls/<number> -f state=closed
+```
 
 Why the rules are strict: the owner read the old guides and said they "look
 like they were written by AI", were "endless reading and AI slop", and that
@@ -127,10 +138,9 @@ node scripts/rundown/check-guides.mjs --pr
 guides, deletes none and has an up-to-date bundle. If it fails, fix and push
 again.
 
-Then open the pull request with mcp__github__create_pull_request (owner
-Jstrev2, repo RTK, base main, head your branch, title "Guides: <date>", body
-listing each guide's slug, its Short answer and the sources you used). Merge it
-with mcp__github__merge_pull_request using merge_method "squash". Do not wait for a review: nobody reviews these; the check is the gate.
+Then open the pull request with `gh api` (base main, head your branch, title
+"Guides: <date>", body listing each guide's slug, its Short answer and the
+sources you used) and squash-merge it. Do not wait for a review: nobody reviews these; the check is the gate.
 
 If any step fails and you can't fix it within the rules, leave the pull
 request open with a comment saying what failed, and stop. Don't merge a branch
