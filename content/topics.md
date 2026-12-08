@@ -206,35 +206,36 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] How to start running | beginners, training | the first two weeks, run-walk, how often, the shoes question; link the Shoe Finder | 74,000/mo
 - [ ] How many miles is a 10K, and how long it takes | beginners, race-day | 6.2 miles; finish times by pace from /pace-chart/10k | 50,400/mo across wordings
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions | 27,100/mo for "couch to 5k plan"
+- [ ] Average mile time, and what counts as a good one | beginners, training | from named sources; by age, sex and fitness; answers "is a 10 minute mile good" too | 23,700/mo across wordings (average mile time 9,900, average time to run a mile 6,600, average mile time for men 2,900, good mile time 3,800)
+- [ ] Boston qualifying times and the pace each one takes | race-day | the BAA standards by age from the BAA's own page, and the per-mile pace for each; link the marathon goal pages such as /pace-chart/marathon/3-30 | 22,200/mo for "boston marathon qualifying times"
 - [ ] Average race times: 5K, 10K, half marathon and marathon | race-day, beginners | from named race-result studies only; by age and sex where the source gives it | 20,900/mo across distances
 - [ ] How long is a half marathon, in miles and in time | race-day, beginners | 13.1 miles; typical finish times; link /pace-chart/half-marathon | 18,100/mo
-- [ ] Average mile time, and how long it takes to run a mile | beginners, training | from named sources; by age and fitness | 13,500/mo across wordings
 - [ ] How to run faster | training | the three workouts that do it and how often | 12,100/mo
 - [ ] How to increase your running cadence | training, music | small steps up, metronome or playlists; link the cadence guides | 9,900/mo
 - [ ] How to train for a 10K | training | weeks, long run, one fast session | 8,980/mo across wordings
 - [ ] Running gloves: when you need them and what to look for | gear | the temperature rule, liners vs mittens | 6,600/mo
 - [ ] Tempo runs explained | training | threshold effort and how long | 5,720/mo across wordings
 - [ ] How to breathe while running | training, beginners | nose or mouth, rhythm, side stitches | 5,400/mo
-- [ ] Boston qualifying times and the pace each one takes | race-day | the BAA standards by age and the per-mile pace; link /pace-chart/marathon | 5,400/mo
 - [ ] How to run your first half marathon | training, beginners | 12 weeks, long run build, gear checklist | 3,600/mo for "half marathon training plan for beginners"
 - [ ] Marathon training for beginners: the weeks and the long runs | training, beginners | 16 to 20 weeks, weekly miles, the longest run; link the weekly-miles guide | 3,600/mo
+- [ ] How many laps around a track is a mile | beginners, training | four laps of lane 1 is 1,600 m, about 9 m short of a mile; outer lanes run longer | 3,200/mo across wordings
 - [ ] Running form: what to change and what to leave alone | training | cadence, posture, foot strike: what the research supports | 2,900/mo
 - [ ] Running warm-up: what to do in ten minutes | training | easy running, drills, strides before fast days | 2,510/mo across wordings
 - [ ] Running in the cold: layers and what to skip | gear | the 20-degree rule | 1,300/mo
 - [ ] Strides: the 20-second habit that makes you faster | training | how and when | 1,000/mo
 - [ ] How to run a negative split | race-day, training | first half slower, from the pace calculator | 1,000/mo
 - [ ] Running at night | gear, training | lights, reflective gear, routes | 1,000/mo
-- [ ] Running a sub-4 marathon | training, race-day | 9:09 pace, fueling and shoes | 800/mo across wordings
+- [ ] Running a sub-4 marathon | training, race-day | 9:09 pace, fueling and shoes; splits are on /pace-chart/marathon/4-hours, so this guide is the training, not the pace table | 800/mo across wordings
 - [ ] Taper: what to do in the last three weeks | training, race-day | cut volume, keep intensity | 590/mo
 - [ ] Running in the heat: pace adjustments and fuel | training, fueling | slow down per degree | 480/mo
-- [ ] Running a 5K under 30 minutes | training, beginners | pace and plan | 210/mo
+- [ ] Running a 5K under 30 minutes | training, beginners | pace and plan; splits are on /pace-chart/5k/30-minutes | 210/mo
 - [ ] Easy pace: how slow is slow enough? | training | talk test and heart rate | 190/mo across wordings
 - [ ] First marathon checklist | training, race-day | shoes, fuel, music, pacing in one place | 110/mo
 - [ ] Long run pacing: why slower builds you faster | training | time on feet | 110/mo
 - [ ] What to wear running in 40, 50 and 60 degrees | gear, training | a layer list for each temperature, with wind and rain adjustments | 90/mo across wordings
-- [ ] Running a sub-50 10K | training | 8:03 pace and the 5K marker that predicts it | 50/mo
-- [ ] Running a sub-25 5K | training | 8:03 pace and the plan | 40/mo
-- [ ] Running a sub-1:30 half marathon | training, race-day | 6:52 pace and weekly miles | 20/mo
+- [ ] Running a sub-50 10K | training | 8:03 pace and the 5K marker that predicts it; splits are on /pace-chart/10k/50-minutes | 50/mo
+- [ ] Running a sub-25 5K | training | 8:03 pace and the plan; splits are on /pace-chart/5k/25-minutes | 40/mo
+- [ ] Running a sub-1:30 half marathon | training, race-day | 6:52 pace and weekly miles; splits are on /pace-chart/half-marathon/1-30 | 20/mo
 - [ ] Marathon pace calculator: how to choose a realistic goal | race-day, training | race equivalents, honest limits | 20/mo
-- [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling | 10/mo
+- [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling; splits are on /pace-chart/half-marathon/1-45 | 10/mo
 - [ ] Race week checklist | race-day | shoes, fuel, playlist, logistics | under 10/mo
