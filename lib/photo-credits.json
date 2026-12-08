@@ -863,5 +863,62 @@
       "beginners"
     ],
     "added": "2026-12-07"
+  },
+  {
+    "file": "/photos/orange-slices-road.webp",
+    "title": "Marathon Paris 2010 Dechets au Stand de ravitaillement.jpg",
+    "author": "Oliver H",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marathon_Paris_2010_Dechets_au_Stand_de_ravitaillement.jpg",
+    "alt": "Orange slices and peels lie on the road at a marathon aid station as runners pass.",
+    "topics": [
+      "fueling",
+      "nutrition",
+      "race-day"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "file": "/photos/aid-table-paris.webp",
+    "title": "Marathon Paris 2010 Stand de ravitaillement 7.jpg",
+    "author": "Oliver H",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marathon_Paris_2010_Stand_de_ravitaillement_7.jpg",
+    "alt": "A runner drinks from a water bottle beside a marathon aid table stacked with bottles and fruit.",
+    "topics": [
+      "fueling",
+      "race-day"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "file": "/photos/cup-grab-table.webp",
+    "title": "USMC-120415-M-GU618-080.jpg",
+    "author": "U.S. Marine Corps",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:USMC-120415-M-GU618-080.jpg",
+    "alt": "Runners take cups of sports drink from a table at a road race.",
+    "topics": [
+      "fueling",
+      "race-day"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "file": "/photos/drink-bottles-rows.webp",
+    "title": "TEHO bottles at Länsiväyläjuoksu 2024.jpg",
+    "author": "JIP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TEHO_bottles_at_L%C3%A4nsiv%C3%A4yl%C3%A4juoksu_2024.jpg",
+    "alt": "Rows of yellow sports drink bottles stand on a table beside a running track.",
+    "topics": [
+      "fueling",
+      "nutrition"
+    ],
+    "added": "2026-12-08"
   }
 ]
