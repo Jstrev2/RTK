@@ -64,7 +64,9 @@ export default async function RacePaceChartPage({ params }: Props) {
           />
           <h1>{chart.name} pace chart</h1>
           <p className="page-hero-sub">
-            Every finish from {finishText(chart, chart.from)} to {finishText(chart, chart.to)} in{" "}
+            A {lower(chart)} is{" "}
+            {chart.race.miles.toFixed(1)} miles. Every finish from {finishText(chart, chart.from)} to{" "}
+            {finishText(chart, chart.to)} in{" "}
             {stepWords(chart.step)} steps, with the pace per mile and per kilometer and your time at{" "}
             {splitList(chart)}. A {goalName(chart, goal)}{" "}
             {lower(chart)} is {paceFor(chart, goal)}.
