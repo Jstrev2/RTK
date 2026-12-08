@@ -84,7 +84,9 @@ h3 {
 }
 
 a.text-link,
-.prose a {
+.prose a,
+.prose-block p a,
+.prose-block li a {
   color: var(--lane);
   text-decoration: underline;
   text-underline-offset: 3px;
