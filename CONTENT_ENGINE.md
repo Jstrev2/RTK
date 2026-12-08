@@ -6,6 +6,11 @@ Runner Toolkit publishes on its own. Nobody imports, merges or deploys by hand.
 
 1. **Data pages** (generated from Supabase, rendered on demand, cached a day):
    - Shoes: `/shoes/best/*` collections and `/shoes/compare/a-vs-b` comparisons (`lib/content/shoes.ts`).
+     A shoe is compared with its six closest matches on spec, its previous
+     version, and the lines in `data/shoe-compare-searches.json`: pairs
+     runners search for (Ghost vs Glycerin, Bondi vs Clifton) that spec
+     matching missed, taken from Semrush in December 2026. Those come first in
+     a shoe's comparison links.
    - Music: `/music/pace/*`, `/music/workout/*`, `/music/genre/*`, `/music/bpm/*`, `/music/artist/*` (`lib/content/music.ts`, fed by the song library below).
    - Fuel: `/fuel/gels/*`, `/fuel/compare/*`, `/fuel/plan/<race>/<finish>`, `/fuel/best/*` (`lib/content/fuel.ts`).
    Every page has a minimum-data rule and 404s below it. When the catalog grows,

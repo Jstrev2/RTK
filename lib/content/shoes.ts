@@ -6,6 +6,7 @@ import { displayName, mapDbShoe, modelFamily, type DbShoe } from "@/lib/shoe-uti
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { memo } from "@/lib/memo";
 import { SITE_URL } from "@/lib/seo";
+import comparisonSearches from "@/data/shoe-compare-searches.json";
 
 /*
  * Shoe content pages generated from shoe_models: ranked collections
@@ -1075,7 +1076,8 @@ export const collectionFaq = (collection: Collection): FaqItem[] => {
 
 export const NEIGHBOURS_PER_SHOE = 6;
 
-export type Pair = { slug: string; a: ContentShoe; b: ContentShoe; distance: number };
+/** searched: a pair from data/shoe-compare-searches.json, listed first in a shoe's links. */
+export type Pair = { slug: string; a: ContentShoe; b: ContentShoe; distance: number; searched?: boolean };
 
 export type ComparisonIndex = {
   pairs: Pair[];
@@ -1095,14 +1097,39 @@ export const specDistance = (a: ContentShoe, b: ContentShoe) =>
 
 export const pairSlug = (x: string, y: string) => (x < y ? `${x}-vs-${y}` : `${y}-vs-${x}`);
 
+/** "brooks-ghost-#" matches every version of the line: brooks-ghost-17, brooks-ghost-18. */
+const lineModels = (shoes: ContentShoe[], line: string) => {
+  // Item keys are only letters, digits and hyphens, so nothing needs escaping.
+  const pattern = new RegExp(`^${line.replace("#", "\\d+")}$`);
+  return shoes.filter((shoe) => pattern.test(shoe.id));
+};
+
 const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
   const pairs = new Map<string, Pair>();
-  const add = (x: ContentShoe, y: ContentShoe) => {
+  const add = (x: ContentShoe, y: ContentShoe, searched = false) => {
     const slug = pairSlug(x.id, y.id);
-    if (pairs.has(slug)) return;
+    const existing = pairs.get(slug);
+    if (existing) {
+      if (searched) existing.searched = true;
+      return;
+    }
     const [a, b] = x.id < y.id ? [x, y] : [y, x];
-    pairs.set(slug, { slug, a, b, distance: specDistance(a, b) });
+    pairs.set(slug, { slug, a, b, distance: specDistance(a, b), ...(searched ? { searched } : {}) });
   };
+
+  // Pairs runners search for: each model of one line against the model of
+  // the other line released closest to it.
+  for (const { a: lineA, b: lineB } of comparisonSearches.pairs) {
+    const left = lineModels(shoes, lineA);
+    const right = lineModels(shoes, lineB);
+    if (!left.length || !right.length) continue;
+    const closest = (shoe: ContentShoe, others: ContentShoe[]) =>
+      others.reduce((best, other) =>
+        Math.abs(other.releasedAt - shoe.releasedAt) < Math.abs(best.releasedAt - shoe.releasedAt) ? other : best
+      );
+    for (const shoe of left) add(shoe, closest(shoe, right), true);
+    for (const shoe of right) add(shoe, closest(shoe, left), true);
+  }
 
   for (const shoe of shoes) {
     const candidates = shoes
@@ -1145,7 +1172,9 @@ const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
       byShoe.set(id, list);
     }
   }
-  for (const list of byShoe.values()) list.sort((x, y) => x.distance - y.distance);
+  for (const list of byShoe.values()) {
+    list.sort((x, y) => Number(!!y.searched) - Number(!!x.searched) || x.distance - y.distance);
+  }
 
   return {
     pairs: [...pairs.values()].sort((x, y) => x.slug.localeCompare(y.slug)),
