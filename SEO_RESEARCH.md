@@ -120,8 +120,12 @@ Semrush scores 11 to 20 (screenshots.wiki, best-seo-domains.com,
 seo-revealed.club) are link farms. Google ignores links like these, so no
 disavow file unless Search Console ever reports a manual action. In practice
 the site has no real links yet, which is why the plan targets searches with
-difficulty under 20. A Backlink Audit project is set up and was still
-collecting on December 8.
+difficulty under 20. The Backlink Audit (December 8) agrees: of 1,543
+links, 1,512 are toxic, 1,500 sit on mirror pages, 482 domains are new this
+month, and every domain scores under 20 for authority. Even the 17 domains
+it calls non-toxic are SEO-service pages and stat scrapers. The one real
+link is droprunn.ing, a shoe price site, pointing at our Diadora
+Frequenza 2 page.
 
 Sites that link to jog.fm, runrepeat.com and marathonhandbook.com but not to
 us, leaving out big media: running forums (letsrun.com, sub-3.com,
@@ -138,13 +142,17 @@ their searches (about 100 ideas in all):
 
 - The pace calculator's heading had none of the searched words. It now reads
   "Running pace calculator", says it works as a split calculator, and its
-  goal paces link the goal pages.
+  goal paces link the goal pages. The Shoe Finder's heading ("Three taps.
+  3 shoes.") had the same gap and now reads "Running shoe finder" (1,900
+  searches a month).
 - /shoes/best never said "most comfortable running shoes" (part of 19,700
   searches it ranks for). Its cushion section now points those readers to the
   max cushion lists.
 - The 2-hour half, 3:30 marathon and 10K pacing guides target the same
   searches as the new charts. Each now links its chart, and the treadmill
   incline guide links the treadmill chart.
+- Shoe pages lose to reviews with long text and video, not on structure:
+  they already link the model's next version and similar shoes.
 - Skipped: star rating markup (we have no ratings, and Google wants real
   ones), video, and "longer content" on data pages. Most suggested link
   sources are marketplaces (alibaba.com, dhgate.com).
@@ -200,7 +208,8 @@ No broken pages. What it flagged and what came of it:
 
 - Pruning or noindexing thin pages: wait for Search Console's indexing
   report, about mid-January 2027.
-- Keyword Strategy Builder was still building a plan for the domain (it
-  takes about two hours).
+- Keyword Strategy Builder was still building a plan for the domain when
+  this was written (it takes about two hours, and Semrush emails when it is
+  ready): Keyword Strategy Builder, list "runnertoolkit.com".
 - Compare positions against `data/semrush-rankings-2026-12-07.tsv` after the
   spam update settles.
