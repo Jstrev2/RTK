@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!chart) return { title: "Page Not Found", robots: { index: false, follow: true } };
   const goal = headlineGoal(chart);
   return pageMetadata({
-    title: `${chart.name} Pace Chart: Pace and Splits for Every Finish Time`,
+    title: `${chart.name.replace(/\b[a-z]/g, (c) => c.toUpperCase())} Pace Chart: Pace and Splits for Every Finish Time`,
     description: `Pace per mile and per km for every ${lower(chart)} finish from ${finishText(chart, chart.from)} to ${finishText(chart, chart.to)}, with ${splitList(chart)} splits. A ${goalName(chart, goal)} ${lower(chart)} is ${paceFor(chart, goal)}.`,
     path: `/pace-chart/${chart.race.slug}`
   });

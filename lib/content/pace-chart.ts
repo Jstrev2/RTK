@@ -41,8 +41,9 @@ export const CHARTS: ChartDef[] = [
     to: 50,
     step: 1,
     goals: [20, 25, 30, 35, 40],
+    // A 1-mile split would repeat the per-mile column.
     splits: [
-      { label: "1 mile", miles: 1 },
+      { label: "Halfway", miles: 3.107 / 2 },
       { label: "2 miles", miles: 2 }
     ],
     guides: []
@@ -55,8 +56,8 @@ export const CHARTS: ChartDef[] = [
     step: 1,
     goals: [40, 45, 50, 55, 60, 70],
     splits: [
-      { label: "1 mile", miles: 1 },
-      { label: "5K", miles: 3.107 }
+      { label: "5K", miles: 3.107 },
+      { label: "5 miles", miles: 5 }
     ],
     guides: [{ slug: "how-to-pace-a-10k", text: "How to pace a 10K" }]
   },
