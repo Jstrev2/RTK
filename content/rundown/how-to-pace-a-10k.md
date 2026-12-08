@@ -5,7 +5,7 @@ excerpt: Run the first mile 5 seconds slower than goal pace, hold goal pace thro
 tags: race-day, training
 author: Runner Toolkit
 published_at: 2026-11-24T23:05:08Z
-photo: medal-bite
+photo: bagel-coffee
 ---
 **Short answer:** Run mile 1 about 5 seconds slower than goal pace, hold goal pace to mile 5, then spend what's left. A 50:00 10K is 8:03 a mile, or 5:00 a kilometer.
 

@@ -5,7 +5,7 @@ excerpt: A rocker is a curved sole that rolls your foot forward. Most max-cushio
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-29T11:05:00Z
-photo: shoe-fitting
+photo: feet-pack
 ---
 **Short answer:** A rocker is a sole that curves up at the toe and heel so the shoe rolls forward through each step. For easy miles the [Hoka Clifton 11](/shoes/hoka-clifton-11) at $150 is the default.
 

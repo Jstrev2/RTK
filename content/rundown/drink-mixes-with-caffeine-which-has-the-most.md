@@ -5,7 +5,7 @@ excerpt: Styrkr MIX90 Caffeine has the most at 150 mg per serving. Maurten Drink
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-06T11:05:41Z
-photo: bottle-finish-clock
+photo: cup-grab-table
 ---
 **Short answer:** Styrkr MIX90 Caffeine has the most caffeine of any drink mix in our table: 150 mg, with 90 g of carbs. For a smaller dose, Maurten Drink Mix 320 CAF 100 gives 100 mg with 80 g of carbs.
 

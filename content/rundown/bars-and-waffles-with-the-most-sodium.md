@@ -5,7 +5,7 @@ excerpt: Maurten Solid 160 has the most sodium of any bar or waffle in our table
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-07T11:04:00Z
-photo: checkpoint-mountain
+photo: bottle-handoff-marines
 ---
 **Short answer:** Maurten Solid 160 has the most sodium of any bar or waffle in our table: 247 mg with 41 g of carbs, for $3. Maurten Solid C 160 is one milligram behind, and Styrkr BAR50 has 240 mg.
 

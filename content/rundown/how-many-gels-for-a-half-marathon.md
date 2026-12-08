@@ -5,7 +5,7 @@ excerpt: Two gels cover most half marathons: one at 40 minutes and one at 70. Ad
 tags: fueling, race-day, nutrition
 author: Runner Toolkit
 published_at: 2026-11-23T17:13:00+00:00
-photo: bottle-finish-clock
+photo: finish-bottle
 ---
 **Short answer:** Two gels cover most half marathons: one at 40 minutes and one at 70. Add a third if you'll be out past 2:15, and under 1:20 you can skip them.
 

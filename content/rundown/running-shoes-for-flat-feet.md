@@ -5,7 +5,7 @@ excerpt: Flat feet don't require a stability shoe. The ASICS GT-1000 15 at $100 
 tags: shoes, beginners
 author: Runner Toolkit
 published_at: 2026-11-27T11:05:00Z
-photo: elite-stride
+photo: dusty-trail-shoe
 ---
 **Short answer:** Flat feet don't require a stability shoe. If you want support, the ASICS GT-1000 15 is $100 and 9.4 oz, and a neutral trainer is fine if it feels better.
 

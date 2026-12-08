@@ -5,7 +5,7 @@ excerpt: Both cost $150 and weigh within 0.1 oz. The Ghost 18 is the safer defau
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-23T23:10:00Z
-photo: elite-stride-2
+photo: white-laces-knit
 ---
 **Short answer:** Buy the Brooks Ghost 18 for one dependable shoe on every easy run, or the Hoka Clifton 11 if you want the softest ride and stand a lot. Both are $150.
 

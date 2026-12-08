@@ -5,7 +5,7 @@ excerpt: A daily trainer for most miles plus a lighter shoe for fast days is a f
 tags: shoes, gear, training
 author: Runner Toolkit
 published_at: 2026-08-07T16:00:00+00:00
-photo: race-shoes-stride
+photo: elite-stride-2
 ---
 **Short answer:** Two pairs make a rotation: a daily trainer for about 80% of your miles and a lighter shoe for fast days. Add a third only for racing, trails or overlapping a worn-out pair.
 

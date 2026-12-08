@@ -5,7 +5,7 @@ excerpt: Heavier runners should look for a wide stable base and durable foam. Th
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-25T23:13:00Z
-photo: dusty-trail-shoe
+photo: shoes-from-above
 ---
 **Short answer:** Buy a wide-based, durable max cushion trainer. The Brooks Ghost Max 4 is $160 and 10.3 oz, and our data says its stable-neutral base suits heavier runners.
 

@@ -5,7 +5,7 @@ excerpt: An energy waffle gives 16 to 20 g of carbs and 130 to 150 calories. A g
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-03T23:04:54Z
-photo: cup-drink-boston
+photo: stockholm-drink-stride
 ---
 **Short answer:** Waffles hold 16 to 20 g of carbs each, so 60 g an hour takes about 3. Use waffles on slow long runs and gels when racing.
 

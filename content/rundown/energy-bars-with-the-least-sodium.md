@@ -5,7 +5,7 @@ excerpt: Hammer Bar has no sodium in our table, and Enervit Carbo Bar has 10 mg.
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-07T11:04:00Z
-photo: water-bottles-table
+photo: banana-bunch
 ---
 **Short answer:** Hammer Bar has 0 mg of sodium in our table, Enervit C2:1PRO Carbo Bar has 10 mg and Torq Organic Energy Bar has 24 mg. Torq is the one to buy: 34 g of carbs for $2.80, and a salt source added on the side.
 

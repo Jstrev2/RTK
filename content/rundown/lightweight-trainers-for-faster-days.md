@@ -5,7 +5,7 @@ excerpt: The Hoka Mach 7 at $145 and 8.3 oz is the default light trainer for tem
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-26T23:32:00Z
-photo: marathon-road
+photo: elite-stride-2
 ---
 **Short answer:** Buy the Hoka Mach 7 ($145, 8.3 oz, 37 mm stack, 5 mm drop) as the light shoe for tempo runs and intervals. It also works for easy miles, so it can be your only trainer.
 

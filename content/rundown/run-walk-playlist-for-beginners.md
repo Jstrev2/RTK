@@ -5,7 +5,7 @@ excerpt: Give each interval its own song. Use an upbeat song for each run and a 
 tags: music, beginners
 author: Runner Toolkit
 published_at: 2026-11-30T23:05:00Z
-photo: misty-park-run
+photo: reservoir-skyline
 ---
 **Short answer:** Use one song per interval: an upbeat song for each run and a slower song for each walk. The change in the music tells you when to switch, so you stop checking your watch.
 

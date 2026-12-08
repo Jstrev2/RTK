@@ -5,7 +5,7 @@ excerpt: Use gels for races, chews when you want to split a dose across the hour
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-01T23:05:59Z
-photo: finish-bottle
+photo: cup-grab-table
 ---
 **Short answer:** Use gels for races, chews to split a dose across the hour, and drink mix when you'd rather sip than chew. We found no study that ranks the three, so choose on logistics and what your stomach accepts.
 

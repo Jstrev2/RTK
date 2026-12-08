@@ -5,7 +5,7 @@ excerpt: Honey Stinger Caffeinated Chews (100 mg) top our chew table at 100 mg o
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-05T11:20:00Z
-photo: banana-bunch
+photo: finish-bottle
 ---
 **Short answer:** Honey Stinger Caffeinated Energy Chews (100 mg) have the most caffeine of any chew in our table: 100 mg in a 20 g carb serving. The 50 mg Honey Stinger version is the better default, because three servings an hour of the 100 mg chew is 300 mg.
 

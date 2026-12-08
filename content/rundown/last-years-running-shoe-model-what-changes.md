@@ -5,7 +5,7 @@ excerpt: Between versions our data shows the same stack and drop and weight shif
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-26T23:31:00Z
-photo: race-shoes-stride
+photo: muddy-trail-shoe
 ---
 **Short answer:** Buy last year's model if it's cheaper. Across 10 version updates in our data, weight moved 0.1 oz or less and drop never changed.
 

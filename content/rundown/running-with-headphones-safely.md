@@ -5,7 +5,7 @@ excerpt: Keep volume under 80 dB, wear one earbud or open-ear headphones near tr
 tags: music, gear
 author: Runner Toolkit
 published_at: 2026-11-30T23:05:00Z
-photo: finish-joy
+photo: samba-drums-course
 ---
 **Short answer:** Run with open-ear or bone-conduction headphones, or one earbud in, at a volume where you can still hear a car. Keep it under 80 dB, and take them out at crossings and on roads with no sidewalk.
 

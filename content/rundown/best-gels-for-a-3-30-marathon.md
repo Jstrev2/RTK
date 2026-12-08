@@ -5,7 +5,7 @@ excerpt: A 3:30 marathon at 60 g of carbs an hour takes 160 g from gels. That is
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-05T23:05:13Z
-photo: water-bottles-table
+photo: night-aid-snack
 ---
 **Short answer:** A 3:30 marathon takes 160 g of carbs from gels, which is 7 gels of 25 g such as Maurten Gel 100 or 4 gels of 40 g such as Maurten Gel 160. Start the first at minute 30.
 

@@ -5,7 +5,7 @@ excerpt: Plan 60 g of carbs an hour, build toward 90 g if your stomach allows, a
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-03T11:05:00Z
-photo: checkpoint-mountain
+photo: cup-rows-volunteer
 ---
 **Short answer:** Aim for 60 g of carbs an hour in an ultra, and build toward 90 g only if your gut handles it in training. Mix gels or drink with salty real food, because six hours of sweet gels is hard to keep eating.
 

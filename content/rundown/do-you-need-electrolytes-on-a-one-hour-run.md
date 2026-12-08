@@ -5,7 +5,7 @@ excerpt: No, water is enough for most one-hour runs. Sodium starts to matter pas
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-11-25T11:05:24Z
-photo: banana-bunch
+photo: aid-handoff-paris
 ---
 **Short answer:** No. Water is enough for most runs of an hour or less. Electrolytes start to earn their place on runs over 90 minutes, in hot weather, or if you sweat heavily.
 

@@ -5,7 +5,7 @@ excerpt: The ASICS Magic Speed 5 at $160 is the half marathon pick: a full carbo
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-27T11:05:00Z
-photo: muddy-trail-shoe
+photo: trail-shoe-log
 ---
 **Short answer:** Race a half marathon in the ASICS Magic Speed 5: $160, 8.0 oz, a full carbon plate and a 39 mm stack. Your trainer is the better choice if you haven't run long in a plated shoe.
 

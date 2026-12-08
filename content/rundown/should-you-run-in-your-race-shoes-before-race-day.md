@@ -5,7 +5,7 @@ excerpt: Yes. Wear them for two or three runs, one of them 6 to 8 miles with goa
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-28T23:07:00Z
-photo: feet-pack
+photo: shoes-from-above
 ---
 **Short answer:** Yes. Run in them two or three times, once for 6 to 8 miles with some goal pace, and no more because each extra mile costs race-day foam.
 

@@ -5,7 +5,7 @@ excerpt: Tear it, squeeze it in one go, and wash it down with water, ideally at 
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-03T11:05:00Z
-photo: aid-handoff-paris
+photo: seeds-nuts-bread
 ---
 **Short answer:** Tear the packet open, squeeze the whole gel into your mouth, and follow it with water. Start at 30 to 45 minutes, then take one on a schedule you set before the run.
 

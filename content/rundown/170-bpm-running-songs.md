@@ -5,7 +5,7 @@ excerpt: 170 steps a minute is a reasonable target for many easy runs, but it co
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-23T17:12:00+00:00
-photo: night-run-party
+photo: trombone-bibs
 ---
 **Short answer:** 170 BPM suits many runners at an easy to steady pace, but it's a compromise, not a rule. Count your own cadence first and use songs within 3 to 5 BPM of it.
 

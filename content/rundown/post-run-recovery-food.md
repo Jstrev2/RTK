@@ -5,7 +5,7 @@ excerpt: After most runs, your next normal meal is the recovery food. Eat sooner
 tags: nutrition, training
 author: Runner Toolkit
 published_at: 2026-12-03T11:05:00Z
-photo: bagel-coffee
+photo: pasta-party-hall
 ---
 **Short answer:** After most runs, the next normal meal with carbs and some protein is enough. Eat within the first hour or two only if you run again within 8 hours.
 

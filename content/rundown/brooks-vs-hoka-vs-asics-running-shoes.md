@@ -5,7 +5,7 @@ excerpt: Brooks runs the highest drop and the firmest ride, Hoka the tallest sta
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-28T11:30:00Z
-photo: marathon-road
+photo: legs-grass-trail
 ---
 **Short answer:** Brooks is the safe, firmer choice with a 10 to 12 mm drop. Hoka is the tallest and softest, ASICS is the middle option at 8 mm drop, and each brand's flagship daily trainer costs $145 to $150.
 

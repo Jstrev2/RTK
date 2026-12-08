@@ -5,7 +5,7 @@ excerpt: Yes, if you usually run daily: 10 to 20 minutes at easy pace, with up t
 tags: race-day, training
 author: Runner Toolkit
 published_at: 2026-11-24T23:05:08Z
-photo: aid-cups-berlin
+photo: parkrun-start
 ---
 **Short answer:** Run 10 to 20 minutes at easy pace, or 1 to 2 miles, with up to 4 short strides. Take the day off instead if you don't normally run the day before a hard day.
 

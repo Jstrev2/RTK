@@ -5,7 +5,7 @@ excerpt: The Saucony Ride 19 matches the Pegasus 42 on price at $145 and weighs 
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-28T11:31:00Z
-photo: city-race
+photo: marathon-road
 ---
 **Short answer:** The Saucony Ride 19 is the closest alternative to the Nike Pegasus 42: $145, 9.3 oz and an 8 mm drop. For less money, the Nike Winflo 12 is $110.
 

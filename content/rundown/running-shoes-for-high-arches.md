@@ -5,7 +5,7 @@ excerpt: High arches don't need a special shoe type. The Hoka Clifton 11 at $150
 tags: shoes, beginners
 author: Runner Toolkit
 published_at: 2026-11-27T11:05:00Z
-photo: elite-stride-2
+photo: colored-laces
 ---
 **Short answer:** High arches don't call for a special shoe. Pick a cushioned neutral trainer that feels comfortable, such as the Hoka Clifton 11 at $150, 9.7 oz and 42 mm.
 

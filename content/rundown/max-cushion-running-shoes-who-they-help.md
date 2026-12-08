@@ -5,7 +5,7 @@ excerpt: Max cushion shoes suit easy and long runs, and a lab study found no spe
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-25T23:10:00Z
-photo: marathon-road
+photo: sunset-sidewalk-stride
 ---
 **Short answer:** Buy a max cushion shoe for easy and long runs, not for speed. A 2018 lab study found no running economy gain from the category, and our data shows it costs weight and money.
 

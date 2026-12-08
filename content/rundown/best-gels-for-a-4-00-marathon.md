@@ -5,7 +5,7 @@ excerpt: A 4:00 marathon at 60 g of carbs an hour takes 190 g from gels: 8 gels 
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-05T23:05:13Z
-photo: granola-bar
+photo: aid-handoff-paris
 ---
 **Short answer:** A 4:00 marathon takes 190 g of carbs from gels, which is 8 gels of 25 g or 5 gels of 40 g. Pick the gel by sodium, since 8 packets add up to anywhere from 160 to 1,680 mg.
 

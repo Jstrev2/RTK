@@ -5,7 +5,7 @@ excerpt: Most chew servings carry 19 to 25 grams of carbs, so 60 grams an hour i
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-04T11:04:00Z
-photo: water-stop-toulouse
+photo: bridge-water-station
 ---
 **Short answer:** Clif Bloks Salted is the default chew: 24 grams of carbs and 100 mg of sodium in a 30 g serving. At 60 grams an hour that is 2.5 servings, or one full pack plus half.
 

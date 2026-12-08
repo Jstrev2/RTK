@@ -5,7 +5,7 @@ excerpt: Pick the genre by the run: pop and rock for steady runs, EDM for fast r
 tags: music
 author: Runner Toolkit
 published_at: 2026-11-30T11:32:00Z
-photo: avenue-solo
+photo: finish-joy
 ---
 **Short answer:** Pick the genre by the run, then match BPM to your cadence. EDM suits fast reps, pop and rock suit steady runs, and hip-hop works at half-time on easy days.
 

@@ -5,7 +5,7 @@ excerpt: Heel drop shifts work between your calves and your knees, and the injur
 tags: shoes, training, beginners
 author: Runner Toolkit
 published_at: 2026-11-23T17:10:00+00:00
-photo: city-race
+photo: trail-shoe-log
 ---
 **Short answer:** Heel drop shifts load between your calves and your knees, and no trial shows one drop is safer. Buy within 4 mm of the drop you run in pain-free now, and change it over weeks if you change it.
 

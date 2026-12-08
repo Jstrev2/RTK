@@ -5,7 +5,7 @@ excerpt: Measure your foot in the evening, buy the size and model you already we
 tags: shoes, gear, beginners
 author: Runner Toolkit
 published_at: 2026-11-26T11:12:00Z
-photo: feet-pack
+photo: cobblestone-strides
 ---
 **Short answer:** Buy the model and size you already wear if it worked. For a new shoe, measure your foot in the evening, check the return policy first and test the pair indoors on day one.
 

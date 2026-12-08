@@ -5,7 +5,7 @@ excerpt: A song at 85 BPM matches 170 steps a minute when one foot lands on each
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-29T23:05:11Z
-photo: night-street-race
+photo: headphones-wood
 ---
 **Short answer:** Half your cadence is a usable song tempo. At 170 steps a minute, an 85 BPM track fits if one foot lands on the beat and the other between beats.
 

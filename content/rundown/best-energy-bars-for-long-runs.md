@@ -5,7 +5,7 @@ excerpt: Maurten Solid 160 is the default bar at 41.4 g of carbs and 247 mg of s
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-05T11:21:00Z
-photo: checkpoint-mountain
+photo: aid-volunteer-paris
 ---
 **Short answer:** Maurten Solid 160 is the default energy bar for long runs: 41.4 g of carbs, 247 mg of sodium and 199 calories in a 55 g bar. At 60 grams of carbs an hour, that is 1.5 bars.
 

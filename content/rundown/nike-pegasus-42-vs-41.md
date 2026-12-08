@@ -5,7 +5,7 @@ excerpt: The Pegasus 42 costs $5 more and weighs 0.1 oz less. Stack, drop and mi
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-23T23:11:00Z
-photo: feet-pack
+photo: shoe-fitting
 ---
 **Short answer:** Buy whichever Pegasus costs less. The 42 is $145 against $140 for the 41, with the same 37 mm stack, 10 mm drop and ReactX midsole.
 

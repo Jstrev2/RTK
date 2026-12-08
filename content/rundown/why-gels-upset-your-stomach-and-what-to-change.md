@@ -5,7 +5,7 @@ excerpt: Gel stomach trouble usually traces to too much sugar at once, gel stack
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-02T23:06:46Z
-photo: aid-volunteer-paris
+photo: banana-bunch
 ---
 **Short answer:** Gels upset the stomach when too much sugar arrives at once, when gel is stacked on sports drink, or when the gut hasn't practiced. Take each gel with water and build intake over several weeks.
 

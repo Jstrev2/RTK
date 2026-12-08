@@ -5,7 +5,7 @@ excerpt: Styrkr SLT07 Citrus has the most sodium of any tablet in our table at 1
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-06T23:10:00Z
-photo: aid-handoff-paris
+photo: orange-slices-road
 ---
 **Short answer:** Styrkr SLT07 Citrus is the strongest tablet in our table at 1,000 mg of sodium. The strongest capsule is Precision Fuel & Hydration at 250 mg, and SaltStick is the cheapest per milligram at 215 mg for $0.25.
 

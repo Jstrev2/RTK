@@ -5,7 +5,7 @@ excerpt: Ten gels in our table list 0 mg of sodium, from 21 g to 90 g of carbs. 
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-04T23:04:55Z
-photo: aid-cups-berlin
+photo: granola-bar
 ---
 **Short answer:** Ten gels in our table list 0 mg of sodium, with 21 to 90 g of carbs each. If you pick one, add sodium from a drink, capsule or tablet.
 

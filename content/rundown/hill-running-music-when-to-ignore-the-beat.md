@@ -5,7 +5,7 @@ excerpt: BPM matching works on flat ground. On a climb, pace slows and cadence u
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-12-01T11:05:01Z
-photo: finish-thumbs
+photo: treadmill-silhouette
 ---
 **Short answer:** Use BPM matching on flat ground and run hills by effort. Pick songs for energy on climbs, and keep the steady-BPM songs for the flat sections.
 

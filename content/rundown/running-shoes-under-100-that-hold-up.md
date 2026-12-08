@@ -5,7 +5,7 @@ excerpt: The New Balance Fresh Foam 680 v9 at $85 is the default under $100. Mos
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-28T23:05:00Z
-photo: elite-stride
+photo: shoes-drying-line
 ---
 **Short answer:** The New Balance Fresh Foam 680 v9 ($85, 9.1 oz) is the default under $100. It's soft for the price, and the 680 line is the one our data calls durable.
 

@@ -5,7 +5,7 @@ excerpt: Both cost $150 with an 8 mm drop. The Novablast 6 is lighter and suits 
 tags: shoes
 author: Runner Toolkit
 published_at: 2026-12-08T11:07:00Z
-photo: marathon-road
+photo: jogging-pair-legs
 ---
 **Short answer:** Buy the Novablast 6 if one shoe covers easy runs, long runs and some faster miles, and the Clifton 11 if it is for easy days and walking. Both are $150.
 

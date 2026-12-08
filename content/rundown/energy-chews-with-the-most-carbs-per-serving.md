@@ -5,7 +5,7 @@ excerpt: Precision Fuel & Hydration PF 60 Chew Bar has the most carbs of any che
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-06T23:10:00Z
-photo: banana-bunch
+photo: aid-table-paris
 ---
 **Short answer:** The Precision Fuel & Hydration PF 60 Chew Bar has the most carbs of any chew in our table: 60 g per 68 g packet. PowerBar PowerGel Shots have 48 g and SiS Beta Fuel Chews have 46 g.
 

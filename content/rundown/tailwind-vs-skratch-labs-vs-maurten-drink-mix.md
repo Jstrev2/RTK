@@ -5,7 +5,7 @@ excerpt: Tailwind Endurance Fuel is 25 g of carbs and 310 mg sodium a scoop. Mau
 tags: fueling, gear
 author: Runner Toolkit
 published_at: 2026-12-03T11:05:00Z
-photo: banana-bunch
+photo: banana-costume-runner
 ---
 **Short answer:** Pick Tailwind Endurance Fuel if you sweat a lot or run in heat, and Maurten Drink Mix 320 if you want 80 g of carbs a bottle with little salt. Skratch Hydration is a hydration mix with 19 g of carbs, not a fuel.
 

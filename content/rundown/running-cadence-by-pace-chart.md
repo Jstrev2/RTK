@@ -5,7 +5,7 @@ excerpt: Our Music Finder puts cadence at 177 steps a minute at a 6:00 mile and 
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-12-08T11:08:00Z
-photo: avenue-solo
+photo: headphones-wood
 ---
 **Short answer:** Our Music Finder estimates 162 steps a minute at a 10:00 mile, 168 at 8:00 and 177 at 6:00. Find your pace in the chart, pick songs at that BPM, and count your own steps to check it.
 

@@ -5,7 +5,7 @@ excerpt: Most runners finish a 10K in under an hour and do not need a gel. Eat a
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-01T23:05:59Z
-photo: cup-drink-boston
+photo: water-stop-toulouse
 ---
 **Short answer:** No, not for most runners. A 10K under an hour needs a normal meal beforehand and water, and one gel only if you expect to run past 60 minutes.
 

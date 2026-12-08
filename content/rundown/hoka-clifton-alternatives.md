@@ -5,7 +5,7 @@ excerpt: The ASICS Novablast 6 is $150 like the Clifton 11 and weighs 0.7 oz les
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-28T11:32:00Z
-photo: muddy-trail-shoe
+photo: meadow-trail-run
 ---
 **Short answer:** The ASICS Novablast 6 is the best Hoka Clifton alternative: same $150 price, 9.0 oz against 9.7 oz, and a 41 mm stack. For a roomier fit, the Topo Phantom 4 has a wide toe box.
 

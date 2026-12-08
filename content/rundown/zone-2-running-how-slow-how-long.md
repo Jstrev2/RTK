@@ -5,7 +5,7 @@ excerpt: Zone 2 is a pace where you can talk in full sentences, roughly 60 to 75
 tags: training, beginners
 author: Runner Toolkit
 published_at: 2026-11-24T11:05:44Z
-photo: avenue-solo
+photo: drum-mallets
 ---
 **Short answer:** Zone 2 is the pace where you can speak in full sentences, usually 60 to 75% of max heart rate. Most of your runs should sit there, for 30 to 60 minutes at a time.
 

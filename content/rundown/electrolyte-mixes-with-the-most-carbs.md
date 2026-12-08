@@ -5,7 +5,7 @@ excerpt: Infinit Hydrate has the most carbs of any electrolyte product in our ta
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-07T11:04:00Z
-photo: finish-bottle
+photo: checkpoint-mountain
 ---
 **Short answer:** Infinit Hydrate has the most carbs of any electrolyte product in our table: 25 g per half-packet serving with 200 mg of sodium, $1.67. Tailwind Rapid Hydration is next at 12 g, and tablets and capsules have 4 g or less.
 

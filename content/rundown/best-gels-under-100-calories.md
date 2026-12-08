@@ -5,7 +5,7 @@ excerpt: Ten gels in our table list under 100 calories, with 19 to 24 g of carbs
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-04T23:04:55Z
-photo: toast-breakfast
+photo: finish-bottle-medal
 ---
 **Short answer:** Ten gels in our table list under 100 calories. Honey Stinger Gold Classic has the most carbs among them, 24 g for 90 calories; the lowest is UCAN Edge at 70 calories and 19 g.
 

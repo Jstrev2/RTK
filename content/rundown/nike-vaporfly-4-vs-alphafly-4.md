@@ -5,7 +5,7 @@ excerpt: The Vaporfly 4 is $260 and 6 oz, the Alphafly 4 is $285 and 7.4 oz. Buy
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-23T23:13:00Z
-photo: shoe-fitting
+photo: lake-trail-race
 ---
 **Short answer:** Buy the Vaporfly 4 if you race anything from 5K to the marathon, since it is $25 cheaper and 1.4 oz lighter. Buy the Alphafly 4 only for marathon-focused racing with the most cushion.
 

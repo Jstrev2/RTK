@@ -5,7 +5,7 @@ excerpt: Most road races allow headphones, but USATF bans them at championship e
 tags: music, race-day
 author: Runner Toolkit
 published_at: 2026-11-30T11:31:00Z
-photo: night-run-wave
+photo: night-street-race
 ---
 **Short answer:** Most road races allow headphones, but check the event rules first. Run with one ear free or bone-conduction buds, and go without in a crowded start or on open roads.
 

@@ -5,7 +5,7 @@ excerpt: Eight caffeinated gels in our table also carry 100 mg of sodium or more
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-04T11:04:00Z
-photo: finish-bottle-medal
+photo: chewy-granola-bar
 ---
 **Short answer:** Eight caffeinated gels carry 100 mg of sodium or more. The Neversecond C30+ is the default: 30 g of carbs, 75 mg of caffeine and 200 mg of sodium in one packet.
 

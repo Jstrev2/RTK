@@ -5,7 +5,7 @@ excerpt: Näak Boost Gel 30 and Neversecond C30 carry 30 g of carbs; SiS Beta Fu
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-04T23:04:55Z
-photo: aid-handoff-paris
+photo: aid-bananas
 ---
 **Short answer:** SiS Beta Fuel has the most carbs per gel at 41 g. Neversecond C30 has the most sodium of the standard versions at 200 mg, and Näak Boost Gel 30 sits between them at 125 mg.
 

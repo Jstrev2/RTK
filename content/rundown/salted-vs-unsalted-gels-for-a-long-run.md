@@ -5,7 +5,7 @@ excerpt: Under 90 minutes, an unsalted gel is fine. Past 90 minutes or in heat, 
 tags: fueling, training
 author: Runner Toolkit
 published_at: 2026-12-05T23:05:13Z
-photo: water-stop-toulouse
+photo: water-over-head
 ---
 **Short answer:** Run under 90 minutes in mild weather and any gel works, salted or not. Past 90 minutes or in heat, choose a gel with 100 mg of sodium or more, or pair a low-sodium gel with a drink or tablet.
 

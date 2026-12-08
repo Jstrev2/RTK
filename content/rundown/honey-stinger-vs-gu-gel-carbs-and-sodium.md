@@ -5,7 +5,7 @@ excerpt: Honey Stinger gels carry 24 g of carbs and 45 to 100 mg of sodium. GU g
 tags: fueling
 author: Runner Toolkit
 published_at: 2026-12-04T23:04:55Z
-photo: aid-volunteer-paris
+photo: nyc-volunteers-cups
 ---
 **Short answer:** Honey Stinger gels have 24 g of carbs; GU gels have 21 to 24 g. GU Energy Gel has 60 mg of sodium against 50 mg for Honey Stinger Classic, so pick on caffeine and sodium, not carbs.
 

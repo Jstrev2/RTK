@@ -5,7 +5,7 @@ excerpt: The belt sets your speed, so pick songs for energy and variety, not exa
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-30T23:05:00Z
-photo: reservoir-skyline
+photo: night-run-wave
 ---
 **Short answer:** Pick treadmill songs for energy, not exact BPM, because the belt sets your pace. Change songs when the workout changes, and put the hardest block on your highest-energy tracks.
 

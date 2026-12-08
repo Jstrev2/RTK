@@ -5,7 +5,7 @@ excerpt: Pick songs near your easy cadence, usually 160 to 170 BPM, or half-time
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-30T11:30:00Z
-photo: night-run-party
+photo: roadside-mariachi
 ---
 **Short answer:** Use songs near your easy cadence, often 160 to 170 BPM, or half-time tracks at 80 to 85 BPM. Fast, loud music pulls pace and heart rate up, which turns an easy run into a moderate one.
 

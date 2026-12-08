@@ -5,7 +5,7 @@ excerpt: Glucose alone absorbs at about 60 grams an hour. Adding fructose, usual
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-02T23:06:46Z
-photo: toast-breakfast
+photo: bottle-finish-clock
 ---
 **Short answer:** Glucose alone absorbs at about 60 grams an hour. Adding fructose, usually at 2 parts glucose to 1 part fructose, lifts that ceiling to about 90 grams, which matters only on long races.
 

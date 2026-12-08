@@ -5,7 +5,7 @@ excerpt: Switch to zero drop over 6 to 8 weeks, starting with one easy run a wee
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-26T23:30:00Z
-photo: shoe-fitting
+photo: elite-stride
 ---
 **Short answer:** Spend 6 to 8 weeks moving into zero drop, one easy run a week at first. Start in a cushioned shoe like the Altra Torin 9 ($150, 10.1 oz, 30 mm stack), not a thin one.
 

@@ -5,7 +5,7 @@ excerpt: Take 30 to 60 grams of carbs an hour on runs over 90 minutes. Go to 90 
 tags: fueling, training
 author: Runner Toolkit
 published_at: 2026-12-01T23:05:59Z
-photo: checkpoint-mountain
+photo: race-kit-flatlay
 ---
 **Short answer:** Take 30 to 60 grams of carbs an hour on runs over 90 minutes. Move to 90 grams only past 2.5 hours, with a two-sugar fuel and weeks of practice.
 
