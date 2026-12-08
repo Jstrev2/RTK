@@ -1059,6 +1059,7 @@
 /music/workout/tempo-run
 /music/workout/warm-up
 /pace-chart
+/pace-chart/10-mile
 /pace-chart/10k
 /pace-chart/10k/1-hour
 /pace-chart/10k/35-minutes
@@ -1066,6 +1067,8 @@
 /pace-chart/10k/45-minutes
 /pace-chart/10k/50-minutes
 /pace-chart/10k/55-minutes
+/pace-chart/15k
+/pace-chart/50k
 /pace-chart/5k
 /pace-chart/5k/16-minutes
 /pace-chart/5k/17-minutes

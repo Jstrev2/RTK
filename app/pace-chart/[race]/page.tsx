@@ -30,7 +30,7 @@ const goalName = (chart: ChartDef, minutes: number) =>
 
 /** The goal most people search for: the 2-hour half, the 4-hour marathon. */
 const headlineGoal = (chart: ChartDef) =>
-  ({ "5k": 30, "10k": 60, "half-marathon": 120, marathon: 240 })[chart.race.slug] ?? chart.goals[0];
+  ({ "5k": 30, "10k": 60, "15k": 90, "10-mile": 90, "half-marathon": 120, marathon: 240, "50k": 360 })[chart.race.slug] ?? chart.goals[0];
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const chart = findChart((await params).race);
@@ -64,8 +64,7 @@ export default async function RacePaceChartPage({ params }: Props) {
           />
           <h1>{chart.name} pace chart</h1>
           <p className="page-hero-sub">
-            A {lower(chart)} is{" "}
-            {chart.race.miles.toFixed(1)} miles. Every finish from {finishText(chart, chart.from)} to{" "}
+            {chart.distance ?? `A ${lower(chart)} is ${chart.race.miles.toFixed(1)} miles.`} Every finish from {finishText(chart, chart.from)} to{" "}
             {finishText(chart, chart.to)} in{" "}
             {stepWords(chart.step)} steps, with the pace per mile and per kilometer and your time at{" "}
             {splitList(chart)}. A {goalName(chart, goal)}{" "}
@@ -120,14 +119,18 @@ export default async function RacePaceChartPage({ params }: Props) {
       </section>
 
       <section className="section container prose-block">
-        <h2>Every split for one goal</h2>
-        <div className={`chips ${s.jump}`}>
-          {goalsFor(chart).map((g) => (
-            <Link key={g.slug} className="chip" href={goalPath(g)}>
-              {fullGoalName(g)}
-            </Link>
-          ))}
-        </div>
+        {goalsFor(chart).length ? (
+          <>
+            <h2>Every split for one goal</h2>
+            <div className={`chips ${s.jump}`}>
+              {goalsFor(chart).map((g) => (
+                <Link key={g.slug} className="chip" href={goalPath(g)}>
+                  {fullGoalName(g)}
+                </Link>
+              ))}
+            </div>
+          </>
+        ) : null}
         <h2>How to use it</h2>
         <p>
           The splits assume the same pace from start to finish. Write the ones for your goal on your hand or set

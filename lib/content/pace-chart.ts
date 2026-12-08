@@ -25,10 +25,18 @@ export type ChartDef = {
   splits: Split[];
   /** Guides worth reading next, by slug and link text. */
   guides: { slug: string; text: string }[];
+  /** The opening line about the distance, when "A <race> is <n> miles." reads wrong. */
+  distance?: string;
 };
 
+/* Distances with a chart but no fuel planner. */
+const CHART_ONLY_RACES: RaceDef[] = [
+  { slug: "15k", label: "15K", short: "15K", miles: 9.321, min: 40, max: 120, start: 80 },
+  { slug: "10-mile", label: "10-mile race", short: "10 mi", miles: 10, min: 45, max: 160, start: 90 }
+];
+
 const race = (slug: string) => {
-  const def = findRaceDef(slug);
+  const def = findRaceDef(slug) ?? CHART_ONLY_RACES.find((r) => r.slug === slug);
   if (!def) throw new Error(`No race ${slug}`);
   return def;
 };
@@ -60,6 +68,36 @@ export const CHARTS: ChartDef[] = [
       { label: "5 miles", miles: 5 }
     ],
     guides: [{ slug: "how-to-pace-a-10k", text: "How to pace a 10K" }]
+  },
+  {
+    // "15k to miles" is most of what this page answers (runhive.com's 15K chart).
+    race: race("15k"),
+    name: "15K",
+    from: 45,
+    to: 105,
+    step: 1,
+    goals: [60, 75, 90],
+    splits: [
+      { label: "5K", miles: 3.107 },
+      { label: "5 miles", miles: 5 },
+      { label: "10K", miles: 6.214 }
+    ],
+    guides: []
+  },
+  {
+    race: race("10-mile"),
+    name: "10-mile",
+    from: 55,
+    to: 150,
+    step: 5,
+    goals: [70, 80, 90, 100, 120],
+    splits: [
+      { label: "5K", miles: 3.107 },
+      { label: "5 miles", miles: 5 },
+      { label: "10K", miles: 6.214 }
+    ],
+    guides: [],
+    distance: "Ten miles is 16.1 km."
   },
   {
     race: race("half-marathon"),
@@ -94,8 +132,29 @@ export const CHARTS: ChartDef[] = [
       { slug: "marathon-pace-for-a-3-30-finish", text: "Marathon pace for a 3:30 finish" },
       { slug: "how-many-gels-for-a-marathon", text: "How many gels for a marathon" }
     ]
+  },
+  {
+    // "50k to miles": 18,100 US searches a month, keyword difficulty 24.
+    race: race("50k"),
+    name: "50K",
+    from: 180,
+    to: 540,
+    step: 10,
+    goals: [240, 300, 360, 420, 480],
+    splits: [
+      { label: "10 miles", miles: 10 },
+      { label: "Halfway", miles: 31.069 / 2 },
+      { label: "Marathon", miles: 26.219 }
+    ],
+    guides: [{ slug: "how-many-gels-for-a-marathon", text: "How many gels for a marathon" }]
   }
 ];
+
+/** The four races the all-paces, treadmill and same-effort tables show. */
+export const CORE_CHARTS = CHARTS.filter((chart) => ["5k", "10k", "half-marathon", "marathon"].includes(chart.race.slug));
+
+/** Races with a /fuel/plan page for each finish time. */
+const hasFuelPlans = (chart: ChartDef) => chart.race.slug !== "5k" && Boolean(findRaceDef(chart.race.slug));
 
 export const findChart = (slug: string) => CHARTS.find((chart) => chart.race.slug === slug);
 
@@ -145,7 +204,7 @@ export const chartRows = (chart: ChartDef): ChartRow[] => {
       splits: chart.splits.map((split) => clockSeconds(secondsPerMile * split.miles)),
       goal: chart.goals.includes(minutes),
       fuelPath:
-        chart.race.slug !== "5k" && fuelTimes.has(minutes)
+        hasFuelPlans(chart) && fuelTimes.has(minutes)
           ? `/fuel/plan/${chart.race.slug}/${finishSlug(minutes)}`
           : null
     });
@@ -177,7 +236,7 @@ export const paceRows = (): PaceRow[] => {
       perMile: clockSeconds(seconds),
       perKm: clockSeconds(seconds / KM_PER_MILE),
       mph: (3600 / seconds).toFixed(1),
-      finishes: CHARTS.map((chart) => clockSeconds(seconds * chart.race.miles)),
+      finishes: CORE_CHARTS.map((chart) => clockSeconds(seconds * chart.race.miles)),
       goal: seconds % 60 === 0
     });
   }
@@ -283,14 +342,14 @@ export const goalCheckpoints = (goal: Goal) =>
  * the longer the jump, the more optimistic.
  */
 export const equivalents = (goal: Goal) =>
-  CHARTS.filter((chart) => chart !== goal.chart).map((chart) => ({
+  CORE_CHARTS.filter((chart) => chart !== goal.chart).map((chart) => ({
     chart,
     time: clockSeconds(goal.minutes * 60 * Math.pow(chart.race.miles / goal.chart.race.miles, 1.06))
   }));
 
 /** /fuel/plan page for the goal, when there is one (not for the 5K). */
 export const goalFuelPath = (goal: Goal) =>
-  goal.chart.race.slug !== "5k" && planTimesFor(goal.chart.race).includes(goal.minutes)
+  hasFuelPlans(goal.chart) && planTimesFor(goal.chart.race).includes(goal.minutes)
     ? `/fuel/plan/${goal.chart.race.slug}/${finishSlug(goal.minutes)}`
     : null;
 
@@ -319,7 +378,7 @@ export const treadmillRows = (): TreadmillRow[] => {
       kmh: (mph * KM_PER_MILE).toFixed(1),
       perMile: clockSeconds(seconds),
       perKm: clockSeconds(seconds / KM_PER_MILE),
-      finishes: CHARTS.map((chart) => clockSeconds(seconds * chart.race.miles)),
+      finishes: CORE_CHARTS.map((chart) => clockSeconds(seconds * chart.race.miles)),
       whole: tenths % 10 === 0
     });
   }

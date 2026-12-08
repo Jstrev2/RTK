@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
-import { CHARTS, treadmillRows } from "@/lib/content/pace-chart";
+import { CORE_CHARTS as CHARTS, treadmillRows } from "@/lib/content/pace-chart";
 import { ChartCrumbs, ChartNav } from "../pace-chart-ui";
 import s from "../pace-chart.module.css";
 
