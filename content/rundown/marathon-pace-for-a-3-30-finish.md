@@ -13,7 +13,7 @@ photo: marathon-pack
 
 A marathon is 26.2188 miles. A 3:30:00 finish is 12,600 seconds, and 12,600 divided by 26.2188 is 480.6 seconds, or 8:00.6 a mile. A kilometer takes 4:58.
 
-Use 8:00 on the watch. That finishes 15 seconds inside the goal and leaves a little for water stops. The [pace calculator](/tools/pace-calculator) prints a card for any other goal.
+Use 8:00 on the watch. That finishes 15 seconds inside the goal and leaves a little for water stops. The [3:30 marathon pace chart](/pace-chart/marathon/3-30) has every mile and kilometer split.
 
 ## Splits at 8:00 a mile
 

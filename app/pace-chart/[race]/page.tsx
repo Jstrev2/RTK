@@ -18,7 +18,9 @@ const lower = (chart: ChartDef) => (chart.race.slug === "half-marathon" ? "half 
 
 /** "10K, halfway and 20 miles" */
 const splitList = (chart: ChartDef) => {
-  const labels = chart.splits.map((split) => (split.label === "Halfway" ? "halfway" : split.label));
+  const labels = chart.splits.map((split) =>
+    split.label === "Halfway" ? "halfway" : split.label === "Marathon" ? "the marathon mark" : split.label
+  );
   return labels.length > 1 ? `${labels.slice(0, -1).join(", ")} and ${labels[labels.length - 1]}` : labels[0];
 };
 
@@ -133,7 +135,8 @@ export default async function RacePaceChartPage({ params }: Props) {
         ) : null}
         <h2>How to use it</h2>
         <p>
-          The splits assume the same pace from start to finish. Write the ones for your goal on your hand or set
+          The pace in each row is the average pace for the whole race, and the splits assume you hold it from start
+          to finish. Write the ones for your goal on your hand or set
           them as laps on your watch, and you&apos;ll know at each checkpoint whether you&apos;re ahead or behind.
           {hasFuel ? " The Plan links show how many gels that finish time takes and when to take them." : ""}
         </p>

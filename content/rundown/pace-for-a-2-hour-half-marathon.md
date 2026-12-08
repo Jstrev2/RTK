@@ -18,7 +18,7 @@ The half marathon is 13.1094 miles. Running 9:09 a mile gives 1:59:57, so you ha
 - 10 miles: 1:31:30.
 - 13.1 miles: 1:59:57.
 
-The [pace calculator](/tools/pace-calculator) builds a split card for any goal.
+Every mile and kilometer split is on the [2-hour half marathon pace chart](/pace-chart/half-marathon/2-hours), and the [pace calculator](/tools/pace-calculator) builds a split card for any other goal.
 
 ## A 10K near 59:20 predicts a 2-hour half
 

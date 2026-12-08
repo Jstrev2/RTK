@@ -35,7 +35,7 @@ const SECTION_NOTES: Record<string, string> = {
   "Speed Work Shoes": "Lighter and snappier for tempo runs and intervals.",
   "Race Day Shoes": "Built to go fast once. Expect less durability for the money.",
   "By support": "Neutral if your arch holds its own, stability if it collapses inward.",
-  "By cushion and drop": "How much foam sits under you, and how far your heel sits above your toes.",
+  "By cushion and drop": "How much foam sits under you, and how far your heel sits above your toes. Looking for the most comfortable running shoes? Start with the max cushion lists.",
   "By fit": "Foot shape, body weight and how you land.",
   "By budget": "List prices, so a sale only makes these better.",
   "New releases": "Shoes that came out in the last 12 months.",

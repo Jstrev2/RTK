@@ -18,7 +18,7 @@ A 10K is 6.2137 miles. Divide your goal time by that number to get the mile pace
 - 60:00 is 9:39 a mile, 6:00 a kilometer.
 - 70:00 is 11:16 a mile, 7:00 a kilometer.
 
-The [pace calculator](/tools/pace-calculator) prints a split card for any other goal, and the [pace guide for a 2-hour half](/rundown/pace-for-a-2-hour-half-marathon) shows the same method over a longer distance.
+The [10K pace chart](/pace-chart/10k) lists every finish time, the [pace calculator](/tools/pace-calculator) prints a split card for any other goal, and the [pace guide for a 2-hour half](/rundown/pace-for-a-2-hour-half-marathon) shows the same method over a longer distance.
 
 ## Start 5 seconds slow, not fast
 

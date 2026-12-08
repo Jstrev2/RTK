@@ -26,6 +26,7 @@ The two studies used different runners, different belts and different speeds. Tr
 - Easy runs: 0 or 1%. Pace matters little, so run by breathing and the talk test.
 - Tempo and race-pace work: start at 1%, hold the effort you'd hold outdoors, and accept a belt pace that may be a bit slower.
 - Hill workouts: set the grade you want and run it by effort.
+- To turn the mph on the display into minutes per mile, use the [treadmill pace chart](/pace-chart/treadmill).
 - Speed shown by the belt is no race predictor. Use a recent race on the [pace calculator](/tools/pace-calculator) to set targets.
 
 ## Why belt pace feels different

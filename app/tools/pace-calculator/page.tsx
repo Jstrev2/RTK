@@ -110,10 +110,10 @@ export default function PaceCalculatorPage() {
     <div className="tool-page tool-page-pace">
       <section className="tool-hero container">
         <span className="eyebrow">Quick utility</span>
-        <h1>Turn pace into time, and time into a plan.</h1>
+        <h1>Running pace calculator</h1>
         <p>
-          Enter a finish time or a pace to calculate splits, predict race
-          times, and convert between units.
+          Turn pace into time, and time into a plan. Enter a finish time or a
+          pace to get your splits, predict race times and convert between units.
         </p>
       </section>
 
@@ -288,17 +288,20 @@ export default function PaceCalculatorPage() {
         </p>
         <h2>Common race pace targets</h2>
         <ul>
-          <li>Sub-25 5K: 8:03 per mile</li>
-          <li>Sub-60 10K: 9:39 per mile</li>
-          <li>Sub-2:00 half marathon: 9:09 per mile</li>
-          <li>Sub-4:00 marathon: 9:09 per mile</li>
-          <li>3:00 marathon: 6:52 per mile</li>
+          <li><Link href="/pace-chart/5k/25-minutes">Sub-25 5K</Link>: 8:03 per mile</li>
+          <li><Link href="/pace-chart/10k/1-hour">Sub-60 10K</Link>: 9:39 per mile</li>
+          <li><Link href="/pace-chart/half-marathon/2-hours">Sub-2:00 half marathon</Link>: 9:09 per mile</li>
+          <li><Link href="/pace-chart/marathon/4-hours">Sub-4:00 marathon</Link>: 9:09 per mile</li>
+          <li><Link href="/pace-chart/marathon/3-hours">3:00 marathon</Link>: 6:52 per mile</li>
         </ul>
+        <p>Each one opens a page with every mile and kilometer split for that goal.</p>
         <h2>How the calculator works</h2>
         <p>
           Pick a distance and enter either a finish time or a pace. You get
           pace per mile and per kilometer, speed in mph, mile-by-mile splits,
           and predicted finish times for other distances at the same effort.
+          To use it as a split calculator, enter your goal time and read the
+          time you should see at each mile marker.
         </p>
         <h2>Why race predictions are estimates</h2>
         <p>
