@@ -21,6 +21,7 @@ export default async function MusicHubPage() {
   const artistSet = new Set(index.artists.map((a) => a.slug));
   const artistPages = [...artistSet];
   const miles = index.paces.filter((p) => p.unit === "mile");
+  const kms = index.paces.filter((p) => p.unit === "km");
 
   return (
     <main className="container">
@@ -62,6 +63,15 @@ export default async function MusicHubPage() {
             </Link>
           ))}
         </div>
+        {kms.length ? (
+          <div className="chips" style={{ marginTop: 14 }}>
+            {kms.map((p) => (
+              <Link key={p.slug} className="chip" href={`/music/pace/${p.slug}`}>
+                {p.label}
+              </Link>
+            ))}
+          </div>
+        ) : null}
       </section>
 
       <section className={styles.section} aria-labelledby="by-run">

@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const count = products.filter(collection.filter).length;
   return pageMetadata({
     title: `${collection.title} (${count} Compared)`,
-    description: `${count} products, with photos, carbs, sodium, caffeine and price per serving from each brand's own page. Search and filter the list, or plan your race.`,
+    // Named, so brands with the same count don't share a description.
+    description: `${collection.h1}, ranked: ${count} products with photos, carbs, sodium, caffeine and price per serving from each brand's own page. Filter the list or plan your race.`,
     path: `/fuel/best/${slug}`
   });
 }

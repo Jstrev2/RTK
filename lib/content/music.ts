@@ -183,10 +183,10 @@ const HUB = { name: "Running songs", path: "/music" };
 const finderLink = (params: Record<string, string | number>) =>
   "/tools/music?" + new URLSearchParams(Object.entries(params).map(([k, v]) => [k, String(v)])).toString();
 
-const relatedPaces = (index: MusicIndex, near: number) => ({
-  heading: "By pace",
+const relatedPaces = (index: MusicIndex, near: number, unit: "mile" | "km" = "mile") => ({
+  heading: unit === "mile" ? "By pace" : "By pace per km",
   links: index.paces
-    .filter((p) => p.unit === "mile")
+    .filter((p) => p.unit === unit)
     .sort((a, b) => Math.abs(a.center - near) - Math.abs(b.center - near))
     .slice(0, 6)
     .sort((a, b) => a.seconds - b.seconds)
@@ -263,7 +263,8 @@ export async function getPacePage(slug: string): Promise<MusicPageModel | null> 
     toolHref: finderLink({ pace: `${minutes}:${secs}`, unit: pace.unit === "km" ? "km" : "mi" }),
     toolLabel: "Build this playlist",
     crumbs: [HUB, { name: pace.label, path: `/music/pace/${pace.slug}` }],
-    related: [relatedPaces(index, pace.center), relatedWorkouts(index)]
+    // Both units, so the per-km pages are linked from somewhere.
+    related: [relatedPaces(index, pace.center), relatedPaces(index, pace.center, "km"), relatedWorkouts(index)]
   };
 }
 
@@ -340,7 +341,9 @@ export async function getArtistPage(slug: string): Promise<MusicPageModel | null
     related: [
       {
         heading: "More artists",
-        links: index.artists
+        // The next 12 down the list, wrapping round, so every artist page is linked from 12 others
+        // (the same top 12 everywhere left most artist pages with no links in).
+        links: [...index.artists.slice(index.artists.findIndex((a) => a.slug === slug) + 1), ...index.artists]
           .filter((a) => a.slug !== slug)
           .slice(0, 12)
           .map((a) => ({ href: `/music/artist/${a.slug}`, label: a.name }))
