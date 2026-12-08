@@ -69,6 +69,12 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] how-to-clean-running-shoes: How to clean running shoes without wrecking the foam | shoes, gear | no dryer, no washer myths
 - [x] running-shoe-weight-how-much-does-an-ounce-cost-you: Running shoe weight: how much does an ounce cost you? | shoes | what the studies estimate per 100 g
 - [x] rocker-running-shoes-explained: Rocker shoes explained | shoes | Hoka's meta-rocker and similar geometries
+- [x] asics-novablast-6-vs-hoka-clifton-11: ASICS Novablast 6 vs Hoka Clifton 11 | shoes | bouncy one-shoe trainer against the soft easy-day cruiser, specs from our data
+- [ ] Brooks Ghost 18 vs Saucony Ride 18 | shoes | the two safe neutral trainers, stack, drop, weight and price
+- [ ] ASICS Gel-Nimbus 29 vs Brooks Glycerin 23 | shoes | max cushion long-run shoes compared on weight, stack and price
+- [ ] Hoka Mach 7 vs Saucony Endorphin Speed 6 | shoes, training | a lightweight trainer against a plated speed shoe
+- [ ] ASICS GT-2000 15 vs Saucony Guide 18 | shoes | moderate stability trainers by weight and price
+- [ ] Nike Vomero 18 vs Vomero Plus | shoes | what the extra $30 buys in our data
 
 ## Music
 - [x] how-to-find-your-running-cadence: How to find your running cadence and pick songs to match | music, training | count steps for 30 seconds; BPM ranges by pace
@@ -91,6 +97,12 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] songs-for-a-9-minute-mile: Songs for a 9-minute mile | music | cadence range and picks
 - [x] songs-for-a-12-minute-mile: Songs for a 12-minute mile | music, beginners | cadence range and picks
 - [x] hill-running-music-when-to-ignore-the-beat: Hill running music: when to ignore the beat | music, training | effort over cadence on climbs
+- [x] running-cadence-by-pace-chart: Running cadence by pace: steps per minute from 6:00 to 13:00 a mile | music, training | the Music Finder pace-to-cadence chart and how to check it
+- [ ] Finish kick songs: what to play for the last mile | music, race-day | energy over BPM and when to start the kick
+- [ ] Warm-up playlist: how long and how slow | music, training | ten minutes, rising BPM
+- [ ] How to build a running playlist with the Music Finder | music, beginners | pace in, songs out, step by step
+- [ ] Why your watch cadence doesn't match the song BPM | music, gear | strides vs steps and half-time songs
+- [ ] Running playlist length: how many songs for a 5K, 10K and half marathon | music, race-day | pace, distance and song length
 
 ## Fuel
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans

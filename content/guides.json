@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-07T21:33:44.193Z",
-  "count": 127,
+  "generated": "2026-12-08T11:08:14.324Z",
+  "count": 129,
   "guides": [
+    {
+      "slug": "running-cadence-by-pace-chart",
+      "title": "Running Cadence by Pace: Steps Per Minute From 6:00 to 13:00 a Mile",
+      "excerpt": "Our Music Finder puts cadence at 177 steps a minute at a 6:00 mile and 157 at 13:00. Use the chart to pick a BPM, then check it against your own count.",
+      "tags": [
+        "music",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-08T11:08:00Z",
+      "photo": "avenue-solo",
+      "body": "**Short answer:** Our Music Finder estimates 162 steps a minute at a 10:00 mile, 168 at 8:00 and 177 at 6:00. Find your pace in the chart, pick songs at that BPM, and count your own steps to check it.\n\n## Cadence by pace, mile and kilometer\n\n- 6:00 a mile: 177 steps a minute\n- 7:00: 172\n- 8:00: 168\n- 9:00: 165\n- 10:00: 162\n- 11:00: 160\n- 12:00: 159\n- 13:00: 157\n\nFor kilometers, 4:00 is 174, 5:00 is 168, 6:00 is 163 and 7:00 is 160. The [Music Finder](/tools/music) takes any pace and returns songs at the matching BPM.\n\n## Where the numbers come from\n\nThe finder starts at about 162 steps a minute at 10:00 a mile and adds about 2.3 steps for every 1 km/h faster. It is a fit to published cadence studies of recreational runners, then rounded. It is an average, not a measurement of you.\n\n## The BPM moves less at easy paces\n\nGoing from 10:00 to 8:00 adds 6 steps a minute. Going from 8:00 to 6:00 adds 9. Between 11:00 and 13:00 the chart moves only 3 steps, so one playlist covers all easy running.\n\n## Your own count beats the chart\n\nCount your right foot for 30 seconds on a flat, steady stretch and multiply by four. The [cadence guide](/rundown/how-to-find-your-running-cadence) walks through it. If your count is more than 5 steps off the chart, use your count.\n\nHeight and stride move cadence a few steps either way, which is why the finder has a faster and slower nudge.\n\n## A chart row is a starting range\n\nTreat each number as a band of about 3 steps either side. At 9:00 that means 162 to 168, which is why a song at 165 BPM and one at 167 both work.\n\nIf your count lands below the band, the finder's slower nudge shifts the songs down. If it lands above, use the faster nudge.\n\n## Songs to pull from once you have a number\n\n- Exact match: the BPM pages, for example [165 BPM](/music/bpm/165) or [170 BPM](/music/bpm/170).\n- By pace: the [9:00 mile page](/music/pace/9-00-min-mile) or the [8:00 mile page](/music/pace/8-00-min-mile).\n- Half-time songs at half your cadence: see the [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps).\n\nSongs within 3 BPM of your number still work. For hills, ignore the chart and run by effort, as the [hill music guide](/rundown/hill-running-music-when-to-ignore-the-beat) explains."
+    },
+    {
+      "slug": "asics-novablast-6-vs-hoka-clifton-11",
+      "title": "ASICS Novablast 6 vs Hoka Clifton 11: Which Daily Trainer to Buy",
+      "excerpt": "Both cost \\$150 with an 8 mm drop. The Novablast 6 is lighter and suits one-shoe runners, and the Clifton 11 is the softer easy-day pick.",
+      "tags": [
+        "shoes"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-08T11:07:00Z",
+      "photo": "marathon-road",
+      "body": "**Short answer:** Buy the Novablast 6 if one shoe covers easy runs, long runs and some faster miles, and the Clifton 11 if it is for easy days and walking. Both are $150.\n\n## The specs are close except weight\n\n- [ASICS Novablast 6](/shoes/asics-novablast-6): $150, 9.0 oz (men's), 7.9 oz (women's), 41 mm stack, 8 mm drop. Released July 2026.\n- [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz (men's), 8.0 oz (women's), 42 mm stack, 8 mm drop. Released July 2026.\n\nBoth are neutral road shoes with maximum cushion in our data. The gap is 0.7 oz for men and 0.1 oz for women, and 1 mm of stack. Our [comparison page](/shoes/compare/asics-novablast-6-vs-hoka-clifton-11) lists every field side by side.\n\n## The Novablast 6 is the one-shoe pick\n\nOur data lists the Novablast 6 for daily training and long runs. It keeps the tall, bouncy FF Blast Max midsole of the Novablast 5 and is light for its cushion. Its listed cons are a platform that is not the most stable and an incremental update over the 5.\n\nOur data lists the Novablast 6 for runners at low, average and high cadence, so it isn't tied to one running style.\n\n## The Clifton 11 is the easy-day shoe\n\nOur data lists the Clifton 11 for daily training and recovery runs. The ride is soft, rockered and plain, and the pros we list include walking and standing all day. The listed cons are that it is not versatile at faster paces and that the midsole is ordinary EVA at this price.\n\nIf most of your miles are slow, or you are on your feet at work, that softness is the point. Our [guide to Clifton alternatives](/rundown/hoka-clifton-alternatives) covers shoes with a similar feel for less money.\n\n## Pick by what the shoe has to do\n\n- One shoe for everything: Novablast 6.\n- A second shoe for recovery days next to a firmer trainer: Clifton 11.\n- Mostly walking or standing: Clifton 11.\n- Runners who want a stable platform: neither. See [stability shoes vs neutral](/rundown/stability-shoes-vs-neutral-do-you-need-support).\n\n## Check fit before you decide\n\nSpecs this close mean fit decides it. If you can try both, take the one that doesn't squeeze your toes, in the sock you run in. Buying online is fine with a return window, as the [online buying guide](/rundown/buy-running-shoes-online-without-a-fitting) explains. The [shoe selector](/tools/shoe-selector) ranks both against your pace and foot."
+    },
     {
       "slug": "bars-and-waffles-with-the-most-sodium",
       "title": "Energy Bars and Waffles With the Most Sodium Per Serving",
