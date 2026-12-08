@@ -6,6 +6,12 @@ unchecked, or a section has fewer than five, it adds new ones at the bottom
 of that section (searches runners actually make, not already covered by a
 guide or a data page). Format: `- [ ] Working title | tags | angle`.
 
+Each unchecked topic ends with the US searches a month for its main
+wording, from Semrush in December 2026 (several wordings added up where
+noted). They are sorted most searched first, so the first unchecked topic in
+a section is the one worth most. A topic you add goes at the bottom of its
+section, without a number.
+
 One guide per question. No variations of a guide that exists: the same list
 for another product type, most instead of least, or another price or carb
 cutoff (December 2026: a run of near-identical "most sodium" and "least
@@ -70,11 +76,27 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] running-shoe-weight-how-much-does-an-ounce-cost-you: Running shoe weight: how much does an ounce cost you? | shoes | what the studies estimate per 100 g
 - [x] rocker-running-shoes-explained: Rocker shoes explained | shoes | Hoka's meta-rocker and similar geometries
 - [x] asics-novablast-6-vs-hoka-clifton-11: ASICS Novablast 6 vs Hoka Clifton 11 | shoes | bouncy one-shoe trainer against the soft easy-day cruiser, specs from our data
-- [ ] Brooks Ghost 18 vs Saucony Ride 18 | shoes | the two safe neutral trainers, stack, drop, weight and price
-- [ ] ASICS Gel-Nimbus 29 vs Brooks Glycerin 23 | shoes | max cushion long-run shoes compared on weight, stack and price
-- [ ] Hoka Mach 7 vs Saucony Endorphin Speed 6 | shoes, training | a lightweight trainer against a plated speed shoe
-- [ ] ASICS GT-2000 15 vs Saucony Guide 18 | shoes | moderate stability trainers by weight and price
-- [ ] Nike Vomero 18 vs Vomero Plus | shoes | what the extra $30 buys in our data
+- [ ] Heel lock lacing and other ways to lace running shoes | shoes, gear | heel slip, a wide forefoot, pressure on top of the foot: which lacing fixes which | 5,400/mo (plus 1,000 for "how to lace running shoes")
+- [ ] Nike Vomero 18 vs Vomero Plus | shoes | what the extra $30 buys in our data; link /shoes/compare/nike-vomero-18-vs-nike-vomero-plus | 4,250/mo across wordings
+- [ ] Hoka Bondi vs Clifton | shoes | max cushion against the daily trainer: weight, stack, price; link the compare page | 3,800/mo across wordings
+- [ ] Brooks Ghost vs Glycerin | shoes | what the step up in price and cushion buys; link the compare page | 2,900/mo
+- [ ] Brooks Adrenaline vs Glycerin | shoes | the stability trainer against the neutral max cushion shoe | 1,600/mo
+- [ ] New Balance 880 vs 1080 | shoes | daily trainer against the softer, pricier one | 1,360/mo across wordings
+- [ ] Brooks Ghost vs Adrenaline | shoes | the neutral and stability versions of one shoe: what the guide rails change | 1,300/mo
+- [ ] Hoka Clifton vs Arahi | shoes | neutral against stability with the same feel | 1,250/mo across wordings
+- [ ] Overpronation vs underpronation: what each means for your shoes | shoes | the terms, how to read the wear on old shoes, when support matters; link the stability guide; no injury treatment | 1,000/mo
+- [ ] Brooks vs On running shoes | shoes | the two lineups from our data: feel, drop, weight, price | 880/mo
+- [ ] How to break in running shoes | shoes, beginners | what still needs breaking in and what never will | 720/mo
+- [ ] Training shoes vs running shoes | shoes, gear | flat and stable for lifting, cushioned for miles; when one pair can do both | 590/mo
+- [ ] ASICS vs New Balance running shoes | shoes | the two lineups from our data | 590/mo
+- [ ] Hoka Mach 7 vs Saucony Endorphin Speed 6 | shoes, training | a lightweight trainer against a plated speed shoe | 590/mo for older versions
+- [ ] Trail running shoes vs road running shoes | shoes | lugs, rock plates and rubber; when road shoes are fine on trails | 480/mo
+- [ ] Hoka vs New Balance running shoes | shoes | the two lineups from our data | 480/mo
+- [ ] How tight should running shoes be | shoes, beginners | thumb's width at the toe, a snug heel, no pressure points | 390/mo
+- [ ] Hoka vs On running shoes | shoes | the two lineups from our data | 390/mo
+- [ ] ASICS Gel-Nimbus 29 vs Brooks Glycerin 23 | shoes | max cushion long-run shoes compared on weight, stack and price | 170/mo for the line names
+- [ ] Brooks Ghost 18 vs Saucony Ride 19 | shoes | the two safe neutral trainers, stack, drop, weight and price | 110/mo for the line names
+- [ ] ASICS GT-2000 15 vs Saucony Guide 19 | shoes | moderate stability trainers by weight and price | 20/mo
 
 ## Music
 - [x] how-to-find-your-running-cadence: How to find your running cadence and pick songs to match | music, training | count steps for 30 seconds; BPM ranges by pace
@@ -98,11 +120,14 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] songs-for-a-12-minute-mile: Songs for a 12-minute mile | music, beginners | cadence range and picks
 - [x] hill-running-music-when-to-ignore-the-beat: Hill running music: when to ignore the beat | music, training | effort over cadence on climbs
 - [x] running-cadence-by-pace-chart: Running cadence by pace: steps per minute from 6:00 to 13:00 a mile | music, training | the Music Finder pace-to-cadence chart and how to check it
-- [ ] Finish kick songs: what to play for the last mile | music, race-day | energy over BPM and when to start the kick
-- [ ] Warm-up playlist: how long and how slow | music, training | ten minutes, rising BPM
-- [ ] How to build a running playlist with the Music Finder | music, beginners | pace in, songs out, step by step
-- [ ] Why your watch cadence doesn't match the song BPM | music, gear | strides vs steps and half-time songs
-- [ ] Running playlist length: how many songs for a 5K, 10K and half marathon | music, race-day | pace, distance and song length
+- [ ] What BPM is best for running | music, training | steps a minute against song tempo, half-time songs, link the /music/bpm pages | 1,190/mo across wordings
+- [ ] Running playlist names | music | plain and funny ones, and why a name by pace helps you find it later | 320/mo across wordings
+- [ ] Running with a metronome instead of music | music, training | when a click track beats a playlist for cadence work | 210/mo
+- [ ] How to build a running playlist with the Music Finder | music, beginners | pace in, songs out, step by step | 30/mo
+- [ ] Why your watch cadence doesn't match the song BPM | music, gear | strides vs steps and half-time songs | 20/mo
+- [ ] Finish kick songs: what to play for the last mile | music, race-day | energy over BPM and when to start the kick | under 10/mo
+- [ ] Warm-up playlist: how long and how slow | music, training | ten minutes, rising BPM | under 10/mo
+- [ ] Running playlist length: how many songs for a 5K, 10K and half marathon | music, race-day | pace, distance and song length | under 10/mo
 
 ## Fuel
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans
@@ -167,30 +192,49 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 
 - [x] energy-bars-with-the-least-sodium: Energy bars with the least sodium | fueling | mg per bar from our bar data and what to pair them with
 - [x] electrolyte-mixes-with-the-most-carbs: Electrolyte mixes with the most carbs | fueling, nutrition | Tailwind Rapid Hydration and Infinit Hydrate against the zero-carb tablets
-- [ ] Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data
+- [ ] Carb loading: how much and for how many days | fueling, race-day | grams per kg, one to three days, who needs it; link the night-before guide | 4,480/mo across wordings
+- [ ] What to eat before a run | fueling, nutrition | by how long the run is and how long until you start; link the long-run guide for 90 minutes and more | 3,600/mo
+- [ ] What to eat before a 5K | fueling, race-day | a short race needs less than you think: timing and what to skip | 880/mo
+- [ ] Running on an empty stomach | nutrition, training | fasted easy runs, what the studies found, when to eat first | 650/mo across wordings
+- [ ] Coffee before running | fueling | how long before, how much, and the stomach question | 390/mo
+- [ ] Salt tablets for running: do you need them | fueling | sweat rate and sodium; link the tablet table and the sweat-rate guide | 320/mo
+- [ ] Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data; link /fuel/best/cheapest-gels | 50/mo
 
 ## Training and race day
-- [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions
-- [ ] How to run your first half marathon | training, beginners | 12 weeks, long run build, gear checklist
-- [ ] First marathon checklist | training, race-day | shoes, fuel, music, pacing in one place
-- [ ] Easy pace: how slow is slow enough? | training | talk test and heart rate
-- [ ] Tempo runs explained | training | threshold effort and how long
-- [ ] Long run pacing: why slower builds you faster | training | time on feet
-- [ ] Race day pacing: why you should start slower | race-day | negative splits and glycogen
-- [ ] Taper: what to do in the last three weeks | training, race-day | cut volume, keep intensity
-- [ ] What to wear running in 40, 50 and 60 degrees | gear, training | a layer list for each temperature, with wind and rain adjustments
-- [ ] Running in the cold: layers and what to skip | gear | the 20-degree rule
-- [ ] Running in the heat: pace adjustments and fuel | training, fueling | slow down per degree
-- [ ] Marathon pace calculator: how to choose a realistic goal | race-day, training | race equivalents, honest limits
-- [ ] Cadence drills to raise your steps per minute | training, music | small changes, metronome or playlists
-- [ ] Strides: the 20-second habit that makes you faster | training | how and when
-- [ ] Running a 5K under 30 minutes | training, beginners | pace and plan
-- [ ] Running a sub-4 marathon | training, race-day | 9:09 pace, fueling and shoes
-- [ ] Race week checklist | race-day | shoes, fuel, playlist, logistics
-- [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling
-- [ ] Running a sub-50 10K | training | 8:03 pace and the 5K marker that predicts it
-- [ ] How to run a negative split | race-day, training | first half slower, from the pace calculator
 - [x] marathon-pace-for-a-3-30-finish: Marathon pace for a 3:30 finish | race-day, training | 8:00 pace and the splits from the pace calculator
-- [ ] Running a sub-3:30 marathon | training, race-day | weekly miles, pace and fueling
-- [ ] Running a sub-1:30 half marathon | training, race-day | 6:52 pace and weekly miles
-- [ ] Running a sub-25 5K | training | 8:03 pace and the plan
+- [ ] How many miles is a 5K, and how long it takes to run one | beginners, race-day | 3.1 miles; finish times by pace from /pace-chart/5k | 137,400/mo (135,000 plus 2,400 for "how long does it take to run a 5k")
+- [ ] How to start running | beginners, training | the first two weeks, run-walk, how often, the shoes question; link the Shoe Finder | 74,000/mo
+- [ ] How many miles is a 10K, and how long it takes | beginners, race-day | 6.2 miles; finish times by pace from /pace-chart/10k | 50,400/mo across wordings
+- [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions | 27,100/mo for "couch to 5k plan"
+- [ ] Average race times: 5K, 10K, half marathon and marathon | race-day, beginners | from named race-result studies only; by age and sex where the source gives it | 20,900/mo across distances
+- [ ] How long is a half marathon, in miles and in time | race-day, beginners | 13.1 miles; typical finish times; link /pace-chart/half-marathon | 18,100/mo
+- [ ] Average mile time, and how long it takes to run a mile | beginners, training | from named sources; by age and fitness | 13,500/mo across wordings
+- [ ] How to run faster | training | the three workouts that do it and how often | 12,100/mo
+- [ ] How to increase your running cadence | training, music | small steps up, metronome or playlists; link the cadence guides | 9,900/mo
+- [ ] How to train for a 10K | training | weeks, long run, one fast session | 8,980/mo across wordings
+- [ ] Running gloves: when you need them and what to look for | gear | the temperature rule, liners vs mittens | 6,600/mo
+- [ ] Tempo runs explained | training | threshold effort and how long | 5,720/mo across wordings
+- [ ] How to breathe while running | training, beginners | nose or mouth, rhythm, side stitches | 5,400/mo
+- [ ] Boston qualifying times and the pace each one takes | race-day | the BAA standards by age and the per-mile pace; link /pace-chart/marathon | 5,400/mo
+- [ ] How to run your first half marathon | training, beginners | 12 weeks, long run build, gear checklist | 3,600/mo for "half marathon training plan for beginners"
+- [ ] Marathon training for beginners: the weeks and the long runs | training, beginners | 16 to 20 weeks, weekly miles, the longest run; link the weekly-miles guide | 3,600/mo
+- [ ] Running form: what to change and what to leave alone | training | cadence, posture, foot strike: what the research supports | 2,900/mo
+- [ ] Running warm-up: what to do in ten minutes | training | easy running, drills, strides before fast days | 2,510/mo across wordings
+- [ ] Running in the cold: layers and what to skip | gear | the 20-degree rule | 1,300/mo
+- [ ] Strides: the 20-second habit that makes you faster | training | how and when | 1,000/mo
+- [ ] How to run a negative split | race-day, training | first half slower, from the pace calculator | 1,000/mo
+- [ ] Running at night | gear, training | lights, reflective gear, routes | 1,000/mo
+- [ ] Running a sub-4 marathon | training, race-day | 9:09 pace, fueling and shoes | 800/mo across wordings
+- [ ] Taper: what to do in the last three weeks | training, race-day | cut volume, keep intensity | 590/mo
+- [ ] Running in the heat: pace adjustments and fuel | training, fueling | slow down per degree | 480/mo
+- [ ] Running a 5K under 30 minutes | training, beginners | pace and plan | 210/mo
+- [ ] Easy pace: how slow is slow enough? | training | talk test and heart rate | 190/mo across wordings
+- [ ] First marathon checklist | training, race-day | shoes, fuel, music, pacing in one place | 110/mo
+- [ ] Long run pacing: why slower builds you faster | training | time on feet | 110/mo
+- [ ] What to wear running in 40, 50 and 60 degrees | gear, training | a layer list for each temperature, with wind and rain adjustments | 90/mo across wordings
+- [ ] Running a sub-50 10K | training | 8:03 pace and the 5K marker that predicts it | 50/mo
+- [ ] Running a sub-25 5K | training | 8:03 pace and the plan | 40/mo
+- [ ] Running a sub-1:30 half marathon | training, race-day | 6:52 pace and weekly miles | 20/mo
+- [ ] Marathon pace calculator: how to choose a realistic goal | race-day, training | race equivalents, honest limits | 20/mo
+- [ ] Running a sub-1:45 half marathon | training, race-day | 8:00 pace, weekly miles and fueling | 10/mo
+- [ ] Race week checklist | race-day | shoes, fuel, playlist, logistics | under 10/mo
