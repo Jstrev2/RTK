@@ -31,11 +31,9 @@ export default async function ShoeFinderPage({
       <section className="page-hero shoe-finder-hero">
         <div className="container">
           <span className="eyebrow">Shoe Finder</span>
-          <h1>
-            Three taps. <span className="hi">3</span> shoes.
-          </h1>
+          <h1>Running shoe finder</h1>
           <p className="page-hero-sub">
-            Out of {shoes.length} current road shoes. Rather browse?{" "}
+            Three taps, three shoes, out of {shoes.length} current road shoes. Rather browse?{" "}
             <Link className="text-link" href="/shoes">
               See every shoe
             </Link>
