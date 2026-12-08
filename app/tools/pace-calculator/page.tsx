@@ -283,7 +283,8 @@ export default function PaceCalculatorPage() {
           <Link href="/pace-chart/5k">5K</Link>, <Link href="/pace-chart/10k">10K</Link>,{" "}
           <Link href="/pace-chart/half-marathon">half marathon</Link> and{" "}
           <Link href="/pace-chart/marathon">marathon</Link>. Or{" "}
-          <Link href="/pace-chart">every pace from 5:00 to 15:00 a mile</Link> at all four.
+          <Link href="/pace-chart">every pace from 5:00 to 15:00 a mile</Link> at all four. On a treadmill, the{" "}
+          <Link href="/pace-chart/treadmill">treadmill pace chart</Link> turns mph into pace.
         </p>
         <h2>Common race pace targets</h2>
         <ul>

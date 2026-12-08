@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { pageMetadata } from "@/lib/seo";
-import { CHARTS, chartRows, findChart, finishText, paceFor, type ChartDef } from "@/lib/content/pace-chart";
+import { CHARTS, chartRows, findChart, finishText, goalName as fullGoalName, goalPath, goalsFor, paceFor, type ChartDef } from "@/lib/content/pace-chart";
 import { ChartCrumbs, ChartNav } from "../pace-chart-ui";
 import s from "../pace-chart.module.css";
 
@@ -120,6 +120,14 @@ export default async function RacePaceChartPage({ params }: Props) {
       </section>
 
       <section className="section container prose-block">
+        <h2>Every split for one goal</h2>
+        <div className={`chips ${s.jump}`}>
+          {goalsFor(chart).map((g) => (
+            <Link key={g.slug} className="chip" href={goalPath(g)}>
+              {fullGoalName(g)}
+            </Link>
+          ))}
+        </div>
         <h2>How to use it</h2>
         <p>
           The splits assume the same pace from start to finish. Write the ones for your goal on your hand or set

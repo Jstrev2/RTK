@@ -37,7 +37,8 @@ export function ChartCrumbs({ crumbs }: { crumbs: Crumb[] }) {
 export function ChartNav({ current }: { current: string | null }) {
   const items = [
     { path: "/pace-chart", label: "Every pace" },
-    ...CHARTS.map((chart) => ({ path: `/pace-chart/${chart.race.slug}`, label: chart.name }))
+    ...CHARTS.map((chart) => ({ path: `/pace-chart/${chart.race.slug}`, label: chart.name })),
+    { path: "/pace-chart/treadmill", label: "Treadmill" }
   ];
   return (
     <nav className={`chips ${s.jump}`} aria-label="Pace charts">

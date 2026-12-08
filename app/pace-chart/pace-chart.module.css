@@ -72,3 +72,54 @@
   background: transparent;
   font-weight: 700;
 }
+
+/* Goal pages: the four numbers to remember, then two split tables. */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 22px;
+}
+
+.facts div {
+  border: 2px solid var(--asphalt);
+  border-radius: var(--r-md);
+  padding: 12px 14px;
+  background: var(--paper);
+}
+
+.facts dt {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.facts dd {
+  margin: 4px 0 0;
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.twoTables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 600px) {
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .facts dd {
+    font-size: 1.25rem;
+  }
+
+  .twoTables {
+    gap: 10px;
+  }
+}

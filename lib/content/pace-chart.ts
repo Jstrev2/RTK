@@ -183,3 +183,145 @@ export const paceRows = (): PaceRow[] => {
   }
   return rows;
 };
+
+// ---------------------------------------------------------------------------
+// Goal pages: /pace-chart/<race>/<goal>, one finish time with every split.
+// Semrush, December 2026: "3 hour marathon pace" and "4 hour marathon pace"
+// 3,600 US searches a month each, "2 hour half marathon pace" 2,900, "3:30
+// marathon pace" 1,900, "5 hour marathon pace" 1,600, "20 minute 5k pace"
+// 880, and most goals below between 100 and 700, nearly all at keyword
+// difficulty under 20. The list follows those searches.
+// ---------------------------------------------------------------------------
+
+const GOAL_MINUTES: Record<string, number[]> = {
+  "5k": [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 35, 40],
+  "10k": [35, 40, 45, 50, 55, 60],
+  "half-marathon": [80, 85, 90, 95, 100, 105, 110, 115, 120, 130, 135, 140, 150, 180],
+  marathon: [150, 165, 170, 175, 180, 185, 190, 195, 200, 205, 210, 215, 220, 225, 230, 240, 255, 270, 285, 300, 330, 360]
+};
+
+export type Goal = { chart: ChartDef; minutes: number; slug: string };
+
+/** 25 -> "25-minutes", 60 -> "1-hour", 240 -> "4-hours", 210 -> "3-30". */
+export const goalSlug = (minutes: number) => {
+  if (minutes < 60) return `${minutes}-minutes`;
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  if (m) return `${h}-${m.toString().padStart(2, "0")}`;
+  return h === 1 ? "1-hour" : `${h}-hours`;
+};
+
+export const GOALS: Goal[] = CHARTS.flatMap((chart) =>
+  (GOAL_MINUTES[chart.race.slug] ?? []).map((minutes) => ({ chart, minutes, slug: goalSlug(minutes) }))
+);
+
+export const findGoal = (race: string, slug: string) =>
+  GOALS.find((goal) => goal.chart.race.slug === race && goal.slug === slug);
+
+export const goalsFor = (chart: ChartDef) => GOALS.filter((goal) => goal.chart === chart);
+
+export const goalPath = (goal: Goal) => `/pace-chart/${goal.chart.race.slug}/${goal.slug}`;
+
+/** The goal page for a race and finish time, if there is one. */
+export const goalPathFor = (chart: ChartDef, minutes: number) => {
+  const goal = GOALS.find((g) => g.chart === chart && g.minutes === minutes);
+  return goal ? goalPath(goal) : null;
+};
+
+const raceWords = (chart: ChartDef) => (chart.race.slug === "half-marathon" ? "half marathon" : chart.race.label);
+
+/** "25-minute 5K", "1-hour 10K", "3:30 marathon", "2-hour half marathon". */
+export const goalName = (goal: Goal) => {
+  const { minutes } = goal;
+  const time =
+    minutes < 60 ? `${minutes}-minute` : minutes % 60 ? finishText(goal.chart, minutes) : `${minutes / 60}-hour`;
+  return `${time} ${raceWords(goal.chart)}`;
+};
+
+/** For titles: "25 Minute 5K", "3:30 Marathon", "2 Hour Half Marathon". */
+export const goalTitle = (goal: Goal) =>
+  goalName(goal)
+    .replace("-", " ")
+    .replace(/\b[a-z]/g, (c) => c.toUpperCase());
+
+export const secondsPerMile = (goal: Goal) => (goal.minutes * 60) / goal.chart.race.miles;
+
+export const perKm = (goal: Goal) => clockSeconds(secondsPerMile(goal) / KM_PER_MILE);
+
+/** Treadmill speed for the pace, to one decimal: "6.6". */
+export const mphFor = (goal: Goal) => (3600 / secondsPerMile(goal)).toFixed(1);
+
+export type GoalSplit = { label: string; time: string };
+
+/** Elapsed time at every mile, then the finish. */
+export const mileSplits = (goal: Goal): GoalSplit[] => {
+  const pace = secondsPerMile(goal);
+  const whole = Math.floor(goal.chart.race.miles);
+  const rows = Array.from({ length: whole }, (_, i) => ({ label: `Mile ${i + 1}`, time: clockSeconds(pace * (i + 1)) }));
+  rows.push({ label: `Finish (${goal.chart.race.miles.toFixed(1)})`, time: clockSeconds(goal.minutes * 60) });
+  return rows;
+};
+
+/** Elapsed time every kilometer on the 5K and 10K, every 5 km on the longer races. */
+export const kmSplits = (goal: Goal): GoalSplit[] => {
+  const km = goal.chart.race.miles * KM_PER_MILE;
+  const step = km < 11 ? 1 : 5;
+  const perKmSeconds = (goal.minutes * 60) / km;
+  const rows: GoalSplit[] = [];
+  for (let at = step; at < km - 0.05; at += step) rows.push({ label: `${at} km`, time: clockSeconds(perKmSeconds * at) });
+  rows.push({ label: `Finish (${km.toFixed(1)} km)`, time: clockSeconds(goal.minutes * 60) });
+  return rows;
+};
+
+/** The chart's own splits for this goal: "10K in 56:53". */
+export const goalCheckpoints = (goal: Goal) =>
+  goal.chart.splits.map((split) => ({ label: split.label, time: clockSeconds(secondsPerMile(goal) * split.miles) }));
+
+/**
+ * The same effort at the other distances, from Riegel's formula (time grows
+ * with distance to the power 1.06). It assumes training for the distance, so
+ * the longer the jump, the more optimistic.
+ */
+export const equivalents = (goal: Goal) =>
+  CHARTS.filter((chart) => chart !== goal.chart).map((chart) => ({
+    chart,
+    time: clockSeconds(goal.minutes * 60 * Math.pow(chart.race.miles / goal.chart.race.miles, 1.06))
+  }));
+
+/** /fuel/plan page for the goal, when there is one (not for the 5K). */
+export const goalFuelPath = (goal: Goal) =>
+  goal.chart.race.slug !== "5k" && planTimesFor(goal.chart.race).includes(goal.minutes)
+    ? `/fuel/plan/${goal.chart.race.slug}/${finishSlug(goal.minutes)}`
+    : null;
+
+/** Guides written about one goal, by race and finish time. */
+export const GOAL_GUIDES: Record<string, { slug: string; text: string }> = {
+  "marathon/210": { slug: "marathon-pace-for-a-3-30-finish", text: "Marathon pace for a 3:30 finish: the plan" },
+  "half-marathon/120": { slug: "pace-for-a-2-hour-half-marathon", text: "What a 2-hour half marathon takes" }
+};
+
+// ---------------------------------------------------------------------------
+// Treadmill chart: /pace-chart/treadmill. "treadmill pace chart" 8,100 US
+// searches a month (difficulty 17), "mph to minutes per mile" 2,900,
+// "treadmill pace conversion" 1,900, "minutes per mile to mph" 1,300.
+// ---------------------------------------------------------------------------
+
+export type TreadmillRow = { mph: string; kmh: string; perMile: string; perKm: string; finishes: string[]; whole: boolean };
+
+/** 3.0 to 12.0 mph in tenths: a brisk walk to a 5:00 mile. */
+export const treadmillRows = (): TreadmillRow[] => {
+  const rows: TreadmillRow[] = [];
+  for (let tenths = 30; tenths <= 120; tenths += 1) {
+    const mph = tenths / 10;
+    const seconds = 3600 / mph;
+    rows.push({
+      mph: mph.toFixed(1),
+      kmh: (mph * KM_PER_MILE).toFixed(1),
+      perMile: clockSeconds(seconds),
+      perKm: clockSeconds(seconds / KM_PER_MILE),
+      finishes: CHARTS.map((chart) => clockSeconds(seconds * chart.race.miles)),
+      whole: tenths % 10 === 0
+    });
+  }
+  return rows;
+};
