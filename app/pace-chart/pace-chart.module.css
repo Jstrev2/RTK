@@ -1,0 +1,74 @@
+.jump {
+  margin: 0 0 8px;
+}
+
+.jump a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.jump a[aria-current="page"] {
+  background: var(--asphalt);
+  border-color: var(--asphalt);
+  color: var(--volt);
+}
+
+.table {
+  min-width: 0;
+}
+
+.table th,
+.table td {
+  white-space: nowrap;
+}
+
+.goal td,
+.goal th {
+  font-weight: 800;
+}
+
+.fuel {
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .table th,
+  .table td {
+    padding: 10px 9px;
+    font-size: 0.9rem;
+  }
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-bottom: 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.crumbs a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.crumbs > * + *::before {
+  content: "/";
+  margin-right: 8px;
+  color: var(--line-strong);
+  font-weight: 400;
+}
+
+/* The first column is the one you look up, so it reads like the data, not
+   like a column label. */
+.table tbody th {
+  font-size: inherit;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--ink);
+  background: transparent;
+  font-weight: 700;
+}

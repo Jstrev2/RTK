@@ -1058,6 +1058,11 @@
 /music/workout/long-run
 /music/workout/tempo-run
 /music/workout/warm-up
+/pace-chart
+/pace-chart/10k
+/pace-chart/5k
+/pace-chart/half-marathon
+/pace-chart/marathon
 /privacy
 /rundown
 /rundown/170-bpm-running-songs

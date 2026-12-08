@@ -277,6 +277,14 @@ export default function PaceCalculatorPage() {
       </section>
 
       <section className="section container prose-block">
+        <h2>Pace charts</h2>
+        <p>
+          Every finish time with its pace and splits:{" "}
+          <Link href="/pace-chart/5k">5K</Link>, <Link href="/pace-chart/10k">10K</Link>,{" "}
+          <Link href="/pace-chart/half-marathon">half marathon</Link> and{" "}
+          <Link href="/pace-chart/marathon">marathon</Link>. Or{" "}
+          <Link href="/pace-chart">every pace from 5:00 to 15:00 a mile</Link> at all four.
+        </p>
         <h2>Common race pace targets</h2>
         <ul>
           <li>Sub-25 5K: 8:03 per mile</li>

@@ -8,7 +8,8 @@ const COLUMNS = [
       { href: "/tools/shoe-selector", label: "Shoe Finder" },
       { href: "/tools/music", label: "Music Finder" },
       { href: "/tools/fueling", label: "Fuel Finder" },
-      { href: "/tools/pace-calculator", label: "Pace Calculator" }
+      { href: "/tools/pace-calculator", label: "Pace Calculator" },
+      { href: "/pace-chart", label: "Pace Charts" }
     ]
   },
   {

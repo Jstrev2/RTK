@@ -1076,7 +1076,7 @@ export const collectionFaq = (collection: Collection): FaqItem[] => {
 
 export const NEIGHBOURS_PER_SHOE = 6;
 
-/** searched: a pair from data/shoe-compare-searches.json, listed first in a shoe's links. */
+/** searched: a version upgrade or a pair from data/shoe-compare-searches.json, listed first in a shoe's links. */
 export type Pair = { slug: string; a: ContentShoe; b: ContentShoe; distance: number; searched?: boolean };
 
 export type ComparisonIndex = {
@@ -1161,7 +1161,9 @@ const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
   }
   for (const list of byFamily.values()) {
     list.sort((x, y) => x.releasedAt - y.releasedAt);
-    for (let i = 1; i < list.length; i++) add(list[i - 1], list[i]);
+    // Searched too ("ghost 17 vs 18" is about 1,000 a month), so they keep
+    // their place in a shoe's links.
+    for (let i = 1; i < list.length; i++) add(list[i - 1], list[i], true);
   }
 
   const byShoe = new Map<string, Pair[]>();

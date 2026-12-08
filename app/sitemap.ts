@@ -4,6 +4,7 @@ import { GUIDE_TOPICS } from "@/lib/guides";
 import { getShoeContentSitemapEntries } from "@/lib/content/shoes";
 import { getMusicContentSitemapEntries } from "@/lib/content/music";
 import { getFuelContentSitemapEntries } from "@/lib/content/fuel";
+import { CHARTS } from "@/lib/content/pace-chart";
 
 export const revalidate = 21600;
 
@@ -32,6 +33,12 @@ export default async function sitemap(): Promise<Entries> {
     { url: `${baseUrl}/rundown`, changeFrequency: "daily", priority: 0.9 },
     { url: `${baseUrl}/shoes`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/tools/pace-calculator`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${baseUrl}/pace-chart`, changeFrequency: "yearly", priority: 0.6 },
+    ...CHARTS.map((chart) => ({
+      url: `${baseUrl}/pace-chart/${chart.race.slug}`,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
     { url: `${baseUrl}/methodology`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${baseUrl}/about`, changeFrequency: "monthly", priority: 0.4 },
     { url: `${baseUrl}/privacy`, changeFrequency: "yearly", priority: 0.2 },
