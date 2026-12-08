@@ -1,7 +1,7 @@
 ---
 slug: asics-novablast-6-vs-hoka-clifton-11
 title: ASICS Novablast 6 vs Hoka Clifton 11: Which Daily Trainer to Buy
-excerpt: Both cost \$150 with an 8 mm drop. The Novablast 6 is lighter and suits one-shoe runners, and the Clifton 11 is the softer easy-day pick.
+excerpt: Both cost $150 with an 8 mm drop. The Novablast 6 is lighter and suits one-shoe runners, and the Clifton 11 is the softer easy-day pick.
 tags: shoes
 author: Runner Toolkit
 published_at: 2026-12-08T11:07:00Z
