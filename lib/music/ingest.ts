@@ -22,6 +22,7 @@ import {
 } from "./sources";
 import { tempoFromPreview, type TempoResult } from "./tempo";
 import { artistKey, energyFromIntensity, fitsAudience, foldTempo, isJunk, songKey, workoutTags, type Energy } from "./catalog-rules";
+import { audiencePopularity } from "./reach";
 
 /*
  * Keeps the song library current. Used three ways:
@@ -95,7 +96,7 @@ export const rowFromDeezer = (track: DeezerTrack, genres: string[], source: stri
 
 export type TempoDecision = {
   bpm: number | null;
-  bpm_source: "getsongbpm" | "analysis" | "unreadable";
+  bpm_source: "getsongbpm" | "analysis" | "deezer" | "unreadable";
   energy: Energy | null;
   analysis: TempoResult | null;
   getsong: number | null;
@@ -113,12 +114,14 @@ export async function analyzePreview(previewUrl: string | null | undefined) {
 
 /**
  * BPM for one song: GetSongBPM when it knows the song by this artist, the
- * preview's beat otherwise, nothing when neither can be trusted.
+ * preview's beat otherwise, then Deezer's own tempo for the track (December
+ * 2026: it agreed with a trusted preview reading 37 times in 38, allowing
+ * half or double), nothing when none can be trusted.
  * `undefined` means GetSongBPM could not be reached and the song should be
  * tried again later.
  */
 export async function decideTempo(
-  song: { title: string; artists: string[]; preview: string | null | undefined },
+  song: { title: string; artists: string[]; preview: string | null | undefined; deezerBpm?: number | null },
   options: { getsong?: boolean; knownBpm?: number | null } = {}
 ): Promise<TempoDecision | undefined> {
   const analysis = await analyzePreview(song.preview);
@@ -130,9 +133,14 @@ export async function decideTempo(
     getsong = match?.bpm ?? null;
   }
   const energy = analysis ? energyFromIntensity(analysis.intensity) : null;
-  if (getsong) return { bpm: Math.round(getsong), bpm_source: "getsongbpm", energy, analysis, getsong };
+  // GetSongBPM now and then counts at half or double the beat (Bad Romance at 234, Crazy in Love at 51).
+  if (getsong) return { bpm: Math.round(getsong < 62 ? getsong * 2 : getsong > 205 ? getsong / 2 : getsong), bpm_source: "getsongbpm", energy, analysis, getsong };
   if (analysis && analysis.trusted) {
     return { bpm: Math.round(foldTempo(analysis.bpm)), bpm_source: "analysis", energy, analysis, getsong };
+  }
+  const deezerBpm = Number(song.deezerBpm) || 0;
+  if (deezerBpm >= 50 && deezerBpm <= 220) {
+    return { bpm: Math.round(foldTempo(deezerBpm)), bpm_source: "deezer", energy, analysis, getsong };
   }
   return { bpm: null, bpm_source: "unreadable", energy, analysis, getsong };
 }
@@ -218,17 +226,19 @@ export async function deezerDetails(id: number, knownGenres: string[] = []) {
   if (!track || !track.title || !track.artist) return null;
   let genres = knownGenres;
   let skip = false;
+  let mainGenre: number | null = null;
   if (track.album?.id) {
     let ids = albumGenreCache.get(track.album.id);
     if (ids === undefined) {
       ids = await deezerAlbumGenres(track.album.id);
       albumGenreCache.set(track.album.id, ids);
     }
-    if (ids?.length && DEEZER_SKIP_GENRES.has(ids[0])) skip = true;
+    mainGenre = ids?.[0] ?? null;
+    if (mainGenre !== null && DEEZER_SKIP_GENRES.has(mainGenre)) skip = true;
     if (!genres.length) genres = genresFor(ids);
     else for (const g of genresFor(ids)) if (!genres.includes(g)) genres = [...genres, g];
   }
-  return { track, genres, skip };
+  return { track, genres, skip, mainGenre };
 }
 
 /* ---------- Library lookups ---------- */
@@ -373,11 +383,16 @@ export async function runDailyMusicIngest(db: Db, budgetMs = 25_000): Promise<Da
       if (!details || details.skip) continue;
       if (!fitsAudience(details.track.isrc, candidate.charted, knownArtists.has(artistKey(details.track.artist.name)))) continue;
       const decision = await decideTempo(
-        { title: details.track.title, artists: [details.track.artist.name], preview: details.track.preview },
+        { title: details.track.title, artists: [details.track.artist.name], preview: details.track.preview, deezerBpm: details.track.bpm },
         { getsong: false }
       );
       const tempo = decision && decision.bpm_source !== "unreadable" ? tempoUpdate(decision) : { bpm_source: null };
-      const inserted = await insertDeezerTrack(db, index, details.track, details.genres, candidate.charted ? "deezer-chart" : "deezer-playlist", tempo);
+      // Today's chart counts as reaching our readers; a playlist find counts at the off-spine share (lib/music/reach.ts).
+      const popularity = candidate.charted ? (details.track.rank ?? null) : audiencePopularity(details.track.rank, undefined);
+      const inserted = await insertDeezerTrack(db, index, details.track, details.genres, candidate.charted ? "deezer-chart" : "deezer-playlist", {
+        ...tempo,
+        popularity
+      });
       if (inserted?.created) {
         report.added.push(`${inserted.row.title} - ${inserted.row.artist}`);
         if (inserted.row.isrc && Date.now() < deadline - 5_000) {
@@ -399,8 +414,9 @@ export async function runDailyMusicIngest(db: Db, budgetMs = 25_000): Promise<Da
       for (const row of (data ?? []) as unknown as SongRow[]) {
         if (Date.now() > deadline - 5_000) break;
         report.bpm.checked += 1;
-        const preview = row.deezer_id ? (await deezerTrack(row.deezer_id))?.preview : row.preview_url;
-        const decision = await decideTempo({ title: row.title, artists: [row.artist], preview });
+        const fresh = row.deezer_id ? await deezerTrack(row.deezer_id) : null;
+        const preview = fresh ? fresh.preview : row.preview_url;
+        const decision = await decideTempo({ title: row.title, artists: [row.artist], preview, deezerBpm: fresh?.bpm });
         if (!decision) break;
         if (decision.bpm) report.bpm.found += 1;
         await db.from("music_songs").update(tempoUpdate(decision, row.energy)).eq("id", row.id);
@@ -492,7 +508,8 @@ export async function addSpotifyTrack(db: Db, spotifyId: string, userId: string 
   const decision = await decideTempo({
     title: track.name,
     artists,
-    preview: deezerMatch?.preview || track.preview_url
+    preview: deezerMatch?.preview || track.preview_url,
+    deezerBpm: deezerMatch ? (await deezerTrack(deezerMatch.id))?.bpm : null
   });
   if (!decision || !decision.bpm) {
     return { error: "We couldn't read a reliable BPM for that track, so it isn't added. Try another version of the song." };
@@ -565,7 +582,7 @@ export async function addDeezerTrack(db: Db, deezerId: number, userId: string | 
   }
 
   const artists = [track.artist.name, ...(track.contributors ?? []).map((c) => c.name)].filter((v, i, a) => a.indexOf(v) === i);
-  const decision = await decideTempo({ title: track.title, artists, preview: track.preview });
+  const decision = await decideTempo({ title: track.title, artists, preview: track.preview, deezerBpm: track.bpm });
   if (!decision || !decision.bpm) {
     return { error: "We couldn't read a reliable BPM for that track, so it isn't added. Try another version of the song." };
   }

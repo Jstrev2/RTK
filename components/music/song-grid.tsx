@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ENERGY_WORDS, coverUrl, genreName, spotifyLink, stepsFor, type LibSong } from "@/lib/music/shared";
+import { CADENCE_MAX, CADENCE_MIN, ENERGY_WORDS, coverUrl, genreName, spotifyLink, stepsFor, type LibSong } from "@/lib/music/shared";
+import { useMyStride } from "@/lib/music/my-stride";
 import styles from "./song-grid.module.css";
 
 const slug = (value: string) =>
@@ -41,7 +42,9 @@ const useful = <T,>(items: T[], count: (item: T) => number, total: number) => it
 
 /**
  * Cover-art grid for the /music pages: tap a cover for a 30-second preview,
- * filter by text, stride band or genre.
+ * filter by text, stride band or genre. When the runner has saved their own
+ * steps a minute (components/music/stride-picker.tsx), every card says how
+ * far the song sits from it, and "Near my stride" keeps the close ones.
  */
 export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_FIRST }: { songs: LibSong[]; steps?: number | null; artistPages?: string[]; first?: number }) {
   const linked = new Set(artistPages);
@@ -50,11 +53,19 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
   const [genre, setGenre] = useState<string | null>(null);
   const [playing, setPlaying] = useState<string | null>(null);
   const [showAll, setShowAll] = useState(false);
+  const [mine, setMine] = useState(false);
+  const [stride] = useMyStride();
   const audio = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => () => audio.current?.pause(), []);
 
   const stepsOf = (s: LibSong) => stepsFor(s.b)?.steps ?? 0;
+  // The runner's own number beats the page's typical one.
+  const target = stride?.steps ?? steps ?? null;
+  const nearMine = (s: LibSong) => Boolean(stride && Math.abs(stepsOf(s) - stride.steps) <= 3);
+  const mineCount = stride ? songs.filter(nearMine).length : 0;
+  // A stride this page barely covers (176 on a 10:00-mile page): point at the page that does.
+  const elsewhere = stride && songs.length >= 12 && mineCount < 3 && stride.steps >= CADENCE_MIN && stride.steps <= CADENCE_MAX ? stride.steps : null;
   const bands = useful(BANDS, (b) => songs.filter((s) => stepsOf(s) >= b.low && stepsOf(s) <= b.high).length, songs.length);
   const genres = useMemo(() => {
     const counts = new Map<string, number>();
@@ -67,6 +78,7 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
   }, [songs]);
 
   const shown = songs.filter((s) => {
+    if (mine && stride && !nearMine(s)) return false;
     if (query && !`${s.t} ${s.a}`.toLowerCase().includes(query.toLowerCase())) return false;
     const b = BANDS.find((x) => x.id === band);
     if (b && !(stepsOf(s) >= b.low && stepsOf(s) <= b.high)) return false;
@@ -95,6 +107,12 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
 
   return (
     <div>
+      {elsewhere ? (
+        <p className={styles.elsewhere}>
+          Few songs here land on your {elsewhere}.{" "}
+          <Link href={`/music/bpm/${elsewhere}`}>See the songs at {elsewhere} steps</Link>
+        </p>
+      ) : null}
       {songs.length > 12 ? (
         <div className="toolbar">
           <label className="search-bar">
@@ -103,8 +121,13 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
             </svg>
             <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Filter by song or artist" aria-label="Filter songs" />
           </label>
-          {bands.length || genres.length ? (
+          {bands.length || genres.length || mineCount ? (
             <div className="chips">
+              {stride && mineCount >= 3 && mineCount < songs.length ? (
+                <button type="button" className="chip" aria-pressed={mine} onClick={() => setMine(!mine)}>
+                  Near my {stride.steps}
+                </button>
+              ) : null}
               {bands.map((b) => (
                 <button key={b.id} type="button" className="chip" aria-pressed={band === b.id} onClick={() => setBand(band === b.id ? null : b.id)}>
                   {b.label}
@@ -142,7 +165,7 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
                       <b>{song.b}</b> BPM
                     </span>
                     {/* The footer already shows the step count when no target pace is set. */}
-                    {fit?.half && steps ? (
+                    {fit?.half && target ? (
                       <span className="split">
                         <b>{fit.steps}</b> steps
                       </span>
@@ -151,7 +174,17 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
                   </div>
                 </div>
                 <div className={styles.foot}>
-                  <span>{steps && fit ? (Math.abs(fit.steps - steps) <= 1 ? "On stride" : `${fit.steps > steps ? "+" : ""}${fit.steps - steps} steps`) : fit ? `${fit.steps} steps` : "Off stride"}</span>
+                  <span>
+                    {target && fit
+                      ? Math.abs(fit.steps - target) <= 1
+                        ? stride
+                          ? "On your stride"
+                          : "On stride"
+                        : `${Math.abs(fit.steps - target)} ${fit.steps > target ? "quicker" : "slower"}`
+                      : fit
+                        ? `${fit.steps} steps`
+                        : "Off the beat"}
+                  </span>
                   <a href={spotifyLink(song)} target="_blank" rel="noreferrer">
                     Spotify
                   </a>

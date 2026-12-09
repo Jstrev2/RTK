@@ -117,6 +117,15 @@
   color: var(--lane);
 }
 
+.elsewhere {
+  margin: 0 0 14px;
+  font-weight: 700;
+}
+
+.elsewhere a {
+  color: var(--lane);
+}
+
 .count {
   margin: 0 0 12px;
   color: var(--muted);

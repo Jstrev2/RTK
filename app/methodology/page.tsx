@@ -16,7 +16,7 @@ const methods = [
   {
     number: "02",
     title: "Music",
-    copy: "We use workout type, energy, genre, and tempo to narrow the catalog. BPM is one useful signal, not a claim that every runner must match every footfall to a beat."
+    copy: "Songs come from what US and UK listeners actually play (Spotify's charts, Billboard's year-end lists) plus the running classics. A song fits when its beat lands on your steps a minute, best taken from your watch or by tapping along: a pace only gives a starting range, because runners at the same pace can be 15 or more steps apart. Matching your stride is optional, not a rule; popular songs off the beat are marked as such. A song's BPM comes from Deezer or GetSongBPM where they have one, and otherwise from our own reading of its preview, which is usually right but not always."
   },
   {
     number: "03",

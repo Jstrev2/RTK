@@ -15,6 +15,8 @@ Any genre can hit your cadence. What changes is how a typical track feels at tha
 
 Find your steps per minute first, using the [cadence guide](/rundown/how-to-find-your-running-cadence). Then filter by genre and BPM in the [Music Finder](/tools/music).
 
+For the songs themselves, start with [the best running songs](/music/best-running-songs): the running classics and the hits runners play most, with the ones that land on a running stride marked.
+
 ## Match the genre to the workout
 
 - Easy runs: pop and rock with a steady feel.

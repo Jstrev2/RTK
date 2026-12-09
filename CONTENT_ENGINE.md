@@ -111,7 +111,43 @@ the catalog on November 23, 2026.
 `music_songs` holds the songs the Music Finder and the /music pages use. Only
 songs with a BPM and a cover show anywhere (`lib/music/library.ts`).
 
-- **Where songs come from:** Deezer's public API (no key): the global chart
+- **The English-market spine (December 2026):** most of the library comes
+  from what our readers actually play: every song on Spotify's US and UK
+  weekly charts since 2017 and Spotify's all-time most-streamed list (both
+  from kworb.net), Billboard's year-end Hot 100 from 1970 on (Wikipedia), and
+  `data/music-anthems.json`, the running songs everyone knows (edit it by
+  hand; it also makes `/music/best-running-songs`). `scripts/music/expand.ts`
+  builds the spine, finds each song on Deezer and stores it:
+  `node scripts/music/run.mjs expand <stage>` with `gather`, `match`, `add`,
+  `fix`, `getsong`, `unsure`, `versions [--go]`, `audience [--go]`, `reach`,
+  `spotify-ids`, `report`.
+  Re-run `gather`, `match`, `add` and `reach` every few months to pick up new
+  hits. Wikipedia throttles browser-looking agents, so the script fetches it
+  under a plain client name, 25 years a request.
+- **Popularity** (`popularity`, on Deezer's 0..1,000,000 rank scale) means
+  popularity with our readers, not Deezer's: `lib/music/reach.ts` gives a
+  song on the spine the higher of its Deezer rank and its spine score, and a
+  song off it 70% of its Deezer rank, which keeps every uncharted song
+  below every charted one (`CHART_FLOOR`). The `reach` stage re-reads every song's
+  Deezer rank first, so it can be re-run safely; don't copy raw Deezer ranks
+  into the column by hand. The daily job stores a chart song's rank as is
+  and a playlist find at 70%.
+- **Stride:** a song fits when its BPM, or twice it, lands on the runner's
+  steps a minute. The runner's own number (watch cadence, or tapping along
+  in `components/music/stride-picker.tsx`) is saved in the browser
+  (`lib/music/my-stride.ts`) and every grid measures against it. A pace only
+  gives a starting range (`cadenceRange`, ±8 steps): runners at one pace can
+  be 15 or more steps apart, so the pace pages cover the whole range. Slow,
+  quiet half-time songs (a ballad at 75 BPM "fits" 150) are kept off running
+  pages and playlists (`runnable`). Popular, lively songs that fit no stride
+  (most pop sits at 115-135 BPM) are "off the beat": they show on genre,
+  artist and anthem pages, and the finder mixes a third of them in when asked
+  (only charted songs count as "big": `offBeatPick` needs `CHART_FLOOR`).
+- **Christmas songs** chart every December, so the spine brings in about 250
+  of them with huge stream counts. `isHoliday` in `lib/music/shared.ts` keeps
+  them searchable and on artist pages all year, on the browse pages and in
+  playlists from November 20 to December 31, and never in "Most played".
+- **Deezer playlists and charts (the daily job):** Deezer's public API (no key): the global chart
   and 15 genre charts, plus the tracks in runners' public playlists (searches
   for running, run, workout, cardio, marathon, tempo run and more). A playlist
   track gets in when two playlists carry it or Deezer ranks it as popular.
@@ -125,8 +161,16 @@ songs with a BPM and a cover show anywhere (`lib/music/library.ts`).
   (`added_by`, and `user_songs` remembers it as theirs).
 - **BPM:** GetSongBPM when it knows the song by that artist
   (`bpm_source = 'getsongbpm'`); otherwise the tempo is read from Deezer's
-  30-second preview (`lib/music/tempo.ts`, `'analysis'`). A preview without a
-  clear beat gets no BPM (`'unreadable'`) and stays hidden. `'catalog'` marks
+  30-second preview (`lib/music/tempo.ts`, `'analysis'`), then Deezer's own
+  tempo for the track (`'deezer'`; it agreed with a trusted preview reading
+  37 times in 38 on a December 2026 check). GetSongBPM readings under 62 or
+  over 205 are doubled or halved (it counted Bad Romance at 234). A preview without a
+  clear beat gets no BPM (`'unreadable'`) and stays hidden, except on charted
+  songs: when neither Deezer nor GetSongBPM has a tempo (about 15% of chart
+  hits, e.g. Rich Flex, White Iverson), `expand unsure` uses the preview reading
+  the analyzer wasn't sure of (`'analysis-unsure'`; same beat as Deezer 87% of
+  the time, against 95% for sure readings). `expand getsong` retries those, so
+  a better source replaces them. `'catalog'` marks
   older rows whose tempo came with the original import. GetSongBPM's terms
   require the visible getsongbpm.com link under every song list. Energy (low
   to extreme) comes from the preview's loudness, attack and brightness.

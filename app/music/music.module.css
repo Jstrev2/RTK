@@ -18,6 +18,10 @@
   margin-bottom: 10px;
 }
 
+.stride {
+  margin: 0 0 24px;
+}
+
 .related {
   display: grid;
   gap: 20px;
@@ -157,6 +161,17 @@
 
 .searchWrap {
   max-width: 760px;
+}
+
+.heroStride {
+  margin-top: 16px;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
 }
 
 .results {

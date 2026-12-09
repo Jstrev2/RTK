@@ -338,7 +338,10 @@ const getSongSearch = async (params: string) => {
         continue;
       }
       const search = (body as { search?: GetSongHit[] | { error?: string } } | null)?.search;
-      return Array.isArray(search) ? search : [];
+      if (Array.isArray(search)) return search;
+      // "no result" is a real miss; any other error (a quota, a bad key) means try again later.
+      if (search?.error === "no result") return [];
+      return null;
     } catch {
       await sleep(2000);
     }

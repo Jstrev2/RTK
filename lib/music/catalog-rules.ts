@@ -8,10 +8,10 @@ export type Energy = "low" | "medium" | "high" | "extreme";
 
 /** Kids' and lullaby acts, karaoke, cover and "workout remix" factories. */
 const JUNK_ARTIST =
-  /kidz bop|rockabye baby|twinkle twinkle little rock star|sweet little band|lullab|karaoke|string quartet|8-bit|8 bit|tribute|richard cheese|hayseed dixie|leo moracchioli|postmodern jukebox|iron horse|piano dreamers|the piano guys|vitamin string|midnite string|countdown kids|kids music|children'?s|nursery|cover band|the covers|workout|fitness|cardio\b|aerobic|gym (music|hits|workout|motivation)|running (music|songs|hits|workout|club|crew|playlist|trax|mix)|power music|spinning|\bbpm\b|top hits|hit crew|party hit|dj tone|chill hits|the fitness|baby lullaby|music for|sleep music|sleep sounds|white noise|meditation|relaxing|study music/i;
+  /kidz bop|rockabye baby|twinkle twinkle little rock star|sweet little band|lullab|karaoke|string quartet|8-bit|8 bit|tribute|richard cheese|hayseed dixie|leo moracchioli|postmodern jukebox|iron horse|piano dreamers|the piano guys|vitamin string|midnite string|countdown kids|kids music|children'?s|nursery|cover band|the covers|workout|fitness|cardio\b|aerobic|gym (music|hits|workout|motivation)|running (music|songs|hits|workout|club|crew|playlist|trax|mix)|power music|spinning|\bbpm\b|top hits|hit crew|party hit|dj tone|chill hits|the fitness|baby lullaby|music for|sleep music|sleep sounds|white noise|meditation|relaxing|study music|nightcore|madilyn bailey|hellsongs|steve 'n' seagulls|^l\.e\.j$|pentatonix|boyce avenue|alex goot|anthem lights/i;
 
 const JUNK_TITLE =
-  /karaoke|in the style of|originally performed|made famous|tribute to|\binstrumental\b|\bbpm\b|workout (mix|remix|version|edit)|lullab|8-bit|\bsped up\b|\bslowed\b|nightcore|\breverb\b|[([-]\s*(acoustic )?cover\b|\bmegamix\b|\bmashup\b|\bmedley\b/i;
+  /karaoke|in the style of|originally performed|made famous|tribute to|\binstrumental\b|\bbpm\b|workout (mix|remix|version|edit)|lullab|8-bit|\bsped up\b|\bslowed\b|nightcore|\breverb\b|[([-]\s*(acoustic )?cover\b|\bmegamix\b|\bmashup\b|\bmedley\b|version (fran[cç]aise|espa[nñ]ola|en espa[nñ]ol|italiana|deutsch|portugu[eê]s)/i;
 
 export const isJunkArtist = (artist: string) => JUNK_ARTIST.test(artist);
 export const isJunkTitle = (title: string) => JUNK_TITLE.test(title);

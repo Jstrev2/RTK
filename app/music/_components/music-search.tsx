@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import SongGrid from "@/components/music/song-grid";
-import { searchSongs, type LibSong } from "@/lib/music/shared";
+import { fetchLibrary, searchSongs, type LibSong } from "@/lib/music/shared";
 import styles from "../music.module.css";
 
 /** Search the whole library from the /music hub. The library loads on first focus. */
@@ -15,9 +15,8 @@ export default function MusicSearch({ total, artistPages }: { total: number; art
   const load = () => {
     if (loading.current) return;
     loading.current = true;
-    fetch("/api/music/library")
-      .then((r) => r.json())
-      .then((data: { songs?: LibSong[] }) => setLibrary(data.songs ?? []))
+    fetchLibrary()
+      .then(setLibrary)
       .catch(() => setLibrary([]));
   };
 

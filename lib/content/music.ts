@@ -2,8 +2,10 @@ import type { MetadataRoute } from "next";
 import { cache } from "react";
 import { getLibrary } from "@/lib/music/library";
 import { memo } from "@/lib/memo";
-import { CADENCE_MAX, CADENCE_MIN, GENRES, clock, genreName, stepsFor, type LibSong } from "@/lib/music/shared";
+import { CADENCE_MAX, CADENCE_MIN, CADENCE_SPREAD, GENRES, clock, genreName, inSeason, isHoliday, offBeatPick, runnable, stepsFor, type LibSong } from "@/lib/music/shared";
+import { artistKey, titleKey } from "@/lib/music/catalog-rules";
 import { SITE_URL } from "@/lib/seo";
+import anthemList from "@/data/music-anthems.json";
 
 /*
  * The /music browse pages, generated from the live song library
@@ -30,6 +32,8 @@ export type MusicPageModel = {
   toolLabel: string;
   crumbs: { name: string; path: string }[];
   related: { heading: string; links: { href: string; label: string }[] }[];
+  /** Show "Your steps a minute" above the grid, prefilled with this pace when given. */
+  stride?: { pace?: string; unit?: "mi" | "km" };
 };
 
 export const slugify = (value: string) =>
@@ -46,19 +50,23 @@ export const fmt = (value: number) => value.toLocaleString("en-US");
 
 const byPopularity = (a: LibSong, b: LibSong) => b.p - a.p || a.t.localeCompare(b.t);
 
-/** Songs whose stride lands within `window` steps of a target, most popular first. */
+/** Songs whose stride lands within `window` steps of a target, most popular first. No ballads. */
 const nearStride = (songs: LibSong[], target: number, window: number) =>
   songs
     .filter((song) => {
       const fit = stepsFor(song.b);
-      return fit && Math.abs(fit.steps - target) <= window;
+      return fit && runnable(song) && Math.abs(fit.steps - target) <= window;
     })
     .sort(byPopularity);
 
 /* ---------- Paces ---------- */
 
 const KM_PER_MILE = 1.609344;
-export const PACE_WINDOW = 4;
+/**
+ * A pace page covers the typical range at that pace, not one number:
+ * runners at the same pace can be 15 or more steps apart.
+ */
+export const PACE_WINDOW = CADENCE_SPREAD;
 
 export type PaceInfo = { slug: string; unit: "mile" | "km"; seconds: number; label: string; otherLabel: string; center: number; low: number; high: number };
 
@@ -120,6 +128,9 @@ const workoutSongs = (songs: LibSong[], w: WorkoutInfo) =>
 
 export type MusicIndex = {
   total: number;
+  /** Songs whose beat lands on a running stride (on the beat or half-time). */
+  onBeat: number;
+  anthems: { count: number; covers: string[] };
   bpms: { bpm: number; count: number }[];
   paces: (PaceInfo & { count: number })[];
   workouts: (WorkoutInfo & { count: number; covers: string[] })[];
@@ -128,10 +139,47 @@ export type MusicIndex = {
   popular: LibSong[];
 };
 
+/** Songs at a BPM (or half of it), the ones you can run to first: a slow ballad at 90 goes last on the 180 page. */
 const songsForBpm = (songs: LibSong[], target: number) =>
-  songs.filter((s) => s.b === target || Math.abs(s.b * 2 - target) <= 1).sort(byPopularity);
+  songs
+    .filter((s) => s.b === target || Math.abs(s.b * 2 - target) <= 1)
+    .sort((a, b) => Number(runnable(b)) - Number(runnable(a)) || byPopularity(a, b));
 
-const songsForGenre = (songs: LibSong[], genre: string) => songs.filter((s) => s.g.includes(genre) && stepsFor(s.b)).sort(byPopularity);
+/* ---------- Anthems ---------- */
+
+/**
+ * data/music-anthems.json, the running songs everyone knows, found in the
+ * library: same title and the same lead artist (or one name inside the other,
+ * "Macklemore" in "Macklemore & Ryan Lewis").
+ */
+const anthemSongs = (songs: LibSong[]) => {
+  const wanted = new Map<string, string[]>();
+  for (const s of (anthemList as { songs: { title: string; artist: string }[] }).songs) {
+    const t = titleKey(s.title);
+    wanted.set(t, [...(wanted.get(t) ?? []), artistKey(s.artist).replace(/^the/, "")]);
+  }
+  const best = new Map<string, LibSong>();
+  for (const song of songs) {
+    const artists = wanted.get(titleKey(song.t));
+    if (!artists) continue;
+    const a = artistKey(song.a).replace(/^the/, "");
+    if (!artists.some((b) => a === b || (b.length > 3 && a.includes(b)) || (a.length > 3 && b.includes(a)))) continue;
+    // One release per song: the most popular.
+    const key = titleKey(song.t) + "|" + a;
+    const have = best.get(key);
+    if (!have || song.p > have.p) best.set(key, song);
+  }
+  return [...best.values()].sort(byPopularity);
+};
+
+/** The library for browse pages: Christmas songs only in season (artist pages keep them all year). */
+const getBrowsable = cache(memo(async () => (await getLibrary()).filter(inSeason)));
+
+const getAnthems = cache(memo(async () => anthemSongs(await getBrowsable())));
+
+/** A genre's songs you can run to: on a running beat (no ballads), or popular and lively off it. */
+const songsForGenre = (songs: LibSong[], genre: string) =>
+  songs.filter((s) => s.g.includes(genre) && (runnable(s) || offBeatPick(s))).sort(byPopularity);
 
 const artistGroups = (songs: LibSong[]) => {
   const groups = new Map<string, { name: string; songs: LibSong[] }>();
@@ -151,7 +199,7 @@ const coversOf = (songs: LibSong[], n = 4) => [...new Set(songs.map((s) => s.i).
 const getArtistGroups = cache(memo(async () => artistGroups(await getLibrary())));
 
 export const getMusicIndex = cache(memo(async (): Promise<MusicIndex> => {
-  const songs = await getLibrary();
+  const songs = await getBrowsable();
   const bpms: MusicIndex["bpms"] = [];
   for (let bpm = CADENCE_MIN; bpm <= CADENCE_MAX; bpm += 1) {
     const count = songsForBpm(songs, bpm).length;
@@ -172,8 +220,20 @@ export const getMusicIndex = cache(memo(async (): Promise<MusicIndex> => {
     .map(([slug, g]) => ({ slug, name: g.name, count: g.songs.length }))
     .filter((a) => a.count >= 5)
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
-  const popular = songs.filter((s) => stepsFor(s.b)).slice(0, 24);
-  return { total: songs.length, bpms, paces, workouts, genres, artists, popular };
+  // Evergreen: Christmas songs sit out even in December.
+  const popular = songs.filter((s) => runnable(s) && !isHoliday(s)).slice(0, 24);
+  const anthems = await getAnthems();
+  return {
+    total: songs.length,
+    onBeat: songs.filter((s) => stepsFor(s.b)).length,
+    anthems: { count: anthems.length, covers: coversOf(anthems) },
+    bpms,
+    paces,
+    workouts,
+    genres,
+    artists,
+    popular
+  };
 }));
 
 /* ---------- Pages ---------- */
@@ -209,7 +269,7 @@ const relatedGenres = (index: MusicIndex, except?: string) => ({
 export async function getBpmPage(raw: string): Promise<MusicPageModel | null> {
   const bpm = Number(raw);
   if (!Number.isInteger(bpm) || bpm < CADENCE_MIN || bpm > CADENCE_MAX) return null;
-  const songs = songsForBpm(await getLibrary(), bpm);
+  const songs = songsForBpm(await getBrowsable(), bpm);
   if (songs.length < MIN_SONGS) return null;
   const index = await getMusicIndex();
   const half = songs.filter((s) => s.b !== bpm).length;
@@ -222,10 +282,13 @@ export async function getBpmPage(raw: string): Promise<MusicPageModel | null> {
     h1: `${bpm} BPM running songs`,
     lines: [
       `${fmt(songs.length)} songs whose beat lands on ${bpm} steps a minute${half ? `, ${fmt(half)} of them half-time songs near ${Math.round(bpm / 2)} BPM (a beat every two steps)` : ""}.`,
-      pace ? `That's about the stride of a ${pace.label} runner.` : "Not sure of your stride? The Music Finder works it out from how the run feels."
+      pace
+        ? `Plenty of ${pace.label} runners land near ${bpm}, but strides differ: check your own steps a minute below.`
+        : "Not sure of your stride? Check your watch's cadence or tap it out below."
     ],
     songs: songs.slice(0, GRID),
     steps: bpm,
+    stride: {},
     toolHref: finderLink({ steps: bpm }),
     toolLabel: `Build a ${bpm} BPM playlist`,
     crumbs: [HUB, { name: `${bpm} BPM`, path: `/music/bpm/${bpm}` }],
@@ -242,7 +305,7 @@ export async function getBpmPage(raw: string): Promise<MusicPageModel | null> {
 export async function getPacePage(slug: string): Promise<MusicPageModel | null> {
   const pace = PACES.find((p) => p.slug === slug);
   if (!pace) return null;
-  const songs = nearStride(await getLibrary(), pace.center, PACE_WINDOW);
+  const songs = nearStride(await getBrowsable(), pace.center, PACE_WINDOW);
   if (songs.length < MIN_SONGS) return null;
   const index = await getMusicIndex();
   const minutes = Math.floor(pace.seconds / 60);
@@ -250,19 +313,20 @@ export async function getPacePage(slug: string): Promise<MusicPageModel | null> 
   const title = pace.unit === "mile" ? `${minutes}:${secs} Mile` : `${minutes}:${secs}/km`;
   return {
     path: `/music/pace/${pace.slug}`,
-    metaTitle: `Running Songs for a ${title} Pace (${pace.center} Steps a Minute)`,
-    metaDescription: `${fmt(songs.length)} songs that fit a ${pace.label} pace (${pace.otherLabel}), about ${pace.center} steps a minute. Cover art, previews and a playlist builder.`,
+    metaTitle: `Running Songs for a ${title} Pace (${pace.low}-${pace.high} Steps a Minute)`,
+    metaDescription: `${fmt(songs.length)} songs for a ${pace.label} pace (${pace.otherLabel}), covering the ${pace.low} to ${pace.high} steps a minute runners typically take. Match them to your own stride.`,
     eyebrow: "Songs by pace",
     h1: `Songs for a ${pace.label} pace`,
     lines: [
-      `At ${pace.label} (${pace.otherLabel}) most runners take about ${pace.center} steps a minute, so these ${fmt(songs.length)} songs land between ${pace.low} and ${pace.high}.`,
-      "Long legs run a few steps lower, short legs a few higher: nudge it in the Music Finder."
+      `At ${pace.label} (${pace.otherLabel}) runners typically take between ${pace.low} and ${pace.high} steps a minute, around ${pace.center} in the middle; taller runners tend to sit lower, shorter runners higher. These ${fmt(songs.length)} songs cover that range.`,
+      "Set your own steps a minute below and every song shows how close it lands to yours."
     ],
     songs: songs.slice(0, GRID),
     steps: pace.center,
     toolHref: finderLink({ pace: `${minutes}:${secs}`, unit: pace.unit === "km" ? "km" : "mi" }),
     toolLabel: "Build this playlist",
     crumbs: [HUB, { name: pace.label, path: `/music/pace/${pace.slug}` }],
+    stride: { pace: `${minutes}:${secs}`, unit: pace.unit === "km" ? "km" : "mi" },
     // Both units, so the per-km pages are linked from somewhere.
     related: [relatedPaces(index, pace.center), relatedPaces(index, pace.center, "km"), relatedWorkouts(index)]
   };
@@ -271,7 +335,7 @@ export async function getPacePage(slug: string): Promise<MusicPageModel | null> 
 export async function getWorkoutPage(slug: string): Promise<MusicPageModel | null> {
   const workout = workoutBySlug(slug);
   if (!workout) return null;
-  const songs = workoutSongs(await getLibrary(), workout);
+  const songs = workoutSongs(await getBrowsable(), workout);
   if (songs.length < MIN_SONGS) return null;
   const index = await getMusicIndex();
   return {
@@ -292,12 +356,13 @@ export async function getWorkoutPage(slug: string): Promise<MusicPageModel | nul
 
 export async function getGenrePage(slug: string): Promise<MusicPageModel | null> {
   if (!GENRES.some((g) => g.slug === slug)) return null;
-  const songs = songsForGenre(await getLibrary(), slug);
+  const songs = songsForGenre(await getBrowsable(), slug);
   if (songs.length < MIN_SONGS) return null;
   const index = await getMusicIndex();
   const label = genreName(slug);
-  const steps = songs.map((s) => stepsFor(s.b)!.steps).sort((a, b) => a - b);
+  const steps = songs.flatMap((s) => (stepsFor(s.b) ? [stepsFor(s.b)!.steps] : [])).sort((a, b) => a - b);
   const mid = steps[Math.floor(steps.length / 2)];
+  const offBeat = songs.length - steps.length;
   return {
     path: `/music/genre/${slug}`,
     metaTitle: `${label} Running Songs with BPM: ${fmt(songs.length)} Songs`,
@@ -305,7 +370,7 @@ export async function getGenrePage(slug: string): Promise<MusicPageModel | null>
     eyebrow: "Songs by genre",
     h1: `${label} running songs`,
     lines: [
-      `${fmt(songs.length)} ${label.toLowerCase()} songs with a beat you can run to; the middle of the pack lands on ${mid} steps a minute.`,
+      `${fmt(songs.length)} ${label.toLowerCase()} songs for running. ${fmt(steps.length)} land on a running stride${mid ? ` (the middle of the pack on ${mid} steps a minute)` : ""}${offBeat ? `; the other ${fmt(offBeat)} are popular songs off the beat, there for the lift` : ""}.`,
       "Filter by stride below, or let the Music Finder pick the ones that fit your run."
     ],
     songs: songs.slice(0, GRID),
@@ -352,10 +417,38 @@ export async function getArtistPage(slug: string): Promise<MusicPageModel | null
   };
 }
 
+export const ANTHEMS_PATH = "/music/best-running-songs";
+
+export async function getAnthemPage(): Promise<MusicPageModel | null> {
+  const songs = await getAnthems();
+  if (songs.length < MIN_SONGS) return null;
+  const index = await getMusicIndex();
+  const onBeat = songs.filter((s) => stepsFor(s.b)).length;
+  return {
+    path: ANTHEMS_PATH,
+    metaTitle: `The Best Running Songs: ${fmt(songs.length)} Songs Runners Love, with BPM`,
+    metaDescription: `${fmt(songs.length)} of the best songs to run to, from Eye of the Tiger to this year's hits, each with its BPM and the stride it fits. Previews and a playlist builder.`,
+    eyebrow: "Running anthems",
+    h1: "The best running songs",
+    lines: [
+      `The ${fmt(songs.length)} best-known running songs, from the classics to this year's hits, most popular first. ${fmt(onBeat)} land on a running stride.`,
+      "The rest are marked off the beat: they won't lock to your steps, but they're still the songs that get you up a hill."
+    ],
+    songs: songs.slice(0, 400),
+    steps: null,
+    toolHref: "/tools/music",
+    toolLabel: "Build a playlist around them",
+    crumbs: [HUB, { name: "Best running songs", path: ANTHEMS_PATH }],
+    related: [relatedWorkouts(index), relatedGenres(index)],
+    stride: {}
+  };
+}
+
 /* ---------- Sitemap ---------- */
 
 export const musicPaths = (index: MusicIndex) => [
   "/music",
+  ...(index.anthems.count >= MIN_SONGS ? [ANTHEMS_PATH] : []),
   ...index.paces.map((p) => `/music/pace/${p.slug}`),
   ...index.workouts.map((w) => `/music/workout/${w.slug}`),
   ...index.genres.map((g) => `/music/genre/${g.slug}`),

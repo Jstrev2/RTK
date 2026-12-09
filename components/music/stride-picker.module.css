@@ -1,0 +1,137 @@
+.card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  background: var(--asphalt);
+  color: #ddd;
+  max-width: 760px;
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--volt);
+}
+
+.text {
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+
+.text b {
+  color: #fff;
+}
+
+.actions :global(.text-button) {
+  color: var(--volt);
+}
+
+.picker {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid var(--asphalt);
+  border-radius: var(--r-md);
+  background: var(--paper);
+  max-width: 760px;
+}
+
+.head {
+  display: grid;
+  gap: 2px;
+}
+
+.head b {
+  font-size: 1.05rem;
+}
+
+.head span {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.body {
+  display: grid;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.row :global(.input) {
+  max-width: 130px;
+}
+
+.hint {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.tapper {
+  min-height: 92px;
+  border: 2px dashed var(--asphalt);
+  border-radius: var(--r-md);
+  background: var(--volt);
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.tapper b {
+  font-family: var(--font-mono);
+  font-size: 1.8rem;
+}
+
+.tapper:active {
+  transform: scale(0.99);
+}
+
+.segment {
+  display: inline-grid;
+  grid-auto-flow: column;
+  border: 2px solid var(--asphalt);
+  border-radius: 999px;
+  overflow: hidden;
+  width: fit-content;
+}
+
+.segment button {
+  padding: 7px 14px;
+  background: var(--paper);
+  font-weight: 800;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.segment button[aria-pressed="true"] {
+  background: var(--asphalt);
+  color: var(--volt);
+}
+
+@media (max-width: 520px) {
+  .card {
+    grid-template-columns: auto 1fr;
+  }
+
+  .actions {
+    grid-column: 1 / -1;
+  }
+}

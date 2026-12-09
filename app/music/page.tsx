@@ -1,7 +1,8 @@
 import Link from "next/link";
 import JsonLd from "@/components/json-ld";
 import SongGrid from "@/components/music/song-grid";
-import { fmt, getMusicIndex, slugify } from "@/lib/content/music";
+import StridePicker from "@/components/music/stride-picker";
+import { ANTHEMS_PATH, fmt, getMusicIndex, slugify } from "@/lib/content/music";
 import { coverUrl } from "@/lib/music/shared";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import MusicSearch from "./_components/music-search";
@@ -38,27 +39,36 @@ export default async function MusicHubPage() {
         <span className="eyebrow">Running songs</span>
         <h1>Songs that land on your stride</h1>
         <p className="page-hero-sub">
-          {fmt(index.total)} popular songs, each with a checked BPM. Pick your pace or your run, or search any song.
+          {fmt(index.total)} popular songs with their BPM, {fmt(index.onBeat)} of them on a running beat. Everyone&apos;s stride is
+          different, so set yours once and every song shows how close it lands.
         </p>
         <MusicSearch total={index.total} artistPages={artistPages} />
-        <p style={{ marginTop: 14 }}>
+        <div className={styles.heroStride}>
+          <StridePicker />
+        </div>
+        <p className={styles.heroActions}>
           <Link className="btn btn-flare" href="/tools/music">
             Build my playlist
           </Link>
+          {index.anthems.count >= 8 ? (
+            <Link className="btn btn-ghost" href={ANTHEMS_PATH}>
+              The best running songs
+            </Link>
+          ) : null}
         </p>
       </header>
 
       <section className={styles.section} aria-labelledby="by-pace">
         <div className="section-head">
           <h2 id="by-pace">By pace</h2>
-          <span className="eyebrow">Your usual pace, a mile</span>
+          <span className="eyebrow">A starting range: strides vary</span>
         </div>
         <div className={styles.paces}>
           {miles.map((p) => (
             <Link key={p.slug} href={`/music/pace/${p.slug}`} className={styles.pace}>
               <b>{p.label.replace(" a mile", "")}</b>
               <span>
-                {p.center} steps · {fmt(p.count)} songs
+                {p.low}-{p.high} steps · {fmt(p.count)} songs
               </span>
             </Link>
           ))}
@@ -97,7 +107,12 @@ export default async function MusicHubPage() {
 
       <section className={styles.section} aria-labelledby="popular">
         <div className="section-head">
-          <h2 id="popular">Popular right now</h2>
+          <h2 id="popular">Most played</h2>
+          {index.anthems.count >= 8 ? (
+            <Link className="text-link" href={ANTHEMS_PATH}>
+              All {fmt(index.anthems.count)} running anthems
+            </Link>
+          ) : null}
         </div>
         <SongGrid songs={index.popular} first={12} artistPages={artistPages.filter((s) => index.popular.some((p) => slugify(p.a) === s))} />
       </section>

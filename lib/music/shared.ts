@@ -3,6 +3,8 @@
  * pages and the API routes. Safe to import in the browser.
  */
 
+import { CHART_FLOOR } from "./reach";
+
 export type EnergyLevel = 0 | 1 | 2 | 3;
 
 /** One song, in the compact form the browser receives. */
@@ -31,6 +33,51 @@ export type LibSong = {
 };
 
 export const ENERGY_WORDS = ["Low", "Medium", "High", "Extreme"] as const;
+
+/*
+ * The library goes to the browser as rows, not objects: at 20,000 songs the
+ * key names alone were a quarter of the download. Genres travel as indexes
+ * into GENRE_CODES.
+ */
+const GENRE_CODES = ["pop", "hip-hop", "rock", "electronic", "r-and-b", "latin", "country", "metal", "punk", "soul", "folk", "reggae", "christian", "jazz", "blues", "world", "funk", "classical", "new-age"];
+
+export type PackedSong = [string, string, string, number, number, number[], string | null, string | null, number | null, number, number];
+
+export const packSong = (s: LibSong): PackedSong => [
+  s.id,
+  s.t,
+  s.a,
+  s.b,
+  s.e,
+  s.g.map((g) => GENRE_CODES.indexOf(g)).filter((i) => i >= 0),
+  s.i,
+  s.s,
+  s.d,
+  s.p,
+  s.len ?? 0
+];
+
+export const unpackSong = (r: PackedSong): LibSong => ({
+  id: r[0],
+  t: r[1],
+  a: r[2],
+  b: r[3],
+  e: r[4] as EnergyLevel,
+  g: r[5].map((i) => GENRE_CODES[i]).filter(Boolean),
+  i: r[6],
+  s: r[7],
+  d: r[8],
+  p: r[9],
+  ...(r[10] ? { len: r[10] } : {})
+});
+
+/** The finder and the hub search both load the library from here. */
+export const LIBRARY_URL = "/api/music/library?v=2";
+
+export const fetchLibrary = async (): Promise<LibSong[]> => {
+  const data = (await (await fetch(LIBRARY_URL)).json()) as { rows?: PackedSong[] };
+  return (data.rows ?? []).map(unpackSong);
+};
 
 export const GENRES: { slug: string; label: string }[] = [
   { slug: "pop", label: "Pop" },
@@ -92,14 +139,44 @@ export const stepsFor = (bpm: number): { steps: number; half: boolean } | null =
 /*
  * Pace to cadence: about 162 steps a minute at 10:00 a mile, rising about 2.3
  * steps a minute for every 1 km/h faster (a fit to published cadence studies
- * of recreational runners). Height and stride move it a few steps either way,
- * which is why the finder has a "faster / slower songs" nudge.
+ * of recreational runners). That is the middle of the pack, not a rule:
+ * runners at the same pace can sit 15 or more steps apart (leg length, body
+ * mass, age and habit all move it), so a pace only gives a starting range.
+ * A runner's own number, from a watch or by tapping along, beats any estimate.
  */
 const KM_PER_MILE = 1.609344;
 export const cadenceForPace = (secondsPerUnit: number, unit: "mi" | "km") => {
   const km = unit === "mi" ? KM_PER_MILE : 1;
   const kmh = (3600 * km) / secondsPerUnit;
   return Math.round(Math.min(192, Math.max(148, 140 + 2.3 * kmh)));
+};
+
+/** Steps either side of the estimate that a pace page and the finder treat as the typical range. */
+export const CADENCE_SPREAD = 8;
+
+export const cadenceRange = (typical: number) => ({
+  typical,
+  low: Math.max(CADENCE_MIN, typical - CADENCE_SPREAD),
+  high: Math.min(CADENCE_MAX, typical + CADENCE_SPREAD)
+});
+
+/**
+ * Step rate from tap times (milliseconds): the mean gap, leaving out gaps far
+ * from the median (a missed or doubled tap) so one slip doesn't count.
+ */
+export const stepsFromTaps = (times: number[]) => {
+  if (times.length < 5) return null;
+  const gaps = times
+    .slice(1)
+    .map((t, i) => t - times[i])
+    .filter((g) => g > 200 && g < 800)
+    .sort((a, b) => a - b);
+  if (gaps.length < 4) return null;
+  const median = gaps[Math.floor(gaps.length / 2)];
+  const kept = gaps.filter((g) => g > median * 0.65 && g < median * 1.35);
+  const mean = kept.reduce((sum, g) => sum + g, 0) / kept.length;
+  const steps = Math.round(60000 / mean);
+  return steps >= 120 && steps <= 220 ? steps : null;
 };
 
 export const paceForCadence = (steps: number) => {
@@ -158,10 +235,41 @@ export const fitOf = (song: LibSong, target: number) => {
   return { ...match, off: Math.abs(match.steps - target) };
 };
 
+/**
+ * Whether a song belongs on a running page at its step rate. A slow, quiet
+ * song at 75 BPM counts two steps a beat at 150, but nobody runs to a
+ * ballad: half-time songs need at least medium energy.
+ */
+export const runnable = (song: LibSong) => {
+  const match = stepsFor(song.b);
+  return Boolean(match && (!match.half || song.e >= 1));
+};
+
+/**
+ * Off the beat but worth a place: popular, lively songs whose tempo lands on
+ * no running stride (most pop sits at 115-135 BPM). Exercise studies find
+ * people pick music around 120-140 BPM to work out to when they aren't
+ * matching steps to it, and it still lifts the effort.
+ */
+/*
+ * Christmas songs chart every December, so the charts count them among the
+ * most played songs of all. They stay searchable and on their artists' pages
+ * all year, and join the browse pages and playlists from November 20 to the
+ * end of December.
+ */
+const HOLIDAY =
+  /\b(christmas(time)?|xmas|santa (claus|baby|tell me)|santa'?s coming|santa, can|(oh|hey|skinny) santa|kissing santa|jingle|sleigh|mistletoe|reindeer|rudolph|navidad|holly jolly|let it snow|winter wonderland|silent night|deck the halls?|o holy night|happy holidays|holiday season|for the holidays|snowman|little drummer boy|silver bells|ring out the bells|bach's bells|yule(tide)?|mr\.? grinch|carol(l)?ing|god rest ye|first no[eë]l|a winter's tale|cold december night|snow in california)\b/i;
+export const isHoliday = (song: { t: string }) => HOLIDAY.test(song.t);
+export const holidaySeason = (now = new Date()) => now.getMonth() === 11 || (now.getMonth() === 10 && now.getDate() >= 20);
+export const inSeason = (song: { t: string }) => !isHoliday(song) || holidaySeason();
+
+// "Big" means on the US or UK charts (lib/music/reach.ts keeps every other song below CHART_FLOOR).
+export const offBeatPick = (song: LibSong) => !stepsFor(song.b) && song.e >= 2 && song.p >= CHART_FLOOR;
+
 /** Two or three words on why a song suits its spot. */
 export const whyItFits = (song: LibSong, slot: Slot) => {
   const fit = fitOf(song, slot.steps);
-  if (!fit) return "Off stride";
+  if (!fit) return "Off-beat lift";
   if (slot.phase === "finish" && song.e >= 2) return "Big finish";
   if (slot.phase === "warm" && song.e <= 1) return "Easy start";
   if (song.e === 3 && fit.off <= 2) return "Full send";
@@ -179,9 +287,17 @@ const hash = (text: string, seed: number) => {
   return ((h >>> 0) % 1000) / 1000;
 };
 
-export const scoreSong = (song: LibSong, slot: Slot, options: { window: number; seed: number; genres: string[] }) => {
+export const scoreSong = (song: LibSong, slot: Slot, options: { window: number; seed: number; genres: string[]; offBeat?: boolean }) => {
+  if (!inSeason(song)) return null;
   const fit = fitOf(song, slot.steps);
+  if (options.offBeat && !fit && offBeatPick(song)) {
+    // Scored like a song five steps off: in the mix, never ahead of a close fit.
+    let score = 10 - 6 - Math.abs(song.e - slot.energy) * 2.2 + (song.p / 100) * 4;
+    if (options.genres.length && song.g.some((g) => options.genres.includes(g))) score += 3;
+    return score + hash(song.id, options.seed) * 2.5;
+  }
   if (!fit || fit.off > options.window) return null;
+  if (fit.half && song.e === 0) return null;
   let score = 10 - fit.off * 1.2;
   score -= Math.abs(song.e - slot.energy) * 2.2;
   score += (song.p / 100) * 4;
@@ -199,6 +315,8 @@ export type PlaylistRequest = {
   runType: RunType;
   seed: number;
   exclude?: Set<string>;
+  /** Mix in popular songs off the beat (at most a third of the main set and finish). */
+  offBeat?: boolean;
 };
 
 export type PlaylistTrack = { song: LibSong; slot: Slot; why: string };
@@ -240,20 +358,46 @@ export const buildPlaylist = (library: LibSong[], request: PlaylistRequest): Pla
     .filter((p) => p.count > 0)
     .map((p) => {
       const tracks: PlaylistTrack[] = [];
+      const take = (song: LibSong) => {
+        const artist = song.a.toLowerCase();
+        if ((perArtist.get(artist) ?? 0) >= 2 || used.has(song.id)) return false;
+        used.add(song.id);
+        perArtist.set(artist, (perArtist.get(artist) ?? 0) + 1);
+        tracks.push({ song, slot: p.slot, why: whyItFits(song, p.slot) });
+        return true;
+      };
+      // Off-beat picks (when asked for) get a third of the main set and finish, never the warm-up:
+      // they score below any close fit, so they have to be given their places.
+      const offBeatCount = request.offBeat && p.phase !== "warm" ? Math.max(1, Math.floor(p.count / 3)) : 0;
+      const onBeatCount = p.count - offBeatCount;
       for (const window of [3, 5, 8]) {
-        if (tracks.length >= p.count) break;
+        if (tracks.length >= onBeatCount) break;
         const ranked = pool
           .map((song) => ({ song, score: used.has(song.id) ? null : scoreSong(song, p.slot, { window, seed: request.seed, genres: request.genres }) }))
           .filter((x): x is { song: LibSong; score: number } => x.score !== null)
           .sort((a, b) => b.score - a.score);
         for (const { song } of ranked) {
-          if (tracks.length >= p.count) break;
-          const artist = song.a.toLowerCase();
-          if ((perArtist.get(artist) ?? 0) >= 2 || used.has(song.id)) continue;
-          used.add(song.id);
-          perArtist.set(artist, (perArtist.get(artist) ?? 0) + 1);
-          tracks.push({ song, slot: p.slot, why: whyItFits(song, p.slot) });
+          if (tracks.length >= onBeatCount) break;
+          take(song);
         }
+      }
+      if (offBeatCount) {
+        const onBeat = tracks.splice(0);
+        const ranked = pool
+          .filter((song) => !used.has(song.id) && offBeatPick(song))
+          .map((song) => ({ song, score: scoreSong(song, p.slot, { window: 0, seed: request.seed, genres: request.genres, offBeat: true })! }))
+          .sort((a, b) => b.score - a.score);
+        for (const { song } of ranked) {
+          if (tracks.length >= offBeatCount) break;
+          take(song);
+        }
+        const offBeatTracks = tracks.splice(0);
+        // Spread them out: every third song.
+        for (const t of onBeat) {
+          tracks.push(t);
+          if (tracks.length % 3 === 2 && offBeatTracks.length) tracks.push(offBeatTracks.shift()!);
+        }
+        tracks.push(...offBeatTracks);
       }
       if (p.phase === "finish") tracks.sort((a, b) => a.song.e - b.song.e);
       return { id: p.phase, ...PHASE_NAMES[p.phase], steps: p.slot.steps, tracks };

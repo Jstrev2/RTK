@@ -1,0 +1,3282 @@
+{
+ "note": "Runner Toolkit's editorial list of well-known running and workout songs. Used to rank the library (lib/music/reach.ts) and for /music/best-running-songs. Add a song as {title, artist}; the expand script finds it on Deezer.",
+ "updated": "2026-12-08",
+ "songs": [
+  {
+   "title": "Eye of the Tiger",
+   "artist": "Survivor"
+  },
+  {
+   "title": "Lose Yourself",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Till I Collapse",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Can't Hold Us",
+   "artist": "Macklemore"
+  },
+  {
+   "title": "Stronger",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Uptown Funk",
+   "artist": "Mark Ronson"
+  },
+  {
+   "title": "Mr. Brightside",
+   "artist": "The Killers"
+  },
+  {
+   "title": "Don't Stop Me Now",
+   "artist": "Queen"
+  },
+  {
+   "title": "Born to Run",
+   "artist": "Bruce Springsteen"
+  },
+  {
+   "title": "Run the World (Girls)",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "Titanium",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "Levels",
+   "artist": "Avicii"
+  },
+  {
+   "title": "Wake Me Up",
+   "artist": "Avicii"
+  },
+  {
+   "title": "Pump It",
+   "artist": "Black Eyed Peas"
+  },
+  {
+   "title": "POWER",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Remember the Name",
+   "artist": "Fort Minor"
+  },
+  {
+   "title": "Thunderstruck",
+   "artist": "AC/DC"
+  },
+  {
+   "title": "Seven Nation Army",
+   "artist": "The White Stripes"
+  },
+  {
+   "title": "Hey Ya!",
+   "artist": "OutKast"
+  },
+  {
+   "title": "Shut Up and Dance",
+   "artist": "WALK THE MOON"
+  },
+  {
+   "title": "Dog Days Are Over",
+   "artist": "Florence"
+  },
+  {
+   "title": "Run Boy Run",
+   "artist": "Woodkid"
+  },
+  {
+   "title": "Chariots of Fire",
+   "artist": "Vangelis"
+  },
+  {
+   "title": "Gonna Fly Now",
+   "artist": "Bill Conti"
+  },
+  {
+   "title": "Harder, Better, Faster, Stronger",
+   "artist": "Daft Punk"
+  },
+  {
+   "title": "Blinding Lights",
+   "artist": "The Weeknd"
+  },
+  {
+   "title": "Levitating",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "Physical",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "Don't Start Now",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "Feel It Still",
+   "artist": "Portugal. The Man"
+  },
+  {
+   "title": "Believer",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Thunder",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Radioactive",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Can't Stop the Feeling!",
+   "artist": "Justin Timberlake"
+  },
+  {
+   "title": "Happy",
+   "artist": "Pharrell"
+  },
+  {
+   "title": "Shake It Off",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Bad Romance",
+   "artist": "Lady Gaga"
+  },
+  {
+   "title": "Firework",
+   "artist": "Katy Perry"
+  },
+  {
+   "title": "Roar",
+   "artist": "Katy Perry"
+  },
+  {
+   "title": "Girl on Fire",
+   "artist": "Alicia Keys"
+  },
+  {
+   "title": "Stronger (What Doesn't Kill You)",
+   "artist": "Kelly Clarkson"
+  },
+  {
+   "title": "Hall of Fame",
+   "artist": "The Script"
+  },
+  {
+   "title": "The Middle",
+   "artist": "Jimmy Eat World"
+  },
+  {
+   "title": "Mr. Blue Sky",
+   "artist": "Electric Light Orchestra"
+  },
+  {
+   "title": "Sweet Child O' Mine",
+   "artist": "Guns N' Roses"
+  },
+  {
+   "title": "Welcome to the Jungle",
+   "artist": "Guns N' Roses"
+  },
+  {
+   "title": "Kickstart My Heart",
+   "artist": "Motley Crue"
+  },
+  {
+   "title": "Livin' on a Prayer",
+   "artist": "Bon Jovi"
+  },
+  {
+   "title": "Back in Black",
+   "artist": "AC/DC"
+  },
+  {
+   "title": "Highway to Hell",
+   "artist": "AC/DC"
+  },
+  {
+   "title": "Jump",
+   "artist": "Van Halen"
+  },
+  {
+   "title": "Run to the Hills",
+   "artist": "Iron Maiden"
+  },
+  {
+   "title": "Ace of Spades",
+   "artist": "Motorhead"
+  },
+  {
+   "title": "Enter Sandman",
+   "artist": "Metallica"
+  },
+  {
+   "title": "Master of Puppets",
+   "artist": "Metallica"
+  },
+  {
+   "title": "Killing in the Name",
+   "artist": "Rage Against the Machine"
+  },
+  {
+   "title": "Bulls on Parade",
+   "artist": "Rage Against the Machine"
+  },
+  {
+   "title": "Sabotage",
+   "artist": "Beastie Boys"
+  },
+  {
+   "title": "Song 2",
+   "artist": "Blur"
+  },
+  {
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana"
+  },
+  {
+   "title": "Basket Case",
+   "artist": "Green Day"
+  },
+  {
+   "title": "American Idiot",
+   "artist": "Green Day"
+  },
+  {
+   "title": "All the Small Things",
+   "artist": "blink-182"
+  },
+  {
+   "title": "Everlong",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "The Pretender",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Learn to Fly",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "My Hero",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Times Like These",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Kids",
+   "artist": "MGMT"
+  },
+  {
+   "title": "Take Me Out",
+   "artist": "Franz Ferdinand"
+  },
+  {
+   "title": "Last Nite",
+   "artist": "The Strokes"
+  },
+  {
+   "title": "Somebody Told Me",
+   "artist": "The Killers"
+  },
+  {
+   "title": "When You Were Young",
+   "artist": "The Killers"
+  },
+  {
+   "title": "Pumped Up Kicks",
+   "artist": "Foster the People"
+  },
+  {
+   "title": "Dancing in the Dark",
+   "artist": "Bruce Springsteen"
+  },
+  {
+   "title": "Run",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Running Up That Hill (A Deal With God)",
+   "artist": "Kate Bush"
+  },
+  {
+   "title": "Run This Town",
+   "artist": "JAY-Z"
+  },
+  {
+   "title": "Gold Digger",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "All of the Lights",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Lose Control",
+   "artist": "Missy Elliott"
+  },
+  {
+   "title": "Work It",
+   "artist": "Missy Elliott"
+  },
+  {
+   "title": "Get Ur Freak On",
+   "artist": "Missy Elliott"
+  },
+  {
+   "title": "In Da Club",
+   "artist": "50 Cent"
+  },
+  {
+   "title": "X Gon' Give It to Ya",
+   "artist": "DMX"
+  },
+  {
+   "title": "Party Up (Up in Here)",
+   "artist": "DMX"
+  },
+  {
+   "title": "Jump Around",
+   "artist": "House of Pain"
+  },
+  {
+   "title": "Gonna Make You Sweat (Everybody Dance Now)",
+   "artist": "C+C Music Factory"
+  },
+  {
+   "title": "Pump Up the Jam",
+   "artist": "Technotronic"
+  },
+  {
+   "title": "Rhythm Is a Dancer",
+   "artist": "Snap!"
+  },
+  {
+   "title": "Sandstorm",
+   "artist": "Darude"
+  },
+  {
+   "title": "Better Off Alone",
+   "artist": "Alice Deejay"
+  },
+  {
+   "title": "Blue (Da Ba Dee)",
+   "artist": "Eiffel 65"
+  },
+  {
+   "title": "One More Time",
+   "artist": "Daft Punk"
+  },
+  {
+   "title": "Get Lucky",
+   "artist": "Daft Punk"
+  },
+  {
+   "title": "Don't You Worry Child",
+   "artist": "Swedish House Mafia"
+  },
+  {
+   "title": "Animals",
+   "artist": "Martin Garrix"
+  },
+  {
+   "title": "Clarity",
+   "artist": "Zedd"
+  },
+  {
+   "title": "Lean On",
+   "artist": "Major Lazer"
+  },
+  {
+   "title": "Turn Down for What",
+   "artist": "DJ Snake"
+  },
+  {
+   "title": "Bangarang",
+   "artist": "Skrillex"
+  },
+  {
+   "title": "Scary Monsters and Nice Sprites",
+   "artist": "Skrillex"
+  },
+  {
+   "title": "Summer",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "Feel So Close",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "This Is What You Came For",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "One Kiss",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "We Found Love",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Only Girl (In the World)",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Umbrella",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Toxic",
+   "artist": "Britney Spears"
+  },
+  {
+   "title": "Crazy in Love",
+   "artist": "Beyonce"
+  },
+  {
+   "title": "Single Ladies (Put a Ring on It)",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "Ms. Jackson",
+   "artist": "OutKast"
+  },
+  {
+   "title": "B.O.B.",
+   "artist": "OutKast"
+  },
+  {
+   "title": "Gasolina",
+   "artist": "Daddy Yankee"
+  },
+  {
+   "title": "Danza Kuduro",
+   "artist": "Don Omar"
+  },
+  {
+   "title": "Despacito",
+   "artist": "Luis Fonsi"
+  },
+  {
+   "title": "Mi Gente",
+   "artist": "J Balvin"
+  },
+  {
+   "title": "Titi Me Pregunto",
+   "artist": "Bad Bunny"
+  },
+  {
+   "title": "Dancing Queen",
+   "artist": "ABBA"
+  },
+  {
+   "title": "Don't Stop 'Til You Get Enough",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "Beat It",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "Billie Jean",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "Thriller",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "I Gotta Feeling",
+   "artist": "Black Eyed Peas"
+  },
+  {
+   "title": "Boom Boom Pow",
+   "artist": "Black Eyed Peas"
+  },
+  {
+   "title": "Hips Don't Lie",
+   "artist": "Shakira"
+  },
+  {
+   "title": "Waka Waka (This Time for Africa)",
+   "artist": "Shakira"
+  },
+  {
+   "title": "Moves Like Jagger",
+   "artist": "Maroon 5"
+  },
+  {
+   "title": "Party Rock Anthem",
+   "artist": "LMFAO"
+  },
+  {
+   "title": "Sexy and I Know It",
+   "artist": "LMFAO"
+  },
+  {
+   "title": "Gangnam Style",
+   "artist": "PSY"
+  },
+  {
+   "title": "Timber",
+   "artist": "Pitbull"
+  },
+  {
+   "title": "Give Me Everything",
+   "artist": "Pitbull"
+  },
+  {
+   "title": "Hey Brother",
+   "artist": "Avicii"
+  },
+  {
+   "title": "Thrift Shop",
+   "artist": "Macklemore"
+  },
+  {
+   "title": "Downtown",
+   "artist": "Macklemore"
+  },
+  {
+   "title": "Without Me",
+   "artist": "Eminem"
+  },
+  {
+   "title": "The Real Slim Shady",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Not Afraid",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Berzerk",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Centuries",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "Immortals",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "Unstoppable",
+   "artist": "Sia"
+  },
+  {
+   "title": "Cheap Thrills",
+   "artist": "Sia"
+  },
+  {
+   "title": "Greatest",
+   "artist": "Sia"
+  },
+  {
+   "title": "Cake by the Ocean",
+   "artist": "DNCE"
+  },
+  {
+   "title": "24K Magic",
+   "artist": "Bruno Mars"
+  },
+  {
+   "title": "Locked Out of Heaven",
+   "artist": "Bruno Mars"
+  },
+  {
+   "title": "Old Town Road",
+   "artist": "Lil Nas X"
+  },
+  {
+   "title": "Truth Hurts",
+   "artist": "Lizzo"
+  },
+  {
+   "title": "Good as Hell",
+   "artist": "Lizzo"
+  },
+  {
+   "title": "Juice",
+   "artist": "Lizzo"
+  },
+  {
+   "title": "Industry Baby",
+   "artist": "Lil Nas X"
+  },
+  {
+   "title": "Houdini",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "Training Season",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "Padam Padam",
+   "artist": "Kylie Minogue"
+  },
+  {
+   "title": "Espresso",
+   "artist": "Sabrina Carpenter"
+  },
+  {
+   "title": "Good Luck, Babe!",
+   "artist": "Chappell Roan"
+  },
+  {
+   "title": "Pink Pony Club",
+   "artist": "Chappell Roan"
+  },
+  {
+   "title": "HOT TO GO!",
+   "artist": "Chappell Roan"
+  },
+  {
+   "title": "Femininomenon",
+   "artist": "Chappell Roan"
+  },
+  {
+   "title": "Not Like Us",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "HUMBLE.",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "DNA.",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "Alright",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "SICKO MODE",
+   "artist": "Travis Scott"
+  },
+  {
+   "title": "goosebumps",
+   "artist": "Travis Scott"
+  },
+  {
+   "title": "rockstar",
+   "artist": "Post Malone"
+  },
+  {
+   "title": "Congratulations",
+   "artist": "Post Malone"
+  },
+  {
+   "title": "Save Your Tears",
+   "artist": "The Weeknd"
+  },
+  {
+   "title": "Starboy",
+   "artist": "The Weeknd"
+  },
+  {
+   "title": "Can't Feel My Face",
+   "artist": "The Weeknd"
+  },
+  {
+   "title": "As It Was",
+   "artist": "Harry Styles"
+  },
+  {
+   "title": "Watermelon Sugar",
+   "artist": "Harry Styles"
+  },
+  {
+   "title": "Anti-Hero",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Blank Space",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Bad Blood",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Cruel Summer",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "vampire",
+   "artist": "Olivia Rodrigo"
+  },
+  {
+   "title": "good 4 u",
+   "artist": "Olivia Rodrigo"
+  },
+  {
+   "title": "brutal",
+   "artist": "Olivia Rodrigo"
+  },
+  {
+   "title": "360",
+   "artist": "Charli xcx"
+  },
+  {
+   "title": "Von dutch",
+   "artist": "Charli xcx"
+  },
+  {
+   "title": "Apple",
+   "artist": "Charli xcx"
+  },
+  {
+   "title": "A Bar Song (Tipsy)",
+   "artist": "Shaboozey"
+  },
+  {
+   "title": "Lose Control",
+   "artist": "Teddy Swims"
+  },
+  {
+   "title": "Sweet Home Alabama",
+   "artist": "Lynyrd Skynyrd"
+  },
+  {
+   "title": "Fortunate Son",
+   "artist": "Creedence Clearwater Revival"
+  },
+  {
+   "title": "Born in the U.S.A.",
+   "artist": "Bruce Springsteen"
+  },
+  {
+   "title": "Burning Heart",
+   "artist": "Survivor"
+  },
+  {
+   "title": "Push It",
+   "artist": "Salt-N-Pepa"
+  },
+  {
+   "title": "Bodies",
+   "artist": "Drowning Pool"
+  },
+  {
+   "title": "Down with the Sickness",
+   "artist": "Disturbed"
+  },
+  {
+   "title": "Chop Suey!",
+   "artist": "System of A Down"
+  },
+  {
+   "title": "B.Y.O.B.",
+   "artist": "System of A Down"
+  },
+  {
+   "title": "Duality",
+   "artist": "Slipknot"
+  },
+  {
+   "title": "Psychosocial",
+   "artist": "Slipknot"
+  },
+  {
+   "title": "Numb",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "In the End",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "Faint",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "Bleed It Out",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "One Step Closer",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "Monster",
+   "artist": "Skillet"
+  },
+  {
+   "title": "Hero",
+   "artist": "Skillet"
+  },
+  {
+   "title": "Bring Me to Life",
+   "artist": "Evanescence"
+  },
+  {
+   "title": "Misery Business",
+   "artist": "Paramore"
+  },
+  {
+   "title": "Sugar, We're Goin Down",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "Dance, Dance",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "Welcome to the Black Parade",
+   "artist": "My Chemical Romance"
+  },
+  {
+   "title": "Helena",
+   "artist": "My Chemical Romance"
+  },
+  {
+   "title": "The Kids Aren't Alright",
+   "artist": "The Offspring"
+  },
+  {
+   "title": "Self Esteem",
+   "artist": "The Offspring"
+  },
+  {
+   "title": "Fat Lip",
+   "artist": "Sum 41"
+  },
+  {
+   "title": "In Too Deep",
+   "artist": "Sum 41"
+  },
+  {
+   "title": "Sex on Fire",
+   "artist": "Kings of Leon"
+  },
+  {
+   "title": "Do I Wanna Know?",
+   "artist": "Arctic Monkeys"
+  },
+  {
+   "title": "R U Mine?",
+   "artist": "Arctic Monkeys"
+  },
+  {
+   "title": "Brianstorm",
+   "artist": "Arctic Monkeys"
+  },
+  {
+   "title": "Lonely Boy",
+   "artist": "The Black Keys"
+  },
+  {
+   "title": "Gold on the Ceiling",
+   "artist": "The Black Keys"
+  },
+  {
+   "title": "Feel Good Inc.",
+   "artist": "Gorillaz"
+  },
+  {
+   "title": "Clint Eastwood",
+   "artist": "Gorillaz"
+  },
+  {
+   "title": "Chelsea Dagger",
+   "artist": "The Fratellis"
+  },
+  {
+   "title": "I'm Shipping Up to Boston",
+   "artist": "Dropkick Murphys"
+  },
+  {
+   "title": "Start Me Up",
+   "artist": "The Rolling Stones"
+  },
+  {
+   "title": "Paint It, Black",
+   "artist": "The Rolling Stones"
+  },
+  {
+   "title": "Born to Be Wild",
+   "artist": "Steppenwolf"
+  },
+  {
+   "title": "Immigrant Song",
+   "artist": "Led Zeppelin"
+  },
+  {
+   "title": "We Will Rock You",
+   "artist": "Queen"
+  },
+  {
+   "title": "Another One Bites the Dust",
+   "artist": "Queen"
+  },
+  {
+   "title": "Under Pressure",
+   "artist": "Queen"
+  },
+  {
+   "title": "Separate Ways (Worlds Apart)",
+   "artist": "Journey"
+  },
+  {
+   "title": "Don't Stop Believin'",
+   "artist": "Journey"
+  },
+  {
+   "title": "The Final Countdown",
+   "artist": "Europe"
+  },
+  {
+   "title": "Crazy Train",
+   "artist": "Ozzy Osbourne"
+  },
+  {
+   "title": "Paranoid",
+   "artist": "Black Sabbath"
+  },
+  {
+   "title": "The Trooper",
+   "artist": "Iron Maiden"
+  },
+  {
+   "title": "Raining Blood",
+   "artist": "Slayer"
+  },
+  {
+   "title": "Walk",
+   "artist": "Pantera"
+  },
+  {
+   "title": "Freak on a Leash",
+   "artist": "Korn"
+  },
+  {
+   "title": "Last Resort",
+   "artist": "Papa Roach"
+  },
+  {
+   "title": "Indestructible",
+   "artist": "Disturbed"
+  },
+  {
+   "title": "Kryptonite",
+   "artist": "3 Doors Down"
+  },
+  {
+   "title": "Break Stuff",
+   "artist": "Limp Bizkit"
+  },
+  {
+   "title": "Rollin' (Air Raid Vehicle)",
+   "artist": "Limp Bizkit"
+  },
+  {
+   "title": "What I've Done",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "Bad Guy",
+   "artist": "Billie Eilish"
+  },
+  {
+   "title": "Get Low",
+   "artist": "Lil Jon"
+  },
+  {
+   "title": "Yeah!",
+   "artist": "Usher"
+  },
+  {
+   "title": "DJ Got Us Fallin' in Love",
+   "artist": "Usher"
+  },
+  {
+   "title": "Hypnotize",
+   "artist": "The Notorious B.I.G."
+  },
+  {
+   "title": "Juicy",
+   "artist": "The Notorious B.I.G."
+  },
+  {
+   "title": "California Love",
+   "artist": "2Pac"
+  },
+  {
+   "title": "Still D.R.E.",
+   "artist": "Dr. Dre"
+  },
+  {
+   "title": "Forgot About Dre",
+   "artist": "Dr. Dre"
+  },
+  {
+   "title": "The Next Episode",
+   "artist": "Dr. Dre"
+  },
+  {
+   "title": "Ride wit Me",
+   "artist": "Nelly"
+  },
+  {
+   "title": "Hot in Herre",
+   "artist": "Nelly"
+  },
+  {
+   "title": "Lollipop",
+   "artist": "Lil Wayne"
+  },
+  {
+   "title": "A Milli",
+   "artist": "Lil Wayne"
+  },
+  {
+   "title": "Black Skinhead",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Can't Tell Me Nothing",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Empire State of Mind",
+   "artist": "JAY-Z"
+  },
+  {
+   "title": "99 Problems",
+   "artist": "JAY-Z"
+  },
+  {
+   "title": "Started from the Bottom",
+   "artist": "Drake"
+  },
+  {
+   "title": "God's Plan",
+   "artist": "Drake"
+  },
+  {
+   "title": "Nonstop",
+   "artist": "Drake"
+  },
+  {
+   "title": "Jumpman",
+   "artist": "Drake"
+  },
+  {
+   "title": "Super Bass",
+   "artist": "Nicki Minaj"
+  },
+  {
+   "title": "Starships",
+   "artist": "Nicki Minaj"
+  },
+  {
+   "title": "Bodak Yellow",
+   "artist": "Cardi B"
+  },
+  {
+   "title": "WAP",
+   "artist": "Cardi B"
+  },
+  {
+   "title": "Savage",
+   "artist": "Megan Thee Stallion"
+  },
+  {
+   "title": "Runnin' (Lose It All)",
+   "artist": "Naughty Boy"
+  },
+  {
+   "title": "Higher Love",
+   "artist": "Kygo"
+  },
+  {
+   "title": "Firestone",
+   "artist": "Kygo"
+  },
+  {
+   "title": "Wake Me Up Before You Go-Go",
+   "artist": "Wham!"
+  },
+  {
+   "title": "Walking on Sunshine",
+   "artist": "Katrina and the Waves"
+  },
+  {
+   "title": "Footloose",
+   "artist": "Kenny Loggins"
+  },
+  {
+   "title": "Danger Zone",
+   "artist": "Kenny Loggins"
+  },
+  {
+   "title": "Holding Out for a Hero",
+   "artist": "Bonnie Tyler"
+  },
+  {
+   "title": "You Make My Dreams (Come True)",
+   "artist": "Daryl Hall & John Oates"
+  },
+  {
+   "title": "I Wanna Dance with Somebody (Who Loves Me)",
+   "artist": "Whitney Houston"
+  },
+  {
+   "title": "September",
+   "artist": "Earth, Wind & Fire"
+  },
+  {
+   "title": "Le Freak",
+   "artist": "CHIC"
+  },
+  {
+   "title": "Hot Stuff",
+   "artist": "Donna Summer"
+  },
+  {
+   "title": "I Will Survive",
+   "artist": "Gloria Gaynor"
+  },
+  {
+   "title": "Superstition",
+   "artist": "Stevie Wonder"
+  },
+  {
+   "title": "Twist and Shout",
+   "artist": "The Beatles"
+  },
+  {
+   "title": "Johnny B. Goode",
+   "artist": "Chuck Berry"
+  },
+  {
+   "title": "Ballroom Blitz",
+   "artist": "Sweet"
+  },
+  {
+   "title": "Hungry Like the Wolf",
+   "artist": "Duran Duran"
+  },
+  {
+   "title": "Take On Me",
+   "artist": "a-ha"
+  },
+  {
+   "title": "Don't You (Forget About Me)",
+   "artist": "Simple Minds"
+  },
+  {
+   "title": "Tainted Love",
+   "artist": "Soft Cell"
+  },
+  {
+   "title": "Just Can't Get Enough",
+   "artist": "Depeche Mode"
+  },
+  {
+   "title": "Blue Monday",
+   "artist": "New Order"
+  },
+  {
+   "title": "Sweet Dreams (Are Made of This)",
+   "artist": "Eurythmics"
+  },
+  {
+   "title": "Rebel Yell",
+   "artist": "Billy Idol"
+  },
+  {
+   "title": "Pour Some Sugar on Me",
+   "artist": "Def Leppard"
+  },
+  {
+   "title": "You Give Love a Bad Name",
+   "artist": "Bon Jovi"
+  },
+  {
+   "title": "It's My Life",
+   "artist": "Bon Jovi"
+  },
+  {
+   "title": "Wanted Dead or Alive",
+   "artist": "Bon Jovi"
+  },
+  {
+   "title": "Here I Go Again",
+   "artist": "Whitesnake"
+  },
+  {
+   "title": "We're Not Gonna Take It",
+   "artist": "Twisted Sister"
+  },
+  {
+   "title": "I Love Rock 'n' Roll",
+   "artist": "Joan Jett"
+  },
+  {
+   "title": "Tubthumping",
+   "artist": "Chumbawamba"
+  },
+  {
+   "title": "Firestarter",
+   "artist": "The Prodigy"
+  },
+  {
+   "title": "Breathe",
+   "artist": "The Prodigy"
+  },
+  {
+   "title": "Smack My Bitch Up",
+   "artist": "The Prodigy"
+  },
+  {
+   "title": "Insomnia",
+   "artist": "Faithless"
+  },
+  {
+   "title": "Children",
+   "artist": "Robert Miles"
+  },
+  {
+   "title": "Freed from Desire",
+   "artist": "Gala"
+  },
+  {
+   "title": "What Is Love",
+   "artist": "Haddaway"
+  },
+  {
+   "title": "The Rhythm of the Night",
+   "artist": "Corona"
+  },
+  {
+   "title": "Mr. Vain",
+   "artist": "Culture Beat"
+  },
+  {
+   "title": "Everybody (Backstreet's Back)",
+   "artist": "Backstreet Boys"
+  },
+  {
+   "title": "Bye Bye Bye",
+   "artist": "NSYNC"
+  },
+  {
+   "title": "Oops!... I Did It Again",
+   "artist": "Britney Spears"
+  },
+  {
+   "title": "Since U Been Gone",
+   "artist": "Kelly Clarkson"
+  },
+  {
+   "title": "Hey Mickey",
+   "artist": "Toni Basil"
+  },
+  {
+   "title": "Mambo No. 5 (a Little Bit of...)",
+   "artist": "Lou Bega"
+  },
+  {
+   "title": "Everytime We Touch",
+   "artist": "Cascada"
+  },
+  {
+   "title": "Satisfaction",
+   "artist": "Benny Benassi"
+  },
+  {
+   "title": "Call on Me",
+   "artist": "Eric Prydz"
+  },
+  {
+   "title": "Show Me Love",
+   "artist": "Robin S"
+  },
+  {
+   "title": "Finally",
+   "artist": "CeCe Peniston"
+  },
+  {
+   "title": "Memories",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "I'm Good (Blue)",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "Rather Be",
+   "artist": "Clean Bandit"
+  },
+  {
+   "title": "Latch",
+   "artist": "Disclosure"
+  },
+  {
+   "title": "Turn Me On",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "Don't Stop the Music",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Run It!",
+   "artist": "Chris Brown"
+  },
+  {
+   "title": "Yeah 3x",
+   "artist": "Chris Brown"
+  },
+  {
+   "title": "Jump",
+   "artist": "Kris Kross"
+  },
+  {
+   "title": "Pon de Replay",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Temperature",
+   "artist": "Sean Paul"
+  },
+  {
+   "title": "Get Busy",
+   "artist": "Sean Paul"
+  },
+  {
+   "title": "Raise Your Glass",
+   "artist": "P!nk"
+  },
+  {
+   "title": "So What",
+   "artist": "P!nk"
+  },
+  {
+   "title": "Get the Party Started",
+   "artist": "P!nk"
+  },
+  {
+   "title": "Domino",
+   "artist": "Jessie J"
+  },
+  {
+   "title": "Price Tag",
+   "artist": "Jessie J"
+  },
+  {
+   "title": "Bang Bang",
+   "artist": "Jessie J"
+  },
+  {
+   "title": "Problem",
+   "artist": "Ariana Grande"
+  },
+  {
+   "title": "7 rings",
+   "artist": "Ariana Grande"
+  },
+  {
+   "title": "Break Free",
+   "artist": "Ariana Grande"
+  },
+  {
+   "title": "Into You",
+   "artist": "Ariana Grande"
+  },
+  {
+   "title": "Dynamite",
+   "artist": "BTS"
+  },
+  {
+   "title": "Butter",
+   "artist": "BTS"
+  },
+  {
+   "title": "How You Like That",
+   "artist": "BLACKPINK"
+  },
+  {
+   "title": "Kill This Love",
+   "artist": "BLACKPINK"
+  },
+  {
+   "title": "Soda Pop",
+   "artist": "Saja Boys"
+  },
+  {
+   "title": "Takedown",
+   "artist": "HUNTR/X"
+  },
+  {
+   "title": "Run",
+   "artist": "Snow Patrol"
+  },
+  {
+   "title": "Runnin'",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "Can't Stop",
+   "artist": "Red Hot Chili Peppers"
+  },
+  {
+   "title": "Around the World",
+   "artist": "Red Hot Chili Peppers"
+  },
+  {
+   "title": "By the Way",
+   "artist": "Red Hot Chili Peppers"
+  },
+  {
+   "title": "Dani California",
+   "artist": "Red Hot Chili Peppers"
+  },
+  {
+   "title": "Uprising",
+   "artist": "Muse"
+  },
+  {
+   "title": "Knights of Cydonia",
+   "artist": "Muse"
+  },
+  {
+   "title": "Hysteria",
+   "artist": "Muse"
+  },
+  {
+   "title": "Starlight",
+   "artist": "Muse"
+  },
+  {
+   "title": "Viva la Vida",
+   "artist": "Coldplay"
+  },
+  {
+   "title": "Adventure of a Lifetime",
+   "artist": "Coldplay"
+  },
+  {
+   "title": "Paradise",
+   "artist": "Coldplay"
+  },
+  {
+   "title": "Shake It Out",
+   "artist": "Florence + The Machine"
+  },
+  {
+   "title": "Rabbit Heart (Raise It Up)",
+   "artist": "Florence + The Machine"
+  },
+  {
+   "title": "Heads Will Roll",
+   "artist": "Yeah Yeah Yeahs"
+  },
+  {
+   "title": "Maps",
+   "artist": "Yeah Yeah Yeahs"
+  },
+  {
+   "title": "Tongue Tied",
+   "artist": "Grouplove"
+  },
+  {
+   "title": "Electric Feel",
+   "artist": "MGMT"
+  },
+  {
+   "title": "Time to Pretend",
+   "artist": "MGMT"
+  },
+  {
+   "title": "1901",
+   "artist": "Phoenix"
+  },
+  {
+   "title": "Lisztomania",
+   "artist": "Phoenix"
+  },
+  {
+   "title": "Little Talks",
+   "artist": "Of Monsters and Men"
+  },
+  {
+   "title": "Safe and Sound",
+   "artist": "Capital Cities"
+  },
+  {
+   "title": "Sail",
+   "artist": "AWOLNATION"
+  },
+  {
+   "title": "Stressed Out",
+   "artist": "Twenty One Pilots"
+  },
+  {
+   "title": "Heathens",
+   "artist": "Twenty One Pilots"
+  },
+  {
+   "title": "Ride",
+   "artist": "Twenty One Pilots"
+  },
+  {
+   "title": "Something Just Like This",
+   "artist": "The Chainsmokers"
+  },
+  {
+   "title": "Closer",
+   "artist": "The Chainsmokers"
+  },
+  {
+   "title": "Don't Let Me Down",
+   "artist": "The Chainsmokers"
+  },
+  {
+   "title": "The Nights",
+   "artist": "Avicii"
+  },
+  {
+   "title": "Waiting for Love",
+   "artist": "Avicii"
+  },
+  {
+   "title": "Lush Life",
+   "artist": "Zara Larsson"
+  },
+  {
+   "title": "Never Forget You",
+   "artist": "Zara Larsson"
+  },
+  {
+   "title": "Cold Water",
+   "artist": "Major Lazer"
+  },
+  {
+   "title": "Light It Up",
+   "artist": "Major Lazer"
+  },
+  {
+   "title": "Faded",
+   "artist": "Alan Walker"
+  },
+  {
+   "title": "Stay",
+   "artist": "The Kid LAROI"
+  },
+  {
+   "title": "Heat Waves",
+   "artist": "Glass Animals"
+  },
+  {
+   "title": "Midnight City",
+   "artist": "M83"
+  },
+  {
+   "title": "Pompeii",
+   "artist": "Bastille"
+  },
+  {
+   "title": "Counting Stars",
+   "artist": "OneRepublic"
+  },
+  {
+   "title": "I Lived",
+   "artist": "OneRepublic"
+  },
+  {
+   "title": "Good Time",
+   "artist": "Owl City"
+  },
+  {
+   "title": "Dynamite",
+   "artist": "Taio Cruz"
+  },
+  {
+   "title": "Tik Tok",
+   "artist": "Kesha"
+  },
+  {
+   "title": "Die Young",
+   "artist": "Kesha"
+  },
+  {
+   "title": "We R Who We R",
+   "artist": "Kesha"
+  },
+  {
+   "title": "Just Dance",
+   "artist": "Lady Gaga"
+  },
+  {
+   "title": "Poker Face",
+   "artist": "Lady Gaga"
+  },
+  {
+   "title": "Born This Way",
+   "artist": "Lady Gaga"
+  },
+  {
+   "title": "Rain on Me",
+   "artist": "Lady Gaga"
+  },
+  {
+   "title": "Hung Up",
+   "artist": "Madonna"
+  },
+  {
+   "title": "Into the Groove",
+   "artist": "Madonna"
+  },
+  {
+   "title": "Vogue",
+   "artist": "Madonna"
+  },
+  {
+   "title": "Can't Get You Out of My Head",
+   "artist": "Kylie Minogue"
+  },
+  {
+   "title": "Murder on the Dancefloor",
+   "artist": "Sophie Ellis-Bextor"
+  },
+  {
+   "title": "Dancing On My Own",
+   "artist": "Robyn"
+  },
+  {
+   "title": "Call Me Maybe",
+   "artist": "Carly Rae Jepsen"
+  },
+  {
+   "title": "Run Away With Me",
+   "artist": "Carly Rae Jepsen"
+  },
+  {
+   "title": "Shut Up and Drive",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Work",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Rude Boy",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "S&M",
+   "artist": "Rihanna"
+  },
+  {
+   "title": "Diva",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "Love On Top",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "CUFF IT",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "BREAK MY SOUL",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "Texas Hold 'Em",
+   "artist": "Beyoncé"
+  },
+  {
+   "title": "Lose My Breath",
+   "artist": "Destiny's Child"
+  },
+  {
+   "title": "Survivor",
+   "artist": "Destiny's Child"
+  },
+  {
+   "title": "Bootylicious",
+   "artist": "Destiny's Child"
+  },
+  {
+   "title": "Kernkraft 400",
+   "artist": "Zombie Nation"
+  },
+  {
+   "title": "Tsunami",
+   "artist": "DVBBS"
+  },
+  {
+   "title": "Ghosts 'n' Stuff",
+   "artist": "deadmau5"
+  },
+  {
+   "title": "Strobe",
+   "artist": "deadmau5"
+  },
+  {
+   "title": "Opus",
+   "artist": "Eric Prydz"
+  },
+  {
+   "title": "Pjanoo",
+   "artist": "Eric Prydz"
+  },
+  {
+   "title": "Language",
+   "artist": "Porter Robinson"
+  },
+  {
+   "title": "Shelter",
+   "artist": "Porter Robinson"
+  },
+  {
+   "title": "Human",
+   "artist": "The Killers"
+  },
+  {
+   "title": "All These Things That I've Done",
+   "artist": "The Killers"
+  },
+  {
+   "title": "Read My Mind",
+   "artist": "The Killers"
+  },
+  {
+   "title": "Dakota",
+   "artist": "Stereophonics"
+  },
+  {
+   "title": "Are You Gonna Be My Girl",
+   "artist": "Jet"
+  },
+  {
+   "title": "Use Somebody",
+   "artist": "Kings of Leon"
+  },
+  {
+   "title": "Crazy",
+   "artist": "Gnarls Barkley"
+  },
+  {
+   "title": "Roses",
+   "artist": "OutKast"
+  },
+  {
+   "title": "The Way You Move",
+   "artist": "OutKast"
+  },
+  {
+   "title": "Ain't No Mountain High Enough",
+   "artist": "Marvin Gaye"
+  },
+  {
+   "title": "I'm Coming Out",
+   "artist": "Diana Ross"
+  },
+  {
+   "title": "Lovely Day",
+   "artist": "Bill Withers"
+  },
+  {
+   "title": "Signed, Sealed, Delivered (I'm Yours)",
+   "artist": "Stevie Wonder"
+  },
+  {
+   "title": "Higher Ground",
+   "artist": "Stevie Wonder"
+  },
+  {
+   "title": "Respect",
+   "artist": "Aretha Franklin"
+  },
+  {
+   "title": "Proud Mary",
+   "artist": "Tina Turner"
+  },
+  {
+   "title": "The Best",
+   "artist": "Tina Turner"
+  },
+  {
+   "title": "Heaven Is a Place on Earth",
+   "artist": "Belinda Carlisle"
+  },
+  {
+   "title": "Girls Just Want to Have Fun",
+   "artist": "Cyndi Lauper"
+  },
+  {
+   "title": "Everybody Wants to Rule the World",
+   "artist": "Tears for Fears"
+  },
+  {
+   "title": "Shout",
+   "artist": "Tears for Fears"
+  },
+  {
+   "title": "Africa",
+   "artist": "Toto"
+  },
+  {
+   "title": "Hold the Line",
+   "artist": "Toto"
+  },
+  {
+   "title": "Thunder Road",
+   "artist": "Bruce Springsteen"
+  },
+  {
+   "title": "Glory Days",
+   "artist": "Bruce Springsteen"
+  },
+  {
+   "title": "Run Through the Jungle",
+   "artist": "Creedence Clearwater Revival"
+  },
+  {
+   "title": "Up Around the Bend",
+   "artist": "Creedence Clearwater Revival"
+  },
+  {
+   "title": "Gimme Some Lovin'",
+   "artist": "The Spencer Davis Group"
+  },
+  {
+   "title": "Long Train Runnin'",
+   "artist": "The Doobie Brothers"
+  },
+  {
+   "title": "China Grove",
+   "artist": "The Doobie Brothers"
+  },
+  {
+   "title": "Running Down a Dream",
+   "artist": "Tom Petty"
+  },
+  {
+   "title": "American Girl",
+   "artist": "Tom Petty and the Heartbreakers"
+  },
+  {
+   "title": "I Won't Back Down",
+   "artist": "Tom Petty"
+  },
+  {
+   "title": "Runnin' with the Devil",
+   "artist": "Van Halen"
+  },
+  {
+   "title": "Running on Empty",
+   "artist": "Jackson Browne"
+  },
+  {
+   "title": "Rockin' in the Free World",
+   "artist": "Neil Young"
+  },
+  {
+   "title": "Barracuda",
+   "artist": "Heart"
+  },
+  {
+   "title": "Hit Me with Your Best Shot",
+   "artist": "Pat Benatar"
+  },
+  {
+   "title": "Rock You Like a Hurricane",
+   "artist": "Scorpions"
+  },
+  {
+   "title": "Photograph",
+   "artist": "Def Leppard"
+  },
+  {
+   "title": "Shout at the Devil",
+   "artist": "Mötley Crüe"
+  },
+  {
+   "title": "Dr. Feelgood",
+   "artist": "Mötley Crüe"
+  },
+  {
+   "title": "Wild Side",
+   "artist": "Mötley Crüe"
+  },
+  {
+   "title": "Youth Gone Wild",
+   "artist": "Skid Row"
+  },
+  {
+   "title": "18 and Life",
+   "artist": "Skid Row"
+  },
+  {
+   "title": "Cherry Pie",
+   "artist": "Warrant"
+  },
+  {
+   "title": "Round and Round",
+   "artist": "Ratt"
+  },
+  {
+   "title": "Fight for Your Right",
+   "artist": "Beastie Boys"
+  },
+  {
+   "title": "Intergalactic",
+   "artist": "Beastie Boys"
+  },
+  {
+   "title": "No Sleep till Brooklyn",
+   "artist": "Beastie Boys"
+  },
+  {
+   "title": "Mama Said Knock You Out",
+   "artist": "LL Cool J"
+  },
+  {
+   "title": "It Takes Two",
+   "artist": "Rob Base and DJ E-Z Rock"
+  },
+  {
+   "title": "Ice Ice Baby",
+   "artist": "Vanilla Ice"
+  },
+  {
+   "title": "U Can't Touch This",
+   "artist": "MC Hammer"
+  },
+  {
+   "title": "Whoomp! (There It Is)",
+   "artist": "Tag Team"
+  },
+  {
+   "title": "Jump On It",
+   "artist": "Sir Mix-a-Lot"
+  },
+  {
+   "title": "Baby Got Back",
+   "artist": "Sir Mix-a-Lot"
+  },
+  {
+   "title": "Shoop",
+   "artist": "Salt-N-Pepa"
+  },
+  {
+   "title": "Gangsta's Paradise",
+   "artist": "Coolio"
+  },
+  {
+   "title": "Get Up",
+   "artist": "50 Cent"
+  },
+  {
+   "title": "Many Men",
+   "artist": "50 Cent"
+  },
+  {
+   "title": "Good Life",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Ni**as in Paris",
+   "artist": "JAY-Z"
+  },
+  {
+   "title": "Dirt Off Your Shoulder",
+   "artist": "JAY-Z"
+  },
+  {
+   "title": "Mo Bamba",
+   "artist": "Sheck Wes"
+  },
+  {
+   "title": "Big Shot",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "m.A.A.d city",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "Money Trees",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "King Kunta",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "tv off",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "squabble up",
+   "artist": "Kendrick Lamar"
+  },
+  {
+   "title": "Godzilla",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Rap God",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Venom",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Phenomenal",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Survival",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Won't Back Down",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Cinderella Man",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Superman",
+   "artist": "Eminem"
+  },
+  {
+   "title": "Can't Be Touched",
+   "artist": "Roy Jones Jr."
+  },
+  {
+   "title": "Champion",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Can I Kick It?",
+   "artist": "A Tribe Called Quest"
+  },
+  {
+   "title": "Electric Relaxation",
+   "artist": "A Tribe Called Quest"
+  },
+  {
+   "title": "Ruff Ryders' Anthem",
+   "artist": "DMX"
+  },
+  {
+   "title": "Where the Hood At",
+   "artist": "DMX"
+  },
+  {
+   "title": "Lose My Mind",
+   "artist": "Young Jeezy"
+  },
+  {
+   "title": "Pursuit of Happiness",
+   "artist": "Kid Cudi"
+  },
+  {
+   "title": "Day 'N' Nite",
+   "artist": "Kid Cudi"
+  },
+  {
+   "title": "Black and Yellow",
+   "artist": "Wiz Khalifa"
+  },
+  {
+   "title": "Gimme Shelter",
+   "artist": "The Rolling Stones"
+  },
+  {
+   "title": "Baba O'Riley",
+   "artist": "The Who"
+  },
+  {
+   "title": "Won't Get Fooled Again",
+   "artist": "The Who"
+  },
+  {
+   "title": "My Generation",
+   "artist": "The Who"
+  },
+  {
+   "title": "Radio Ga Ga",
+   "artist": "Queen"
+  },
+  {
+   "title": "Hammer to Fall",
+   "artist": "Queen"
+  },
+  {
+   "title": "White Wedding",
+   "artist": "Billy Idol"
+  },
+  {
+   "title": "Mony Mony",
+   "artist": "Billy Idol"
+  },
+  {
+   "title": "Maniac",
+   "artist": "Michael Sembello"
+  },
+  {
+   "title": "Flashdance... What a Feeling",
+   "artist": "Irene Cara"
+  },
+  {
+   "title": "Fame",
+   "artist": "Irene Cara"
+  },
+  {
+   "title": "You're the Best",
+   "artist": "Joe Esposito"
+  },
+  {
+   "title": "No Easy Way Out",
+   "artist": "Robert Tepper"
+  },
+  {
+   "title": "Hearts on Fire",
+   "artist": "John Cafferty"
+  },
+  {
+   "title": "Push It",
+   "artist": "Static-X"
+  },
+  {
+   "title": "Let the Bodies Hit the Floor",
+   "artist": "Drowning Pool"
+  },
+  {
+   "title": "Stricken",
+   "artist": "Disturbed"
+  },
+  {
+   "title": "Toxicity",
+   "artist": "System of A Down"
+  },
+  {
+   "title": "Sugar",
+   "artist": "System of A Down"
+  },
+  {
+   "title": "Before I Forget",
+   "artist": "Slipknot"
+  },
+  {
+   "title": "Wait and Bleed",
+   "artist": "Slipknot"
+  },
+  {
+   "title": "Du hast",
+   "artist": "Rammstein"
+  },
+  {
+   "title": "Sonne",
+   "artist": "Rammstein"
+  },
+  {
+   "title": "Ich will",
+   "artist": "Rammstein"
+  },
+  {
+   "title": "Given Up",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "Papercut",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "The Emptiness Machine",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "Heavy Is the Crown",
+   "artist": "Linkin Park"
+  },
+  {
+   "title": "Can You Feel My Heart",
+   "artist": "Bring Me The Horizon"
+  },
+  {
+   "title": "Throne",
+   "artist": "Bring Me The Horizon"
+  },
+  {
+   "title": "Kingslayer",
+   "artist": "Bring Me The Horizon"
+  },
+  {
+   "title": "DArkSide",
+   "artist": "Bring Me The Horizon"
+  },
+  {
+   "title": "The Kill",
+   "artist": "Thirty Seconds to Mars"
+  },
+  {
+   "title": "Kings and Queens",
+   "artist": "Thirty Seconds to Mars"
+  },
+  {
+   "title": "Natural",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Whatever It Takes",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Enemy",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Bones",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Warriors",
+   "artist": "Imagine Dragons"
+  },
+  {
+   "title": "Legends Never Die",
+   "artist": "Against The Current"
+  },
+  {
+   "title": "RISE",
+   "artist": "League of Legends"
+  },
+  {
+   "title": "Rise",
+   "artist": "Skillet"
+  },
+  {
+   "title": "Feel Invincible",
+   "artist": "Skillet"
+  },
+  {
+   "title": "Courtesy Call",
+   "artist": "Thousand Foot Krutch"
+  },
+  {
+   "title": "The Phoenix",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "My Songs Know What You Did in the Dark (Light Em Up)",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "Uma Thurman",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "Thnks fr th Mmrs",
+   "artist": "Fall Out Boy"
+  },
+  {
+   "title": "High Hopes",
+   "artist": "Panic! At The Disco"
+  },
+  {
+   "title": "Victorious",
+   "artist": "Panic! At The Disco"
+  },
+  {
+   "title": "I Write Sins Not Tragedies",
+   "artist": "Panic! At The Disco"
+  },
+  {
+   "title": "Still Into You",
+   "artist": "Paramore"
+  },
+  {
+   "title": "Ain't It Fun",
+   "artist": "Paramore"
+  },
+  {
+   "title": "Teenagers",
+   "artist": "My Chemical Romance"
+  },
+  {
+   "title": "Na Na Na",
+   "artist": "My Chemical Romance"
+  },
+  {
+   "title": "I'm Not Okay (I Promise)",
+   "artist": "My Chemical Romance"
+  },
+  {
+   "title": "Ocean Avenue",
+   "artist": "Yellowcard"
+  },
+  {
+   "title": "Move Along",
+   "artist": "The All-American Rejects"
+  },
+  {
+   "title": "Dirty Little Secret",
+   "artist": "The All-American Rejects"
+  },
+  {
+   "title": "Gives You Hell",
+   "artist": "The All-American Rejects"
+  },
+  {
+   "title": "Still Waiting",
+   "artist": "Sum 41"
+  },
+  {
+   "title": "What's My Age Again?",
+   "artist": "blink-182"
+  },
+  {
+   "title": "First Date",
+   "artist": "blink-182"
+  },
+  {
+   "title": "The Rock Show",
+   "artist": "blink-182"
+  },
+  {
+   "title": "Holiday",
+   "artist": "Green Day"
+  },
+  {
+   "title": "Longview",
+   "artist": "Green Day"
+  },
+  {
+   "title": "Welcome to Paradise",
+   "artist": "Green Day"
+  },
+  {
+   "title": "Come Out and Play",
+   "artist": "The Offspring"
+  },
+  {
+   "title": "Pretty Fly (for a White Guy)",
+   "artist": "The Offspring"
+  },
+  {
+   "title": "My Own Worst Enemy",
+   "artist": "Lit"
+  },
+  {
+   "title": "All Star",
+   "artist": "Smash Mouth"
+  },
+  {
+   "title": "Walkin' on the Sun",
+   "artist": "Smash Mouth"
+  },
+  {
+   "title": "Semi-Charmed Life",
+   "artist": "Third Eye Blind"
+  },
+  {
+   "title": "All My Life",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Monkey Wrench",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Rope",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Best of You",
+   "artist": "Foo Fighters"
+  },
+  {
+   "title": "Reptilia",
+   "artist": "The Strokes"
+  },
+  {
+   "title": "Do You Want To",
+   "artist": "Franz Ferdinand"
+  },
+  {
+   "title": "You've Got the Love",
+   "artist": "Florence + The Machine"
+  },
+  {
+   "title": "Mountain at My Gates",
+   "artist": "Foals"
+  },
+  {
+   "title": "My Number",
+   "artist": "Foals"
+  },
+  {
+   "title": "Inhaler",
+   "artist": "Foals"
+  },
+  {
+   "title": "Electric Love",
+   "artist": "BØRNS"
+  },
+  {
+   "title": "Dancing in the Moonlight",
+   "artist": "Toploader"
+  },
+  {
+   "title": "Bitter Sweet Symphony",
+   "artist": "The Verve"
+  },
+  {
+   "title": "Don't Look Back in Anger",
+   "artist": "Oasis"
+  },
+  {
+   "title": "Rock 'n' Roll Star",
+   "artist": "Oasis"
+  },
+  {
+   "title": "Morning Glory",
+   "artist": "Oasis"
+  },
+  {
+   "title": "Supersonic",
+   "artist": "Oasis"
+  },
+  {
+   "title": "Parklife",
+   "artist": "Blur"
+  },
+  {
+   "title": "Girls & Boys",
+   "artist": "Blur"
+  },
+  {
+   "title": "Common People",
+   "artist": "Pulp"
+  },
+  {
+   "title": "Lust for Life",
+   "artist": "Iggy Pop"
+  },
+  {
+   "title": "The Passenger",
+   "artist": "Iggy Pop"
+  },
+  {
+   "title": "Should I Stay or Should I Go",
+   "artist": "The Clash"
+  },
+  {
+   "title": "London Calling",
+   "artist": "The Clash"
+  },
+  {
+   "title": "Blitzkrieg Bop",
+   "artist": "Ramones"
+  },
+  {
+   "title": "I Wanna Be Sedated",
+   "artist": "Ramones"
+  },
+  {
+   "title": "Beds Are Burning",
+   "artist": "Midnight Oil"
+  },
+  {
+   "title": "Heroes",
+   "artist": "David Bowie"
+  },
+  {
+   "title": "Let's Dance",
+   "artist": "David Bowie"
+  },
+  {
+   "title": "Modern Love",
+   "artist": "David Bowie"
+  },
+  {
+   "title": "Jumpin' Jack Flash",
+   "artist": "The Rolling Stones"
+  },
+  {
+   "title": "(I Can't Get No) Satisfaction",
+   "artist": "The Rolling Stones"
+  },
+  {
+   "title": "Help!",
+   "artist": "The Beatles"
+  },
+  {
+   "title": "I Feel Love",
+   "artist": "Donna Summer"
+  },
+  {
+   "title": "Stayin' Alive",
+   "artist": "Bee Gees"
+  },
+  {
+   "title": "You Should Be Dancing",
+   "artist": "Bee Gees"
+  },
+  {
+   "title": "Night Fever",
+   "artist": "Bee Gees"
+  },
+  {
+   "title": "Good Times",
+   "artist": "CHIC"
+  },
+  {
+   "title": "Celebration",
+   "artist": "Kool & The Gang"
+  },
+  {
+   "title": "Get Down On It",
+   "artist": "Kool & The Gang"
+  },
+  {
+   "title": "Boogie Wonderland",
+   "artist": "Earth, Wind & Fire"
+  },
+  {
+   "title": "Let's Groove",
+   "artist": "Earth, Wind & Fire"
+  },
+  {
+   "title": "Give It Up",
+   "artist": "KC & The Sunshine Band"
+  },
+  {
+   "title": "Shake Your Body (Down to the Ground)",
+   "artist": "The Jacksons"
+  },
+  {
+   "title": "Can You Feel It",
+   "artist": "The Jacksons"
+  },
+  {
+   "title": "Rock with You",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "Smooth Criminal",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "Bad",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "Black or White",
+   "artist": "Michael Jackson"
+  },
+  {
+   "title": "The Power",
+   "artist": "SNAP!"
+  },
+  {
+   "title": "Ride on Time",
+   "artist": "Black Box"
+  },
+  {
+   "title": "Everybody Everybody",
+   "artist": "Black Box"
+  },
+  {
+   "title": "God Is a DJ",
+   "artist": "Faithless"
+  },
+  {
+   "title": "Castles in the Sky",
+   "artist": "Ian Van Dahl"
+  },
+  {
+   "title": "Heaven",
+   "artist": "DJ Sammy"
+  },
+  {
+   "title": "Groove Is in the Heart",
+   "artist": "Deee-Lite"
+  },
+  {
+   "title": "Around the World",
+   "artist": "Daft Punk"
+  },
+  {
+   "title": "Robot Rock",
+   "artist": "Daft Punk"
+  },
+  {
+   "title": "Lose Yourself to Dance",
+   "artist": "Daft Punk"
+  },
+  {
+   "title": "Omen",
+   "artist": "The Prodigy"
+  },
+  {
+   "title": "Block Rockin' Beats",
+   "artist": "The Chemical Brothers"
+  },
+  {
+   "title": "Galvanize",
+   "artist": "The Chemical Brothers"
+  },
+  {
+   "title": "Hey Boy Hey Girl",
+   "artist": "The Chemical Brothers"
+  },
+  {
+   "title": "Go",
+   "artist": "The Chemical Brothers"
+  },
+  {
+   "title": "Right Here, Right Now",
+   "artist": "Fatboy Slim"
+  },
+  {
+   "title": "The Rockafeller Skank",
+   "artist": "Fatboy Slim"
+  },
+  {
+   "title": "Praise You",
+   "artist": "Fatboy Slim"
+  },
+  {
+   "title": "Born Slippy .NUXX",
+   "artist": "Underworld"
+  },
+  {
+   "title": "When Love Takes Over",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "Without You",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "Play Hard",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "Hey Mama",
+   "artist": "David Guetta"
+  },
+  {
+   "title": "Save the World",
+   "artist": "Swedish House Mafia"
+  },
+  {
+   "title": "Greyhound",
+   "artist": "Swedish House Mafia"
+  },
+  {
+   "title": "One",
+   "artist": "Swedish House Mafia"
+  },
+  {
+   "title": "Tremor",
+   "artist": "Dimitri Vegas & Like Mike"
+  },
+  {
+   "title": "Mammoth",
+   "artist": "Dimitri Vegas & Like Mike"
+  },
+  {
+   "title": "Stay the Night",
+   "artist": "Zedd"
+  },
+  {
+   "title": "The Middle",
+   "artist": "Zedd"
+  },
+  {
+   "title": "Taki Taki",
+   "artist": "DJ Snake"
+  },
+  {
+   "title": "Let Me Love You",
+   "artist": "DJ Snake"
+  },
+  {
+   "title": "Outside",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "Blame",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "How Deep Is Your Love",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "Miracle",
+   "artist": "Calvin Harris"
+  },
+  {
+   "title": "Rockabye",
+   "artist": "Clean Bandit"
+  },
+  {
+   "title": "White Noise",
+   "artist": "Disclosure"
+  },
+  {
+   "title": "You & Me",
+   "artist": "Disclosure"
+  },
+  {
+   "title": "Bad Habits",
+   "artist": "Ed Sheeran"
+  },
+  {
+   "title": "Shivers",
+   "artist": "Ed Sheeran"
+  },
+  {
+   "title": "Don't",
+   "artist": "Ed Sheeran"
+  },
+  {
+   "title": "Sugar",
+   "artist": "Maroon 5"
+  },
+  {
+   "title": "Animals",
+   "artist": "Maroon 5"
+  },
+  {
+   "title": "Payphone",
+   "artist": "Maroon 5"
+  },
+  {
+   "title": "This Love",
+   "artist": "Maroon 5"
+  },
+  {
+   "title": "Runaway Baby",
+   "artist": "Bruno Mars"
+  },
+  {
+   "title": "Finesse",
+   "artist": "Bruno Mars"
+  },
+  {
+   "title": "SexyBack",
+   "artist": "Justin Timberlake"
+  },
+  {
+   "title": "Rock Your Body",
+   "artist": "Justin Timberlake"
+  },
+  {
+   "title": "Mirrors",
+   "artist": "Justin Timberlake"
+  },
+  {
+   "title": "Cry Me a River",
+   "artist": "Justin Timberlake"
+  },
+  {
+   "title": "Larger than Life",
+   "artist": "Backstreet Boys"
+  },
+  {
+   "title": "...Baby One More Time",
+   "artist": "Britney Spears"
+  },
+  {
+   "title": "Circus",
+   "artist": "Britney Spears"
+  },
+  {
+   "title": "Womanizer",
+   "artist": "Britney Spears"
+  },
+  {
+   "title": "Till the World Ends",
+   "artist": "Britney Spears"
+  },
+  {
+   "title": "Gimme More",
+   "artist": "Britney Spears"
+  },
+  {
+   "title": "Miss Independent",
+   "artist": "Kelly Clarkson"
+  },
+  {
+   "title": "Just Like Fire",
+   "artist": "P!nk"
+  },
+  {
+   "title": "Dark Horse",
+   "artist": "Katy Perry"
+  },
+  {
+   "title": "Part Of Me",
+   "artist": "Katy Perry"
+  },
+  {
+   "title": "California Gurls",
+   "artist": "Katy Perry"
+  },
+  {
+   "title": "Teenage Dream",
+   "artist": "Katy Perry"
+  },
+  {
+   "title": "Last Friday Night (T.G.I.F.)",
+   "artist": "Katy Perry"
+  },
+  {
+   "title": "Style",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "...Ready For It?",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Karma",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "I Knew You Were Trouble.",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Love Story",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Look What You Made Me Do",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "The Fate of Ophelia",
+   "artist": "Taylor Swift"
+  },
+  {
+   "title": "Break My Heart",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "New Rules",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "One Kiss",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "Dance The Night",
+   "artist": "Dua Lipa"
+  },
+  {
+   "title": "I Feel It Coming",
+   "artist": "The Weeknd"
+  },
+  {
+   "title": "Take My Breath",
+   "artist": "The Weeknd"
+  },
+  {
+   "title": "Sacrifice",
+   "artist": "The Weeknd"
+  },
+  {
+   "title": "Adore You",
+   "artist": "Harry Styles"
+  },
+  {
+   "title": "Late Night Talking",
+   "artist": "Harry Styles"
+  },
+  {
+   "title": "Therefore I Am",
+   "artist": "Billie Eilish"
+  },
+  {
+   "title": "LUNCH",
+   "artist": "Billie Eilish"
+  },
+  {
+   "title": "bad idea right?",
+   "artist": "Olivia Rodrigo"
+  },
+  {
+   "title": "get him back!",
+   "artist": "Olivia Rodrigo"
+  },
+  {
+   "title": "obsessed",
+   "artist": "Olivia Rodrigo"
+  },
+  {
+   "title": "Nonsense",
+   "artist": "Sabrina Carpenter"
+  },
+  {
+   "title": "Taste",
+   "artist": "Sabrina Carpenter"
+  },
+  {
+   "title": "Red Wine Supernova",
+   "artist": "Chappell Roan"
+  },
+  {
+   "title": "Guess",
+   "artist": "Charli xcx"
+  },
+  {
+   "title": "Boom Clap",
+   "artist": "Charli xcx"
+  },
+  {
+   "title": "I Love It",
+   "artist": "Icona Pop"
+  },
+  {
+   "title": "greedy",
+   "artist": "Tate McRae"
+  },
+  {
+   "title": "exes",
+   "artist": "Tate McRae"
+  },
+  {
+   "title": "It's ok I'm ok",
+   "artist": "Tate McRae"
+  },
+  {
+   "title": "Dance Monkey",
+   "artist": "Tones And I"
+  },
+  {
+   "title": "Physical",
+   "artist": "Olivia Newton-John"
+  },
+  {
+   "title": "MONTERO (Call Me By Your Name)",
+   "artist": "Lil Nas X"
+  },
+  {
+   "title": "About Damn Time",
+   "artist": "Lizzo"
+  },
+  {
+   "title": "Body",
+   "artist": "Megan Thee Stallion"
+  },
+  {
+   "title": "HISS",
+   "artist": "Megan Thee Stallion"
+  },
+  {
+   "title": "I Like It",
+   "artist": "Cardi B"
+  },
+  {
+   "title": "Pound the Alarm",
+   "artist": "Nicki Minaj"
+  },
+  {
+   "title": "Super Freaky Girl",
+   "artist": "Nicki Minaj"
+  },
+  {
+   "title": "HIGHEST IN THE ROOM",
+   "artist": "Travis Scott"
+  },
+  {
+   "title": "FE!N",
+   "artist": "Travis Scott"
+  },
+  {
+   "title": "Wow.",
+   "artist": "Post Malone"
+  },
+  {
+   "title": "Energy",
+   "artist": "Drake"
+  },
+  {
+   "title": "Headlines",
+   "artist": "Drake"
+  },
+  {
+   "title": "Touch the Sky",
+   "artist": "Kanye West"
+  },
+  {
+   "title": "Mo Money Mo Problems",
+   "artist": "The Notorious B.I.G."
+  },
+  {
+   "title": "Hit 'Em Up",
+   "artist": "2Pac"
+  },
+  {
+   "title": "OMG",
+   "artist": "Usher"
+  },
+  {
+   "title": "6 Foot 7 Foot",
+   "artist": "Lil Wayne"
+  },
+  {
+   "title": "Turn Up the Music",
+   "artist": "Chris Brown"
+  },
+  {
+   "title": "Look at Me Now",
+   "artist": "Chris Brown"
+  },
+  {
+   "title": "DtMF",
+   "artist": "Bad Bunny"
+  },
+  {
+   "title": "Safaera",
+   "artist": "Bad Bunny"
+  },
+  {
+   "title": "Callaíta",
+   "artist": "Bad Bunny"
+  },
+  {
+   "title": "She Wolf",
+   "artist": "Shakira"
+  },
+  {
+   "title": "On the Floor",
+   "artist": "Jennifer Lopez"
+  },
+  {
+   "title": "Let's Get Loud",
+   "artist": "Jennifer Lopez"
+  },
+  {
+   "title": "Waiting for Tonight",
+   "artist": "Jennifer Lopez"
+  },
+  {
+   "title": "Fireball",
+   "artist": "Pitbull"
+  },
+  {
+   "title": "Don't Stop the Party",
+   "artist": "Pitbull"
+  },
+  {
+   "title": "Time of Our Lives",
+   "artist": "Pitbull"
+  },
+  {
+   "title": "Hotel Room Service",
+   "artist": "Pitbull"
+  },
+  {
+   "title": "I Know You Want Me (Calle Ocho)",
+   "artist": "Pitbull"
+  },
+  {
+   "title": "I Gotta Feeling",
+   "artist": "The Black Eyed Peas"
+  },
+  {
+   "title": "Boom Boom Pow",
+   "artist": "The Black Eyed Peas"
+  },
+  {
+   "title": "Pump It",
+   "artist": "The Black Eyed Peas"
+  },
+  {
+   "title": "Let's Get It Started",
+   "artist": "The Black Eyed Peas"
+  },
+  {
+   "title": "The Time (Dirty Bit)",
+   "artist": "The Black Eyed Peas"
+  },
+  {
+   "title": "MIC Drop",
+   "artist": "BTS"
+  },
+  {
+   "title": "DDU-DU DDU-DU",
+   "artist": "BLACKPINK"
+  },
+  {
+   "title": "Pink Venom",
+   "artist": "BLACKPINK"
+  },
+  {
+   "title": "APT.",
+   "artist": "ROSÉ"
+  },
+  {
+   "title": "T.N.T.",
+   "artist": "AC/DC"
+  },
+  {
+   "title": "You Shook Me All Night Long",
+   "artist": "AC/DC"
+  },
+  {
+   "title": "Shoot to Thrill",
+   "artist": "AC/DC"
+  },
+  {
+   "title": "Hells Bells",
+   "artist": "AC/DC"
+  },
+  {
+   "title": "Paradise City",
+   "artist": "Guns N' Roses"
+  },
+  {
+   "title": "Panama",
+   "artist": "Van Halen"
+  },
+  {
+   "title": "Hot for Teacher",
+   "artist": "Van Halen"
+  },
+  {
+   "title": "Iron Man",
+   "artist": "Black Sabbath"
+  },
+  {
+   "title": "Aces High",
+   "artist": "Iron Maiden"
+  },
+  {
+   "title": "Battery",
+   "artist": "Metallica"
+  },
+  {
+   "title": "Seek & Destroy",
+   "artist": "Metallica"
+  },
+  {
+   "title": "Cowboys from Hell",
+   "artist": "Pantera"
+  },
+  {
+   "title": "Guerrilla Radio",
+   "artist": "Rage Against the Machine"
+  },
+  {
+   "title": "Testify",
+   "artist": "Rage Against the Machine"
+  },
+  {
+   "title": "Sleep Now in the Fire",
+   "artist": "Rage Against the Machine"
+  },
+  {
+   "title": "Blind",
+   "artist": "Korn"
+  },
+  {
+   "title": "My Way",
+   "artist": "Limp Bizkit"
+  },
+  {
+   "title": "Lithium",
+   "artist": "Nirvana"
+  },
+  {
+   "title": "Territorial Pissings",
+   "artist": "Nirvana"
+  },
+  {
+   "title": "Fell in Love with a Girl",
+   "artist": "The White Stripes"
+  },
+  {
+   "title": "Icky Thump",
+   "artist": "The White Stripes"
+  },
+  {
+   "title": "Howlin' for You",
+   "artist": "The Black Keys"
+  },
+  {
+   "title": "Tighten Up",
+   "artist": "The Black Keys"
+  },
+  {
+   "title": "DARE",
+   "artist": "Gorillaz"
+  },
+  {
+   "title": "I Bet You Look Good on the Dancefloor",
+   "artist": "Arctic Monkeys"
+  },
+  {
+   "title": "Fluorescent Adolescent",
+   "artist": "Arctic Monkeys"
+  },
+  {
+   "title": "Whole Lotta Love",
+   "artist": "Led Zeppelin"
+  },
+  {
+   "title": "Rock and Roll",
+   "artist": "Led Zeppelin"
+  },
+  {
+   "title": "Any Way You Want It",
+   "artist": "Journey"
+  },
+  {
+   "title": "Side To Side",
+   "artist": "Ariana Grande"
+  },
+  {
+   "title": "Beautiful Things",
+   "artist": "Benson Boone"
+  },
+  {
+   "title": "B.O.B. - Bombs Over Baghdad",
+   "artist": "OutKast"
+  },
+  {
+   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+   "artist": "ABBA"
+  },
+  {
+   "title": "Waterloo",
+   "artist": "ABBA"
+  }
+ ]
+}

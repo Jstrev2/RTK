@@ -125,6 +125,11 @@
   color: #eee;
 }
 
+.strideQuiet {
+  grid-template-columns: 1fr auto;
+  padding: 10px 16px;
+}
+
 .strideNumber {
   font-family: var(--font-mono);
   font-size: 2.4rem;

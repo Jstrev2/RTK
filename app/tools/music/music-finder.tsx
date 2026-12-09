@@ -13,9 +13,11 @@ import {
   RUN_TYPES,
   buildPlaylist,
   cadenceForPace,
+  cadenceRange,
   coverUrl,
   energyForFeel,
   feelForSteps,
+  fetchLibrary,
   fitOf,
   paceForCadence,
   parsePace,
@@ -31,6 +33,8 @@ import {
   type Slot
 } from "@/lib/music/shared";
 import { startSpotifySave } from "@/lib/music/spotify-export";
+import { readStride, useMyStride } from "@/lib/music/my-stride";
+import StridePicker from "@/components/music/stride-picker";
 import styles from "./finder.module.css";
 
 /* ---------- Icons ---------- */
@@ -51,7 +55,8 @@ const SearchIcon = () => <Svg d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-
 
 type Inputs = {
   runType: RunType;
-  mode: "pace" | "feel";
+  /** steps: the runner's own saved number (best); pace: an estimate with a range; feel: a typical stride for the effort. */
+  mode: "steps" | "pace" | "feel";
   pace: string;
   unit: "mi" | "km";
   feel: Feel;
@@ -59,9 +64,11 @@ type Inputs = {
   genres: string[];
   nudge: number;
   seed: number;
+  /** Mix in popular songs off the beat. */
+  offBeat: boolean;
 };
 
-const DEFAULTS: Inputs = { runType: "easy", mode: "feel", pace: "10:00", unit: "mi", feel: "easy", minutes: 30, genres: [], nudge: 0, seed: 1 };
+const DEFAULTS: Inputs = { runType: "easy", mode: "feel", pace: "10:00", unit: "mi", feel: "easy", minutes: 30, genres: [], nudge: 0, seed: 1, offBeat: false };
 const STORE = "rtk-music-finder-v3";
 const LENGTHS = [20, 30, 45, 60, 90, 120];
 const RUN_ENERGY: Record<RunType, EnergyLevel> = { easy: 1, long: 1, tempo: 2, intervals: 3, race: 3 };
@@ -126,25 +133,30 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
   const libraryLoaded = library !== null;
   const byId = useMemo(() => new Map((library ?? []).map((s) => [s.id, s])), [library]);
 
-  // Target stride from what the runner told us.
+  // Target stride from what the runner told us: their own number first.
+  const [myStride] = useMyStride();
+  const mode = inputs.mode === "steps" && !myStride ? "feel" : inputs.mode;
   const paceSeconds = parsePace(inputs.pace);
   const baseSteps =
-    inputs.mode === "pace" && paceSeconds ? cadenceForPace(paceSeconds, inputs.unit) : FEELS.find((f) => f.id === inputs.feel)!.steps;
+    mode === "steps" && myStride
+      ? myStride.steps
+      : mode === "pace" && paceSeconds
+        ? cadenceForPace(paceSeconds, inputs.unit)
+        : FEELS.find((f) => f.id === inputs.feel)!.steps;
   const steps = Math.max(145, Math.min(195, baseSteps + inputs.nudge));
-  const feel = inputs.mode === "pace" ? feelForSteps(steps) : inputs.feel;
+  const paceRange = mode === "pace" && paceSeconds ? cadenceRange(cadenceForPace(paceSeconds, inputs.unit)) : null;
+  const feel = mode === "feel" ? inputs.feel : RUN_TYPES.find((r) => r.id === inputs.runType)?.feel ?? feelForSteps(steps);
   const energy = Math.max(energyForFeel(feel), RUN_ENERGY[inputs.runType]) as EnergyLevel;
   const pace = paceForCadence(steps);
 
   /* Load the library and whatever the runner had before. */
   useEffect(() => {
     let active = true;
-    fetch("/api/music/library")
-      .then((r) => r.json())
-      .then((data: { songs?: LibSong[] }) => {
+    fetchLibrary()
+      .then((songs) => {
         if (!active) return;
-        if (!data.songs?.length) setLoadError("The song library didn't load. Refresh to try again.");
+        if (!songs.length) setLoadError("The song library didn't load. Refresh to try again.");
         // Songs added here in the last while may not be in the cached library yet.
-        const songs = data.songs ?? [];
         const have = new Set(songs.map((s) => s.id));
         setLibrary([...readAdded().filter((s) => !have.has(s.id)), ...songs]);
       })
@@ -166,6 +178,8 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
         if (parsed.inputs) next = { ...next, ...parsed.inputs };
         if (parsed.phases) saved = parsed.phases;
       }
+      // A runner who has saved their own steps a minute starts from it.
+      if (readStride() && (!raw || next.mode === "feel")) next = { ...next, mode: "steps", nudge: 0 };
     } catch {
       /* storage blocked */
     }
@@ -213,12 +227,20 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
       return;
     }
     setPhases(
-      buildPlaylist(library, { steps, energy, minutes: inputs.minutes, genres: inputs.genres, runType: inputs.runType, seed: inputs.seed })
+      buildPlaylist(library, {
+        steps,
+        energy,
+        minutes: inputs.minutes,
+        genres: inputs.genres,
+        runType: inputs.runType,
+        seed: inputs.seed,
+        offBeat: inputs.offBeat
+      })
     );
     setSwap(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
     // Rebuild on the run's settings only: a song added to the library must not reshuffle the list.
-  }, [libraryLoaded, ready, steps, energy, inputs.minutes, inputs.genres, inputs.runType, inputs.seed]);
+  }, [libraryLoaded, ready, steps, energy, inputs.minutes, inputs.genres, inputs.runType, inputs.seed, inputs.offBeat]);
 
   /* Remember the run and the playlist (it has to survive the trip to Spotify). */
   useEffect(() => {
@@ -307,7 +329,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
     if (!library) return [];
     if (text.trim()) return searchSongs(library, text, slot.steps, 25).filter((s) => !inPlaylist.has(s.id));
     return library
-      .map((song) => ({ song, score: inPlaylist.has(song.id) ? null : scoreSong(song, slot, { window: 3, seed: inputs.seed + 7, genres: inputs.genres }) }))
+      .map((song) => ({ song, score: inPlaylist.has(song.id) ? null : scoreSong(song, slot, { window: 3, seed: inputs.seed + 7, genres: inputs.genres, offBeat: inputs.offBeat && slot.phase !== "warm" }) }))
       .filter((x): x is { song: LibSong; score: number } => x.score !== null)
       .sort((a, b) => b.score - a.score)
       .slice(0, 12)
@@ -544,17 +566,22 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
 
           <div className={styles.group}>
             <div className={styles.groupHead}>
-              <span className="label">How fast?</span>
-              <div className={styles.segment} role="group" aria-label="Pace or feel">
-                <button type="button" aria-pressed={inputs.mode === "feel"} onClick={() => setInputs((p) => ({ ...p, mode: "feel", nudge: 0 }))}>
-                  By feel
+              <span className="label">Your stride</span>
+              <div className={styles.segment} role="group" aria-label="Steps, pace or feel">
+                <button type="button" aria-pressed={mode === "steps"} onClick={() => setInputs((p) => ({ ...p, mode: "steps", nudge: 0 }))}>
+                  My steps
                 </button>
-                <button type="button" aria-pressed={inputs.mode === "pace"} onClick={() => setInputs((p) => ({ ...p, mode: "pace", nudge: 0 }))}>
+                <button type="button" aria-pressed={mode === "pace"} onClick={() => setInputs((p) => ({ ...p, mode: "pace", nudge: 0 }))}>
                   My pace
+                </button>
+                <button type="button" aria-pressed={mode === "feel"} onClick={() => setInputs((p) => ({ ...p, mode: "feel", nudge: 0 }))}>
+                  By feel
                 </button>
               </div>
             </div>
-            {inputs.mode === "feel" ? (
+            {inputs.mode === "steps" ? (
+              <StridePicker heading="Your steps a minute" />
+            ) : mode === "feel" ? (
               <div className={styles.feels}>
                 {FEELS.map((f) => (
                   <button key={f.id} type="button" className={styles.feel} aria-pressed={inputs.feel === f.id} onClick={() => setInputs((p) => ({ ...p, feel: f.id, nudge: 0 }))}>
@@ -583,16 +610,35 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
                     </button>
                   </div>
                 </div>
-                <p className={styles.hint}>{paceSeconds ? "Your usual pace for this run. Rough is fine." : "Type it like 9:30."}</p>
+                <p className={styles.hint}>
+                  {paceRange
+                    ? `Runners at this pace typically take ${paceRange.low} to ${paceRange.high} steps a minute. We start in the middle; use + and − below, or switch to My steps for your own number.`
+                    : "Type it like 9:30."}
+                </p>
               </>
             )}
           </div>
 
-          <div className={styles.stride} aria-live="polite">
-            <span className={styles.strideNumber}>{steps}</span>
-            <span className={styles.strideText}>
-              <b>steps a minute</b>, about where most runners land{inputs.mode === "feel" && pace ? ` at ${pace.mile} a mile` : ""}. Songs at <b>{steps}</b> or <b>{Math.round(steps / 2)}</b> BPM fit.
-            </span>
+          {/* With their own number saved, the card above already says it: this box only nudges. */}
+          <div className={`${styles.stride} ${mode === "steps" && !inputs.nudge ? styles.strideQuiet : ""}`} aria-live="polite">
+            {mode === "steps" && !inputs.nudge ? (
+              <span className={styles.strideText}>
+                <b>Quicker or slower songs today?</b> Nudge them with + and −.
+              </span>
+            ) : (
+              <>
+                <span className={styles.strideNumber}>{steps}</span>
+                <span className={styles.strideText}>
+                  <b>steps a minute</b>
+                  {mode === "steps"
+                    ? `, your ${myStride?.steps} nudged ${inputs.nudge > 0 ? "up" : "down"}`
+                    : mode === "pace"
+                      ? ", a starting point for that pace"
+                      : `, a typical stride${pace ? ` at ${pace.mile} a mile` : ""}`}
+                  . Songs at <b>{steps}</b> or <b>{Math.round(steps / 2)}</b> BPM fit.
+                </span>
+              </>
+            )}
             <span className={styles.nudge}>
               <button type="button" onClick={() => set("nudge", inputs.nudge + 3)} aria-label="Faster songs" title="Faster songs">
                 +
@@ -637,6 +683,23 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
                 </button>
               ) : null}
             </div>
+          </div>
+
+          <div className={styles.group}>
+            <span className="label">Beat</span>
+            <div className="chips">
+              <button type="button" className="chip" aria-pressed={!inputs.offBeat} onClick={() => set("offBeat", false)}>
+                Only songs on my beat
+              </button>
+              <button type="button" className="chip" aria-pressed={inputs.offBeat} onClick={() => set("offBeat", true)}>
+                Mix in big songs off the beat
+              </button>
+            </div>
+            <p className={styles.hint}>
+              {inputs.offBeat
+                ? "Up to a third of the main set can be popular songs that don't lock to your steps (most pop sits around 120 BPM). They still lift the effort."
+                : "Every song lands on your steps, on the beat or every other step."}
+            </p>
           </div>
         </aside>
 
@@ -764,11 +827,14 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
           <details className="fineprint">
             <summary>How this works</summary>
             <p>
-              Your pace or effort sets a step rate (about 162 steps a minute at 10:00 a mile, a little higher as you speed up). Songs fit when
-              their beat lands on that rate, or every other step for half-time songs. Use + and − if the songs feel rushed or sluggish: everyone&apos;s
-              stride is a few steps different.
+              Songs fit when their beat lands on your steps a minute, or on every other step for half-time songs. Your own number (your
+              watch&apos;s cadence, or tap it out) works best. A pace only gives a starting point: runners at the same pace can be 15 or more
+              steps apart, with taller runners usually lower. Use + and − if the songs feel rushed or sluggish.
             </p>
-            <p>The warm-up runs a touch slower and calmer, the finish saves the loudest songs. No more than two songs by one artist.</p>
+            <p>
+              The warm-up runs a touch slower and calmer, the finish saves the loudest songs. No more than two songs by one artist. Slow ballads
+              never count as half-time running songs, and off-beat songs only come in if you ask for them.
+            </p>
           </details>
         </section>
       </div>
@@ -785,7 +851,7 @@ function PickRow({ song, target, onPick, action, disabled }: { song: LibSong; ta
       <span className={styles.pickText}>
         <b>{song.t}</b>
         <span>
-          {song.a} · {song.b} BPM · {fit ? (fit.off <= 3 ? "fits" : `${fit.off} steps off`) : "off stride"}
+          {song.a} · {song.b} BPM · {fit ? (fit.off <= 3 ? "fits" : `${fit.off} steps off`) : "off the beat"}
         </span>
       </span>
       <button type="button" className="btn btn-sm" onClick={onPick} disabled={disabled}>

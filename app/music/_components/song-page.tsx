@@ -1,6 +1,7 @@
 import Link from "next/link";
 import JsonLd from "@/components/json-ld";
 import SongGrid from "@/components/music/song-grid";
+import StridePicker from "@/components/music/stride-picker";
 import { getMusicIndex, slugify, type MusicPageModel } from "@/lib/content/music";
 import { SITE_URL } from "@/lib/seo";
 import styles from "../music.module.css";
@@ -50,6 +51,11 @@ export default async function SongPage({ page }: { page: MusicPageModel }) {
           {page.toolLabel}
         </Link>
       </header>
+      {page.stride ? (
+        <div className={styles.stride}>
+          <StridePicker pace={page.stride.pace} unit={page.stride.unit} />
+        </div>
+      ) : null}
       <SongGrid songs={page.songs} steps={page.steps} artistPages={artistPages} />
       <div className={styles.related}>
         {page.related
