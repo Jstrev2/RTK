@@ -64,6 +64,10 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  // Bing Webmaster Tools ownership (added 2026-12-09). Bing re-checks it, so keep it.
+  verification: {
+    other: { "msvalidate.01": "126D731B674DCF4A78AD9E88170DE050" },
+  },
 };
 
 const supabaseOrigin = process.env.NEXT_PUBLIC_SUPABASE_URL
