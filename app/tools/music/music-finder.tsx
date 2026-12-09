@@ -822,7 +822,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
           ) : null}
 
           <p className={styles.credit}>
-            BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> where it knows the song, otherwise read from the beat of the song&apos;s preview. Covers and previews from Deezer.
+            BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> or Deezer where they know the song, otherwise read from the beat of the song&apos;s preview. Covers and previews from Deezer.
           </p>
           <details className="fineprint">
             <summary>How this works</summary>

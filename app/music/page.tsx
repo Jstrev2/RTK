@@ -151,7 +151,7 @@ export default async function MusicHubPage() {
       </section>
 
       <p className={styles.credit}>
-        BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> where it knows the song, otherwise read from the beat
+        BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> or Deezer where they know the song, otherwise read from the beat
         of the song&apos;s preview. Covers and previews from Deezer.
       </p>
     </main>
