@@ -192,17 +192,17 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 
 - [x] energy-bars-with-the-least-sodium: Energy bars with the least sodium | fueling | mg per bar from our bar data and what to pair them with
 - [x] electrolyte-mixes-with-the-most-carbs: Electrolyte mixes with the most carbs | fueling, nutrition | Tailwind Rapid Hydration and Infinit Hydrate against the zero-carb tablets
-- [ ] Carb loading: how much and for how many days | fueling, race-day | grams per kg, one to three days, who needs it; link the night-before guide | 4,480/mo across wordings
+- [x] what-to-eat-the-night-before-a-marathon (already covered, skipped): Carb loading: how much and for how many days | fueling, race-day | grams per kg, one to three days, who needs it; link the night-before guide | 4,480/mo across wordings
 - [ ] What to eat before a run | fueling, nutrition | by how long the run is and how long until you start; link the long-run guide for 90 minutes and more | 3,600/mo
 - [ ] What to eat before a 5K | fueling, race-day | a short race needs less than you think: timing and what to skip | 880/mo
-- [ ] Running on an empty stomach | nutrition, training | fasted easy runs, what the studies found, when to eat first | 650/mo across wordings
+- [x] running-on-an-empty-stomach: Running on an empty stomach | nutrition, training | fasted easy runs, what the studies found, when to eat first | 650/mo across wordings
 - [ ] Coffee before running | fueling | how long before, how much, and the stomach question | 390/mo
 - [ ] Salt tablets for running: do you need them | fueling | sweat rate and sodium; link the tablet table and the sweat-rate guide | 320/mo
 - [ ] Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data; link /fuel/best/cheapest-gels | 50/mo
 
 ## Training and race day
 - [x] marathon-pace-for-a-3-30-finish: Marathon pace for a 3:30 finish | race-day, training | 8:00 pace and the splits from the pace calculator
-- [ ] How many miles is a 5K, and how long it takes to run one | beginners, race-day | 3.1 miles; finish times by pace from /pace-chart/5k | 137,400/mo (135,000 plus 2,400 for "how long does it take to run a 5k")
+- [x] how-many-miles-is-a-5k: How many miles is a 5K, and how long it takes to run one | beginners, race-day | 3.1 miles; finish times by pace from /pace-chart/5k | 137,400/mo (135,000 plus 2,400 for "how long does it take to run a 5k")
 - [ ] How to start running | beginners, training | the first two weeks, run-walk, how often, the shoes question; link the Shoe Finder | 74,000/mo
 - [ ] How many miles is a 10K, and how long it takes | beginners, race-day | 6.2 miles; finish times by pace from /pace-chart/10k | 50,400/mo across wordings
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions | 27,100/mo for "couch to 5k plan"

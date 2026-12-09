@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-08T21:22:01.974Z",
-  "count": 129,
+  "generated": "2026-12-09T11:05:11.378Z",
+  "count": 131,
   "guides": [
+    {
+      "slug": "running-on-an-empty-stomach",
+      "title": "Running on an Empty Stomach: When It Works and When to Eat First",
+      "excerpt": "Skip breakfast for an easy run of under an hour. Eat 1 to 2 hours before anything longer or harder, because the research favors eating first on long efforts.",
+      "tags": [
+        "nutrition",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-09T11:05:00Z",
+      "photo": "oatmeal-bowls",
+      "body": "**Short answer:** An easy run of under an hour is fine without food. For a long run, a hard workout or a race, eat first: a 2018 review found pre-exercise feeding helped performance in longer efforts but not shorter ones.\n\n## The evidence favors eating for long efforts\n\nAird, Davies and Carson pooled 46 studies in a 2018 review in the Scandinavian Journal of Medicine and Science in Sports. Pre-exercise feeding improved performance in prolonged aerobic exercise (P = .012) and made no clear difference in shorter exercise (P = .687). The authors said more research was needed on the longer-term effects of training fasted.\n\nThat result is why the cutoff here is about effort and length. Studies of fasted exercise vary in how long and how hard people ran, so treat the cutoff as a planning default.\n\n## Fasted works for easy runs under an hour\n\nA morning jog at conversational pace does not need a meal. Drink water, run easy, and eat afterward. If you feel flat or lightheaded, a small snack next time fixes it.\n\n- Easy runs of 30 to 60 minutes: water is enough.\n- Recovery runs and shakeouts: same.\n- Anything with pace work or hills: eat first.\n\nThe same review found fasted exercise raised free fatty acids in the blood after the run. That is a metabolic difference, not a performance gain.\n\n## Eat first for long runs and hard days\n\nRuns past 60 minutes and workouts at tempo pace or faster draw on stored carbs, and breakfast tops them up. The [pre-long-run meal guide](/rundown/what-to-eat-before-a-long-run) gives 1 to 4 g of carbs per kg of body weight, scaled to how long before the start you eat.\n\nRace mornings follow the same rule: see the [race morning breakfast guide](/rundown/race-morning-breakfast).\n\n## When there is no time to eat\n\nFor a run that starts in under 30 minutes, carry a gel instead of a meal.\n\n- [GU Energy Gel](/fuel/gels/gu-original-energy-gel): 23 g of carbs, 100 calories, 60 mg of sodium.\n- [Maurten Gel 100](/fuel/gels/maurten-gel-100): 25 g of carbs, 100 calories, 20 mg of sodium.\n\nTake it 10 to 15 minutes before the start, or at minute 30 of a long run. The [carbs per hour guide](/rundown/carbs-per-hour-for-runners-30-60-90-grams) gives the grams once the run passes 90 minutes, and the [fuel finder](/tools/fueling) builds the full plan.\n\nRunners with diabetes or another medical diet should plan fasted runs with a doctor or dietitian. Stop and eat if you feel dizzy."
+    },
+    {
+      "slug": "how-many-miles-is-a-5k",
+      "title": "How Many Miles Is a 5K, and How Long Does It Take to Run One",
+      "excerpt": "A 5K is 3.1 miles, or 5 kilometers. At 10:00 a mile it takes 31:04, and most first-time runners land between 30 and 40 minutes.",
+      "tags": [
+        "beginners",
+        "race-day"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-09T11:04:00Z",
+      "photo": "medal-smile",
+      "body": "**Short answer:** A 5K is 3.1 miles (3.1069 exactly). Multiply your mile pace by 3.1069 to get the finish time: 10:00 a mile is 31:04, 12:00 is 37:17 and 8:00 is 24:51.\n\n## The distance is 5,000 meters\n\nA 5K is 5 kilometers, which is 5,000 meters, 3.1069 miles or 5,468 yards. Race courses are measured to the full 5,000 meters, so a watch that reads 3.10 or 3.12 miles is within normal GPS error.\n\nOn a standard 400 m track it is 12.5 laps. A mile on the same track is 4 laps plus about 9 meters.\n\n## Finish time by mile pace\n\nFinish time is mile pace times 3.1069. The [5K pace chart](/pace-chart/5k) lists every goal time, and the [pace calculator](/tools/pace-calculator) does it for any pace you type in.\n\n- 8:00 a mile: 24:51\n- 9:00 a mile: 27:58\n- 10:00 a mile: 31:04\n- 12:00 a mile: 37:17\n- 15:00 a mile: 46:36\n\nA runner who walks part of the way can use the same table. Take the total time and divide by 3.1069 to get the average pace.\n\n## Goal times and the pace they need\n\nGoing the other way, divide the goal time by 3.1069.\n\n- 20:00 needs 6:26 a mile.\n- 25:00 needs 8:03 a mile, shown in the [25-minute pace chart](/pace-chart/5k/25-minutes).\n- 30:00 needs 9:39 a mile, shown in the [30-minute pace chart](/pace-chart/5k/30-minutes).\n- 35:00 needs 11:16 a mile.\n- 40:00 needs 12:52 a mile.\n\nThe same pace per kilometer is simpler to read off a metric watch: 30:00 is 6:00 a kilometer, and 25:00 is 5:00.\n\n## What to plan around it\n\nA 5K is short enough to race without fuel, and a first 5K at 12:00 a mile takes 37:17, so wear shoes you have already run in. Our [10K gel guide](/rundown/do-you-need-gels-for-a-10k) covers the same logic for a longer race, and the [race morning breakfast guide](/rundown/race-morning-breakfast) gives a light pre-race meal.\n\nFor shoes, the [5K and 10K race shoe guide](/rundown/5k-and-10k-race-shoes) covers light, firm options. The pacing method in the [10K pacing guide](/rundown/how-to-pace-a-10k) works for a 5K with one change: hold the first mile near goal pace, because a 5K has no room to recover from a fast start."
+    },
     {
       "slug": "running-cadence-by-pace-chart",
       "title": "Running Cadence by Pace: Steps Per Minute From 6:00 to 13:00 a Mile",
