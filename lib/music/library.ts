@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { unstable_cache } from "next/cache";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { memo } from "@/lib/memo";
 import { packCover, type EnergyLevel, type LibSong } from "./shared";
@@ -62,28 +63,50 @@ export const toLibSong = (row: Row): LibSong | null => {
 
 export const LIB_COLUMNS = "id,title,artist,bpm,genre,energy,spotify_id,deezer_id,image_url,popularity,bpm_source,album,duration_ms,upvotes,downvotes,isrc";
 
+/*
+ * December 10, 2026: Supabase cut the project off for bandwidth (12.8 GB of
+ * the free plan's 5 GB). 97% of it was this read: every new server instance
+ * downloaded the whole library, about 96 times a day once it reached 20,000
+ * songs. The library is now kept in Vercel's shared data cache in 32 slices
+ * by id (one entry must stay under 2 MB), each re-read from Supabase at most
+ * every six hours, so instances share one copy instead of fetching their own.
+ * Slices are disjoint id ranges, so a fresh slice beside a stale one can't
+ * repeat or drop a song.
+ */
+const SLICES = 32;
+const LIBRARY_HOURS = 6;
+export const LIBRARY_TAG = "music-library";
+
+const sliceBound = (i: number) => (i * (256 / SLICES)).toString(16).padStart(2, "0") + "000000-0000-0000-0000-000000000000";
+
+const readSlice = unstable_cache(
+  async (slice: number): Promise<Row[]> => {
+    const supabase = getSupabaseAdmin();
+    if (!supabase) return [];
+    const rows: Row[] = [];
+    let after: string | null = null;
+    for (let page = 0; page < 20; page += 1) {
+      let query = supabase.from("music_songs").select(LIB_COLUMNS).not("bpm", "is", null).not("image_url", "is", null).gte("id", sliceBound(slice));
+      if (slice + 1 < SLICES) query = query.lt("id", sliceBound(slice + 1));
+      if (after) query = query.gt("id", after);
+      const { data, error } = await query.order("id").limit(1000);
+      // A failed read throws so the cache and cached pages keep their last good copy.
+      if (error) throw new Error("music_songs read failed: " + error.message);
+      const batch = (data ?? []) as unknown as Row[];
+      rows.push(...batch);
+      if (batch.length < 1000) break;
+      after = batch[batch.length - 1].id;
+    }
+    return rows;
+  },
+  ["music-library-slice-v1"],
+  { revalidate: LIBRARY_HOURS * 3600, tags: [LIBRARY_TAG] }
+);
+
 export async function readLibrary(): Promise<LibSong[]> {
-  const supabase = getSupabaseAdmin();
-  if (!supabase) return [];
-  const rows: Row[] = [];
-  // Paged by id (each page starts after the last id), not by offset: Next's
-  // data cache can return an hours-old copy of one page beside a fresh copy
-  // of the next, and offsets shift whenever songs are added, which repeated
-  // some songs and dropped others.
-  let after: string | null = null;
-  for (let page = 0; page < 100; page += 1) {
-    let query = supabase.from("music_songs").select(LIB_COLUMNS).not("bpm", "is", null).not("image_url", "is", null).order("id").limit(1000);
-    if (after) query = query.gt("id", after);
-    const { data, error } = await query;
-    // A failed read throws so a cached page keeps its last good copy.
-    if (error) throw new Error("music_songs read failed: " + error.message);
-    if (!data?.length) break;
-    const batch = data as unknown as Row[];
-    rows.push(...batch);
-    if (batch.length < 1000) break;
-    after = batch[batch.length - 1].id;
-  }
-  return rows
+  const slices = await Promise.all(Array.from({ length: SLICES }, (_, i) => readSlice(i)));
+  return slices
+    .flat()
     .map(toLibSong)
     .filter((song): song is LibSong => Boolean(song))
     .sort((a, b) => b.p - a.p);
