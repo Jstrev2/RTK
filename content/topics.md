@@ -76,7 +76,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] running-shoe-weight-how-much-does-an-ounce-cost-you: Running shoe weight: how much does an ounce cost you? | shoes | what the studies estimate per 100 g
 - [x] rocker-running-shoes-explained: Rocker shoes explained | shoes | Hoka's meta-rocker and similar geometries
 - [x] asics-novablast-6-vs-hoka-clifton-11: ASICS Novablast 6 vs Hoka Clifton 11 | shoes | bouncy one-shoe trainer against the soft easy-day cruiser, specs from our data
-- [ ] Heel lock lacing and other ways to lace running shoes | shoes, gear | heel slip, a wide forefoot, pressure on top of the foot: which lacing fixes which | 5,400/mo (plus 1,000 for "how to lace running shoes")
+- [x] how-to-lace-running-shoes-for-heel-slip-and-pressure: Heel lock lacing and other ways to lace running shoes | shoes, gear | heel slip, a wide forefoot, pressure on top of the foot: which lacing fixes which | 5,400/mo (plus 1,000 for "how to lace running shoes")
 - [ ] Nike Vomero 18 vs Vomero Plus | shoes | what the extra $30 buys in our data; link /shoes/compare/nike-vomero-18-vs-nike-vomero-plus | 4,250/mo across wordings
 - [ ] Hoka Bondi vs Clifton | shoes | max cushion against the daily trainer: weight, stack, price; link the compare page | 3,800/mo across wordings
 - [ ] Brooks Ghost vs Glycerin | shoes | what the step up in price and cushion buys; link the compare page | 2,900/mo
@@ -120,8 +120,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] songs-for-a-12-minute-mile: Songs for a 12-minute mile | music, beginners | cadence range and picks
 - [x] hill-running-music-when-to-ignore-the-beat: Hill running music: when to ignore the beat | music, training | effort over cadence on climbs
 - [x] running-cadence-by-pace-chart: Running cadence by pace: steps per minute from 6:00 to 13:00 a mile | music, training | the Music Finder pace-to-cadence chart and how to check it
-- [ ] What BPM is best for running | music, training | steps a minute against song tempo, half-time songs, link the /music/bpm pages | 1,190/mo across wordings
-- [ ] Running playlist names | music | plain and funny ones, and why a name by pace helps you find it later | 320/mo across wordings
+- [x] running-playlist-names-that-help-you-find-the-right-one: Running playlist names | music | plain and funny ones, and why a name by pace helps you find it later | 320/mo across wordings
 - [ ] Running with a metronome instead of music | music, training | when a click track beats a playlist for cadence work | 210/mo
 - [ ] How to build a running playlist with the Music Finder | music, beginners | pace in, songs out, step by step | 30/mo
 - [ ] Why your watch cadence doesn't match the song BPM | music, gear | strides vs steps and half-time songs | 20/mo
