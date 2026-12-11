@@ -5,7 +5,7 @@ import Link from "next/link";
 import ShoeBib from "@/components/shoe-bib";
 import { trackEvent } from "@/lib/analytics";
 import type { ShoeCard } from "@/lib/shoe-catalog";
-import { runFinder, type FinderAnswers } from "@/lib/shoe-finder";
+import { FINDER_BUDGETS, runFinder, type FinderAnswers } from "@/lib/shoe-finder";
 
 const RUNS = [
   { id: "daily_trainer", label: "Everyday miles", hint: "One shoe for most runs" },
@@ -27,7 +27,7 @@ const FEET = [
   { id: "wide", label: "More room", hint: "Wide feet, bunions" }
 ] as const;
 
-const BUDGETS = [0, 130, 160, 200];
+const BUDGETS = [0, ...FINDER_BUDGETS];
 
 function Tap({ on, label, hint, onClick }: { on: boolean; label: string; hint?: string; onClick: () => void }) {
   return (
@@ -61,6 +61,23 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
   }, [answers, ready]);
 
   const set = (patch: Partial<FinderAnswers>) => setAnswers((current) => ({ ...current, ...patch }));
+
+  // The budget is only ever raised by the runner, with this button.
+  const raise = result?.raise ?? null;
+  const raiseButton = (className: string) =>
+    raise ? (
+      <button
+        type="button"
+        className={className}
+        onClick={() => {
+          trackEvent("shoe_finder_budget_raise", { budget: raise.budget });
+          set({ budget: raise.budget });
+        }}
+      >
+        {raise.budget ? `Show $${raise.budget} or less` : "Show any price"}
+      </button>
+    ) : null;
+  const count = result?.picks.length ?? 0;
 
   return (
     <div className="finder">
@@ -110,7 +127,7 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
               aria-pressed={answers.budget === budget}
               onClick={() => set({ budget })}
             >
-              {budget ? `Under $${budget}` : "Any price"}
+              {budget ? `$${budget} or less` : "Any price"}
             </button>
           ))}
         </div>
@@ -121,11 +138,22 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
           <>
             <div className="section-head">
               <div>
-                <span className="eyebrow">Your top 3</span>
-                <h2>Try these first.</h2>
+                <span className="eyebrow">{count === 1 ? "Your top pick" : `Your top ${count}`}</span>
+                <h2>{count === 1 ? "Try this one first." : "Try these first."}</h2>
               </div>
             </div>
-            {result.loosened ? <p className="form-message">{result.loosened}</p> : null}
+            {result.loosened ? (
+              <p className="form-message">
+                {result.loosened}
+                {raise ? (
+                  <>
+                    {" "}
+                    {raise.from ? `Shoes that fit every answer start at $${raise.from}.` : "Shoes that fit every answer cost more."}{" "}
+                    {raiseButton("text-button")}
+                  </>
+                ) : null}
+              </p>
+            ) : null}
             <div className="bib-grid">
               {result.picks.map((pick, i) => (
                 <ShoeBib key={pick.shoe.id} shoe={pick.shoe} number={i + 1} badge={pick.badge} reason={pick.reason} eager />
@@ -142,6 +170,14 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
               </button>
             </div>
           </>
+        ) : result && raise ? (
+          <div className="empty">
+            <p>
+              Nothing at ${answers.budget} or less fits those answers.
+              {raise.from ? ` The closest starts at $${raise.from}.` : ""}
+            </p>
+            {raiseButton("btn btn-flare")}
+          </div>
         ) : result ? (
           <div className="empty">No shoe fits that. Try another answer above.</div>
         ) : (

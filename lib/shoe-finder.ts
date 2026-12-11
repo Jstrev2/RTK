@@ -16,6 +16,9 @@ export type FinderAnswers = {
 
 export type FinderPick = { shoe: ShoeCard; reason: string; badge: string };
 
+/** The Finder's budget choices, low to high. "Any price" is 0. */
+export const FINDER_BUDGETS = [130, 160, 200];
+
 export type FinderResult = {
   picks: FinderPick[];
   total: number;
@@ -23,6 +26,13 @@ export type FinderResult = {
   loosened: string | null;
   /** /shoes link with the same filters applied. */
   gridHref: string;
+  /**
+   * Set when a bigger budget would do better than this result: the next
+   * budget choice that does (0 = any price) and the cheapest shoe it brings
+   * in (0 = price unknown). The Finder offers it as a button; it never goes
+   * over budget itself.
+   */
+  raise: { budget: number; from: number } | null;
 };
 
 const FEEL_CUSHION: Record<string, string> = { soft: "maximum", balanced: "moderate" };
@@ -75,46 +85,95 @@ function reasonFor(shoe: ShoeCard, answers: FinderAnswers): string {
   return `${ride}${extras.length ? ` with ${extras.join(" and ")}` : ""}, made for ${use}${weight}.`;
 }
 
-export function runFinder(shoes: ShoeCard[], answers: FinderAnswers): FinderResult {
-  const attempts: Array<{ filters: GridFilters; loosened: string | null }> = [];
-  const full = finderFilters(answers);
-  attempts.push({ filters: full, loosened: null });
-  if (full.max) attempts.push({ filters: { ...full, max: 0 }, loosened: "Nothing fit your budget, so these go over it." });
-  if (full.cushion) attempts.push({ filters: { ...full, max: 0, cushion: "" }, loosened: "Nothing fit every answer, so we let the feel vary." });
-  attempts.push({ filters: { ...EMPTY_FILTERS, use: full.use }, loosened: "Nothing fit every answer, so these match the run type only." });
-
-  for (const attempt of attempts) {
-    const pool = applyFilters(shoes, attempt.filters);
-    if (!pool.length) continue;
-    const ranked = [...pool].sort((a, b) => score(b, answers) - score(a, answers));
-    const seen = new Set<string>();
-    const top: ShoeCard[] = [];
-    for (const shoe of ranked) {
-      const key = family(shoe.name);
-      if (seen.has(key)) continue;
-      seen.add(key);
-      top.push(shoe);
-      if (top.length === 3) break;
-    }
-    const cheapest = top.length > 1 ? top.reduce((a, b) => (b.price && b.price < a.price ? b : a)) : null;
-    const lightest = top.length > 1 ? top.reduce((a, b) => (b.weight && a.weight && b.weight < a.weight ? b : a)) : null;
-    const tallest = top.length > 1 ? top.reduce((a, b) => ((b.stack ?? 0) > (a.stack ?? 0) ? b : a)) : null;
-    // One plain reason each, and never the same sentence twice.
-    const picks = top.map((shoe, i) => {
-      const badge = i === 0 ? "Top pick" : shoe === cheapest ? "Best value" : shoe === lightest ? "Lightest" : "Also great";
-      let reason = reasonFor(shoe, answers);
-      if (badge === "Best value" && cheapest && top[0].price > shoe.price) {
-        reason = `$${top[0].price - shoe.price} less than the top pick, same kind of ride.`;
-      } else if (badge === "Lightest" && shoe.weight) {
-        reason = `The lightest of your three at ${shoe.weight} oz.`;
-      } else if (i > 0 && shoe === tallest && shoe.stack) {
-        reason = `The most cushion here, a ${shoe.stack} mm heel stack.`;
-      } else if (i > 0 && shoe.drop !== null && top[0].drop !== null && shoe.drop !== top[0].drop) {
-        reason = `A ${shoe.drop} mm drop, ${shoe.drop < top[0].drop ? "lower" : "higher"} than the top pick if your calves prefer it.`;
-      }
-      return { shoe, reason, badge };
-    });
-    return { picks, total: pool.length, loosened: attempt.loosened, gridHref: `/shoes${toQuery(attempt.filters)}` };
+/** The top three of a pool: popular, right for the answers, one per model family. */
+function topPicks(pool: ShoeCard[], answers: FinderAnswers): FinderPick[] {
+  const ranked = [...pool].sort((a, b) => score(b, answers) - score(a, answers));
+  const seen = new Set<string>();
+  const top: ShoeCard[] = [];
+  for (const shoe of ranked) {
+    const key = family(shoe.name);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    top.push(shoe);
+    if (top.length === 3) break;
   }
-  return { picks: [], total: 0, loosened: null, gridHref: "/shoes" };
+  const cheapest = top.length > 1 ? top.reduce((a, b) => (b.price && b.price < a.price ? b : a)) : null;
+  const lightest = top.length > 1 ? top.reduce((a, b) => (b.weight && a.weight && b.weight < a.weight ? b : a)) : null;
+  const tallest = top.length > 1 ? top.reduce((a, b) => ((b.stack ?? 0) > (a.stack ?? 0) ? b : a)) : null;
+  // One plain reason each, and never the same sentence twice.
+  return top.map((shoe, i) => {
+    const badge = i === 0 ? "Top pick" : shoe === cheapest ? "Best value" : shoe === lightest ? "Lightest" : "Also great";
+    let reason = reasonFor(shoe, answers);
+    if (badge === "Best value" && cheapest && top[0].price > shoe.price) {
+      reason = `$${top[0].price - shoe.price} less than the top pick, same kind of ride.`;
+    } else if (badge === "Lightest" && shoe.weight) {
+      reason = `The lightest of your ${top.length === 3 ? "three" : "two"} at ${shoe.weight} oz.`;
+    } else if (i > 0 && shoe === tallest && shoe.stack) {
+      reason = `The most cushion here, a ${shoe.stack} mm heel stack.`;
+    } else if (i > 0 && shoe.drop !== null && top[0].drop !== null && shoe.drop !== top[0].drop) {
+      reason = `A ${shoe.drop} mm drop, ${shoe.drop < top[0].drop ? "lower" : "higher"} than the top pick if your calves prefer it.`;
+    }
+    return { shoe, reason, badge };
+  });
+}
+
+/*
+ * A budget is a limit, not a preference: no step below drops it. The feel
+ * gives way first, because a shoe that fits the run, the feet and the price
+ * is worth seeing. When the budget itself is in the way, the result names the
+ * next budget choice that works and the runner decides. (Until December 2026
+ * the budget was the first thing dropped: 32 of the 135 answer sets with a
+ * budget came back with shoes over it, 22 of them at $130.)
+ */
+export function runFinder(shoes: ShoeCard[], answers: FinderAnswers): FinderResult {
+  const full = finderFilters(answers);
+  const budget = full.max;
+  const exact = (max: number): GridFilters => ({ ...full, max });
+  const anyFeel = (max: number): GridFilters => ({ ...full, cushion: "", max });
+  const runOnly = (max: number): GridFilters => ({ ...EMPTY_FILTERS, use: full.use, max });
+
+  // The next budget choice at which one of these filter sets finds a shoe.
+  const nextBudget = (...sets: Array<(max: number) => GridFilters>): FinderResult["raise"] => {
+    if (!budget) return null;
+    for (const next of [...FINDER_BUDGETS.filter((choice) => choice > budget), 0]) {
+      for (const set of sets) {
+        const found = applyFilters(shoes, set(next));
+        if (!found.length) continue;
+        const priced = found.map((shoe) => shoe.price).filter((price) => price > 0);
+        return { budget: next, from: priced.length ? Math.min(...priced) : 0 };
+      }
+    }
+    return null;
+  };
+  const result = (filters: GridFilters, loosened: string | null, raise: FinderResult["raise"]): FinderResult | null => {
+    const pool = applyFilters(shoes, filters);
+    if (!pool.length) return null;
+    return { picks: topPicks(pool, answers), total: pool.length, loosened, gridHref: `/shoes${toQuery(filters)}`, raise };
+  };
+  const none = (raise: FinderResult["raise"]): FinderResult => ({ picks: [], total: 0, loosened: null, gridHref: "/shoes", raise });
+
+  // 1. Every answer, in budget.
+  const all = result(exact(budget), null, null);
+  if (all) return all;
+
+  // 2. The feel gives way; the budget does not.
+  if (full.cushion) {
+    const everyAnswer = nextBudget(exact);
+    const feelVaries = result(
+      anyFeel(budget),
+      everyAnswer ? `Nothing with that feel fits at $${budget} or less, so the feel varies here.` : "Nothing fit every answer, so we let the feel vary.",
+      everyAnswer
+    );
+    if (feelVaries) return feelVaries;
+  }
+
+  // 3. Only the budget is in the way: say so and offer the next one that works.
+  const closest = nextBudget(exact, anyFeel);
+  if (closest) return none(closest);
+
+  // 4. No shoe fits the run and the feet at any price: match the run type, still in budget.
+  return (
+    result(runOnly(budget), "Nothing fit every answer, so these match the run type only.", null) ??
+    none(nextBudget(runOnly))
+  );
 }

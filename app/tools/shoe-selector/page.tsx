@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Finder from "./finder";
 import { loadShoeCards } from "@/lib/shoe-catalog";
-import type { FinderAnswers } from "@/lib/shoe-finder";
+import { FINDER_BUDGETS, type FinderAnswers } from "@/lib/shoe-finder";
 import "@/components/shoes.css";
 
 const RUNS = ["daily_trainer", "long_run", "speed_work", "race_day", "recovery_runs"];
@@ -23,7 +23,7 @@ export default async function ShoeFinderPage({
     run: RUNS.includes(one("run")) ? one("run") : "",
     feel: feel === "soft" || feel === "balanced" || feel === "fast" ? feel : "",
     feet: feet === "none" || feet === "support" || feet === "wide" ? feet : "",
-    budget: [130, 160, 200].includes(budget) ? budget : 0
+    budget: FINDER_BUDGETS.includes(budget) ? budget : 0
   };
 
   return (
@@ -48,6 +48,11 @@ export default async function ShoeFinderPage({
           <p>
             Your answers filter the shoe database by run type, cushion, support, toe box and price. The rest are ranked by
             how popular they are with runners, with newer versions first, and we show one version per model.
+          </p>
+          <p>
+            A budget is a limit: every shoe shown lists at that price or less. If nothing with the feel you picked fits
+            it, the feel varies before the price does, and if nothing fits at all we tell you what the closest costs and
+            leave raising it to you.
           </p>
         </details>
       </section>
