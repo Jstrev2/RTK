@@ -457,13 +457,8 @@ export const musicPaths = (index: MusicIndex) => [
 ];
 
 export async function getMusicContentSitemapEntries(): Promise<MetadataRoute.Sitemap> {
-  let index: MusicIndex;
-  try {
-    index = await getMusicIndex();
-  } catch (error) {
-    console.error("music sitemap entries skipped:", error);
-    return [];
-  }
+  // A failed library read throws: the sitemap keeps its last good copy (app/sitemap.ts).
+  const index = await getMusicIndex();
   if (!index.total) return [];
   return musicPaths(index).map((path) => ({
     url: `${SITE_URL}${path}`,
