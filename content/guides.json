@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-11T23:14:15.135Z",
-  "count": 131,
+  "generated": "2026-12-11T23:16:34.449Z",
+  "count": 133,
   "guides": [
+    {
+      "slug": "running-playlist-names-that-help-you-find-the-right-one",
+      "title": "Running Playlist Names: Plain and Funny Ideas That Are Easy to Find Later",
+      "excerpt": "Name a running playlist by workout and pace, like \"Easy 10:00\" or \"Tempo 8:00\", and add a joke name only as a second line. A name you can find mid-run beats a clever one.",
+      "tags": [
+        "music"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-10T11:06:00Z",
+      "photo": "stage-band-runners",
+      "body": "**Short answer:** Name each playlist by workout and pace, such as \"Easy 10:00\" or \"Tempo 8:00\". A name that says what the run is lets you pick the right list without scrolling.\n\n## Workout first, pace second\n\nA playlist gets used when you can find it with a thumb at the start of a run. Short names that begin with the workout sort together in any music app.\n\n- Easy 10:00\n- Long Run 9:30\n- Tempo 8:00\n- Intervals 7:30\n- Warm-up\n- Finish Kick\n\nThe pace in the name matches the playlist to the song tempo. Our [Music Finder](/tools/music) estimates 162 steps a minute at a 10:00 mile and 168 at 8:00, so a \"Tempo 8:00\" list should sit near 168 BPM.\n\n## Add the BPM when the list is built to it\n\nA list built around one tempo can carry it in the name: \"Easy 160\" or \"Tempo 168\". That tells you at a glance whether a list suits your cadence. The [cadence guide](/rundown/how-to-find-your-running-cadence) shows how to find your number, and the [BPM pages](/music/bpm/168) list songs at each tempo.\n\nKeep the number to your own cadence rather than a round one. A list named \"Run 180\" fits only runners who step 180 times a minute.\n\n## Funny names go in the second line\n\nA joke name is fine for a list you open once a week. It stops working when you own six lists and cannot remember which one is the hard one.\n\n- \"Slow on Purpose\" for the easy list.\n- \"Last Mile Problems\" for the finish kick.\n- \"Negotiating With Hill Two\" for the hills.\n\nPut the plain name first and the joke after it, for example \"Easy 10:00 (Slow on Purpose)\". The first words stay searchable.\n\n## Fewer lists beat more lists\n\nThree or four lists cover most training: easy, long, tempo or intervals, and one for race day. The guides on [easy run music](/rundown/easy-run-music-slower-songs-keep-easy-runs-easy), [tempo playlists](/rundown/tempo-run-playlist-steady-bpm-rising-energy) and [race day music](/rundown/race-day-music-rules-earbuds-and-when-to-go-without) say what belongs in each.\n\nEach list should be long enough for its run, so check the length against the [long run playlist guide](/rundown/long-run-playlist-pacing-music-across-two-hours) before you name it for a two-hour effort. Rename a list when its purpose changes. A list called \"Marathon 2026\" is useless in 2027."
+    },
+    {
+      "slug": "how-to-lace-running-shoes-for-heel-slip-and-pressure",
+      "title": "How to Lace Running Shoes: Heel Lock, Wide Forefoot and Top-of-Foot Pressure",
+      "excerpt": "Use the heel lock for a slipping heel, skip the eyelets over the sore spot for pressure on top of the foot, and loosen the forefoot rows for a wide foot. Each fix takes under a minute.",
+      "tags": [
+        "shoes",
+        "gear",
+        "beginners"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-10T11:05:00Z",
+      "photo": "elite-stride",
+      "body": "**Short answer:** Match the lacing to the problem. A slipping heel gets the heel lock, pressure on top of the foot gets skipped eyelets, and a wide forefoot gets looser lower rows.\n\n## A slipping heel needs the heel lock\n\nMost running shoes have one extra eyelet at the very top. The heel lock uses it, and it pulls the heel into the back of the shoe without tightening the whole upper.\n\n- Lace normally up to the second-to-last eyelet.\n- Thread each lace end straight up through the top eyelet on its own side, so each side makes a small loop.\n- Cross the laces and thread each end through the loop on the opposite side.\n- Pull both ends back and down, then tie as usual.\n\nDo this before changing shoe size. If the heel still lifts after the lock, the shoe is probably too big in the heel, and the [half-size guide](/rundown/running-shoe-sizing-half-size-up) covers what to try next.\n\n## Pressure on top of the foot needs a gap in the laces\n\nA sore spot under the laces usually comes from the tongue and crossing laces pressing on the arch of the foot. Open a gap there instead of loosening the whole shoe.\n\n- Untie the shoe and pull the laces out of the eyelets over the sore spot.\n- Lace straight up the sides across that gap, without crossing.\n- Re-tie with the same snugness at the ankle.\n\nRunners with a high instep should read the [high arch shoe guide](/rundown/running-shoes-for-high-arches), because the shoe's shape matters more than the lacing.\n\n## A wide forefoot needs looser lower rows\n\nToes that feel pinched at the sides need room in the forefoot, and the heel and midfoot still need to be held. Relax the first two or three rows of laces at the toes, then snug the rows from the midfoot up.\n\nIf loosening the forefoot lets the heel slide, add the heel lock. The two fixes work together.\n\nLacing cannot add width to a shoe that is too narrow. The [wide feet shoe guide](/rundown/wide-feet-running-shoes) lists shoes with a roomier toe box, and the [Shoe Finder](/tools/shoe-selector) filters by fit.\n\n## Test the lacing on a run before race day\n\nLacing that feels fine in the store can loosen or press after 20 minutes of running. Try a new setup on an easy run of at least that long, and retie once if the first mile feels off.\n\nKeep the setup that worked, and use it in your race shoes. The [race-shoe guide](/rundown/should-you-run-in-your-race-shoes-before-race-day) covers wearing them in first. Worn-out shoes lose their heel hold, so check the [mileage guide](/rundown/how-long-do-running-shoes-last) if the lock stops working on an old pair."
+    },
     {
       "slug": "running-on-an-empty-stomach",
       "title": "Running on an Empty Stomach: When It Works and When to Eat First",
