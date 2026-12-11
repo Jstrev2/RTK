@@ -87,7 +87,11 @@ function reasonFor(shoe: ShoeCard, answers: FinderAnswers): string {
 
 /** The top three of a pool: popular, right for the answers, one per model family. */
 function topPicks(pool: ShoeCard[], answers: FinderAnswers): FinderPick[] {
-  const ranked = [...pool].sort((a, b) => score(b, answers) - score(a, answers));
+  // When the feel had to give way, the nearest feel still comes first: asked
+  // for soft, a balanced shoe goes ahead of a firm one however popular.
+  const want = FEEL_CUSHION[answers.feel];
+  const feelGap = (shoe: ShoeCard) => (!want || shoe.cushion === want ? 0 : want === "moderate" || shoe.cushion === "moderate" ? 1 : 2);
+  const ranked = [...pool].sort((a, b) => feelGap(a) - feelGap(b) || score(b, answers) - score(a, answers));
   const seen = new Set<string>();
   const top: ShoeCard[] = [];
   for (const shoe of ranked) {
