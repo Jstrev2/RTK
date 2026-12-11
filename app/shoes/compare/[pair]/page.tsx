@@ -140,7 +140,6 @@ export default async function ComparisonPage({ params }: Props) {
           "@type": "Offer",
           price: shoe.price,
           priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
           url
         }
       }

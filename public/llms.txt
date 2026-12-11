@@ -1,34 +1,40 @@
 # Runner Toolkit
 
-> Free decision tools for runners: an injury comeback calculator that works with any training plan, a road running shoe finder covering 300+ current models, a race fuel planner, a pace calculator, and free training plans. No account required.
+> Free tools and data for runners: a road running shoe finder, a playlist builder that matches songs to your stride, a race fuel planner, a pace calculator and pace charts. No account required.
 
-Numbers on the injury pages are produced by the same engine as the calculator. The approach is conservative and literature-based; it is general information, not medical advice. Sources are listed on the methodology page.
-
-## Injury Rescue
-
-- [Can I still make my race? (calculator)](https://runnertoolkit.com/rescue): six-question symptom check, race verdict, and a rebuilt week-by-week schedule for the remaining weeks of any plan
-- [Runner's knee](https://runnertoolkit.com/rescue/runners-knee): rest days, return-to-running weeks, and weeks needed before race day
-- [IT band syndrome](https://runnertoolkit.com/rescue/it-band)
-- [Shin splints](https://runnertoolkit.com/rescue/shin-splints)
-- [Plantar fasciitis](https://runnertoolkit.com/rescue/plantar-fasciitis)
-- [Achilles tendinopathy](https://runnertoolkit.com/rescue/achilles-tendinopathy)
-- [Calf strain](https://runnertoolkit.com/rescue/calf-strain)
-- [Hamstring strain](https://runnertoolkit.com/rescue/hamstring-strain)
-- [Stress fracture](https://runnertoolkit.com/rescue/stress-fracture): always requires medical clearance
-- [Ankle sprain](https://runnertoolkit.com/rescue/ankle-sprain)
-- [Hip flexor strain](https://runnertoolkit.com/rescue/hip-flexor-strain)
-- [Piriformis syndrome](https://runnertoolkit.com/rescue/piriformis-syndrome)
-- [Methodology and sources](https://runnertoolkit.com/methodology)
+Shoe specs, prices and gel nutrition come from the site's own database of current products. The methodology page explains how recommendations are made and how guides and data pages are produced and checked.
 
 ## Tools
 
-- [Shoe finder](https://runnertoolkit.com/tools/shoe-selector): matches road shoes to pronation, mileage, cushion feel, and budget, with reasons
-- [Shoe database](https://runnertoolkit.com/shoes): specs for every tracked road shoe, by brand
-- [Fuel planner](https://runnertoolkit.com/tools/fueling)
-- [Pace calculator](https://runnertoolkit.com/tools/pace-calculator)
-- [Training plans](https://runnertoolkit.com/tools/training-plans)
-- [What to wear running](https://runnertoolkit.com/tools/attire-guide)
+- [Shoe Finder](https://runnertoolkit.com/tools/shoe-selector): three questions (what you run, how it should feel, what your feet need) and a top three road shoes, each with a plain reason
+- [Music Finder](https://runnertoolkit.com/tools/music): a playlist of popular songs whose beat matches your steps a minute, with previews and a save to Spotify
+- [Fuel Finder](https://runnertoolkit.com/tools/fueling): pick a race and finish time to see when to take each gel, how many carbs an hour and how many to pack
+- [Pace calculator](https://runnertoolkit.com/tools/pace-calculator): pace, finish time, mile splits and predicted times for other distances
+
+## Shoes
+
+- [Every current road running shoe](https://runnertoolkit.com/shoes): specs and prices, searchable by run type, cushion, support, toe box, price and brand; each shoe has its own page at /shoes/<model>
+- [Best running shoes lists](https://runnertoolkit.com/shoes/best): ranked lists by run, foot and budget, each stating how it ranks; side-by-side comparisons live at /shoes/compare/<shoe>-vs-<shoe>
+
+## Music
+
+- [Running songs by stride](https://runnertoolkit.com/music): songs by BPM, pace, workout, genre and artist
+- [Best running songs](https://runnertoolkit.com/music/best-running-songs): the running classics and the hits runners play most
+
+## Fuel
+
+- [Gels, chews, drink mixes and electrolytes](https://runnertoolkit.com/fuel): label numbers for every current product, with fuel plans by race and finish time at /fuel/plan/<race>/<finish>
+
+## Pace charts
+
+- [Pace charts](https://runnertoolkit.com/pace-chart): finish times for the 5K, 10K, 15K, 10 miles, half marathon, marathon and 50K at every pace, with pace per km and treadmill speed
+- [Treadmill pace chart](https://runnertoolkit.com/pace-chart/treadmill)
 
 ## Guides
 
-- [Runner guides](https://runnertoolkit.com/rundown)
+- [Runner guides](https://runnertoolkit.com/rundown): short answers on shoes, fueling, music, training and race day; each opens with the answer
+
+## About
+
+- [Methodology](https://runnertoolkit.com/methodology)
+- [About](https://runnertoolkit.com/about)
