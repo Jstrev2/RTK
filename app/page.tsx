@@ -26,9 +26,13 @@ async function getHomeData() {
   if (!supabase) return empty;
 
   // Same ranking and song total as /shoes and /music, so the numbers agree.
+  // Nothing here swallows a failed read: the page is regenerated in the
+  // background, and a failure keeps the last good copy. Falling back to empty
+  // lists published a homepage with no shoes and no guides while the database
+  // was unreachable (December 10, 2026).
   const [cards, music, newest, guides, shoeCount, fuelCount] = await Promise.all([
-    loadShoeCards().catch(() => []),
-    getMusicIndex().catch(() => null),
+    loadShoeCards(),
+    getMusicIndex(),
     supabase
       .from("shoe_models")
       .select("item_key,name,release_date")
@@ -45,6 +49,9 @@ async function getHomeData() {
     supabase.from("shoe_models").select("*", { count: "exact", head: true }).eq("is_active", true),
     supabase.from("fuel_gels").select("*", { count: "exact", head: true }).eq("is_active", true)
   ]);
+  for (const [what, result] of Object.entries({ "new shoes": newest, guides, "shoe count": shoeCount, "fuel count": fuelCount })) {
+    if (result.error) throw new Error(`homepage: ${what} read failed: ${result.error.message}`);
+  }
 
   const shoes: Shoe[] = [...cards]
     .sort((a, b) => rankPopularity(b) - rankPopularity(a) || (b.released ?? "").localeCompare(a.released ?? ""))
@@ -62,7 +69,7 @@ async function getHomeData() {
     shoes,
     guides: guideRows.slice(0, 6),
     fresh,
-    counts: { shoes: shoeCount.count ?? 0, songs: music?.total ?? 0, fuel: fuelCount.count ?? 0 }
+    counts: { shoes: shoeCount.count ?? 0, songs: music.total, fuel: fuelCount.count ?? 0 }
   };
 }
 

@@ -174,7 +174,6 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
             "@type": "Offer",
             price: shoe.price,
             priceCurrency: "USD",
-            availability: "https://schema.org/InStock",
             itemCondition: "https://schema.org/NewCondition",
             url: pageUrl,
           },

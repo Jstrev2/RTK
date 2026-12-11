@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
+import { LIBRARY_TAG } from "@/lib/music/library";
 import { isAuthorized } from "@/lib/ingest/auth";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { runDailyMusicIngest } from "@/lib/music/ingest";
@@ -38,6 +39,8 @@ export async function GET(request: Request) {
 
   const music = await runDailyMusicIngest(supabase, 50_000).catch((error) => ({ ok: false, error: (error as Error).message }));
   if ("added" in music && music.added.length) {
+    // New songs show today rather than when the cached library next expires (lib/music/library.ts).
+    revalidateTag(LIBRARY_TAG);
     revalidatePath("/api/music/library");
     revalidatePath("/music");
   }

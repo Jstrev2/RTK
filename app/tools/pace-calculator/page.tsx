@@ -43,6 +43,10 @@ const parseTimeInput = (value: string): number => {
 
 type Mode = "time_to_pace" | "pace_to_time";
 
+// The Fuel Finder's names for the same races (lib/fueling RACE_DEFS). Any
+// other distance goes over as a custom one.
+const FUEL_RACE: Record<string, string> = { "5k": "5k", "10k": "10k", half: "half-marathon", marathon: "marathon", "50k": "50k" };
+
 export default function PaceCalculatorPage() {
   const [mode, setMode] = useState<Mode>("time_to_pace");
   const [distanceId, setDistanceId] = useState("half");
@@ -92,6 +96,21 @@ export default function PaceCalculatorPage() {
     }
     return list;
   }, [result]);
+
+  // The Fuel Finder opens on the race and finish time worked out here, not on
+  // its own default (a four-hour marathon).
+  const fuelHref = useMemo(() => {
+    if (!result) return "/tools/fueling";
+    const params = new URLSearchParams();
+    const race = FUEL_RACE[distanceId];
+    if (race) params.set("race", race);
+    else {
+      params.set("race", "custom");
+      params.set("mi", String(Math.round(result.miles * 10) / 10));
+    }
+    params.set("t", String(Math.round(result.totalSec / 60)));
+    return `/tools/fueling?${params.toString()}`;
+  }, [result, distanceId]);
 
   // Riegel's formula: time grows with distance to the power 1.06, so each
   // doubling of distance adds about 4% to the pace.
@@ -269,7 +288,7 @@ export default function PaceCalculatorPage() {
               </div>
             )}
 
-            <Link className="btn btn-ghost" href="/tools/fueling">
+            <Link className="btn btn-ghost" href={fuelHref}>
               Use this pace in the Fuel Planner
             </Link>
           </div>

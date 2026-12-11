@@ -24,7 +24,7 @@ For the songs themselves, start with [the best running songs](/music/best-runnin
 - Intervals: electronic and metal for hard reps.
 - Long runs: a mix, so the list does not wear thin over two hours.
 
-Each workout has its own list: [easy run](/music/workout/easy-run), [tempo run](/music/workout/tempo-run) and [intervals](/music/workout/intervals). Each one lets you narrow by tempo before you press play.
+Each workout has its own list, from [easy run](/music/workout/easy-run) songs to the [intervals](/music/workout/intervals) set. Each one lets you narrow by tempo before you press play.
 
 ## Hip-hop runs best at half-time
 
