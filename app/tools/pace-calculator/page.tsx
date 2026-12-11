@@ -63,8 +63,12 @@ export default function PaceCalculatorPage() {
     if (miles <= 0) return null;
 
     if (mode === "time_to_pace") {
-      const totalSec = parseTimeInput(finishTime);
+      let totalSec = parseTimeInput(finishTime);
       if (totalSec <= 0) return null;
+      // "2:00" for a half marathon means two hours, not two minutes (393 mph).
+      // A two-part time that needs a pace nobody runs (under 2:30 a mile) is
+      // read as hours:minutes when that gives a pace a person could run or walk.
+      if (finishTime.split(":").length === 2 && totalSec / miles < 150 && (totalSec * 60) / miles <= 1800) totalSec *= 60;
       const pacePerMile = totalSec / miles;
       const pacePerKm = pacePerMile / 1.60934;
       const mph = 3600 / pacePerMile;
@@ -83,14 +87,16 @@ export default function PaceCalculatorPage() {
   const splits = useMemo(() => {
     if (!result) return [];
     const { pacePerMile, miles: dist } = result;
-    const list: { mile: number; elapsed: string }[] = [];
+    const list: { mile: number; split: string; elapsed: string }[] = [];
     const fullMiles = Math.floor(dist);
     for (let i = 1; i <= fullMiles; i++) {
-      list.push({ mile: i, elapsed: formatTime(pacePerMile * i) });
+      list.push({ mile: i, split: formatPace(pacePerMile), elapsed: formatTime(pacePerMile * i) });
     }
     if (dist > fullMiles) {
+      // The last row is a part mile: its split is the time for that part, not a full mile's pace.
       list.push({
         mile: Math.round(dist * 100) / 100,
+        split: formatPace(pacePerMile * (dist - fullMiles)),
         elapsed: formatTime(pacePerMile * dist),
       });
     }
@@ -277,7 +283,7 @@ export default function PaceCalculatorPage() {
                         {splits.map((s, i) => (
                           <tr key={s.mile}>
                             <td>{s.mile}</td>
-                            <td>{formatPace(result!.pacePerMile)}</td>
+                            <td>{s.split}</td>
                             <td>{s.elapsed}</td>
                           </tr>
                         ))}
