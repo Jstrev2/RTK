@@ -11,6 +11,8 @@ const NAV = [
   { href: "/shoes", label: "Shoes", match: ["/shoes", "/tools/shoe-selector"] },
   { href: "/tools/music", label: "Music", match: ["/tools/music", "/music"] },
   { href: "/tools/fueling", label: "Fuel", match: ["/tools/fueling", "/fuel"] },
+  { href: "/tools/pace-calculator", label: "Pace", match: ["/tools/pace-calculator", "/pace-chart"] },
+  { href: "/tools/attire-guide", label: "Clothing", match: ["/tools/attire-guide"] },
   { href: "/rundown", label: "Guides", match: ["/rundown"] }
 ];
 

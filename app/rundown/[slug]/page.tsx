@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
+import BrooksComparisons from "@/components/brooks-comparisons";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import JsonLd from "@/components/json-ld";
 import { SITE_URL } from "@/lib/seo";
@@ -267,6 +268,10 @@ export default async function ArticlePage({
           </div>
         ) : null}
       </article>
+
+      {["brooks-ghost-alternatives", "brooks-vs-hoka-vs-asics-running-shoes", "hoka-clifton-11-vs-brooks-ghost-18"].includes(article.slug) && (
+        <BrooksComparisons current={article.slug} />
+      )}
 
       {related.length ? (
         <section className="container rd-related" aria-labelledby="related-guides">

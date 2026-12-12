@@ -13,7 +13,7 @@ photo: trail-shoe-log
 
 A 12 mm drop means your heel sits 12 mm higher than the ball of your foot. Zero drop means they sit level. Shoes at the same price cover the whole range:
 
-- [Brooks Ghost 18](/shoes/brooks-ghost-18): 12 mm, $150
+- [Brooks Ghost 18](/shoes/brooks-ghost-18): 10 mm, $150
 - [Nike Pegasus 42](/shoes/nike-pegasus-42): 10 mm, $145
 - [Saucony Guide 19](/shoes/saucony-guide-19): 6 mm, $145
 - Saucony Kinvara 16: 4 mm, $130

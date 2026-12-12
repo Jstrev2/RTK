@@ -451,15 +451,21 @@
 
 @media (max-width: 900px) {
   .layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .controls {
     position: static;
+    min-width: 0;
   }
 }
 
 @media (max-width: 520px) {
+  .group { min-width: 0; }
+  .groupHead { flex-wrap: wrap; }
+  .segment button { padding-inline: 10px; }
+  .paceRow input { min-width: 0; }
+
   .track {
     grid-template-columns: 52px minmax(0, 1fr);
     gap: 10px;

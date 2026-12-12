@@ -32,6 +32,7 @@ import {
   type RunType,
   type Slot
 } from "@/lib/music/shared";
+import { decodeMix, encodeMix } from "@/lib/music/share";
 import { startSpotifySave } from "@/lib/music/spotify-export";
 import { readStride, useMyStride } from "@/lib/music/my-stride";
 import StridePicker from "@/components/music/stride-picker";
@@ -123,6 +124,8 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
   const [query, setQuery] = useState("");
   const [spotifyResults, setFoundTracks] = useState<FoundTrack[]>([]);
   const [spotifyBusy, setSpotifyBusy] = useState("");
+  const [shared, setShared] = useState(false);
+  const [mixUrl, setMixUrl] = useState("");
   const [message, setMessage] = useState("");
   const [playing, setPlaying] = useState<string | null>(null);
   const [mySongs, setMySongs] = useState<string[]>([]);
@@ -191,6 +194,8 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
       if (run && RUN_TYPES.some((r) => r.id === run)) next = { ...next, runType: run, feel: RUN_TYPES.find((r) => r.id === run)!.feel, mode: "feel" };
       const f = params.get("feel") as Feel | null;
       if (f && FEELS.some((x) => x.id === f)) next = { ...next, feel: f, mode: "feel" };
+      const length = Number(params.get("minutes"));
+      if (Number.isInteger(length) && length >= 20 && length <= 120) next = { ...next, minutes: length, nudge: 0 };
       const p = params.get("pace");
       if (p && parsePace(p)) next = { ...next, mode: "pace", pace: p, unit: params.get("unit") === "km" ? "km" : "mi" };
       const s = Number(params.get("steps"));
@@ -208,6 +213,20 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
       setQuery(q.slice(0, 120));
     }
     if (params.get("export") === "copy") setMessage("Spotify wouldn't take the playlist directly. Copy the links below and paste them into an empty Spotify playlist on a computer (Ctrl+V or Cmd+V), or open each song.");
+    if (window.location.hash.startsWith("#mix=")) {
+      const incoming = decodeMix(window.location.hash, byId);
+      if (incoming) {
+        skipBuild.current = true;
+        setPhases(incoming.mix);
+        setShared(true);
+        next = { ...DEFAULTS, minutes: Math.max(20, Math.min(120, minutesOf(incoming.mix))) };
+        if (incoming.missing) setMessage(`${incoming.missing} tracks are no longer in the library.`);
+        trackEvent("music_mix_open");
+      } else {
+        setMessage("This mix link is incomplete or the songs are no longer available. Showing your usual playlist.");
+      }
+      saved = null;
+    }
     if (saved) {
       const restored = loadPhases(saved, new Map(library.map((s) => [s.id, s])));
       if (restored.some((p) => p.tracks.length)) {
@@ -217,7 +236,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
     }
     setInputs(next);
     setReady(true);
-  }, [library, ready]);
+  }, [library, ready, byId]);
 
   /* Rebuild when the run changes. */
   useEffect(() => {
@@ -225,6 +244,10 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
     if (skipBuild.current) {
       skipBuild.current = false;
       return;
+    }
+    if (shared) {
+      setShared(false);
+      window.history.replaceState(window.history.state, "", window.location.pathname);
     }
     setPhases(
       buildPlaylist(library, {
@@ -244,13 +267,15 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
 
   /* Remember the run and the playlist (it has to survive the trip to Spotify). */
   useEffect(() => {
-    if (!ready) return;
+    if (!ready || shared) return;
     try {
       localStorage.setItem(STORE, JSON.stringify({ inputs, phases: savePhases(phases) }));
     } catch {
       /* storage blocked */
     }
-  }, [inputs, phases, ready]);
+  }, [inputs, phases, ready, shared]);
+
+  useEffect(() => { setMixUrl(""); }, [phases]);
 
   /* Songs this runner added. */
   useEffect(() => {
@@ -286,7 +311,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
         () => setPlaying(song.id),
         () => setPlaying(null)
       );
-      trackEvent("music_preview", { song: song.t });
+      trackEvent("music_preview");
     },
     [playing]
   );
@@ -305,7 +330,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
     );
     setSwap(null);
     setSwapQuery("");
-    trackEvent("music_swap", { song: song.t });
+    trackEvent("music_swap");
   };
 
   const removeTrack = (phaseIndex: number, index: number) =>
@@ -406,7 +431,28 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
   /* ---------- Export ---------- */
 
   const allTracks = phases.flatMap((p) => p.tracks);
-  const playlistName = `${RUN_TYPES.find((r) => r.id === inputs.runType)!.label} · ${steps} steps · Runner Toolkit`;
+  const shareMix = async () => {
+    let link: string;
+    try {
+      link = window.location.origin + "/tools/music" + encodeMix(phases);
+    } catch {
+      setMessage("One of the songs is still being added to the catalog. Copy the song list below.");
+      return;
+    }
+    if (link.length > 16000) {
+      setMessage("This mix is too long for a link. Copy the song list below.");
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(link);
+      trackEvent("music_mix_share");
+      setMixUrl("");
+      setMessage("Mix link copied. Anyone with the link can see the songs in order.");
+    } catch {
+      setMixUrl(link);
+    }
+  };
+  const playlistName = shared ? "Shared mix · Runner Toolkit" : `${RUN_TYPES.find((r) => r.id === inputs.runType)!.label} · ${steps} steps · Runner Toolkit`;
 
   const saveToSpotify = async () => {
     const tracks = allTracks.map((t) => ({ id: t.song.s, title: t.song.t, artist: t.song.a }));
@@ -417,7 +463,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
     trackEvent("music_spotify_start", { tracks: tracks.length });
     await startSpotifySave(spotifyClientId, {
       name: playlistName,
-      description: `${inputs.minutes} minutes at about ${steps} steps a minute. Built at runnertoolkit.com/tools/music`,
+      description: shared ? "Shared at runnertoolkit.com/tools/music" : `${inputs.minutes} minutes at about ${steps} steps a minute. Built at runnertoolkit.com/tools/music`,
       tracks
     });
   };
@@ -652,9 +698,9 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
           <div className={styles.group}>
             <span className="label">How long?</span>
             <div className="chips">
-              {LENGTHS.map((m) => (
+              {(LENGTHS.includes(inputs.minutes) ? LENGTHS : [...LENGTHS, inputs.minutes].sort((a, b) => a - b)).map((m) => (
                 <button key={m} type="button" className="chip" aria-pressed={inputs.minutes === m} onClick={() => set("minutes", m)}>
-                  {m < 60 ? `${m} min` : `${m / 60} hr`}
+                  {m % 30 || m < 60 ? `${m} min` : `${m / 60} hr`}
                 </button>
               ))}
             </div>
@@ -705,7 +751,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
 
         <section aria-label="Your playlist">
           <div className={styles.listHead}>
-            <h2>Your playlist</h2>
+            <h2>{shared ? "Shared playlist" : "Your playlist"}</h2>
             <div className={styles.listStats}>
               <span className="split">
                 <b>{allTracks.length}</b> songs
@@ -713,13 +759,20 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
               <span className="split">
                 <b>{minutesOf(phases)}</b> min
               </span>
-              <span className="split">
+              {!shared && <span className="split">
                 <b>{ENERGY_WORDS[energy]}</b> energy
-              </span>
+              </span>}
             </div>
           </div>
 
+          {shared && (
+            <p className={styles.hint}>
+              You’re viewing someone’s mix. Changing the run settings builds a new one.{" "}
+              <a className="text-link" href="/tools/music">Return to my playlist</a>
+            </p>
+          )}
           <div className={styles.actions}>
+            <button type="button" className="btn btn-sm btn-flare" onClick={shareMix} disabled={!allTracks.length}>Copy mix link</button>
             <button type="button" className="btn btn-sm" onClick={() => set("seed", inputs.seed + 1)} disabled={!library}>
               New mix
             </button>
@@ -731,6 +784,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
             </button>
           </div>
 
+          {mixUrl && <input className="input" aria-label="Mix link" readOnly onFocus={e => e.target.select()} value={mixUrl} />}
           {panel ? (
             <div className={styles.addPanel}>
               <h3>{panel === "library" ? "Search our library" : "Add any song"}</h3>
@@ -790,7 +844,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
             </div>
           ) : null}
 
-          {message ? <p className={`form-message ${styles.message}`}>{message}</p> : null}
+          {message ? <p role="status" className={`form-message ${styles.message}`}>{message}</p> : null}
           {loadError ? <p className="empty">{loadError}</p> : null}
 
           {!library && !loadError ? (

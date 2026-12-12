@@ -17,7 +17,7 @@ It's one study of beginners in one shoe. Researchers such as Benno Nigg argue th
 
 ## Stability shoes now weigh and cost the same as neutral ones
 
-A stability shoe adds a firmer or wider inner side to limit how far your foot rolls inward. Current models do it gently, and they cost and weigh about the same as the neutral [Brooks Ghost 18](/shoes/brooks-ghost-18) at $150 and 9.8 oz:
+A stability shoe adds a firmer or wider inner side to limit how far your foot rolls inward. Current models do it gently, and they cost and weigh about the same as the neutral [Brooks Ghost 18](/shoes/brooks-ghost-18) at $150 and 10.2 oz:
 
 - [Brooks Adrenaline GTS 26](/shoes/brooks-adrenaline-gts-26): $155, 10.8 oz, 10 mm drop
 - [ASICS GT-2000 15](/shoes/asics-gt-2000-15): $140, 9.6 oz, 39 mm stack

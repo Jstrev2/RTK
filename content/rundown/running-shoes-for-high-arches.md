@@ -20,7 +20,7 @@ It is one study of beginners. It supports choosing by comfort, which Nigg and co
 Cushion is the one spec you can check in our data. These are all neutral, maximum-cushion trainers:
 
 - [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, 42 mm, 8 mm drop. "Familiar plush Clifton ride".
-- [Brooks Glycerin 23](/shoes/brooks-glycerin-23): $165, 10.1 oz, 38 mm, 10 mm drop. "Plush, premium ride".
+- [Brooks Glycerin 23](/shoes/brooks-glycerin-23): $165, 10.6 oz, 38 mm, 8 mm drop. "Plush, premium ride".
 - [ASICS Gel-Nimbus 29](/shoes/asics-gel-nimbus-29): $170, 9.8 oz, 43 mm, 8 mm drop. Too soft for fast workouts.
 - [Skechers Aero Burst](/shoes/skechers-aero-burst): $130, 9.0 oz, 38 mm, 6 mm drop. Soft and cheap, with an upper that runs warm.
 

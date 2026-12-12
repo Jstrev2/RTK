@@ -2,10 +2,10 @@ import type { ReactNode } from "react";
 import { pageMetadata } from "@/lib/seo";
 
 const description =
-  "Calculate running pace, predict finish times, and get mile-by-mile splits for 5K, 10K, half marathon, marathon, and ultras. Free, no account needed.";
+  "Calculate your pace, print a free pace band with mile or kilometer splits, and plan race-day fuel and music for a 5K, 10K, half marathon, marathon or ultra.";
 
 export const metadata = pageMetadata({
-  title: "Running Pace Calculator: Race Times & Mile Splits",
+  title: "Running Pace Calculator & Printable Pace Bands",
   description,
   path: "/tools/pace-calculator",
 });

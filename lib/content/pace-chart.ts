@@ -1,3 +1,4 @@
+import { KM_PER_MILE, raceMiles } from "@/lib/pace-band";
 import { findRaceDef, planTimesFor, finishSlug, type RaceDef } from "@/lib/fueling";
 
 /*
@@ -7,8 +8,6 @@ import { findRaceDef, planTimesFor, finishSlug, type RaceDef } from "@/lib/fueli
  * "half marathon pace chart" 12,100, "5k pace chart" 8,100, "running pace
  * chart" 2,400.
  */
-
-const KM_PER_MILE = 1.609344;
 
 export type Split = { label: string; miles: number };
 
@@ -31,7 +30,7 @@ export type ChartDef = {
 
 /* Distances with a chart but no fuel planner. */
 const CHART_ONLY_RACES: RaceDef[] = [
-  { slug: "15k", label: "15K", short: "15K", miles: 9.321, min: 40, max: 120, start: 80 },
+  { slug: "15k", label: "15K", short: "15K", miles: raceMiles["15k"], min: 40, max: 120, start: 80 },
   { slug: "10-mile", label: "10-mile race", short: "10 mi", miles: 10, min: 45, max: 160, start: 90 }
 ];
 

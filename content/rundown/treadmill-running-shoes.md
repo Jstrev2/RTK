@@ -31,7 +31,7 @@ Skip it if your treadmill runs are fast. For those, the Cyclone 3 is the lighter
 
 ## Most runners can use their daily trainer
 
-- Runners with one pair. Wear your daily trainer, such as the [Brooks Ghost 18](/shoes/brooks-ghost-18) at $150 and 9.8 oz.
+- Runners with one pair. Wear your daily trainer, such as the [Brooks Ghost 18](/shoes/brooks-ghost-18) at $150 and 10.2 oz.
 - Runners who also lift. The Kawana 2 is the one to look at.
 - Anyone setting a treadmill pace. Read the [1% incline guide](/rundown/treadmill-pace-vs-outdoor-pace-1-percent-incline) first; shoes don't change that number.
 

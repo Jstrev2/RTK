@@ -14,7 +14,7 @@ photo: meadow-trail-run
 A daily trainer has a soft midsole, a durable outsole and a roomy fit. All-day walking asks for the same things, only with more hours on pavement and less speed. These four fit that description in our data:
 
 - [Hoka Clifton 11](/shoes/hoka-clifton-11): 50, 9.7 oz, 42 mm stack, 8 mm drop.
-- [Brooks Ghost 18](/shoes/brooks-ghost-18): 50, 9.8 oz, 36 mm stack, 12 mm drop. Wide sizes are available.
+- [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz, 36 mm stack, 10 mm drop. Wide sizes are available.
 - [Saucony Triumph 24](/shoes/saucony-triumph-24): 70, 9.7 oz, 37 mm stack, 10 mm drop.
 - [Hoka Bondi 9](/shoes/hoka-bondi-9): 70, 10.6 oz, 43 mm stack, 5 mm drop, with a wide, stable base.
 

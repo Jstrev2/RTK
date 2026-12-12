@@ -4253,6 +4253,7 @@
 /shoes/under-armour-velociti-elite-3
 /shoes/under-armour-velociti-pro
 /terms
+/tools/attire-guide
 /tools/fueling
 /tools/music
 /tools/pace-calculator

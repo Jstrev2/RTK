@@ -1,0 +1,23 @@
+.picks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 28px);
+}
+.pick {
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  gap: 14px;
+}
+.pick h2, .pick p { margin: 0; }
+.pick h2 { font-size: clamp(1.35rem, 2.4vw, 2rem); }
+.pick h2 a { color: inherit; text-decoration: none; }
+.pick h2 a:hover { text-decoration: underline; }
+.pick p, .pick div, .method p { font-size: .96rem; line-height: 1.5; }
+.pick p strong { background: var(--volt); padding: 1px 4px; }
+.pick div { display: grid; gap: 6px; justify-items: start; align-content: start; }
+.method { margin-top: 32px; padding: 18px 0; border-block: 1px solid var(--line); }
+.method summary { cursor: pointer; font-weight: 800; }
+.method p { max-width: 76ch; }
+@media (max-width: 800px) {
+  .picks { grid-template-columns: 1fr; gap: 32px; }
+}

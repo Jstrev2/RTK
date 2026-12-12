@@ -14,12 +14,16 @@ import {
   isPlannable,
   paceLabel,
   picksFor,
+  packingCost,
   planFuel,
   rangeForMiles,
   unitFor,
   type FuelProduct,
   type Gut
 } from "@/lib/fueling";
+import RaceSheet from "@/app/tools/pace-calculator/race-sheet";
+import { clockTime, races, raceSplits, type SplitUnit } from "@/lib/pace-band";
+import print from "@/app/tools/pace-calculator/race-plan.module.css";
 import FuelPhoto from "./fuel-photo";
 import PlanResult from "./plan-result";
 import ProductGrid, { ProductBib } from "./product-grid";
@@ -39,6 +43,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
   const fuel = useMemo(() => products.filter(isPlannable), [products]);
   const fallbackKey = fuel.find((p) => p.key === defaultKey)?.key ?? fuel[0]?.key ?? "";
 
+  const [unit, setUnit] = useState<SplitUnit>("mi");
   const [race, setRace] = useState("marathon");
   const [customDistance, setCustomDistance] = useState("20");
   const [customUnit, setCustomUnit] = useState<"mi" | "km">("mi");
@@ -48,22 +53,28 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
   const [caffeineLate, setCaffeineLate] = useState(false);
   const [copied, setCopied] = useState(false);
   const kitRef = useRef<HTMLElement>(null);
-  const ready = useRef(false);
+  const [ready, setReady] = useState(false);
+  const [linkedTime, setLinkedTime] = useState<number | null>(null);
 
   // Links from plan and product pages arrive with ?race=&t=&p=.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    if (params.get("unit") === "km") setUnit("km");
     const r = params.get("race");
-    const t = Number(params.get("t"));
+    const seconds = Number(params.get("sec"));
+    const t = seconds > 0 ? Math.round(seconds) / 60 : Number(params.get("t"));
     const p = params.get("p");
     const mi = Number(params.get("mi"));
-    if (r === "custom" && mi > 0) {
+    if (r === "custom" && mi > 0 && mi <= 200) {
       setRace("custom");
       setCustomDistance(String(mi));
     } else if (r && RACE_DEFS.some((d) => d.slug === r)) setRace(r);
-    if (t > 0) setMinutes(Math.round(t));
+    if (t >= 1 / 60 && t <= 72 * 60) {
+      setMinutes(t);
+      setLinkedTime(t);
+    }
     if (p && fuel.some((x) => x.key === p)) setProductKey(p);
-    ready.current = true;
+    setReady(true);
   }, [fuel]);
 
   const miles = useMemo(() => {
@@ -75,12 +86,16 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
 
   const range = useMemo(() => {
     const def = RACE_DEFS.find((d) => d.slug === race);
-    return def ? { min: def.min, max: def.max, start: def.start } : rangeForMiles(miles);
-  }, [race, miles]);
+    const base = def ?? rangeForMiles(miles);
+    if (linkedTime === null) return base;
+    // A linked goal can fall outside the usual elite-to-walking slider.
+    return { min: Math.min(base.min, Math.floor(linkedTime)), max: Math.max(base.max, Math.ceil(linkedTime)) };
+  }, [race, miles, linkedTime]);
 
   const time = Math.min(range.max, Math.max(range.min, minutes));
 
   const chooseRace = (slug: string) => {
+    setLinkedTime(null);
     setRace(slug);
     const def = RACE_DEFS.find((d) => d.slug === slug);
     setMinutes(def ? def.start : rangeForMiles(miles).start);
@@ -101,20 +116,27 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
   );
 
   useEffect(() => {
-    if (!ready.current) return;
+    if (!ready) return;
     const params = new URLSearchParams();
     params.set("race", race);
-    params.set("t", String(time));
-    if (race === "custom") params.set("mi", (Math.round(miles * 10) / 10).toString());
+    params.set("t", String(Math.round(time)));
+    if (!Number.isInteger(time)) params.set("sec", String(Math.round(time * 60)));
+    if (race === "custom") params.set("mi", String(Number(miles.toFixed(6))));
+    if (unit === "km") params.set("unit", unit);
     if (product && product.key !== fallbackKey) params.set("p", product.key);
     window.history.replaceState(null, "", `${window.location.pathname}?${params.toString()}`);
-  }, [race, time, miles, product, fallbackKey]);
+  }, [ready, race, time, miles, product, fallbackKey, unit]);
 
   const choose = (next: FuelProduct) => {
     setProductKey(next.key);
     trackEvent("fuel_product_select", { product: next.key });
   };
 
+  const cost = plan && packingCost(plan);
+  const preset = races.find(d => d.id === race);
+  const printMiles = preset?.miles || miles;
+  const printSeconds = Math.round(time * 60);
+  const printRows = raceSplits(printMiles, printSeconds, unit);
   const packingText = plan
     ? [
         `Fuel for ${race === "custom" ? `${Math.round(miles * 10) / 10} miles` : RACE_DEFS.find((d) => d.slug === race)?.label} in ${finishLabel(time)}`,
@@ -129,7 +151,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
     : "";
 
   return (
-    <div className={s.finder}>
+    <div className={`${s.finder} ${print.fuelPage}`}>
       <section className={`page-hero ${s.finderHero}`}>
         <div className="container">
           <span className="eyebrow">Fuel Finder</span>
@@ -157,15 +179,15 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
                 type="number"
                 min="1"
                 max="200"
-                step="0.1"
+                step="any"
                 inputMode="decimal"
                 value={customDistance}
-                onChange={(event) => setCustomDistance(event.target.value)}
+                onChange={(event) => { setLinkedTime(null); setCustomDistance(event.target.value); }}
                 aria-label="Distance"
               />
               <div className="chips">
                 {(["mi", "km"] as const).map((unit) => (
-                  <button key={unit} type="button" className={`chip ${s.darkChip} ${customUnit === unit ? "is-on" : ""}`} onClick={() => setCustomUnit(unit)}>
+                  <button key={unit} type="button" className={`chip ${s.darkChip} ${customUnit === unit ? "is-on" : ""}`} onClick={() => { setLinkedTime(null); setCustomUnit(unit); }}>
                     {unit}
                   </button>
                 ))}
@@ -185,16 +207,16 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
               type="range"
               min={range.min}
               max={range.max}
-              step={1}
+              step={Number.isInteger(time) ? 1 : "any"}
               value={time}
-              onChange={(event) => setMinutes(Number(event.target.value))}
+              onChange={(event) => setMinutes(Math.max(1, Math.round(Number(event.target.value))))}
               aria-label="Finish time"
               aria-valuetext={finishLabel(time)}
               style={{ ["--fill" as string]: `${((time - range.min) / (range.max - range.min)) * 100}%` }}
             />
             <div className={s.sliderEnds}>
-              <span>{finishLabel(range.min)} elite</span>
-              <span>{finishLabel(range.max)} walking</span>
+              <span>{finishLabel(range.min)}</span>
+              <span>{finishLabel(range.max)}</span>
             </div>
           </div>
           <div className={s.gutRow}>
@@ -236,6 +258,27 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
           </div>
         ) : null}
       </section>
+
+      {plan && printRows.length > 0 && (
+        <>
+          <section className={`container ${print.fuelPrint}`}>
+            <div className="chips" role="group" aria-label="Printed split units">
+              {(["mi", "km"] as const).map(u => (
+                <button className="chip" key={u} aria-pressed={u === unit} onClick={() => setUnit(u)}>
+                  {u === "mi" ? "Miles" : "Kilometers"}
+                </button>
+              ))}
+              <button className="btn btn-flare" type="button" onClick={() => { trackEvent("pace_band_print", { source: "fuel" }); window.print(); }}>Print pace band &amp; fuel plan</button>
+            </div>
+            {(gut !== "standard" || caffeineLate) && (
+              <p>The printout includes your adjustments. The page link leaves out your stomach and late caffeine settings.</p>
+            )}
+          </section>
+          <RaceSheet unit={unit} splits={printRows} plan={plan} finish={clockTime(printSeconds)}
+            pace={clockTime(printSeconds / printMiles)}
+            raceName={preset?.miles ? preset.label : `${Number(miles.toFixed(3))} mi`} />
+        </>
+      )}
 
       {plan && plan.need !== "none" ? (
         <section className={`container ${s.kit}`} ref={kitRef} id="kit">
@@ -306,9 +349,9 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
                   <span className="split">
                     <b>{plan.totalCaffeine}</b>mg caffeine
                   </span>
-                  {product?.priceUsd != null ? (
+                  {cost != null ? (
                     <span className="split">
-                      <b>${(plan.pack * product.priceUsd).toFixed(2)}</b>
+                      <b>${cost.toFixed(2)}</b>
                     </span>
                   ) : null}
                   <button
@@ -316,6 +359,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
                     className="btn btn-sm"
                     onClick={() => {
                       navigator.clipboard?.writeText(packingText).then(() => {
+                        trackEvent("fuel_list_copy");
                         setCopied(true);
                         setTimeout(() => setCopied(false), 1600);
                       });

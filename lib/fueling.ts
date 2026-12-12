@@ -14,6 +14,8 @@
  *   - Caffeine in the second half, about 3mg per kg (200mg for a 70kg runner), never 300mg+.
  */
 
+import { raceMiles } from "./pace-band";
+
 export const FUEL_TYPES = ["gel", "chew", "drink", "bar", "electrolyte"] as const;
 export type FuelType = (typeof FUEL_TYPES)[number];
 
@@ -52,11 +54,11 @@ export type RaceDef = {
 };
 
 export const RACE_DEFS: RaceDef[] = [
-  { slug: "5k", label: "5K", short: "5K", miles: 3.107, min: 13, max: 75, start: 28 },
-  { slug: "10k", label: "10K", short: "10K", miles: 6.214, min: 27, max: 150, start: 55 },
-  { slug: "half-marathon", label: "half marathon", short: "Half", miles: 13.109, min: 58, max: 240, start: 120 },
-  { slug: "marathon", label: "marathon", short: "Marathon", miles: 26.219, min: 122, max: 480, start: 240 },
-  { slug: "50k", label: "50K", short: "50K", miles: 31.069, min: 160, max: 600, start: 330 }
+  { slug: "5k", label: "5K", short: "5K", miles: raceMiles["5k"], min: 13, max: 75, start: 28 },
+  { slug: "10k", label: "10K", short: "10K", miles: raceMiles["10k"], min: 27, max: 150, start: 55 },
+  { slug: "half-marathon", label: "half marathon", short: "Half", miles: raceMiles["half-marathon"], min: 58, max: 240, start: 120 },
+  { slug: "marathon", label: "marathon", short: "Marathon", miles: raceMiles["marathon"], min: 122, max: 480, start: 240 },
+  { slug: "50k", label: "50K", short: "50K", miles: raceMiles["50k"], min: 160, max: 600, start: 330 }
 ];
 
 export const findRaceDef = (slug: string) => RACE_DEFS.find((race) => race.slug === slug);
@@ -179,6 +181,17 @@ export function planFuel({
   };
 }
 
+/** Include the spare at the base price and use each actual serving's price. */
+export function packingCost(plan: FuelPlan): number | null {
+  let total = 0;
+  for (const { product } of plan.servings) {
+    if (product.priceUsd == null) return null;
+    total += product.priceUsd;
+  }
+  if (plan.spare && plan.product.priceUsd == null) return null;
+  return total + plan.spare * (plan.product.priceUsd ?? 0);
+}
+
 /** What a runner calls one serving of this kind of product. */
 export const unitFor = (type: FuelType, count = 1) => {
   const one = type === "drink" ? "bottle" : type === "bar" ? "bar" : type === "chew" ? "serving" : type === "electrolyte" ? "dose" : "gel";
@@ -192,7 +205,11 @@ export const clock = (minutes: number) => {
 };
 
 /** Finish time label: "45 min" under an hour, "3:30" from there. */
-export const finishLabel = (minutes: number) => (minutes < 60 ? `${Math.round(minutes)} min` : clock(minutes));
+export const finishLabel = (minutes: number) => {
+  if (Number.isInteger(minutes)) return minutes < 60 ? `${minutes} min` : clock(minutes);
+  const seconds = Math.round(minutes * 60);
+  return `${clock(Math.floor(seconds / 60))}:${String(seconds % 60).padStart(2, "0")}`;
+};
 
 export const paceLabel = (minutes: number, miles: number) => {
   const seconds = Math.round((minutes / miles) * 60);

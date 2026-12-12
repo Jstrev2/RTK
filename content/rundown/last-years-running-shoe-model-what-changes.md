@@ -13,7 +13,7 @@ photo: muddy-trail-shoe
 
 We compared the latest version with the one before it for daily trainers with two generations in our data:
 
-- [Brooks Ghost 17](/shoes/brooks-ghost-17) to [Ghost 18](/shoes/brooks-ghost-18): $150 both, 9.8 oz both, 36 mm stack, 12 mm drop.
+- [Brooks Ghost 17](/shoes/brooks-ghost-17) to [Ghost 18](/shoes/brooks-ghost-18): $150 both, 10.1 oz and 10.2 oz respectively, 36 mm stack, 10 mm drop.
 - [Hoka Clifton 10](/shoes/hoka-clifton-10) to [Clifton 11](/shoes/hoka-clifton-11): $150 both, 9.8 oz to 9.7 oz, 42 mm, 8 mm.
 - ASICS Gel-Cumulus 27 to Cumulus 28: $145 both, 9.3 oz to 9.2 oz, 38 mm, 8 mm.
 - Saucony Triumph 23 to Triumph 24: $170 both, 9.8 oz to 9.7 oz, 37 mm, 10 mm.

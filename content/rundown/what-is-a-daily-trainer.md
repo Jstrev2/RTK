@@ -7,7 +7,7 @@ author: Runner Toolkit
 published_at: 2026-11-26T11:10:00Z
 photo: city-race
 ---
-**Short answer:** A daily trainer is a durable, moderately cushioned shoe for easy runs and long runs. Most runners need one pair, and ours is the Brooks Ghost 18 ($150, 9.8 oz, 36 mm stack, 12 mm drop).
+**Short answer:** A daily trainer is a durable, moderately cushioned shoe for easy runs and long runs. Most runners need one pair, and ours is the Brooks Ghost 18 ($150, 10.2 oz, 36 mm stack, 10 mm drop).
 
 ## A daily trainer is the shoe that takes most of your miles
 
@@ -21,7 +21,7 @@ If you run three or four times a week at conversational pace, a single daily tra
 
 These four are the safe picks in our database:
 
-- [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 9.8 oz, 36 mm stack, 12 mm drop. Firm and dependable.
+- [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz, 36 mm stack, 10 mm drop. Firm and dependable.
 - [Nike Pegasus 42](/shoes/nike-pegasus-42): $145, 9.8 oz, 37 mm stack, 10 mm drop. Durable, accommodating fit.
 - Saucony Ride 19: $145, 9.3 oz, 35 mm stack, 8 mm drop. The lightest of the four.
 - ASICS Novablast 6: $150, 9.0 oz, 41 mm stack, 8 mm drop. Bouncier, and less stable.

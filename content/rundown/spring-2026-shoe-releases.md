@@ -17,7 +17,7 @@ Release dates, prices and weights below are from our shoe data.
 - [Saucony Guide 19](/shoes/saucony-guide-19), March: $145, 9.4 oz. Moderate support with a planted ride.
 - [ASICS Superblast 3](/shoes/asics-superblast-3), April: $200, 8.8 oz on a 45 mm stack. Race-style foam for training miles, at a race-style price.
 - ASICS Gel-Cumulus 28, May: $145, 9.2 oz. Middle-of-the-road cushioning that's light for its stack.
-- [Brooks Ghost 18](/shoes/brooks-ghost-18) and [Nike Pegasus 42](/shoes/nike-pegasus-42), May: $150 and $145, both 9.8 oz. Small updates to the two most popular daily trainers.
+- [Brooks Ghost 18](/shoes/brooks-ghost-18) and [Nike Pegasus 42](/shoes/nike-pegasus-42), May: $150 and $145, 10.2 oz and 9.8 oz respectively. Small updates to the two most popular daily trainers.
 
 ## Racing shoes from early 2026
 

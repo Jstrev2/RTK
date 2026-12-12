@@ -7,13 +7,13 @@ author: Runner Toolkit
 published_at: 2026-11-28T11:30:00Z
 photo: legs-grass-trail
 ---
-**Short answer:** Brooks is the safe, firmer choice with a 10 to 12 mm drop. Hoka is the tallest and softest, ASICS is the middle option at 8 mm drop, and each brand's flagship daily trainer costs $145 to $150.
+**Short answer:** Brooks is the safe, firmer choice with a 10 mm drop. Hoka is the tallest and softest, ASICS is the middle option at 8 mm drop, and each brand's flagship daily trainer costs $145 to $150.
 
 ## The three flagships cost the same and weigh within 0.6 oz
 
 Each brand has one daily trainer that most runners buy first. Numbers are from our shoe data, men's sizes.
 
-- [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 9.8 oz, 36 mm stack, 12 mm drop
+- [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz, 36 mm stack, 10 mm drop
 - [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, 42 mm stack, 8 mm drop
 - [ASICS Gel-Cumulus 28](/shoes/asics-gel-cumulus-28): $145, 9.2 oz, 38 mm stack, 8 mm drop
 
@@ -21,9 +21,9 @@ Price and weight do not separate them. Stack and drop do.
 
 ## Brooks is the firmest and highest drop
 
-The Ghost 18 has the shortest stack of the three and a 12 mm drop. Our data lists it as dependable, durable and a fit for most feet, with wide sizes available. Its weakness is little energy return.
+The Ghost 18 has the shortest stack of the three and a 10 mm drop. Our data lists it as dependable, durable and a fit for most feet, with wide sizes available. Its weakness is little energy return.
 
-The plush Brooks is the Glycerin 23 at $165 and 10.1 oz, still at a 10 mm drop. Stability runners get the Adrenaline GTS 26 at $155.
+The plush Brooks is the Glycerin 23 at $165 and 10.6 oz, with an 8 mm drop. Stability runners get the Adrenaline GTS 26 at $155.
 
 ## Hoka is the tallest and softest
 
@@ -41,7 +41,7 @@ The Cumulus 28, the [Novablast 6](/shoes/asics-novablast-6) and the Gel-Nimbus 2
 
 ## Pick by drop and softness
 
-Buy Brooks if you want a firm, protective trainer and run fine at 10 to 12 mm drop. Buy Hoka if softness and standing comfort matter most. Buy ASICS if you want a lighter shoe or plan to own more than one model.
+Buy Brooks if you want a firm, protective trainer and run fine at 10 mm drop. Buy Hoka if softness and standing comfort matter most. Buy ASICS if you want a lighter shoe or plan to own more than one model.
 
 Skip Brooks if you want a soft, tall ride. Skip Hoka if one shoe has to handle workouts too. Skip ASICS if you need a roomy toe box, since most of its range is standard width.
 

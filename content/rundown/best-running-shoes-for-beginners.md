@@ -11,7 +11,7 @@ photo: race-start-legs
 
 ## Fit decides it, because the specs barely differ
 
-Beginner trainers sit in a narrow band. The Brooks Ghost 18 has a 36 mm stack and a 12 mm drop, and the [Nike Pegasus 42](/shoes/nike-pegasus-42) has 37 mm and 10 mm. A new runner won't feel that gap, but a pinched toe shows up in the first mile.
+Beginner trainers sit in a narrow band. The Brooks Ghost 18 has a 36 mm stack and a 10 mm drop, and the [Nike Pegasus 42](/shoes/nike-pegasus-42) has 37 mm and 10 mm. A new runner won't feel that gap, but a pinched toe shows up in the first mile.
 
 Check these in the store or in the first ten minutes at home:
 
@@ -24,7 +24,7 @@ A shoe that feels almost right on day one feels wrong by mile four. Keep the box
 
 ## Three first shoes worth buying
 
-- [Brooks Ghost 18](/shoes/brooks-ghost-18), $150, 9.8 oz. Neutral, moderate cushion, a durable outsole and wide sizes. It plays it safe: firmer and less bouncy than max-cushion shoes.
+- [Brooks Ghost 18](/shoes/brooks-ghost-18), $150, 10.2 oz. Neutral, moderate cushion, a durable outsole and wide sizes. It plays it safe: firmer and less bouncy than max-cushion shoes.
 - [Nike Winflo 12](/shoes/nike-winflo-12), $110, 9.7 oz. Firmer foam and a durable outsole. Not built for workouts, which doesn't matter for three easy runs a week.
 - [Hoka Clifton 11](/shoes/hoka-clifton-11), $150, 9.7 oz, 42 mm stack. The soft one, comfortable for walking and standing too. It feels sluggish at faster paces.
 

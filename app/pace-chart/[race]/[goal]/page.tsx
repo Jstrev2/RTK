@@ -116,6 +116,10 @@ export default async function GoalPacePage({ params }: Props) {
           </div>
         </dl>
 
+        <Link className="btn btn-flare" href={`/tools/pace-calculator?race=${chart.race.slug}&t=${goal.minutes}#plan`}>
+          Print a pace band &amp; plan this race →
+        </Link>
+
         <div className={s.twoTables}>
           <div className="table-wrap">
             <table className={`results-table ${s.table}`}>

@@ -19,7 +19,7 @@ The evidence is one study: 264 runners over 22 weeks, where those who rotated mo
 
 Durable, comfortable at easy pace and stable when you're tired. Popular choices from our data:
 
-- [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 9.8 oz
+- [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz
 - [Nike Pegasus 42](/shoes/nike-pegasus-42): $145, 9.8 oz
 - [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, the softest of the three
 

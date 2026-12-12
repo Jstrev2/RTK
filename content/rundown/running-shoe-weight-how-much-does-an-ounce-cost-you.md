@@ -21,9 +21,9 @@ An ounce is 28.35 g, so our arithmetic from those numbers is:
 
 The runners were fast, young and male, and the test was 3000 m on a treadmill. Treat the figures as a size, not a promise.
 
-## A 3-ounce gap is about 20 seconds in a 10K
+## A 3.2-ounce gap is about 23 seconds in a 10K
 
-At 9:00 a mile, a 10K takes about 55:55. A 0.6% gain is about 20 seconds. That is what the study's per-ounce number predicts for the [Saucony Kinvara 16](/shoes/saucony-kinvara-16) (7.0 oz, $130) against the [Brooks Ghost 18](/shoes/brooks-ghost-18) (9.8 oz, $150).
+At 9:00 a mile, a 10K takes about 55:55. A 0.7% gain is about 23 seconds. That is what the study's per-ounce number predicts for the [Saucony Kinvara 16](/shoes/saucony-kinvara-16) (7.0 oz, $130) against the [Brooks Ghost 18](/shoes/brooks-ghost-18) (10.2 oz, $150).
 
 Real shoes also differ in foam, stack and fit, and the study held those fixed. The Ghost's extra cushion may help on the last miles of a long run, and the study doesn't measure that. So the 20 seconds is a ceiling on what weight alone does, not a forecast.
 

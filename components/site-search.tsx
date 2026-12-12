@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { trackEvent } from "@/lib/analytics";
 import { useRouter } from "next/navigation";
 import type { SearchHit, SearchResults } from "@/lib/search";
 
@@ -57,6 +58,7 @@ export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: 
 
   const hits = results ? (Object.keys(LABELS) as SearchHit["kind"][]).filter((k) => results[k]?.length) : [];
   const done = () => {
+    trackEvent("site_search_complete");
     setOpen(false);
     setQ("");
     onNavigate?.();

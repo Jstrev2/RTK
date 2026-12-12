@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Analytics } from "@vercel/analytics/next";
+import SiteAnalytics from "@/components/site-analytics";
 import localFont from "next/font/local";
 import "./globals.css";
 import "./design.css";
@@ -111,7 +111,7 @@ export default function RootLayout({
           <main>{children}</main>
           <SiteFooter />
         </AuthProvider>
-        <Analytics />
+        <SiteAnalytics />
         <GoogleAnalytics />
       </body>
     </html>

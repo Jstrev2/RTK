@@ -29,6 +29,7 @@ export default async function sitemap(): Promise<Entries> {
     { url: `${baseUrl}/tools/fueling`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/rundown`, changeFrequency: "daily", priority: 0.9 },
     { url: `${baseUrl}/shoes`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${baseUrl}/tools/attire-guide`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/tools/pace-calculator`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/pace-chart`, changeFrequency: "yearly", priority: 0.6 },
     ...CHARTS.map((chart) => ({

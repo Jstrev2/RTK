@@ -16,10 +16,16 @@ export default function SpotifyCallback() {
     started.current = true;
     finishSpotifySave(new URLSearchParams(window.location.search))
       .then((result) => {
+        if (!result.added) {
+          trackEvent("music_spotify_failed", { reason: "empty" });
+          setState({ kind: "error", message: "Spotify created an empty playlist. Go back and copy the song links instead." });
+          return;
+        }
         setState({ kind: "done", result });
         trackEvent("music_spotify_saved", { tracks: result.added });
       })
       .catch((error: unknown) => {
+        trackEvent("music_spotify_failed", { reason: error instanceof SpotifyRefused ? "refused" : "error" });
         if (error instanceof SpotifyRefused) setState({ kind: "refused" });
         else setState({ kind: "error", message: (error as Error).message });
       });

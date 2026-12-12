@@ -43,7 +43,8 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
   const resultsRef = useRef<HTMLDivElement>(null);
   const ready = Boolean(answers.run && answers.feel && answers.feet);
   const result = useMemo(() => (ready ? runFinder(shoes, answers) : null), [shoes, answers, ready]);
-  const wasReady = useRef(ready);
+  const lastOutcome = useRef<string | null>(null);
+  const outcome = !result ? null : result.picks.length ? "shoe_finder_result" : "shoe_finder_empty";
 
   useEffect(() => {
     const params = new URLSearchParams();
@@ -53,12 +54,12 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
     if (answers.budget) params.set("budget", String(answers.budget));
     const query = params.toString();
     window.history.replaceState(window.history.state, "", `${window.location.pathname}${query ? `?${query}` : ""}`);
-    if (ready && !wasReady.current) {
-      trackEvent("shoe_finder_result");
+    if (outcome && outcome !== lastOutcome.current) {
+      trackEvent(outcome);
       resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
-    wasReady.current = ready;
-  }, [answers, ready]);
+    lastOutcome.current = outcome;
+  }, [answers, outcome]);
 
   const set = (patch: Partial<FinderAnswers>) => setAnswers((current) => ({ ...current, ...patch }));
 
@@ -70,7 +71,7 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
         type="button"
         className={className}
         onClick={() => {
-          trackEvent("shoe_finder_budget_raise", { budget: raise.budget });
+          trackEvent("shoe_finder_budget_raise");
           set({ budget: raise.budget });
         }}
       >

@@ -6,6 +6,7 @@ import { displayName, mapDbShoe, modelFamily, type DbShoe } from "@/lib/shoe-uti
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { memo } from "@/lib/memo";
 import { SITE_URL } from "@/lib/seo";
+import retainedComparisons from "@/data/shoe-compare-retained.json";
 import comparisonSearches from "@/data/shoe-compare-searches.json";
 
 /*
@@ -1166,6 +1167,16 @@ const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
     for (let i = 1; i < list.length; i++) add(list[i - 1], list[i], true);
   }
 
+  // Corrections to weight and drop can push a previously published pair out
+  // of the six nearest matches. Preserve its URL while both shoes are active.
+  const shoesById = new Map(shoes.map(shoe => [shoe.id, shoe]));
+  for (const slug of retainedComparisons) {
+    const [left, right] = slug.split("-vs-");
+    const a = shoesById.get(left);
+    const b = shoesById.get(right);
+    if (a && b) add(a, b);
+  }
+
   const byShoe = new Map<string, Pair[]>();
   for (const pair of pairs.values()) {
     for (const id of [pair.a.id, pair.b.id]) {
@@ -1182,7 +1193,7 @@ const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
     pairs: [...pairs.values()].sort((x, y) => x.slug.localeCompare(y.slug)),
     bySlug: pairs,
     byShoe,
-    shoesById: new Map(shoes.map((shoe) => [shoe.id, shoe]))
+    shoesById
   };
 };
 

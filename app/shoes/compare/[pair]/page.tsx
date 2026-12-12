@@ -1,3 +1,4 @@
+import BrooksComparisons, { BrooksChanges, isBrooksUpgrade } from "@/components/brooks-comparisons";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -113,6 +114,10 @@ export default async function ComparisonPage({ params }: Props) {
   const nameB = shoeName(b);
   const title = `${nameA} vs ${nameB}`;
   const path = `/shoes/compare/${slug}`;
+  const upgrade = isBrooksUpgrade(slug);
+  const rows = upgrade ? specRows.filter(row => !["Released", "Price", "Drop", "Weight (M)", "Weight (W)"].includes(row.label)) : specRows;
+  const rocketPair = "hoka-rocket-x-3-vs-new-balance-sc-elite-";
+  const nextVersion = slug === rocketPair + "v4" ? "v5" : slug === rocketPair + "v5" ? "v4" : null;
   const verdicts = comparisonVerdicts(a, b);
   const shared = sharedCollections(collections, a, b);
   const others = (shoe: ContentShoe) => otherComparisons(comparisons, shoe.id, slug).slice(0, OTHER_LINKS);
@@ -178,6 +183,11 @@ export default async function ComparisonPage({ params }: Props) {
           </nav>
           <h1>{title}</h1>
           <p className="page-hero-sub">{lead}</p>
+          {nextVersion && comparisons.bySlug.has(rocketPair + nextVersion) && (
+            <Link className="text-link" href={`/shoes/compare/${rocketPair}${nextVersion}`}>
+              Compare the Rocket X 3 with the SC Elite {nextVersion} →
+            </Link>
+          )}
         </div>
       </section>
 
@@ -191,8 +201,10 @@ export default async function ComparisonPage({ params }: Props) {
         </div>
       </section>
 
+      <BrooksChanges pair={found.pair} />
+
       <section className="container shoe-section">
-        <h2>Side by side</h2>
+        <h2>{upgrade ? "Fit and ride" : "Side by side"}</h2>
         <div className="table-wrap">
           <table className="vs-table">
             <thead>
@@ -205,7 +217,7 @@ export default async function ComparisonPage({ params }: Props) {
               </tr>
             </thead>
             <tbody>
-              {specRows.map((row) => {
+              {rows.map((row) => {
                 const [va, vb] = row.better ? [row.better(a), row.better(b)] : [0, 0];
                 return (
                   <tr key={row.label}>
@@ -263,6 +275,8 @@ export default async function ComparisonPage({ params }: Props) {
           ))}
         </div>
       </section>
+
+      {a.brand === "Brooks" && b.brand === "Brooks" && <BrooksComparisons current={slug} />}
 
       <section className="container shoe-section">
         <h2>Good and not so good</h2>

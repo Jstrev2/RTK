@@ -861,7 +861,7 @@ a.bib:hover {
   background: #fff;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1020px) {
   .rt-header-search,
   .rt-header-auth {
     display: none;
@@ -1119,6 +1119,18 @@ a.bib:hover {
   max-width: 620px;
   margin-bottom: 16px;
 }
+
+.home-run-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 20px;
+  font-weight: 750;
+  font-size: .95rem;
+}
+
+.home-run-links a { color: white; text-underline-offset: 4px; }
+.home-run-links a:hover { color: var(--volt); }
 
 .home-hero2-actions {
   display: flex;

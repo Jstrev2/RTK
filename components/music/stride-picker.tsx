@@ -33,7 +33,7 @@ export default function StridePicker({ pace, unit = "mi", heading = "Your steps 
     setStride(value);
     setEditing(false);
     setTaps([]);
-    trackEvent("music_stride_set", { source: value.source, steps: value.steps });
+    trackEvent("music_stride_set", { source: value.source });
   };
 
   const typedNumber = Number(typed);

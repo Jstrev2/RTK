@@ -122,6 +122,10 @@ export default async function HomePage() {
               </Link>
             ))}
           </div>
+          <div className="home-run-links">
+            <Link href="/tools/pace-calculator">Calculate pace &amp; print a band →</Link>
+            <Link href="/tools/attire-guide">What to wear running →</Link>
+          </div>
         </div>
         <span className="photo-credit">
           Photo: <a href={hero.source} target="_blank" rel="noopener noreferrer">{hero.author}</a>, {hero.license}

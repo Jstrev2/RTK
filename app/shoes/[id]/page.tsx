@@ -9,6 +9,7 @@ import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import BuyLinks from "@/components/buy-links";
 import JsonLd from "@/components/json-ld";
 import SaveButton from "@/components/save-button";
+import BrooksComparisons from "@/components/brooks-comparisons";
 import ShoeBib from "@/components/shoe-bib";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
 import "@/components/shoes.css";
@@ -313,6 +314,8 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           </div>
         </section>
       ) : null}
+
+      {shoe.brand === "Brooks" && <BrooksComparisons />}
 
       {comparisons.length ? (
         <section className="container shoe-section">

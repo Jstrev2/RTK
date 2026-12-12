@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/json-ld";
+import BrooksComparisons from "@/components/brooks-comparisons";
 import ShoeBib from "@/components/shoe-bib";
 import { shoeToCard, shortParagraphs } from "@/lib/shoe-catalog";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -151,6 +152,8 @@ export default async function CollectionPage({ params }: Props) {
           ))}
         </div>
       </section>
+
+      {(slug.startsWith("brooks-") || slug === "stability-running-shoes") && <BrooksComparisons current={slug} />}
 
       {chasers.length ? (
         <section className="container shoe-section">

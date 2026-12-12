@@ -1,14 +1,18 @@
 import Link from "next/link";
+import BrooksComparisons from "@/components/brooks-comparisons";
+import ShoeBib from "@/components/shoe-bib";
+import { shoeToCard } from "@/lib/shoe-catalog";
+import styles from "./best.module.css";
 import JsonLd from "@/components/json-ld";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
-import { getCollectionIndex, loadContentShoes, type Collection } from "@/lib/content/shoes";
+import { getCollectionIndex, getComparisonIndex, otherComparisons, shoeName, loadContentShoes, type Collection } from "@/lib/content/shoes";
 import ListSearch, { type ListHub } from "./list-search";
 import "@/components/shoes.css";
 
 export const revalidate = 86400;
 
 export const metadata = pageMetadata({
-  title: "Best Running Shoes by Run, Fit and Budget",
+  title: "Best Running Shoes for Daily Miles, Cushion & Value",
   description:
     "Ranked lists of the best running shoes for every kind of run, foot and budget, built from the specs of every current road shoe we track. Each list says how it ranks.",
   path: "/shoes/best"
@@ -43,7 +47,20 @@ const SECTION_NOTES: Record<string, string> = {
 };
 
 export default async function BestShoesHub() {
-  const [index, shoes] = await Promise.all([getCollectionIndex(), loadContentShoes()]);
+  const [index, shoes, pairs] = await Promise.all([getCollectionIndex(), loadContentShoes(), getComparisonIndex()]);
+  const featured = new Set<string>();
+  const picks = [
+    ["daily-trainers", "Daily miles"],
+    ["max-cushion-running-shoes", "Max cushion"],
+    ["running-shoes-under-120", "Under $120"]
+  ].flatMap(([slug, label]) => {
+    const pick = index.bySlug.get(slug)?.ranked.find(row => !featured.has(row.shoe.id));
+    if (!pick) return [];
+    const { shoe, rank } = pick;
+    featured.add(shoe.id);
+    const alternative = otherComparisons(pairs, shoe.id).find(({ other }) => shoe.family !== other.family);
+    return [{ label, slug, shoe, rank, alternative }];
+  });
 
   const sections = new Map<string, Collection[]>();
   for (const collection of index.list) {
@@ -83,18 +100,46 @@ export default async function BestShoesHub() {
           <nav className="shoe-detail-crumbs" aria-label="Breadcrumb">
             <Link href="/shoes">All shoes</Link>
           </nav>
-          <h1>Best running shoes, by the run you have in mind.</h1>
+          <h1>Best running shoes</h1>
           <p className="page-hero-sub">
-            {index.list.length} ranked lists built from {shoes.length} current road shoes. Or let the{" "}
-            <Link className="text-link" href="/tools/shoe-selector">
-              Shoe Finder
-            </Link>{" "}
-            pick three.
+            Start with a pick for your run or budget. For a shortlist based on your fit and preferences, try the{" "}
+            <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link>.
           </p>
+          <div className="compare-links">
+            <a className="chip" href="#lists">All {index.list.length} lists ↓</a>
+            <Link className="chip" href="/shoes/best/wide-toe-box-running-shoes">Wide toe box</Link>
+            <Link className="chip" href="/shoes/best/stability-running-shoes">Stability</Link>
+            <Link className="chip" href="/shoes/best/long-run-shoes">Long runs</Link>
+            <Link className="chip" href="/shoes/best/race-day-shoes">Race day</Link>
+          </div>
         </div>
       </section>
 
-      <section className="container shoe-index-body">
+      {picks.length > 0 && (
+        <section className="container" aria-label="Top running shoes by category">
+          <div className={styles.picks}>
+            {picks.map(({ label, slug, shoe, rank, alternative }) => (
+              <article key={slug} className={styles.pick}>
+                <h2><Link href={`/shoes/best/${slug}`}>{label} ↗</Link></h2>
+                <ShoeBib shoe={shoeToCard(shoe)} badge={`Rank #${rank}`} eager reason={shoe.pros[0]} />
+                {shoe.cons[0] && <p><strong>Tradeoff</strong> {shoe.cons[0]}</p>}
+                <div>
+                  {alternative && <Link className="text-link" href={`/shoes/compare/${alternative.slug}`}>Compare with {shoeName(alternative.other)}</Link>}
+                  <Link className="text-link" href={`/shoes/best/${slug}`}>See the full ranking →</Link>
+                </div>
+              </article>
+            ))}
+          </div>
+          <details className={styles.method}>
+            <summary>How we rank {shoes.length} road shoes</summary>
+            <p>We show the highest-ranked shoe in each category that hasn’t already appeared above. Each list filters by its criteria and keeps the newest version of each model. We score popularity out of 100, add up to five points for recent releases and award points for matching the category. Each ranking explains its criteria. Retailers can’t buy placement.</p>
+          </details>
+        </section>
+      )}
+
+      <BrooksComparisons />
+      <section id="lists" className="container shoe-index-body">
+        <h2>Find a ranked list</h2>
         <ListSearch hubs={hubs} />
       </section>
     </div>

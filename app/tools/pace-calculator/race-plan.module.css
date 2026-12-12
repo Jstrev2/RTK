@@ -1,0 +1,74 @@
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.columns > * { min-width: 0; }
+.top, .plan { scroll-margin-top: 90px; }
+.top { margin-top: 24px; }
+.plan { margin: 44px auto; }
+.heading, .buttons, .extras { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.heading { margin-bottom: 22px; justify-content: space-between; }
+.saved { display: flex; align-items: baseline; gap: 12px 22px; margin: -4px 0 18px; flex-wrap: wrap; }
+.saved summary { font-weight: 750; cursor: pointer; }
+.saved details { max-width: 100%; }
+.saved ul { list-style: none; padding: 0; }
+.saved li { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; gap: 14px; border-bottom: 1px solid var(--line); }
+.saved li button { cursor: pointer; text-decoration: underline; }
+.saved button:disabled { opacity: .8; cursor: default; }
+.heading h2 { margin: 8px 0 0; font-size: clamp(1.6rem, 4vw, 2.8rem); }
+.heading h2 span { white-space: nowrap; }
+.plan h3 { margin: 0 0 18px; font-size: 1.5rem; }
+.plan p { line-height: 1.5; margin: 16px 0; }
+.bandPanel, .fuel { padding: clamp(18px, 3vw, 32px); }
+.bandPanel p { color: #eee; }
+.bandPanel button:global(.chip) { color: var(--asphalt); background: var(--paper); }
+.bandPanel button[aria-pressed="true"] { background: var(--volt); }
+.bandPanel input { margin-top: 12px; }
+.preview { display: grid; grid-template-columns: repeat(auto-fit, minmax(82px, 1fr)); gap: 2px; margin: 22px 0; }
+.preview div { padding: 14px 4px; display: grid; gap: 6px; text-align: center; background: var(--paper); color: var(--asphalt); }
+.preview div:last-child { background: var(--volt); }
+.preview span { font-size: .83rem; font-weight: 700; }
+.preview b { font-size: 1.04rem; }
+.cues { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; max-height: 150px; overflow: auto; }
+.cues span { background: var(--chalk); padding: 6px 10px; font-weight: 750; }
+.fuel select { margin-top: 8px; width: 100%; }
+.extras { margin: 20px 0; gap: 0; }
+.extras a { padding: 18px 14px; flex: 1 1 235px; font-weight: 750; color: inherit; border-bottom: 2px solid var(--asphalt); }
+.extras a:hover { background: var(--volt); }
+.scroller { max-height: 370px; overflow: auto; }
+.scroller th { position: sticky; top: 0; background: var(--chalk); color: var(--asphalt); }
+.sheet { display: none; }
+.fuelPrint { padding-top: 18px; }
+.fuelPrint p { margin: 10px 0; }
+.top :global(.stat-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+@media (max-width: 760px) {
+  .columns { grid-template-columns: 1fr; }
+  .plan { margin: 28px auto; }
+  .buttons { gap: 10px; }
+}
+@media print {
+  :global(body):has(.sheet) :is(header, footer, nav),
+  :global(body):has(.sheet) > :not(main):not(:has(.sheet)),
+  :global(main):has(.sheet) > :not(:has(.sheet)),
+  :global(.tool-page-pace):has(.sheet) > :not(.plan),
+  .fuelPage:has(.sheet) > :not(.sheet),
+  .screen { display: none !important; }
+  :global(body):has(.sheet), :global(main):has(.sheet), :global(.tool-page-pace):has(.sheet), .fuelPage:has(.sheet), .plan {
+    display: block !important;
+    width: auto; max-width: none; min-height: 0; padding: 0; margin: 0;
+    color: #000; background: white;
+  }
+  .sheet { display: flex; align-items: flex-start; gap: 12mm; padding: 3mm; font: 11pt/1.35 Arial, sans-serif; break-inside: avoid; }
+  .strip { border: .3mm dashed black; height: 220mm; display: flex; flex-direction: column; padding: 2mm; font-size: 9pt; text-align: center; min-width: 38mm; max-width: 78mm; }
+  .strip small { font-size: 8pt; }
+  .ticks { display: flex; gap: 3mm; margin: 3mm 0; font: bold 9pt/1.1 monospace; }
+  .ticks > div { flex: 1; min-width: 29mm; }
+  .ticks > div > div { height: 6.8mm; display: flex; gap: 1mm; align-items: center; justify-content: space-between; border-bottom: .2mm solid #888; }
+  .tab { margin-top: auto; border-top: .3mm dotted #555; padding: 6mm 0; }
+  .notes { max-width: 87mm; flex: 1; }
+  .notes h2 { font-size: 19pt; margin-top: 6mm; }
+  .notes h3 { font-size: 13pt; margin: 6mm 0 2mm; }
+  .notes p { margin: 2mm 0; font-size: 10pt; color: black; }
+}

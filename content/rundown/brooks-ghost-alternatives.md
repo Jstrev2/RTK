@@ -1,19 +1,19 @@
 ---
 slug: brooks-ghost-alternatives
 title: Brooks Ghost Alternatives: Safe Neutral Trainers Compared
-excerpt: The Mizuno Wave Rider 30 is the closest Ghost 18 alternative: $145, 9.8 oz and the same 12 mm drop. The Saucony Ride 19 and ASICS Cumulus 28 are lighter.
+excerpt: The Nike Pegasus 42 matches the Brooks Ghost 18’s 10 mm drop and costs $5 less. The Saucony Ride 19 and ASICS Cumulus 28 are lighter.
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-28T11:33:00Z
 photo: sunset-sidewalk-stride
 ---
-**Short answer:** The Mizuno Wave Rider 30 is the closest Brooks Ghost 18 alternative: $145, 9.8 oz and the same 12 mm drop. The Saucony Ride 19 is lighter at 9.3 oz.
+**Short answer:** The Nike Pegasus 42 matches the Brooks Ghost 18’s 10 mm drop and costs $5 less. The Saucony Ride 19 is lighter at 9.3 oz.
 
 ## The Ghost 18 is the benchmark
 
-The [Ghost 18](/shoes/brooks-ghost-18) is $150 and 9.8 oz with a 36 mm stack and a 12 mm drop. Our data lists it as dependable, durable and a fit for most feet, with wide sizes. The weaknesses are little energy return and a firmer ride than max-cushion shoes.
+The [Ghost 18](/shoes/brooks-ghost-18) is $150 and 10.2 oz with a 36 mm stack and a 10 mm drop. Our data lists it as dependable, durable and a fit for most feet, with wide sizes. The weaknesses are little energy return and a firmer ride than max-cushion shoes.
 
-## Same drop and same job
+## Two more daily trainers
 
 The [Mizuno Wave Rider 30](/shoes/mizuno-wave-rider-30) is $145 and 9.8 oz with a 38 mm stack and a 12 mm drop. It has a stable, structured ride and is built for high mileage. It is not soft enough for runners who want a plush recovery shoe.
 
@@ -25,12 +25,12 @@ The Nike Pegasus 42 is $145 and 9.8 oz with a 37 mm stack and a 10 mm drop. See 
 - [ASICS Gel-Cumulus 28](/shoes/asics-gel-cumulus-28): $145, 9.2 oz, 38 mm stack. Light for its cushion with an accommodating fit.
 - New Balance Fresh Foam X 880 v15: $140, 10.4 oz, 36 mm stack. Heavier but available in several widths.
 
-Moving from 12 mm to 8 mm is a small change. Our [heel drop guide](/rundown/heel-drop-explained-4mm-vs-10mm) covers how to ramp up if your calves feel it.
+Moving from 10 mm to 8 mm is a small change. Our [heel drop guide](/rundown/heel-drop-explained-4mm-vs-10mm) covers how to ramp up if your calves feel it.
 
 ## Cheaper or softer within the same brand
 
 - Brooks Revel 9: $100, 8.7 oz, 33 mm stack, 8 mm drop. Firm and basic, good for short daily runs.
-- Brooks Glycerin 23: $165, 10.1 oz, 38 mm stack, 10 mm drop. The plush Brooks.
+- Brooks Glycerin 23: $165, 10.6 oz, 38 mm stack, 8 mm drop. The plush Brooks.
 - Brooks Ghost Max 4: $160, 10.3 oz, 39 mm stack, 6 mm drop. More protection, too heavy for workouts.
 
 ## If the Ghost is the wrong shape
