@@ -6,6 +6,7 @@ import { shoes } from "@/lib/data";
 import type { Shoe } from "@/lib/data";
 import { mapDbShoe, displayName, prettyLabel, modelFamily, type DbShoe } from "@/lib/shoe-utils";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
+import { shoeSource } from "@/lib/shoe-sources";
 import BuyLinks from "@/components/buy-links";
 import JsonLd from "@/components/json-ld";
 import SaveButton from "@/components/save-button";
@@ -14,7 +15,7 @@ import ShoeBib from "@/components/shoe-bib";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
 import "@/components/shoes.css";
 import { SITE_URL } from "@/lib/seo";
-import { getComparisonsForShoe } from "@/lib/content/shoes";
+import { getComparisonsForShoe, getCollectionIndex } from "@/lib/content/shoes";
 
 export const revalidate = 86400;
 
@@ -114,12 +115,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const shoe = await loadShoe(id);
   if (!shoe) return { title: "Shoe Not Found" };
-  const title = displayName(shoe);
-  const description = `${title} review data: ${prettyLabel(shoe.cushion)} cushion, ${prettyLabel(
-    shoe.stability
-  )} support. ${shoe.stack ? `${shoe.stack}mm stack, ` : ""}${
-    shoe.drop ? `${shoe.drop}mm drop, ` : ""
-  }specs, pros & cons, and where to buy.`;
+  const name = displayName(shoe);
+  const spec = shoeSource(id);
+  const title = spec?.title ?? `${name} | Drop, Weight & Fit`;
+  const description = spec?.purchase
+    ? `Where to buy the ${name} in the US. Check sizes on On’s product page and compare the original laceless shoe with the Strike 2.`
+    : `${name} specs include ${shoe.stack ? `${shoe.stack} mm heel stack, ` : ""}${shoe.drop} mm heel-to-toe drop${shoe.weightMens ? ` and ${shoe.weightMens} oz for men` : ""}. Compare fit, cushioning, price and alternatives.`;
   const image = shoe.imageUrl ?? "/og-race-day.jpg";
   return {
     title,
@@ -149,20 +150,33 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
     notFound();
   }
 
-  const [alternatives, comparisons] = await Promise.all([
+  const [alternatives, comparisons, brandList] = await Promise.all([
     loadAlternatives(shoe),
     // Comparison links are extra: a failed catalog read must not break the page.
-    getComparisonsForShoe(shoe.id).catch(() => [])
+    getComparisonsForShoe(shoe.id).catch(() => []),
+    getCollectionIndex().then((index) =>
+      index.list.find((item) => item.facetIds.length === 1 && item.facetIds[0] === `brand:${shoe.brand}`)
+    ).catch(() => undefined)
   ]);
   const title = displayName(shoe);
+  const source = shoeSource(id);
+  const otherLightSpray = id === "on-cloudboom-strike-lightspray"
+    ? { id: "on-cloudboom-strike-2-lightspray", label: "LightSpray Cloudboom Strike 2" }
+    : { id: "on-cloudboom-strike-lightspray", label: "original LightSpray Cloudboom Strike" };
+
+  const compareLink = ({ slug, other }: (typeof comparisons)[number]) => (
+    <Link key={slug} className="chip" href={`/shoes/compare/${slug}`} prefetch={false}>
+      vs {displayName(other)}
+    </Link>
+  );
 
   const pageUrl = `${SITE_URL}/shoes/${shoe.id}`;
 
-  // Google only accepts a Product block with an offer (here, the price), and an
-  // offer needs an image. A shoe missing either gets breadcrumbs only, rather
-  // than a block that fails validation.
+  // A catalog price or a retailer search is not a seller offer. Use a
+  // product snippet only when the linked model page backs this price.
+  const direct = source?.purchase && source.source && shoe.price === (id === "on-cloudboom-strike-lightspray" ? 330 : 310);
   const jsonLd =
-    shoe.price && shoe.imageUrl
+    direct && shoe.imageUrl
       ? {
           "@context": "https://schema.org",
           "@type": "Product",
@@ -175,11 +189,19 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
             "@type": "Offer",
             price: shoe.price,
             priceCurrency: "USD",
-            itemCondition: "https://schema.org/NewCondition",
-            url: pageUrl,
-          },
+            seller: { "@type": "Organization", name: shoe.brand },
+            url: source.source
+          }
         }
-      : null;
+      : {
+          "@context": "https://schema.org",
+          "@type": "ItemPage",
+          name: title,
+          url: pageUrl,
+          image: shoe.imageUrl,
+          description: shoe.description,
+          ...(source?.source ? { citation: source.source } : {})
+        };
 
   const breadcrumbs = {
     "@context": "https://schema.org",
@@ -214,7 +236,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
 
   return (
     <div>
-      {jsonLd ? <JsonLd data={jsonLd} /> : null}
+      <JsonLd data={jsonLd} />
       <JsonLd data={breadcrumbs} />
 
       <section className="container shoe-detail-top">
@@ -259,6 +281,13 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
         </div>
       </section>
 
+      {source?.purchase && (
+        <section className="container shoe-section">
+          <h2>How to buy the {title}</h2>
+          <p>{source.purchase}</p>
+          <Link className="text-link" href={`/shoes/${otherLightSpray.id}`}>See the {otherLightSpray.label} →</Link>
+        </section>
+      )}
       <section className="container shoe-detail-grid">
         <div className="panel">
           <h2 className="eyebrow">How it rides</h2>
@@ -275,7 +304,8 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           </div>
         </div>
         <div className="panel">
-          <BuyLinks name={shoe.name} brand={shoe.brand} />
+          <BuyLinks name={title} brand={shoe.brand} brandUrl={source?.source} />
+          <p className="brand-sub">Catalog prices are for comparison. Sizes, colors and retailer prices vary.</p>
         </div>
         {shoe.pros.length ? (
           <div className="panel goodbad good">
@@ -299,6 +329,15 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
         ) : null}
       </section>
 
+      {(source?.sample || source?.note) && (
+        <section className="container shoe-section prose-block">
+          <h2>{source.note ? "Fit and specs" : "About the weight"}</h2>
+          {source.note && <p>{source.note}</p>}
+          {source.sample && <p>{shoe.brand} lists {shoe.weightMens} oz for a {source.sample} shoe. Weight varies by size.</p>}
+          {source.reference && <p><a href={source.reference.url}>{source.reference.label}</a></p>}
+        </section>
+      )}
+
       {alternatives.length ? (
         <section className="container shoe-section">
           <div className="section-head">
@@ -320,13 +359,16 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
       {comparisons.length ? (
         <section className="container shoe-section">
           <h2>Compare it</h2>
-          <div className="compare-links">
-            {comparisons.slice(0, 8).map(({ slug, other }) => (
-              <Link key={slug} className="chip" href={`/shoes/compare/${slug}`}>
-                vs {displayName(other)}
-              </Link>
-            ))}
-          </div>
+          <div className="compare-links">{comparisons.slice(0, 8).map(compareLink)}</div>
+          {comparisons.length > 8 && (
+            <details className="fineprint">
+              <summary>See {comparisons.length - 8} more comparisons</summary>
+              <div className="compare-links">{comparisons.slice(8).map(compareLink)}</div>
+            </details>
+          )}
+          {brandList && (
+            <p><Link className="text-link" href={`/shoes/best/${brandList.slug}`}>Best {shoe.brand} running shoes →</Link></p>
+          )}
         </section>
       ) : null}
 

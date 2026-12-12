@@ -66,6 +66,10 @@ export default function PaceChartPage() {
       </section>
 
       <section className="section container prose-block">
+        <h2>Choose a target</h2>
+        <p>Check <Link href="/pace-chart/average-half-marathon-time">average half marathon times by age</Link> or
+          use the <Link href="/pace-chart/boston-qualifying-times">Boston Marathon qualifying calculator</Link> to
+          turn a standard into an exact pace band.</p>
         <h2>How to use it</h2>
         <p>
           Find your pace in the first column and read across for the finish time at each distance. Each finish

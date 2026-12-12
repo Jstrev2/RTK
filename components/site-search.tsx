@@ -6,7 +6,7 @@ import { trackEvent } from "@/lib/analytics";
 import { useRouter } from "next/navigation";
 import type { SearchHit, SearchResults } from "@/lib/search";
 
-const LABELS: Record<SearchHit["kind"], string> = { shoe: "Shoes", song: "Songs", fuel: "Fuel", guide: "Guides" };
+const LABELS: Record<SearchHit["kind"], string> = { tool: "Tools and charts", shoe: "Shoes", song: "Songs", fuel: "Fuel", guide: "Guides" };
 
 export function SearchIcon() {
   return (
@@ -17,7 +17,7 @@ export function SearchIcon() {
   );
 }
 
-/** Header search: shoes, songs, fuel and guides as you type; Enter opens /search. */
+/** Header search includes tools, charts and catalog items. Enter opens /search. */
 export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: () => void; initial?: string }) {
   const router = useRouter();
   const [q, setQ] = useState(initial);
@@ -26,7 +26,7 @@ export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: 
   const box = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (q.trim().length < 2) {
+    if (q.trim().length < 2 || q.trim() === initial.trim()) {
       setResults(null);
       return;
     }
@@ -34,7 +34,10 @@ export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: 
     const timer = setTimeout(async () => {
       try {
         const res = await fetch(`/api/search?q=${encodeURIComponent(q.trim())}`, { signal: controller.signal });
-        setResults(await res.json());
+        if (!res.ok) return;
+        const next = await res.json();
+        if (controller.signal.aborted) return;
+        setResults(next);
         // On /search the page already lists results for the starting query:
         // open the dropdown only once the visitor types something new.
         if (q.trim() !== initial.trim()) setOpen(true);
@@ -79,10 +82,11 @@ export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: 
         <SearchIcon />
         <input
           type="search"
-          placeholder="Search shoes, songs, gels, guides"
+          placeholder="Search tools, shoes, songs, fuel"
           aria-label="Search Runner Toolkit"
           value={q}
-          onChange={(event) => setQ(event.target.value)}
+          maxLength={80}
+          onChange={(event) => { setQ(event.target.value); setResults(null); }}
           onFocus={() => results && setOpen(true)}
           onKeyDown={(event) => event.key === "Escape" && setOpen(false)}
         />
@@ -111,7 +115,7 @@ export default function SiteSearch({ onNavigate, initial = "" }: { onNavigate?: 
                     {inner}
                   </a>
                 ) : (
-                  <Link key={hit.href} href={hit.href} className="site-search-hit" onClick={done}>
+                  <Link prefetch={false} key={hit.href} href={hit.href} className="site-search-hit" onClick={done}>
                     {inner}
                   </Link>
                 );

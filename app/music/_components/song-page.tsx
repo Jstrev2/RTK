@@ -12,7 +12,7 @@ export default async function SongPage({ page }: { page: MusicPageModel }) {
   const pages = new Set(index.artists.map((a) => a.slug));
   const artistPages = [...new Set(page.songs.map((s) => slugify(s.a)))].filter((s) => pages.has(s));
   return (
-    <main className="container">
+    <div className="container">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -37,8 +37,9 @@ export default async function SongPage({ page }: { page: MusicPageModel }) {
         }}
       />
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
-        <Link href="/music">Running songs</Link>
-        <span aria-hidden="true">/</span>
+        {page.crumbs.slice(0, -1).map((crumb) => (
+          <span key={crumb.path}><Link href={crumb.path}>{crumb.name}</Link> /</span>
+        ))}
         <span aria-current="page">{page.crumbs[page.crumbs.length - 1].name}</span>
       </nav>
       <header className={styles.head}>
@@ -77,6 +78,6 @@ export default async function SongPage({ page }: { page: MusicPageModel }) {
         BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> or Deezer where they know the song, otherwise read from the
         beat of the song&apos;s preview. Covers and previews from Deezer.
       </p>
-    </main>
+    </div>
   );
 }

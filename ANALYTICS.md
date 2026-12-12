@@ -29,6 +29,7 @@ Report the number of users as well as event counts. A runner can copy a link sev
 | `site_search_complete` | A submitted search or a selected autocomplete result. No keystrokes or search text. |
 | `shoe_finder_result`, `shoe_finder_empty` | First completed choice set and each transition between matches and no matches. |
 | `shoe_finder_budget_raise` | The runner chose a higher cap. The amount stays private. |
+| `boston_plan_open` | A click from the Boston calculator to a pace band. No age, division, course, buffer or target is sent. |
 | `pace_calculated` | First valid edited result after 650 ms without another change. |
 | `race_plan_saved`, `race_plan_reopened` | A successful local save or a click on a saved plan. |
 | `race_plan_share` | The plan link was successfully copied. |

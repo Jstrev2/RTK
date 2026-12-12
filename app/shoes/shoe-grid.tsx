@@ -15,6 +15,10 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
 
 export default function ShoeGrid({ shoes, initial }: { shoes: ShoeCard[]; initial: GridFilters }) {
   const [filters, setFilters] = useState<GridFilters>(initial);
+  // Show the actual budget handed over by the finder, including a $130 cap.
+  const prices = filters.max && !PRICES.includes(filters.max)
+    ? [...PRICES, filters.max].sort((a, b) => a - b)
+    : PRICES;
   const brands = useMemo(() => [...new Set(shoes.map((shoe) => shoe.brand))].sort((a, b) => a.localeCompare(b)), [shoes]);
   const results = useMemo(() => applyFilters(shoes, filters), [shoes, filters]);
 
@@ -95,9 +99,9 @@ export default function ShoeGrid({ shoes, initial }: { shoes: ShoeCard[]; initia
             Wide toe box
           </Chip>
           <span className="chip-gap" aria-hidden="true" />
-          {PRICES.map((price) => (
+          {prices.map((price) => (
             <Chip key={price} on={filters.max === price} onClick={() => set({ max: filters.max === price ? 0 : price })}>
-              Under ${price}
+              ${price} or less
             </Chip>
           ))}
         </div>

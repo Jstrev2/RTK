@@ -27,7 +27,7 @@ That last point matters for buying. Racing shoes wear faster and cost more, so m
 ## Four racing shoes from our data
 
 - [Saucony Endorphin Speed 6](/shoes/saucony-endorphin-speed-6), $175, 8.2 oz. A nylon plate makes it more forgiving than carbon, and it's durable enough for regular training. Our pick for a first fast shoe. It fits slightly short, so consider a half size up.
-- [Nike Vaporfly 4](/shoes/nike-vaporfly-4), $260, 6.0 oz. The lightest of the four and good across race distances. Narrow fit and a short-lived outsole.
+- [Nike Vaporfly 4](/shoes/nike-vaporfly-4), $260, 6.7 oz in men's US 10. A versatile pick across race distances. Narrow fit and a short-lived outsole.
 - [Adidas Adizero Adios Pro 5](/shoes/adidas-adizero-adios-pro-5), $250, 7.6 oz. Carbon rods instead of a plate and an aggressive forward roll. Best for midfoot and forefoot strikers.
 - [Hoka Rocket X 3](/shoes/hoka-rocket-x-3), $250, 7.4 oz. A winged carbon plate makes it unusually stable for a super shoe. The pick if other racers feel wobbly.
 

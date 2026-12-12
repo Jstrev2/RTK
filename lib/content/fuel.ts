@@ -1,7 +1,9 @@
 import type { MetadataRoute } from "next";
 import { cache } from "react";
+import { memo } from "@/lib/memo";
 import {
   RACE_DEFS,
+  exceedsCaffeineLimit,
   finishSlug,
   planTimesFor,
   isPlannable,
@@ -98,7 +100,8 @@ const mapRow = (row: Row): FuelProduct => {
 const isReal = (p: FuelProduct) => p.calories > 0 || p.type === "electrolyte";
 
 /** Every active product with real numbers, sorted by brand then name. Throws on DB errors so ISR keeps the last good page. */
-export const getFuelProducts = cache(async (): Promise<FuelProduct[]> => {
+// Share only public label data. Rejected reads drop out of memo immediately.
+export const getFuelProducts = cache(memo(async (): Promise<FuelProduct[]> => {
   const supabase = getSupabaseAdmin();
   if (!supabase) return [];
   const { data, error } = (await supabase
@@ -114,7 +117,7 @@ export const getFuelProducts = cache(async (): Promise<FuelProduct[]> => {
     .map(mapRow)
     .filter(isReal)
     .sort((a, b) => a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name));
-});
+}));
 
 /** Brand of a product that has left the catalog, for redirecting its old page. */
 export const getRetiredBrand = cache(async (key: string): Promise<string | null> => {
@@ -222,7 +225,8 @@ export const comparePairs = (products: FuelProduct[]) => {
 export const pairsFor = (product: FuelProduct, products: FuelProduct[]) =>
   Array.from(comparePairs(products).entries())
     .filter(([, pair]) => pair[0].key === product.key || pair[1].key === product.key)
-    .map(([slug, pair]) => ({ slug, other: pair[0].key === product.key ? pair[1] : pair[0] }));
+    .map(([slug, pair]) => ({ slug, other: pair[0].key === product.key ? pair[1] : pair[0] }))
+    .sort((a, b) => distance(product, a.other) - distance(product, b.other));
 
 // ---------- Collections ----------
 
@@ -289,7 +293,8 @@ export const PRODUCT_PAGE_RACES: { race: string; minutes: number }[] = [
 export const servingsFor = (product: FuelProduct, raceSlug: string, minutes: number) => {
   const race = RACE_DEFS.find((r) => r.slug === raceSlug);
   if (!race) return 0;
-  return planFuel({ minutes, miles: race.miles, product }).servings.length;
+  const plan = planFuel({ minutes, miles: race.miles, product });
+  return exceedsCaffeineLimit(plan) ? null : plan.servings.length;
 };
 
 // ---------- Sitemap ----------

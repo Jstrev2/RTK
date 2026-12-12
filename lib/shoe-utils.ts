@@ -1,4 +1,4 @@
-import { brooksSpecs } from "./brooks-specs";
+import { shoeSource } from "./shoe-sources";
 import type { Shoe } from "./data";
 
 /** Row shape returned by Supabase shoe_models table. */
@@ -42,7 +42,7 @@ const normalizeImageUrl = (value: string): string => {
 
 /** Map a Supabase shoe_models row to the Shoe type used by the UI. */
 export const mapDbShoe = (row: DbShoe): Shoe => {
-  const verified = brooksSpecs(row.item_key);
+  const verified = shoeSource(row.item_key);
   const currentYear = new Date().getFullYear();
   return {
     id: row.item_key,
@@ -57,7 +57,7 @@ export const mapDbShoe = (row: DbShoe): Shoe => {
     stability: (row.stability as Shoe["stability"]) ?? "neutral",
     surfaces: row.surfaces ?? [],
     weightRange: (row.weight_range as Shoe["weightRange"]) ?? "all",
-    stack: row.stack ?? 0,
+    stack: verified?.stack ?? row.stack ?? 0,
     drop: verified?.drop ?? row.drop ?? 0,
     weightMens: verified?.men ?? row.weight_mens ?? 0,
     weightWomens: verified?.women ?? row.weight_womens ?? 0,

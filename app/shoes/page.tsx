@@ -33,7 +33,7 @@ export default async function ShoeIndexPage({
             <Link className="text-link" href="/tools/shoe-selector">
               Shoe Finder
             </Link>{" "}
-            pick three.
+            narrow it down to three or fewer.
           </p>
         </div>
       </section>

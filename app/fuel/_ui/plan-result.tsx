@@ -1,4 +1,4 @@
-import { clock, finishLabel, unitFor, type FuelPlan } from "@/lib/fueling";
+import { CAFFEINE_MAX, exceedsCaffeineLimit, clock, finishLabel, unitFor, type FuelPlan } from "@/lib/fueling";
 import FuelPhoto from "./fuel-photo";
 import s from "../fuel.module.css";
 
@@ -83,7 +83,18 @@ export default function PlanResult({ plan, children }: { plan: FuelPlan; childre
       </div>
     );
   }
-  const caffeineHeavy = plan.totalCaffeine > 300;
+  if (exceedsCaffeineLimit(plan)) {
+    return (
+      <div className={s.noFuel} role="status">
+        <b>Choose a caffeine-free base.</b>
+        <span>
+          Using this product for every serving would add up to {plan.totalCaffeine} mg of caffeine.
+          That exceeds our {CAFFEINE_MAX} mg planning limit, so the schedule, packing list and printout are paused.
+          This limit is not a personal recommendation.
+        </span>
+      </div>
+    );
+  }
   return (
     <div className={s.result}>
       <PlanNumbers plan={plan} />
@@ -95,7 +106,11 @@ export default function PlanResult({ plan, children }: { plan: FuelPlan; childre
             ? `${plan.servings.length} on the course plus 1 spare. ${plan.totalCarbs}g carbs in all.`
             : `${plan.totalCarbs}g carbs in all.`}
         {plan.totalCaffeine ? ` ${plan.totalCaffeine}mg caffeine.` : ""}
-        {caffeineHeavy ? " That much caffeine is a lot: mix in a caffeine-free version." : ""}
+        {plan.totalCaffeine > 0 && (
+          <> Check the flavor label and count caffeine from other drinks and food.{" "}
+            <a href="https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much">FDA guidance</a>.
+          </>
+        )}
       </p>
       {children}
     </div>

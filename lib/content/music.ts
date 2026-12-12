@@ -216,7 +216,9 @@ export const getMusicIndex = cache(memo(async (): Promise<MusicIndex> => {
   })
     .filter((g) => g.count >= MIN_SONGS)
     .sort((a, b) => b.count - a.count);
-  const artists = [...artistGroups(songs).entries()]
+  // Artist pages include the full discography all year. Use the same source
+  // for the directory and sitemap so a seasonal filter cannot drop a URL.
+  const artists = [...(await getArtistGroups()).entries()]
     .map(([slug, g]) => ({ slug, name: g.name, count: g.songs.length }))
     .filter((a) => a.count >= 5)
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
@@ -388,6 +390,16 @@ export async function getArtistPage(slug: string): Promise<MusicPageModel | null
   const songs = [...group.songs].sort(byPopularity);
   const fits = songs.filter((s) => stepsFor(s.b));
   const index = await getMusicIndex();
+  // Show what a song's tempo means in steps, using only tracks on this
+  // artist's page. A 90 BPM song works at 180 steps with two steps per beat.
+  const examples = new Map<number, string>();
+  const bpmPages = new Set(index.bpms.map((page) => page.bpm));
+  for (const song of songs.slice(0, GRID)) {
+    const fit = stepsFor(song.b);
+    if (!fit || examples.has(fit.steps) || !bpmPages.has(fit.steps)) continue;
+    examples.set(fit.steps, `${song.t} · ${song.b} BPM${fit.half ? " × 2" : ""} → ${fit.steps} steps/min`);
+    if (examples.size === 3) break;
+  }
   return {
     path: `/music/artist/${slug}`,
     metaTitle: `${group.name} Songs for Running, with BPM`,
@@ -396,14 +408,20 @@ export async function getArtistPage(slug: string): Promise<MusicPageModel | null
     h1: `${group.name} for running`,
     lines: [
       `${fmt(songs.length)} ${group.name} songs in our library, ${fmt(fits.length)} of them on a running stride.`,
-      "Tap a cover for a preview, or search any song in the Music Finder to swap it into your playlist."
+      examples.size
+        ? "Play a preview to try the beat. If a track has half your cadence, take two steps per beat. Use the tempo links below the songs to find other artists at the same stride."
+        : "Play a preview to hear the tempo. You can add any of these songs to a playlist even if the beat falls outside your usual cadence."
     ],
     songs: songs.slice(0, GRID),
     steps: null,
-    toolHref: "/tools/music",
-    toolLabel: "Open the Music Finder",
-    crumbs: [HUB, { name: group.name, path: `/music/artist/${slug}` }],
+    toolHref: `/tools/music?q=${encodeURIComponent(group.name)}`,
+    toolLabel: "Find these tracks for my playlist",
+    crumbs: [HUB, { name: "Artists", path: "/music/artists" }, { name: group.name, path: `/music/artist/${slug}` }],
     related: [
+      {
+        heading: "More songs at these tempos",
+        links: [...examples].map(([steps, label]) => ({ href: `/music/bpm/${steps}`, label }))
+      },
       {
         heading: "More artists",
         // The next 12 down the list, wrapping round, so every artist page is linked from 12 others
@@ -448,6 +466,7 @@ export async function getAnthemPage(): Promise<MusicPageModel | null> {
 
 export const musicPaths = (index: MusicIndex) => [
   "/music",
+  ...(index.artists.length ? ["/music/artists"] : []),
   ...(index.anthems.count >= MIN_SONGS ? [ANTHEMS_PATH] : []),
   ...index.paces.map((p) => `/music/pace/${p.slug}`),
   ...index.workouts.map((w) => `/music/workout/${w.slug}`),

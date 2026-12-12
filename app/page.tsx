@@ -115,7 +115,7 @@ export default async function HomePage() {
           <div className="home-hero2-search">
             <SiteSearch />
           </div>
-          <div className="home-hero2-actions">
+          <div className="home-hero2-actions" id="tools">
             {TOOLS.map((tool) => (
               <Link key={tool.href} href={tool.href} className="btn btn-volt">
                 {tool.cta}

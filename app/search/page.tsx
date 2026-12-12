@@ -11,15 +11,16 @@ export const metadata: Metadata = {
 };
 
 const SECTIONS: { kind: SearchHit["kind"]; label: string; more: string; moreLabel: string }[] = [
+  { kind: "tool", label: "Tools and charts", more: "/#tools", moreLabel: "All tools" },
   { kind: "shoe", label: "Shoes", more: "/shoes", moreLabel: "Browse every shoe" },
   { kind: "song", label: "Songs", more: "/tools/music", moreLabel: "Open the Music Finder" },
   { kind: "fuel", label: "Fuel", more: "/fuel", moreLabel: "Browse all fuel" },
   { kind: "guide", label: "Guides", more: "/rundown", moreLabel: "All guides" }
 ];
 
-export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
   const { q = "" } = await searchParams;
-  const query = q.slice(0, 80);
+  const query = (Array.isArray(q) ? q[0] ?? "" : q).slice(0, 80);
   const results = query.trim().length >= 2 ? await searchSite(query, 24) : null;
   const total = results ? Object.values(results).reduce((n, list) => n + list.length, 0) : 0;
 
@@ -48,12 +49,12 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
                   const body = (
                     <>
                       <span className="bib-pins" />
-                      {section.kind !== "guide" ? (
+                      {section.kind !== "guide" && section.kind !== "tool" ? (
                         <span className={`bib-photo${section.kind === "song" ? " cover" : ""}`}>
                           {hit.image ? <img src={hit.image} alt="" loading="lazy" /> : <span className="bib-photo-fallback">{hit.title.slice(0, 1)}</span>}
                         </span>
                       ) : null}
-                      <span className="bib-title" style={section.kind === "guide" ? { marginTop: 18 } : undefined}>{hit.title}</span>
+                      <span className="bib-title" style={section.kind === "guide" || section.kind === "tool" ? { marginTop: 18 } : undefined}>{hit.title}</span>
                       <span className="bib-meta" style={{ marginBottom: 14 }}>{hit.sub}</span>
                     </>
                   );

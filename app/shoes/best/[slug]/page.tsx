@@ -294,7 +294,7 @@ export default async function CollectionPage({ params }: Props) {
         </details>
         <p className="fineprint-inline">
           Runner Toolkit may earn a commission from retailer links. That never changes the order of this list or the price
-          you pay. Not sure? The <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link> picks three in three taps.
+          you pay. Not sure? The <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link> suggests up to three matches.
         </p>
       </section>
     </div>

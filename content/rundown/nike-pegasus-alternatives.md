@@ -27,7 +27,7 @@ The one difference is drop: 8 mm against the Pegasus's 10 mm.
 - [ASICS Gel-Cumulus 28](/shoes/asics-gel-cumulus-28): $145, 9.2 oz, 38 mm stack, 8 mm drop. Light for its cushion.
 - Brooks Ghost 18: $150, 10.2 oz, 36 mm stack, 10 mm drop. The safest fit for most feet.
 - [Puma Velocity Nitro 5](/shoes/puma-velocity-nitro-5): $140, 8.1 oz, 37 mm stack, 8 mm drop. The lightest of the group, with good wet grip.
-- New Balance Fresh Foam X 880 v15: $140, 10.4 oz, 36 mm stack, 8 mm drop. Heavier, with width options.
+- New Balance Fresh Foam X 880 v15: $140, 10.5 oz, 36 mm stack, 6 mm drop. Heavier, with width options.
 
 ## Spend less with the Winflo 12 or the last model
 

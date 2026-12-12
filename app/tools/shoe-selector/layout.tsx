@@ -2,10 +2,10 @@ import type { ReactNode } from "react";
 import { pageMetadata } from "@/lib/seo";
 
 const description =
-  "Three taps: what you run, how it should feel and what your feet need. Get your top 3 road running shoes, with photos and one plain reason each.";
+  "Choose your run, preferred feel, foot support and price limit. Get up to three road running shoes with a photo and a reason for each pick.";
 
 export const metadata = pageMetadata({
-  title: "Running Shoe Finder: Your Top 3 Shoes in Three Taps",
+  title: "Running Shoe Finder by Fit, Cushioning & Budget",
   description,
   path: "/tools/shoe-selector",
 });

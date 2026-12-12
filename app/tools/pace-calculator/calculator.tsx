@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 
 import { findRaceDef, planFuel, type FuelProduct } from "@/lib/fueling";
-import { races as distances, raceSplits, clockTime as formatTime, KM_PER_MILE, type SplitUnit } from "@/lib/pace-band";
+import { races as distances, raceSplits, clockTime as formatTime, KM_PER_MILE, calculatePace, type PaceInputUnit, type SplitUnit } from "@/lib/pace-band";
 import RacePlan from "./race-plan";
 import s from "./race-plan.module.css";
 
@@ -17,16 +17,6 @@ const formatPace = (rawSeconds: number): string => {
   return `${m}:${s.toString().padStart(2, "0")}`;
 };
 
-const parseTimeInput = (value: string): number => {
-  if (!/^\d{1,4}(:[0-5]?\d){0,2}$/.test(value.trim())) return 0;
-  const parts = value.split(":").map(Number);
-  if (parts.some((p) => Number.isNaN(p))) return 0;
-  if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
-  if (parts.length === 2) return parts[0] * 60 + parts[1];
-  if (parts.length === 1) return parts[0] * 60;
-  return 0;
-};
-
 type Mode = "time_to_pace" | "pace_to_time";
 
 export default function Calculator({ gels }: { gels: FuelProduct[] }) {
@@ -34,7 +24,11 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
   const recorded = useRef(false);
   const [mode, setMode] = useState<Mode>("time_to_pace");
   const [distanceId, setDistanceId] = useState("half-marathon");
-  const [customMiles, setCustomMiles] = useState("");
+  const [customDistance, setCustomDistance] = useState("");
+  const [distanceUnit, setDistanceUnit] = useState<SplitUnit>("mi");
+  const [inputUnit, setInputUnit] = useState<PaceInputUnit>("mi");
+  const [speed, setSpeed] = useState("8");
+  const bySpeed = inputUnit === "mph" || inputUnit === "kmh";
   const [finishTime, setFinishTime] = useState("1:55:00");
   const [paceInput, setPaceInput] = useState("8:45");
   const [unit, setUnit] = useState<SplitUnit>("mi");
@@ -48,7 +42,9 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
     if (!race || !(sec >= 1 && sec <= 72 * 3600)) return;
     if (race.id === "custom") {
       if (!(custom >= 0.01 && custom <= 200)) return;
-      setCustomMiles(String(custom));
+      const metric = params.get("distanceUnit") === "km";
+      setDistanceUnit(metric ? "km" : "mi");
+      setCustomDistance(String(metric ? Number((custom * KM_PER_MILE).toFixed(6)) : custom));
     }
     setDistanceId(race.id);
     setFinishTime(formatTime(sec));
@@ -58,36 +54,14 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
   }, [gels]);
 
   const miles = useMemo(() => {
-    if (distanceId === "custom") return Number(customMiles) || 0;
+    if (distanceId === "custom") return Number(customDistance) / (distanceUnit === "km" ? KM_PER_MILE : 1);
     return distances.find((d) => d.id === distanceId)?.miles ?? 0;
-  }, [distanceId, customMiles]);
+  }, [distanceId, customDistance, distanceUnit]);
 
-  const result = useMemo(() => {
-    if (miles < 0.01 || miles > 200) return null;
-
-    if (mode === "time_to_pace") {
-      let totalSec = parseTimeInput(finishTime);
-      if (totalSec <= 0 || totalSec > 72 * 3600) return null;
-      // "2:00" for a half marathon means two hours, not two minutes (393 mph).
-      // A two-part time that needs a pace nobody runs (under 2:30 a mile) is
-      // read as hours:minutes when that gives a pace a person could run or walk.
-      if (finishTime.split(":").length === 2 && totalSec / miles < 150 && (totalSec * 60) / miles <= 1800) totalSec *= 60;
-      if (totalSec > 72 * 3600) return null;
-      const pacePerMile = totalSec / miles;
-      const pacePerKm = pacePerMile / KM_PER_MILE;
-      const mph = 3600 / pacePerMile;
-      return { totalSec, pacePerMile, pacePerKm, mph, miles };
-    }
-
-    const paceSec = parseTimeInput(paceInput);
-    if (paceSec <= 0 || paceInput.split(":").length > 2) return null;
-    const totalSec = Math.round(paceSec * miles);
-    if (totalSec < 1 || totalSec > 72 * 3600) return null;
-    const pacePerMile = paceSec;
-    const pacePerKm = pacePerMile / KM_PER_MILE;
-    const mph = 3600 / pacePerMile;
-    return { totalSec, pacePerMile, pacePerKm, mph, miles };
-  }, [mode, miles, finishTime, paceInput]);
+  const result = useMemo(() => mode === "time_to_pace"
+    ? calculatePace(miles, finishTime, "finish")
+    : calculatePace(miles, bySpeed ? speed : paceInput, inputUnit),
+    [mode, miles, finishTime, paceInput, bySpeed, speed, inputUnit]);
 
   useEffect(() => {
     if (!result || !edited.current || recorded.current) return;
@@ -101,16 +75,19 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
   const splits = useMemo(() => result ? raceSplits(result.miles, result.totalSec, unit) : [], [result, unit]);
   const plan = result && gel ? planFuel({ minutes: result.totalSec / 60, miles, product: gel }) : null;
   const race = distances.find(d => d.id === distanceId)!;
-  const raceName = distanceId === "custom" ? `${miles} mi` : race.label;
+  const raceName = distanceId === "custom" ? `${Number(customDistance)} ${distanceUnit}` : race.label;
 
   const params = new URLSearchParams({ race: distanceId });
-  if (distanceId === "custom") params.set("mi", String(miles));
+  if (distanceId === "custom") {
+    params.set("mi", String(miles));
+    if (distanceUnit === "km") params.set("distanceUnit", "km");
+  }
   if (result) params.set("sec", String(result.totalSec));
   if (gel) params.set("p", gel.key);
   const share = `/tools/pace-calculator?${params}&unit=${unit}#plan`;
   if (!findRaceDef(distanceId)) {
     params.set("race", "custom");
-    params.set("mi", String(Number(miles.toFixed(6))));
+    params.set("mi", String(miles));
   }
   if (result) params.set("t", String(Math.round(result.totalSec / 60)));
   const fuelHref = `/tools/fueling?${params}&unit=${unit}`;
@@ -134,7 +111,7 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
         <span className="eyebrow">Race day</span>
         <h1>Running pace calculator</h1>
         <p>
-          Enter a finish time or pace to get your splits, predict race times and print a pace band with your fuel stops.
+          Enter a finish time, pace per mile or km, or treadmill speed. Get splits, predict race times and print a pace band with fuel stops.
         </p>
       </section>
 
@@ -147,6 +124,7 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
                 <button
                   type="button"
                   className={`btn ${mode === "time_to_pace" ? "btn-primary" : "btn-secondary"}`}
+                  aria-pressed={mode === "time_to_pace"}
                   onClick={() => setMode("time_to_pace")}
                 >
                   Time → Pace
@@ -154,6 +132,7 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
                 <button
                   type="button"
                   className={`btn ${mode === "pace_to_time" ? "btn-primary" : "btn-secondary"}`}
+                  aria-pressed={mode === "pace_to_time"}
                   onClick={() => setMode("pace_to_time")}
                 >
                   Pace → Time
@@ -176,15 +155,23 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
                 </div>
                 {distanceId === "custom" && (
                   <div>
-                    <label className="label" htmlFor="miles">Distance (miles)</label>
-                    <input
-                      className="input"
-                      type="number"
-                      id="miles" min="0.01" max="200" step="0.01"
-                      value={customMiles}
-                      onChange={(e) => setCustomMiles(e.target.value)}
-                      placeholder="13.1"
-                    />
+                    <label className="label" htmlFor="miles">Custom distance</label>
+                    <div className={s.pairedInputs}>
+                      <input className="input" type="number" id="miles" step="any"
+                        min={distanceUnit === "km" ? 0.01609344 : 0.01}
+                        max={distanceUnit === "km" ? 321.8688 : 200}
+                        value={customDistance} onChange={(e) => setCustomDistance(e.target.value)}
+                        placeholder={distanceUnit === "km" ? "21.1" : "13.1"} />
+                      <select className="select" aria-label="Distance unit" value={distanceUnit}
+                        onChange={(e) => {
+                          const next = e.target.value as SplitUnit;
+                          setDistanceUnit(next);
+                          setUnit(next);
+                        }}>
+                        <option value="mi">mi</option>
+                        <option value="km">km</option>
+                      </select>
+                    </div>
                   </div>
                 )}
                 {mode === "time_to_pace" ? (
@@ -199,13 +186,24 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
                   </div>
                 ) : (
                   <div>
-                    <label className="label" htmlFor="pace">Pace per mile (mm:ss)</label>
-                    <input
-                      className="input"
-                      id="pace" value={paceInput}
-                      onChange={(e) => setPaceInput(e.target.value)}
-                      placeholder="8:45"
-                    />
+                    <label className="label" htmlFor="pace">{bySpeed ? "Treadmill speed" : "Pace (mm:ss)"}</label>
+                    <div className={s.pairedInputs}>
+                      <input className="input" id="pace" value={bySpeed ? speed : paceInput}
+                        inputMode={bySpeed ? "decimal" : "text"}
+                        onChange={(e) => bySpeed ? setSpeed(e.target.value) : setPaceInput(e.target.value)}
+                        placeholder={bySpeed ? "8" : "8:45"} />
+                      <select className="select" aria-label="Pace or speed unit" value={inputUnit}
+                        onChange={(e) => {
+                          const next = e.target.value as PaceInputUnit;
+                          setInputUnit(next);
+                          setUnit(next === "km" || next === "kmh" ? "km" : "mi");
+                        }}>
+                        <option value="mi">min/mi</option>
+                        <option value="km">min/km</option>
+                        <option value="mph">mph</option>
+                        <option value="kmh">km/h</option>
+                      </select>
+                    </div>
                   </div>
                 )}
               </div>
@@ -234,12 +232,20 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
                       <strong>{result.mph.toFixed(1)}</strong>
                       <span>MPH</span>
                     </div>
+                    <div className="stat">
+                      <strong>{(result.mph * KM_PER_MILE).toFixed(1)}</strong>
+                      <span>km/h</span>
+                    </div>
                   </div>
                 </div>
               </div>
             ) : (
               <div className="card card-outline">
-                Enter a distance from 0.01 to 200 miles and a valid time up to 72 hours.
+                {!(miles >= 0.01 && miles <= 200)
+                  ? "Enter a distance from 0.01 to 200 miles (about 0.017 to 321.86 km)."
+                  : mode === "pace_to_time" && bySpeed
+                    ? "Enter a positive speed, such as 7.5, for a finish within 72 hours."
+                    : "Check the time format. Use seconds from 00 to 59 and a finish within 72 hours."}
               </div>
             )}
 
@@ -306,6 +312,10 @@ export default function Calculator({ gels }: { gels: FuelProduct[] }) {
           <Link href="/pace-chart/treadmill">treadmill pace chart</Link> turns mph into pace.
         </p>
         <h2>Common race pace targets</h2>
+        <p>
+          Compare <Link href="/pace-chart/average-half-marathon-time">half marathon times by age</Link> or
+          calculate your <Link href="/pace-chart/boston-qualifying-times">Boston qualifying pace</Link>.
+        </p>
         <ul>
           <li><Link href="/pace-chart/5k/25-minutes">Sub-25 5K</Link>: 8:03 per mile</li>
           <li><Link href="/pace-chart/10k/1-hour">Sub-60 10K</Link>: 9:39 per mile</li>

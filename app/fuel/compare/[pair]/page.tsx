@@ -39,13 +39,17 @@ const verdict = (a: FuelProduct, b: FuelProduct) => {
     const [more, less] = a.caffeineMg > b.caffeineMg ? [a, b] : [b, a];
     parts.push(less.caffeineMg ? `${more.display} has ${more.caffeineMg - less.caffeineMg}mg more caffeine` : `only ${more.display} has caffeine`);
   }
-  if (Math.abs(a.sodiumMg - b.sodiumMg) >= 50) {
-    const [more] = a.sodiumMg > b.sodiumMg ? [a, b] : [b, a];
-    parts.push(`${more.display} is saltier`);
+  if (a.sodiumMg !== b.sodiumMg) {
+    const [more, less] = a.sodiumMg > b.sodiumMg ? [a, b] : [b, a];
+    parts.push(`${more.display} has ${more.sodiumMg - less.sodiumMg}mg more sodium`);
   }
-  if (!parts.length) return "Same label numbers. Pick the flavor you like.";
-  const line = parts.slice(0, 2).join("; ");
-  return `${line.charAt(0).toUpperCase()}${line.slice(1)}.`;
+  if (a.calories !== b.calories) {
+    const [more, less] = a.calories > b.calories ? [a, b] : [b, a];
+    parts.push(`${more.display} has ${more.calories - less.calories} more calories`);
+  }
+  if (!parts.length) return "Carbs, caffeine, sodium and calories match per serving. Check serving sizes and price below.";
+  const line = parts.slice(0, 2).map((text) => text.charAt(0).toUpperCase() + text.slice(1)).join(". ");
+  return `${line}.`;
 };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
@@ -67,7 +71,9 @@ const STATS: Stat[] = [
   { label: "Sodium", get: (p) => p.sodiumMg, unit: "mg" },
   { label: "Caffeine", get: (p) => p.caffeineMg, unit: "mg" },
   { label: "Calories", get: (p) => p.calories, unit: "kcal" },
-  { label: "Price each", get: (p) => p.priceUsd, unit: "", better: "low", money: true }
+  { label: "Price each", get: (p) => p.priceUsd, unit: "", better: "low", money: true },
+  { label: "Cost per 25g carbs", get: (p) => p.priceUsd != null && p.carbs > 0
+    ? Math.round(p.priceUsd * 2500 / p.carbs) / 100 : undefined, unit: "", better: "low", money: true }
 ];
 
 export default async function ComparePage({ params }: Params) {
@@ -140,25 +146,43 @@ export default async function ComparePage({ params }: Params) {
           {isPlannable(a) && isPlannable(b)
             ? races.map((race) => {
                 const [na, nb] = [servingsFor(a, race.slug, race.minutes), servingsFor(b, race.slug, race.minutes)];
+                const countLink = (item: FuelProduct, n: number | null) => (
+                  <Link prefetch={false}
+                    className={`split ${s.compareCell} ${n != null && na != null && nb != null && n < Math.max(na, nb) ? s.win : ""}`}
+                    href={`/tools/fueling?race=${race.slug}&t=${race.minutes}&p=${item.key}`}
+                    aria-label={`${item.display}, ${race.label}. ${n == null ? "Change fuel" : n + " servings"}. Open plan`}>
+                    {n == null ? <strong>Change fuel</strong> : <><b>{n}</b>servings</>}
+                  </Link>
+                );
                 return (
                   <div key={race.slug} className={s.compareRow}>
-                    <span className={`split ${s.compareCell} ${na < nb ? s.win : ""}`}>
-                      <b>{na}</b>to carry
-                    </span>
+                    {countLink(a, na)}
                     <span className={s.compareLabel}>{race.label}</span>
-                    <span className={`split ${s.compareCell} ${nb < na ? s.win : ""}`}>
-                      <b>{nb}</b>to carry
-                    </span>
+                    {countLink(b, nb)}
                   </div>
                 );
               })
             : null}
         </div>
+        <div className="prose-block">
+          <h2>Compare equal amounts of carbs</h2>
+          <p>
+            One serving of {a.display} is {a.servingSize || "one labeled portion"} ({a.carbs}g carbs).
+            For {b.display} it’s {b.servingSize || "one labeled portion"} ({b.carbs}g carbs).
+            The 25g row divides each price by the carbs per serving and multiplies by 25.
+            It’s a price comparison, not a serving suggestion.
+          </p>
+          {isPlannable(a) && isPlannable(b) && (
+            <p>Choose a serving count to see the full schedule with that product. The packing list adds a spare for plans with three or more servings.</p>
+          )}
+          {(a.caffeineMg > 0 || b.caffeineMg > 0) && (
+            <p>Check the caffeine in your specific flavor. “Change fuel” means that repeating the same product would exceed the planner’s caffeine limit.</p>
+          )}
+        </div>
         <details className="fineprint">
           <summary>How this is worked out</summary>
           <p>
-            Label numbers per serving from each brand&apos;s page. Counts to carry use the Fuel Finder&apos;s math with a
-            normal stomach, without a spare. Highlighted: more carbs, fewer to carry, lower price.
+            Label numbers per serving from each brand&apos;s page. Counts use the standard Fuel Finder setting and exclude spares. Highlights show more carbs, fewer servings or lower cost.
           </p>
         </details>
       </section>

@@ -79,13 +79,23 @@ export function toQuery(filters: GridFilters) {
   return query ? `?${query}` : "";
 }
 
+// Model searches often arrive as "alphafly4", "880v15" or "Fast R".
+export const shoeWords = (text: string) => text.toLowerCase()
+  .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+  .replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/).filter(Boolean);
+
+export function matchesShoe(shoe: ShoeCard, words: string[]) {
+  const tokens = shoeWords(`${shoe.brand} ${shoe.name}`);
+  const compact = tokens.join("");
+  return words.every((word) => /^\d+$/.test(word)
+    ? tokens.some((token) => token === word || token === `v${word}`)
+    : compact.includes(word));
+}
+
 export function applyFilters(shoes: ShoeCard[], filters: GridFilters): ShoeCard[] {
-  const words = filters.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const words = shoeWords(filters.q);
   const list = shoes.filter((shoe) => {
-    if (words.length) {
-      const haystack = `${shoe.brand} ${shoe.name}`.toLowerCase();
-      if (!words.every((word) => haystack.includes(word))) return false;
-    }
+    if (words.length && !matchesShoe(shoe, words)) return false;
     if (filters.use && !shoe.uses.includes(filters.use)) return false;
     if (filters.cushion && shoe.cushion !== filters.cushion) return false;
     if (filters.support === "neutral" && shoe.support !== "neutral") return false;

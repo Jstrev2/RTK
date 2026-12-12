@@ -11,7 +11,7 @@ const methods = [
   {
     number: "01",
     title: "Shoes",
-    copy: "We match the intended run, preferred ride, fit and width needs, weekly volume, budget, and known preferences against the current catalog. Retailer relationships do not affect the ranking."
+    copy: "We match your run, ride, support or toe room and budget to the catalog. You get up to three models. A listed price helps compare shoes, but the store sets the price at checkout. Published weights can use different sample sizes. We include the size where we can verify it. Retailer relationships do not affect the ranking."
   },
   {
     number: "02",

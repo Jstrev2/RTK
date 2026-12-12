@@ -72,6 +72,12 @@ export default async function RacePaceChartPage({ params }: Props) {
             {splitList(chart)}. A {goalName(chart, goal)}{" "}
             {lower(chart)} is {paceFor(chart, goal)}.
           </p>
+          {chart.race.slug === "marathon" && (
+            <p><Link className="text-link" href="/pace-chart/boston-qualifying-times">Boston qualifying times and pace calculator →</Link></p>
+          )}
+          {chart.race.slug === "half-marathon" && (
+            <p><Link className="text-link" href="/pace-chart/average-half-marathon-time">Average half marathon finish times by age →</Link></p>
+          )}
           <ChartNav current={path} />
         </div>
       </section>

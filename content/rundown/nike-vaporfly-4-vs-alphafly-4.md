@@ -1,24 +1,26 @@
 ---
 slug: nike-vaporfly-4-vs-alphafly-4
 title: Nike Vaporfly 4 vs Alphafly 4: Which Racing Shoe to Buy
-excerpt: The Vaporfly 4 is $260 and 6 oz, the Alphafly 4 is $285 and 7.4 oz. Buy the Vaporfly for 5K to marathon and the Alphafly for the marathon only.
+excerpt: Compare Nike's $260 Vaporfly 4 and $285 Alphafly 4 on toe room, drop and race distance. Nike uses two different sample sizes for weight.
 tags: shoes, race-day
 author: Runner Toolkit
 published_at: 2026-11-23T23:13:00Z
 photo: lake-trail-race
 ---
-**Short answer:** Buy the Vaporfly 4 if you race anything from 5K to the marathon, since it is $25 cheaper and 1.4 oz lighter. Buy the Alphafly 4 only for marathon-focused racing with the most cushion.
+**Short answer:** Buy the Vaporfly 4 if you race anything from 5K to the marathon, especially if you like a narrow fit and a 6 mm drop. Buy the Alphafly 4 only for marathon-focused racing with the most cushion.
 
-## The Alphafly is taller, heavier and $25 more
+## The Alphafly is taller and lists for $25 more
 
-- [Nike Vaporfly 4](/shoes/nike-vaporfly-4): $260, 6 oz (men's), 5.1 oz (women's), 39 mm stack, 6 mm drop, narrow toe box.
-- [Nike Alphafly 4](/shoes/nike-alphafly-4): $285, 7.4 oz (men's), 6.4 oz (women's), 40 mm stack, 8 mm drop, standard toe box.
+- [Nike Vaporfly 4](/shoes/nike-vaporfly-4): $260, 6.7 oz (men's US 10), 39 mm stack, 6 mm drop, narrow toe box.
+- [Nike Alphafly 4](/shoes/nike-alphafly-4): $285, 6.6 oz (men's US 8.5, women's US 10), 40 mm stack, 8 mm drop, standard toe box.
+
+Nike weighed the two shoes in different sizes. The small gap on the spec sheet tells you little about the difference in your own size.
 
 Both have ZoomX foam and a full carbon plate. The Alphafly adds forefoot Air Zoom units and sits at the 40 mm legal limit.
 
 ## The Vaporfly 4 is the versatile one
 
-Our data calls it the most versatile super shoe Nike makes, at home from 5K to the marathon and light enough for hard workouts. At 6 oz it is among the lightest shoes in our database.
+Our data calls it the most versatile super shoe Nike makes, at home from 5K to the marathon and light enough for hard workouts. Nike lists a men's US 10 at 6.7 oz.
 
 The trade-offs are the narrow fit, which will not suit wide feet, and limited outsole durability. Save it for race day and a few key sessions.
 
@@ -35,6 +37,6 @@ Hoogkamer and colleagues (2018, Sports Medicine) measured a 4% average improveme
 ## Skip the Vaporfly for wide feet, the Alphafly for 5Ks
 
 - Vaporfly 4: not for wide feet, or for runners who want maximum cushion over 26.2 miles.
-- Alphafly 4: not for 5K racing, training runs or anyone who prefers a light shoe.
+- Alphafly 4: not for 5K racing, training runs or anyone who prefers a lower platform.
 
 If you have never raced in a plated shoe, read [how to choose your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe). Set a target with the [pace calculator](/tools/pace-calculator) before you decide a $260 shoe is worth it.

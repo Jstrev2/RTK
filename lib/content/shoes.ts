@@ -1205,7 +1205,14 @@ export const getComparisonIndex = cache(memo(async (): Promise<ComparisonIndex> 
 /** Comparison pages that include this shoe, closest match first. */
 export const getComparisonsForShoe = async (id: string) => {
   const index = await getComparisonIndex();
-  return otherComparisons(index, id);
+  // Lead with different models, then keep older versions discoverable from
+  // both shoes. Only the small "also compare" widgets omit other versions.
+  const first = otherComparisons(index, id);
+  const shown = new Set(first.map((entry) => entry.slug));
+  const versions = (index.byShoe.get(id) ?? [])
+    .filter((pair) => !shown.has(pair.slug))
+    .map(({ slug, a, b }) => ({ slug, other: a.id === id ? b : a }));
+  return [...first, ...versions];
 };
 
 /** A shoe's comparisons, closest first, one per model line of the other shoe. */

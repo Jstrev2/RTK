@@ -7,10 +7,14 @@ type Props = {
   name: string;
   brand: string;
   compact?: boolean;
+  brandUrl?: string;
 };
 
-export default function BuyLinks({ name, brand, compact }: Props) {
+export default function BuyLinks({ name, brand, compact, brandUrl }: Props) {
   const links = getRetailerLinks({ name, brand });
+  if (brandUrl) {
+    links.unshift({ retailer: "brand", label: brand, url: brandUrl, affiliated: false });
+  }
   const trackClick = (retailer: string) => {
     trackEvent("buy_link_click", { retailer, shoe: name, brand });
   };
@@ -24,7 +28,7 @@ export default function BuyLinks({ name, brand, compact }: Props) {
             className="btn btn-xs btn-secondary"
             href={link.url}
             target="_blank"
-            rel="sponsored noopener noreferrer"
+            rel={link.retailer === "brand" ? "noopener noreferrer" : "sponsored noopener noreferrer"}
             onClick={() => trackClick(link.retailer)}
           >
             {link.label}
@@ -44,10 +48,10 @@ export default function BuyLinks({ name, brand, compact }: Props) {
             className="btn btn-secondary"
             href={link.url}
             target="_blank"
-            rel="sponsored noopener noreferrer"
+            rel={link.retailer === "brand" ? "noopener noreferrer" : "sponsored noopener noreferrer"}
             onClick={() => trackClick(link.retailer)}
           >
-            Check price at {link.label}
+            {link.retailer === "brand" ? `Check sizes at ${brand}` : `Search ${link.label}`}
           </a>
         ))}
       </div>

@@ -1,5 +1,7 @@
 .crumbs {
   display: flex;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
   gap: 8px;
   padding-top: 24px;
   font-size: 0.85rem;
@@ -26,6 +28,16 @@
   display: grid;
   gap: 20px;
   margin-top: 40px;
+}
+
+.related :global(.chip) {
+  height: auto;
+  min-height: 40px;
+  line-height: 1.3;
+  padding-block: 8px;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .relatedHead {

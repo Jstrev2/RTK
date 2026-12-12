@@ -16,7 +16,7 @@ type Props = {
 /** A shoe as a race bib: photo, name, two numbers, price. */
 export default function ShoeBib({ shoe, number, badge, reason, eager }: Props) {
   return (
-    <Link href={`/shoes/${shoe.id}`} className="bib shoe-bib">
+    <Link prefetch={false} href={`/shoes/${shoe.id}`} className="bib shoe-bib">
       <span className="bib-pins" />
       {number !== undefined ? <span className="bib-number">{String(number).padStart(2, "0")}</span> : null}
       {badge ? <span className="bib-badge">{badge}</span> : null}

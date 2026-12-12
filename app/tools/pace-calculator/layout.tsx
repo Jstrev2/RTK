@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { pageMetadata } from "@/lib/seo";
 
 const description =
-  "Calculate your pace, print a free pace band with mile or kilometer splits, and plan race-day fuel and music for a 5K, 10K, half marathon, marathon or ultra.";
+  "Convert min/mile, min/km, mph or km/h to a finish time. Get race splits, print a pace band and plan your fuel for a 5K through a marathon or ultra.";
 
 export const metadata = pageMetadata({
   title: "Running Pace Calculator & Printable Pace Bands",

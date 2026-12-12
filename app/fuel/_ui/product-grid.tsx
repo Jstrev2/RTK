@@ -102,7 +102,7 @@ export function ProductBib({
     );
   }
   return (
-    <Link className="bib" href={href ?? `/fuel/gels/${product.key}`}>
+    <Link prefetch={false} className="bib" href={href ?? `/fuel/gels/${product.key}`}>
       {body}
     </Link>
   );
@@ -279,6 +279,20 @@ export default function ProductGrid({
             Clear filters
           </button>
         </div>
+      )}
+      {/* The complete, filtered directory works before hydration without
+          mounting a photo card or prefetching a page for every product. */}
+      {!onSelect && shown.length > limit && (
+        <details className="fineprint">
+          <summary>Browse the other {shown.length - limit} products by name</summary>
+          <ul className={s.directory}>
+            {shown.slice(limit).sort((a, b) => a.display.localeCompare(b.display, "en")).map((product) => (
+              <li key={product.key}>
+                <Link prefetch={false} href={`/fuel/gels/${product.key}`}>{product.display}</Link>
+              </li>
+            ))}
+          </ul>
+        </details>
       )}
       {shown.length > limit ? (
         <div className={s.more}>

@@ -3,6 +3,7 @@ import JsonLd from "@/components/json-ld";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import { getGuides, photoChoices, toCards, topicChips } from "@/lib/guides";
 import { PHOTOS } from "@/lib/photos";
+import RaceReports from "./race-reports";
 import GuideBrowser from "./guide-browser";
 
 export const revalidate = 1800;
@@ -60,6 +61,7 @@ export default async function RundownPage() {
             <Link className="btn btn-sm" href="/tools/shoe-selector">Find my shoes</Link>
           </div>
         )}
+        <RaceReports />
       </section>
     </div>
   );

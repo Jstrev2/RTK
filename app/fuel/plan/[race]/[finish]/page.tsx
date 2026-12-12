@@ -75,7 +75,7 @@ export default async function PlanPage({ params }: Params) {
   const { race, minutes } = found;
   const products = await getFuelProducts();
   const picks = picksFor({ minutes, miles: race.miles, products, defaultKey: DEFAULT_KEY });
-  const fallback = products.find((p) => p.key === DEFAULT_KEY) ?? products[0];
+  const fallback = products.find((p) => p.key === DEFAULT_KEY && !p.caffeineMg) ?? products.find((p) => !p.caffeineMg && p.carbs >= 10);
   if (!fallback) notFound();
   const plan = picks[0]?.plan ?? planFuel({ minutes, miles: race.miles, product: fallback });
   const time = finishLabel(minutes);

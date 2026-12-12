@@ -1,4 +1,4 @@
-import { brooksSpecs } from "./brooks-specs";
+import { shoeSource } from "./shoe-sources";
 import { unstable_cache } from "next/cache";
 import { getSupabaseAdmin } from "./supabase-admin";
 import type { Shoe } from "./data";
@@ -57,9 +57,9 @@ export const toShoeCard = (row: Row): ShoeCard => ({
   cushion: row.cushion ?? "moderate",
   support: row.stability ?? "neutral",
   toeBox: row.toe_box ?? "standard",
-  drop: brooksSpecs(row.item_key)?.drop ?? row.drop,
-  stack: row.stack,
-  weight: brooksSpecs(row.item_key)?.men ?? row.weight_mens,
+  drop: shoeSource(row.item_key)?.drop ?? row.drop,
+  stack: shoeSource(row.item_key)?.stack ?? row.stack,
+  weight: shoeSource(row.item_key)?.men ?? row.weight_mens,
   popularity: row.popularity ?? 0,
   released: row.release_date,
   image: row.image_url,
@@ -102,7 +102,7 @@ export const loadShoeCards = unstable_cache(async (): Promise<ShoeCard[]> => {
     .limit(2000);
   if (error) throw new Error(`Failed to load shoes: ${error.message}`);
   return markSuperseded(((data ?? []) as Row[]).map(toShoeCard));
-}, ["shoe-cards-v3"], { revalidate: 1800, tags: ["shoes"] });
+}, ["shoe-cards-v4"], { revalidate: 1800, tags: ["shoes"] });
 
 /** Model name without the brand in front ("Ghost 18" for "Brooks Ghost 18"). */
 export const modelName = (shoe: { name: string; brand: string }) =>

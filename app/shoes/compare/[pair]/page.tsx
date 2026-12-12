@@ -2,6 +2,7 @@ import BrooksComparisons, { BrooksChanges, isBrooksUpgrade } from "@/components/
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import { shoeSource } from "@/lib/shoe-sources";
 import BuyLinks from "@/components/buy-links";
 import JsonLd from "@/components/json-ld";
 import ShoeBib from "@/components/shoe-bib";
@@ -96,7 +97,7 @@ function GoodBad({ shoe }: { shoe: ContentShoe }) {
         </div>
       ) : null}
       <div style={{ marginTop: 14 }}>
-        <BuyLinks name={shoe.name} brand={shoe.brand} compact />
+        <BuyLinks name={shoeName(shoe)} brand={shoe.brand} brandUrl={shoeSource(shoe.id)?.source} compact />
       </div>
     </div>
   );
@@ -123,33 +124,14 @@ export default async function ComparisonPage({ params }: Props) {
   const others = (shoe: ContentShoe) => otherComparisons(comparisons, shoe.id, slug).slice(0, OTHER_LINKS);
   const lead = shortParagraphs([comparisonLead(a, b)], 2)[0];
 
-  // A shoe with a price and a photo is listed as a Product. Without both,
-  // Google rejects the Product (an offer needs an image; a Product needs an
-  // offer), so that shoe is listed by name and link only.
-  const listItem = (shoe: ContentShoe, position: number) => {
-    const url = `${SITE_URL}/shoes/${shoe.id}`;
-    if (!shoe.price || !shoe.imageUrl) {
-      return { "@type": "ListItem", position, name: shoeName(shoe), url };
-    }
-    return {
-      "@type": "ListItem",
-      position,
-      item: {
-        "@type": "Product",
-        name: shoeName(shoe),
-        brand: { "@type": "Brand", name: shoe.brand },
-        url,
-        ...(shoe.description ? { description: shoe.description } : {}),
-        image: shoe.imageUrl,
-        offers: {
-          "@type": "Offer",
-          price: shoe.price,
-          priceCurrency: "USD",
-          url
-        }
-      }
-    };
-  };
+  // An editorial comparison lists two separate models. Point to their
+  // individual pages instead of claiming the comparison sells both shoes.
+  const listItem = (shoe: ContentShoe, position: number) => ({
+    "@type": "ListItem",
+    position,
+    name: shoeName(shoe),
+    url: `${SITE_URL}/shoes/${shoe.id}`
+  });
 
   return (
     <div>
@@ -205,6 +187,12 @@ export default async function ComparisonPage({ params }: Props) {
 
       <section className="container shoe-section">
         <h2>{upgrade ? "Fit and ride" : "Side by side"}</h2>
+        {(shoeSource(a.id)?.sample || shoeSource(b.id)?.sample) && (
+          <p>Weights vary with sample size. {[a, b].map((shoe) => {
+            const sample = shoeSource(shoe.id)?.sample;
+            return sample ? <span key={shoe.id}>{shoeName(shoe)} uses {sample}. </span> : null;
+          })}</p>
+        )}
         <div className="table-wrap">
           <table className="vs-table">
             <thead>
@@ -320,8 +308,7 @@ export default async function ComparisonPage({ params }: Props) {
           </div>
         ) : null}
         <p className="fineprint-inline">
-          Still a tie? The <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link> picks three in three
-          taps. Runner Toolkit may earn a commission from retailer links; that never changes how we compare shoes.
+          Still a tie? The <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link> suggests up to three matches. Runner Toolkit may earn a commission from retailer links; that never changes how we compare shoes.
         </p>
       </section>
     </div>

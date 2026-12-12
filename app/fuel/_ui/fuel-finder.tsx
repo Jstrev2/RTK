@@ -9,6 +9,7 @@ import { getSupabaseClient } from "@/lib/supabase-client";
 import {
   RACE_DEFS,
   caffeinatedPartner,
+  exceedsCaffeineLimit,
   clock,
   finishLabel,
   isPlannable,
@@ -22,7 +23,7 @@ import {
   type Gut
 } from "@/lib/fueling";
 import RaceSheet from "@/app/tools/pace-calculator/race-sheet";
-import { clockTime, races, raceSplits, type SplitUnit } from "@/lib/pace-band";
+import { clockTime, KM_PER_MILE, races, raceSplits, type SplitUnit } from "@/lib/pace-band";
 import print from "@/app/tools/pace-calculator/race-plan.module.css";
 import FuelPhoto from "./fuel-photo";
 import PlanResult from "./plan-result";
@@ -37,11 +38,10 @@ const GUTS: { id: Gut; label: string; hint: string }[] = [
 
 type LogRow = { id: string; run_date: string; run_type: string; distance: string | null; duration: string | null; rating: number | null; notes: string | null };
 
-const KM = 0.621371;
-
 export default function FuelFinder({ products, defaultKey }: { products: FuelProduct[]; defaultKey: string }) {
   const fuel = useMemo(() => products.filter(isPlannable), [products]);
-  const fallbackKey = fuel.find((p) => p.key === defaultKey)?.key ?? fuel[0]?.key ?? "";
+  const caffeineFree = fuel.find((p) => p.key === defaultKey && !p.caffeineMg) ?? fuel.find((p) => !p.caffeineMg);
+  const fallbackKey = caffeineFree?.key ?? "";
 
   const [unit, setUnit] = useState<SplitUnit>("mi");
   const [race, setRace] = useState("marathon");
@@ -67,7 +67,9 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
     const mi = Number(params.get("mi"));
     if (r === "custom" && mi > 0 && mi <= 200) {
       setRace("custom");
-      setCustomDistance(String(mi));
+      const metric = params.get("distanceUnit") === "km";
+      setCustomUnit(metric ? "km" : "mi");
+      setCustomDistance(metric ? String(Number((mi * KM_PER_MILE).toFixed(6))) : String(mi));
     } else if (r && RACE_DEFS.some((d) => d.slug === r)) setRace(r);
     if (t >= 1 / 60 && t <= 72 * 60) {
       setMinutes(t);
@@ -77,12 +79,13 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
     setReady(true);
   }, [fuel]);
 
-  const miles = useMemo(() => {
-    if (race !== "custom") return RACE_DEFS.find((d) => d.slug === race)?.miles ?? 26.219;
-    const value = Number(customDistance);
-    if (!Number.isFinite(value) || value <= 0) return 1;
-    return Math.min(200, customUnit === "km" ? value * KM : value);
-  }, [race, customDistance, customUnit]);
+  const customMiles = Number(customDistance) / (customUnit === "km" ? KM_PER_MILE : 1);
+  const invalidDistance = race === "custom" && !(customMiles >= 0.01 && customMiles <= 200);
+  // The slider needs a finite range while the runner is editing. Never show
+  // or export a plan calculated from a substitute distance.
+  const miles = race === "custom"
+    ? (invalidDistance ? 1 : customMiles)
+    : RACE_DEFS.find((d) => d.slug === race)?.miles ?? 26.219;
 
   const range = useMemo(() => {
     const def = RACE_DEFS.find((d) => d.slug === race);
@@ -101,14 +104,14 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
     setMinutes(def ? def.start : rangeForMiles(miles).start);
   };
 
-  const product = fuel.find((p) => p.key === productKey) ?? fuel[0];
+  const product = fuel.find((p) => p.key === productKey) ?? caffeineFree;
   const partner = product ? caffeinatedPartner(product, fuel) : undefined;
   const plan = useMemo(
     () =>
-      product
+      product && !invalidDistance
         ? planFuel({ minutes: time, miles, product, gut, late: caffeineLate && product.caffeineMg === 0 ? partner : undefined })
         : null,
-    [product, time, miles, gut, caffeineLate, partner]
+    [product, time, miles, gut, caffeineLate, partner, invalidDistance]
   );
   const picks = useMemo(
     () => picksFor({ minutes: time, miles, products: fuel, defaultKey: fallbackKey, gut }),
@@ -116,37 +119,44 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
   );
 
   useEffect(() => {
-    if (!ready) return;
+    if (!ready || invalidDistance) return;
     const params = new URLSearchParams();
     params.set("race", race);
     params.set("t", String(Math.round(time)));
     if (!Number.isInteger(time)) params.set("sec", String(Math.round(time * 60)));
-    if (race === "custom") params.set("mi", String(Number(miles.toFixed(6))));
+    if (race === "custom") {
+      params.set("mi", String(miles));
+      if (customUnit === "km") params.set("distanceUnit", "km");
+    }
     if (unit === "km") params.set("unit", unit);
     if (product && product.key !== fallbackKey) params.set("p", product.key);
     window.history.replaceState(null, "", `${window.location.pathname}?${params.toString()}`);
-  }, [ready, race, time, miles, product, fallbackKey, unit]);
+  }, [ready, race, time, miles, product, fallbackKey, unit, customUnit, invalidDistance]);
 
   const choose = (next: FuelProduct) => {
     setProductKey(next.key);
+    setCaffeineLate(false);
+    setCopied(false);
     trackEvent("fuel_product_select", { product: next.key });
   };
 
-  const cost = plan && packingCost(plan);
+  const blocked = plan && exceedsCaffeineLimit(plan);
+  const cost = plan && !blocked ? packingCost(plan) : null;
   const preset = races.find(d => d.id === race);
   const printMiles = preset?.miles || miles;
   const printSeconds = Math.round(time * 60);
   const printRows = raceSplits(printMiles, printSeconds, unit);
-  const packingText = plan
+  const packingText = plan && !blocked
     ? [
-        `Fuel for ${race === "custom" ? `${Math.round(miles * 10) / 10} miles` : RACE_DEFS.find((d) => d.slug === race)?.label} in ${finishLabel(time)}`,
+        `Fuel for ${race === "custom" ? `${Number(customDistance)} ${customUnit}` : RACE_DEFS.find((d) => d.slug === race)?.label} in ${finishLabel(time)}`,
         ...(() => {
           const counts = new Map<string, number>();
           plan.servings.forEach((sv) => counts.set(sv.product.display, (counts.get(sv.product.display) ?? 0) + 1));
           if (plan.spare) counts.set(plan.product.display, (counts.get(plan.product.display) ?? 0) + plan.spare);
           return Array.from(counts.entries()).map(([name, count]) => `${count} x ${name}`);
         })(),
-        `Take at: ${plan.servings.map((sv) => clock(sv.at)).join(", ")}`
+        plan.servings.map((sv) => `${clock(sv.at)} ${sv.product.display}`).join(" · ") +
+          (plan.totalCaffeine ? ` · Scheduled caffeine ${plan.totalCaffeine} mg. Check labels and other sources.` : "")
       ].join("\n")
     : "";
 
@@ -177,8 +187,9 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
               <input
                 className={`input ${s.customInput}`}
                 type="number"
-                min="1"
-                max="200"
+                min={customUnit === "km" ? 0.01609344 : 0.01}
+                max={customUnit === "km" ? 321.8688 : 200}
+                aria-invalid={invalidDistance}
                 step="any"
                 inputMode="decimal"
                 value={customDistance}
@@ -187,19 +198,20 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
               />
               <div className="chips">
                 {(["mi", "km"] as const).map((unit) => (
-                  <button key={unit} type="button" className={`chip ${s.darkChip} ${customUnit === unit ? "is-on" : ""}`} onClick={() => { setLinkedTime(null); setCustomUnit(unit); }}>
+                  <button key={unit} type="button" className={`chip ${s.darkChip} ${customUnit === unit ? "is-on" : ""}`} onClick={() => { setLinkedTime(null); setCustomUnit(unit); setUnit(unit); }}>
                     {unit}
                   </button>
                 ))}
               </div>
             </div>
           ) : null}
+          {invalidDistance && <p role="status">Enter a distance between 0.01 and 200 miles or the equivalent in km.</p>}
           <div className={s.timeRow}>
             <div className={s.timeRead}>
               <span className={s.numLabel}>Finish time</span>
               <b className={`clock ${s.bigClock}`}>{finishLabel(time)}</b>
               <span className="split on-dark">
-                <b>{paceLabel(time, miles)}</b>
+                <b>{invalidDistance ? "—" : unit === "km" ? `${clockTime(time * 60 / (miles * KM_PER_MILE))}/km` : paceLabel(time, miles)}</b>
               </span>
             </div>
             <input
@@ -255,11 +267,16 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
               </div>
             ) : null}
             <PlanResult plan={plan} />
+            {blocked && caffeineFree && (
+              <button type="button" className="btn btn-flare" onClick={() => choose(caffeineFree)}>
+                Use {caffeineFree.display} without caffeine
+              </button>
+            )}
           </div>
         ) : null}
       </section>
 
-      {plan && printRows.length > 0 && (
+      {plan && !blocked && printRows.length > 0 && (
         <>
           <section className={`container ${print.fuelPrint}`}>
             <div className="chips" role="group" aria-label="Printed split units">
@@ -276,7 +293,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
           </section>
           <RaceSheet unit={unit} splits={printRows} plan={plan} finish={clockTime(printSeconds)}
             pace={clockTime(printSeconds / printMiles)}
-            raceName={preset?.miles ? preset.label : `${Number(miles.toFixed(3))} mi`} />
+            raceName={preset?.miles ? preset.label : `${Number(customDistance)} ${customUnit}`} />
         </>
       )}
 
@@ -318,7 +335,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
           ) : null}
 
           <>
-              <div className={s.packing}>
+              {!blocked && <div className={s.packing}>
                 <div>
                   <h3>Packing list</h3>
                   <ul className={s.packList}>
@@ -368,7 +385,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
                     {copied ? "Copied" : "Copy list"}
                   </button>
                 </div>
-              </div>
+              </div>}
 
               <h3 className={s.kitHead}>Swap the product</h3>
               <ProductGrid products={fuel} onSelect={choose} selectedKey={product?.key} pageSize={12} plannableOnly />
@@ -385,7 +402,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
             Under an hour you don&apos;t need fuel. From 60 to 75 minutes one serving is optional. Longer races get carbs at a
             steady rhythm: about 45g an hour up to two hours, 55g to 2:30 and 65g past that (20g less for a sensitive stomach,
             25g more for a trained one, up to 100g; at most 45g at walk-run pace). The first serving comes at about 20 minutes or later and nothing in the last
-            15 minutes, since it won&apos;t reach your legs before the line. Caffeine goes late, about 200mg in all.
+            15 minutes, since it won&apos;t reach your legs before the line. A late caffeine swap is optional. Individual sensitivity varies. Check all sources of caffeine, including pre-race drinks.
           </p>
           <p>
             Based on the ACSM and IOC consensus on carbohydrate during exercise. Nutrition comes from each brand&apos;s own

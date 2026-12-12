@@ -33,7 +33,7 @@ export default async function ShoeFinderPage({
           <span className="eyebrow">Shoe Finder</span>
           <h1>Running shoe finder</h1>
           <p className="page-hero-sub">
-            Three taps, three shoes, out of {shoes.length} current road shoes. Rather browse?{" "}
+            Choose your run, feel and fit. Get up to three matches from {shoes.length} road shoes, within the budget you set.{" "}
             <Link className="text-link" href="/shoes">
               See every shoe
             </Link>

@@ -1,4 +1,4 @@
-import { packingCost, type FuelPlan } from "@/lib/fueling";
+import { exceedsCaffeineLimit, packingCost, type FuelPlan } from "@/lib/fueling";
 import { bandRows, clockTime, type RaceSplit, type SplitUnit } from "@/lib/pace-band";
 import s from "./race-plan.module.css";
 
@@ -12,6 +12,7 @@ type Props = {
 };
 
 export default function RaceSheet({ unit, splits, plan, raceName, finish, pace }: Props) {
+  if (plan && exceedsCaffeineLimit(plan)) return null;
   const rows = bandRows(splits);
   const columns = rows.length > 25 ? 2 : 1;
   const perColumn = Math.ceil(rows.length / columns);
@@ -56,6 +57,7 @@ export default function RaceSheet({ unit, splits, plan, raceName, finish, pace }
           <>
             <p>{plan.need === "optional" && "Optional. "}Pack {plan.pack} servings{plan.spare ? " including one spare" : ""}.
               {cost != null ? ` Estimated cost $${cost.toFixed(2)}.` : " Price unavailable."}</p>
+            {plan.totalCaffeine > 0 && <p>Scheduled caffeine {plan.totalCaffeine} mg. Check labels and other sources.</p>}
             <p>Elapsed time from the start (h:mm:ss or mm:ss)</p>
             {Array.from(byProduct, ([name, times]) => (
               <p key={name}><strong>{times.length + (plan.product.display === name ? plan.spare : 0)} × {name}</strong>

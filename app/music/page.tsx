@@ -25,7 +25,7 @@ export default async function MusicHubPage() {
   const kms = index.paces.filter((p) => p.unit === "km");
 
   return (
-    <main className="container">
+    <div className="container">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -50,6 +50,7 @@ export default async function MusicHubPage() {
           <Link className="btn btn-flare" href="/tools/music">
             Build my playlist
           </Link>
+          {index.artists.length > 0 && <Link className="btn btn-ghost" href="/music/artists">Browse by artist</Link>}
           {index.anthems.count >= 8 ? (
             <Link className="btn btn-ghost" href={ANTHEMS_PATH}>
               The best running songs
@@ -154,6 +155,6 @@ export default async function MusicHubPage() {
         BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> or Deezer where they know the song, otherwise read from the beat
         of the song&apos;s preview. Covers and previews from Deezer.
       </p>
-    </main>
+    </div>
   );
 }

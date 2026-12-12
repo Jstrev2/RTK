@@ -182,7 +182,7 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
         ) : result ? (
           <div className="empty">No shoe fits that. Try another answer above.</div>
         ) : (
-          <div className="empty">Three taps and your top 3 show up here.</div>
+          <div className="empty">Choose your run, feel and fit to see your matches.</div>
         )}
       </div>
     </div>

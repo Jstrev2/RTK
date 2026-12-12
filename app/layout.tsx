@@ -107,8 +107,9 @@ export default function RootLayout({
           }}
         />
         <AuthProvider>
+          <a className="skip-to-content" href="#main-content">Skip to content</a>
           <SiteHeader />
-          <main>{children}</main>
+          <main id="main-content" tabIndex={-1}>{children}</main>
           <SiteFooter />
         </AuthProvider>
         <SiteAnalytics />

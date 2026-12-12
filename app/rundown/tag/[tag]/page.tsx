@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { pageMetadata } from "@/lib/seo";
 import { GUIDE_TOPICS, getGuides, guidesForTag, photoChoices, toCards, topicChips } from "@/lib/guides";
 import { photoForGuide } from "@/lib/photos";
+import RaceReports from "../../race-reports";
 import GuideBrowser from "../../guide-browser";
 
 export const revalidate = 1800;
@@ -62,6 +63,7 @@ export default async function GuideTopicPage({ params }: { params: Promise<{ tag
 
       <section className="container">
         <GuideBrowser guides={toCards(all)} topics={topicChips(all)} photos={photoChoices()} initialTag={tag} />
+        {tag === "race-day" && <RaceReports />}
       </section>
     </div>
   );

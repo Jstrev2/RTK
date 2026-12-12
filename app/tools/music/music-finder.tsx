@@ -581,7 +581,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
   );
 
   return (
-    <main className="container">
+    <div className="container">
       <header className={styles.hero}>
         <span className="eyebrow">Free tool</span>
         <h1>Music Finder</h1>
@@ -892,7 +892,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
           </details>
         </section>
       </div>
-    </main>
+    </div>
   );
 }
 

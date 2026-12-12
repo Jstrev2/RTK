@@ -6,7 +6,7 @@ import s from "../fuel.module.css";
 
 export type Crumb = { name: string; path?: string };
 
-/** Breadcrumb JSON-LD (and Product JSON-LD when given). */
+/** A serving may be a fraction of a pack, so its unit cost is not a retail offer. */
 export function FuelJsonLd({ crumbs, product }: { crumbs: Crumb[]; product?: FuelProduct }) {
   const graph: Record<string, unknown>[] = [
     {
@@ -19,23 +19,13 @@ export function FuelJsonLd({ crumbs, product }: { crumbs: Crumb[]; product?: Fue
       }))
     }
   ];
-  // Google accepts a Product only with an offer, review or rating, and an
-  // offer needs an image. The offer is the per-serving price shown on the page
-  // ("$2.00 each"); a product without a price or photo gets breadcrumbs only.
-  // Schema.org has no nutrition property on Product, so the numbers stay in
-  // the page text.
-  if (product && product.priceUsd != null && product.imageUrl) {
+  if (product) {
     graph.push({
-      "@type": "Product",
+      "@type": "ItemPage",
       name: product.display,
-      brand: { "@type": "Brand", name: product.brand },
-      image: product.imageUrl,
-      offers: {
-        "@type": "Offer",
-        price: product.priceUsd.toFixed(2),
-        priceCurrency: "USD",
-        ...(product.productUrl ? { url: product.productUrl } : {})
-      }
+      url: `${SITE_URL}/fuel/gels/${product.key}`,
+      ...(product.imageUrl ? { image: product.imageUrl } : {}),
+      ...(product.productUrl ? { citation: product.productUrl } : {})
     });
   }
   return <JsonLd data={{ "@context": "https://schema.org", "@graph": graph }} />;

@@ -11,7 +11,7 @@
  *     with time on your feet (30 to 65g standard), higher for a trained gut.
  *   - Walk-run pace (slower than 13:00 a mile): at most 45g an hour.
  *   - Nothing in the last 15 minutes: it won't reach your legs before the line.
- *   - Caffeine in the second half, about 3mg per kg (200mg for a 70kg runner), never 300mg+.
+ *   - Caffeine is optional. Suppress schedules above the planning limit, including manual picks.
  */
 
 import { raceMiles } from "./pace-band";
@@ -80,7 +80,11 @@ const LAST_WINDOW = 15;
 const FIRST_NOT_BEFORE = 20;
 const CAFFEINE_AIM = 200;
 const WALK_PACE = 13;
-const CAFFEINE_MAX = 300;
+// Tool policy, not an individual intake recommendation. Apply this to a
+// manually selected caffeinated base as well as to the optional late swap.
+export const CAFFEINE_MAX = 300;
+export const exceedsCaffeineLimit = (plan: Pick<FuelPlan, "totalCaffeine">) =>
+  plan.totalCaffeine > CAFFEINE_MAX;
 
 /** Grams of carbs an hour to aim for. */
 export const carbTargetFor = (minutes: number, gut: Gut = "standard") => {
@@ -153,7 +157,7 @@ export function planFuel({
 
   const n = times.length;
   const lateCount =
-    late && late.caffeineMg > 0 && n
+    late && product.caffeineMg === 0 && late.caffeineMg > 0 && late.caffeineMg <= CAFFEINE_MAX && n
       ? Math.max(1, Math.min(Math.ceil(n / 2), Math.floor(CAFFEINE_MAX / late.caffeineMg), Math.round(CAFFEINE_AIM / late.caffeineMg)))
       : 0;
   const servings: Serving[] = times.map((at, i) => ({
@@ -223,7 +227,7 @@ const byKey = (a: FuelProduct, b: FuelProduct) => a.key.localeCompare(b.key);
 /** The caffeinated gel closest in size to a base gel, same brand first. */
 export const caffeinatedPartner = (base: FuelProduct, products: FuelProduct[]) =>
   products
-    .filter((p) => p.caffeineMg > 0 && p.type === base.type && isPlannable(p) && Math.abs(p.carbs - base.carbs) <= 8)
+    .filter((p) => p.caffeineMg > 0 && p.caffeineMg <= CAFFEINE_MAX && p.type === base.type && isPlannable(p) && Math.abs(p.carbs - base.carbs) <= 8)
     .sort(
       (a, b) =>
         Number(b.brand === base.brand) - Number(a.brand === base.brand) ||
@@ -255,11 +259,12 @@ export function picksFor({
   const plan = (product: FuelProduct, late?: FuelProduct) => planFuel({ minutes, miles, product, gut, late });
 
   const classic =
-    pocket.find((p) => p.key === defaultKey) ??
+    pocket.find((p) => p.key === defaultKey && p.caffeineMg === 0) ??
     [...pocket]
       .filter((p) => p.caffeineMg === 0 && p.type === "gel")
       .sort((a, b) => Math.abs(a.carbs - 25) - Math.abs(b.carbs - 25) || byKey(a, b))[0] ??
-    pocket[0];
+    pocket.find((p) => p.caffeineMg === 0);
+  if (!classic) return [];
   const base = plan(classic);
   const picks: FuelPick[] = [{ id: "classic", label: "The classic", plan: base }];
 

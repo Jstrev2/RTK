@@ -25,7 +25,7 @@ Plated racers also cost more. Our data lists durability as "only fair" for the $
 
 The [ASICS Magic Speed 5](/shoes/asics-magic-speed-5) has a full carbon plate for $160 at 8 oz, 39 mm stack and 8 mm drop. Our data says it is tough enough for repeated tempo sessions and lists it as a legitimate racer.
 
-Compare that with the $260 [Nike Vaporfly 4](/shoes/nike-vaporfly-4), which weighs 6 oz. The extra $100 buys 2 oz, and the Vaporfly has a narrow fit.
+Compare that with the $260 [Nike Vaporfly 4](/shoes/nike-vaporfly-4), which weighs 6.7 oz in a men's US 10. The Vaporfly has a narrower fit.
 
 ## The options by budget
 

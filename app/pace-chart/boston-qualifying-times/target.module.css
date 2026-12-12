@@ -1,0 +1,17 @@
+.panel {
+  border: 2px solid var(--asphalt);
+  border-radius: var(--r-md);
+  padding: clamp(14px, 3vw, 30px);
+  margin-bottom: 42px;
+  background: var(--paper);
+}
+.inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; }
+.inputs label { display: grid; gap: 8px; min-width: 0; font-size: .9rem; font-weight: 700; }
+.inputs :is(input, select) { width: 100%; min-width: 0; font-size: 1rem; }
+.panel p { margin: 16px 0; line-height: 1.5; }
+.panel p:last-child { margin-bottom: 0; }
+@media (max-width: 420px) {
+  .panel dl div { padding: 9px; }
+  .panel dl dd { font-size: 1.12rem; }
+  .panel dl dt { font-size: .7rem; }
+}

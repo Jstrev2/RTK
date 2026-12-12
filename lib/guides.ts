@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { memo } from "@/lib/memo";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { allPhotos, guidePhoto } from "@/lib/photos";
 
@@ -36,7 +37,7 @@ export const GUIDE_TOPICS: { tag: string; label: string; blurb: string }[] = [
   { tag: "gear", label: "Gear", blurb: "Clothing, headphones and the rest of the kit." }
 ];
 
-export const getGuides = cache(async (): Promise<GuideSummary[]> => {
+const publishedGuides = cache(memo(async (): Promise<GuideSummary[]> => {
   const supabase = getSupabaseAdmin();
   if (!supabase) return [];
   const rows: GuideSummary[] = [];
@@ -52,9 +53,14 @@ export const getGuides = cache(async (): Promise<GuideSummary[]> => {
     rows.push(...((data as GuideSummary[]) ?? []));
     if (!data || data.length < 1000) break;
   }
-  // "news" pieces keep their pages but stay off the index.
-  return rows.filter((guide) => !guide.tags.map((tag) => tag.toLowerCase()).includes("news"));
-});
+  return rows;
+}, 60_000));
+
+const isNews = (guide: GuideSummary) => guide.tags.some((tag) => tag.toLowerCase() === "news");
+
+// News has its own archive, separate from the evergreen guide search.
+export const getRaceReports = cache(async () => (await publishedGuides()).filter(isNews));
+export const getGuides = cache(async () => (await publishedGuides()).filter((guide) => !isNews(guide)));
 
 export function guidesForTag(guides: GuideSummary[], tag: string) {
   return guides.filter((guide) => guide.tags.map((t) => t.toLowerCase()).includes(tag));

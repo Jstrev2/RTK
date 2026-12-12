@@ -116,6 +116,22 @@ p {
   text-wrap: pretty;
 }
 
+#tools, #main-content { scroll-margin-top: 88px; }
+
+.skip-to-content {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 9999;
+  transform: translateY(-200%);
+  padding: 12px 20px;
+  color: var(--ink);
+  background: var(--volt);
+  font-weight: 700;
+}
+
+.skip-to-content:focus { transform: none; }
+
 main {
   position: relative;
   z-index: 1;

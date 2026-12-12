@@ -1516,6 +1516,7 @@
 /music/artist/zayn
 /music/artist/zedd
 /music/artist/zz-top
+/music/artists
 /music/best-running-songs
 /music/bpm/140
 /music/bpm/141
@@ -1644,6 +1645,8 @@
 /pace-chart/5k/30-minutes
 /pace-chart/5k/35-minutes
 /pace-chart/5k/40-minutes
+/pace-chart/average-half-marathon-time
+/pace-chart/boston-qualifying-times
 /pace-chart/half-marathon
 /pace-chart/half-marathon/1-20
 /pace-chart/half-marathon/1-25
@@ -1749,6 +1752,7 @@
 /rundown/how-to-clean-running-shoes
 /rundown/how-to-find-your-running-cadence
 /rundown/how-to-fuel-a-run-in-hot-weather
+/rundown/how-to-lace-running-shoes-for-heel-slip-and-pressure
 /rundown/how-to-pace-a-10k
 /rundown/how-to-take-a-gel-while-running
 /rundown/interval-playlists-matching-songs-to-reps
@@ -1777,6 +1781,7 @@
 /rundown/run-walk-playlist-for-beginners
 /rundown/running-cadence-by-pace-chart
 /rundown/running-on-an-empty-stomach
+/rundown/running-playlist-names-that-help-you-find-the-right-one
 /rundown/running-shoe-sizing-half-size-up
 /rundown/running-shoe-weight-how-much-does-an-ounce-cost-you
 /rundown/running-shoes-for-flat-feet
@@ -2447,6 +2452,7 @@
 /shoes/compare/adidas-supernova-rise-2-vs-adidas-supernova-rise-3
 /shoes/compare/adidas-supernova-rise-2-vs-adidas-supernova-solution-2
 /shoes/compare/adidas-supernova-rise-2-vs-adidas-supernova-solution-3
+/shoes/compare/adidas-supernova-rise-2-vs-brooks-ghost-17
 /shoes/compare/adidas-supernova-rise-2-vs-hoka-kawana-2
 /shoes/compare/adidas-supernova-rise-2-vs-hoka-kawana-3
 /shoes/compare/adidas-supernova-rise-2-vs-nike-journey-run
@@ -2456,6 +2462,7 @@
 /shoes/compare/adidas-supernova-rise-2-vs-puma-velocity-nitro-4
 /shoes/compare/adidas-supernova-rise-2-vs-salomon-aero-glide-3
 /shoes/compare/adidas-supernova-rise-3-vs-adidas-supernova-solution-3
+/shoes/compare/adidas-supernova-rise-3-vs-brooks-ghost-17
 /shoes/compare/adidas-supernova-rise-3-vs-hoka-kawana-3
 /shoes/compare/adidas-supernova-rise-3-vs-nike-pegasus-41
 /shoes/compare/adidas-supernova-rise-3-vs-on-cloudrunner-2
@@ -2527,6 +2534,7 @@
 /shoes/compare/adidas-supernova-stride-vs-nike-winflo-11
 /shoes/compare/adidas-supernova-stride-vs-nike-winflo-12
 /shoes/compare/adidas-supernova-stride-vs-puma-velocity-nitro-3
+/shoes/compare/adidas-ultraboost-5-vs-brooks-ghost-18
 /shoes/compare/adidas-ultraboost-5-vs-nike-pegasus-plus
 /shoes/compare/adidas-ultraboost-5-vs-on-cloudflow-5
 /shoes/compare/adidas-ultraboost-5-vs-on-cloudsurfer-2
@@ -2537,6 +2545,7 @@
 /shoes/compare/adidas-ultraboost-5x-vs-brooks-glycerin-23
 /shoes/compare/adidas-ultraboost-5x-vs-mizuno-wave-sky-8
 /shoes/compare/adidas-ultraboost-5x-vs-puma-deviate-nitro-3
+/shoes/compare/adidas-ultraboost-5x-vs-puma-deviate-nitro-4
 /shoes/compare/adidas-ultraboost-5x-vs-puma-magnify-nitro-3
 /shoes/compare/adidas-ultraboost-5x-vs-salomon-aero-glide-2
 /shoes/compare/adidas-ultraboost-5x-vs-saucony-triumph-22
@@ -2616,6 +2625,7 @@
 /shoes/compare/altra-paradigm-7-vs-hoka-arahi-8
 /shoes/compare/altra-paradigm-7-vs-new-balance-fresh-foam-x-860-v14
 /shoes/compare/altra-paradigm-7-vs-on-cloudrunner-3
+/shoes/compare/altra-paradigm-8-vs-brooks-glycerin-23-gts
 /shoes/compare/altra-paradigm-8-vs-diadora-cellula-2
 /shoes/compare/altra-paradigm-8-vs-hoka-gaviota-6
 /shoes/compare/altra-paradigm-8-vs-mizuno-wave-horizon-9
@@ -2630,6 +2640,7 @@
 /shoes/compare/altra-vanish-carbon-2-vs-altra-vanish-carbon-3
 /shoes/compare/altra-vanish-carbon-2-vs-diadora-gara-carbon
 /shoes/compare/altra-vanish-carbon-2-vs-mizuno-wave-rebellion-pro-3
+/shoes/compare/altra-vanish-carbon-2-vs-nike-vaporfly-4
 /shoes/compare/altra-vanish-carbon-2-vs-on-cloudmonster-3-hyper-lightspray
 /shoes/compare/altra-vanish-carbon-2-vs-puma-fast-r-nitro-elite-2
 /shoes/compare/altra-vanish-carbon-2-vs-salomon-s-lab-phantasm-2
@@ -2688,6 +2699,7 @@
 /shoes/compare/asics-gel-excite-11-vs-new-balance-fresh-foam-x-880-v15
 /shoes/compare/asics-gel-excite-11-vs-nike-winflo-11
 /shoes/compare/asics-gel-excite-11-vs-saucony-ride-17
+/shoes/compare/asics-gel-excite-11-vs-under-armour-infinite-pro
 /shoes/compare/asics-gel-kayano-31-vs-asics-gel-kayano-32
 /shoes/compare/asics-gel-kayano-31-vs-asics-gel-nimbus-26
 /shoes/compare/asics-gel-kayano-31-vs-brooks-glycerin-22-gts
@@ -2719,6 +2731,7 @@
 /shoes/compare/asics-gel-nimbus-26-vs-asics-gel-nimbus-27
 /shoes/compare/asics-gel-nimbus-26-vs-asics-nimbus-mirai
 /shoes/compare/asics-gel-nimbus-26-vs-brooks-glycerin-22
+/shoes/compare/asics-gel-nimbus-26-vs-brooks-glycerin-23
 /shoes/compare/asics-gel-nimbus-26-vs-hoka-clifton-10
 /shoes/compare/asics-gel-nimbus-26-vs-hoka-clifton-pro
 /shoes/compare/asics-gel-nimbus-26-vs-puma-magnify-nitro-2
@@ -2728,6 +2741,7 @@
 /shoes/compare/asics-gel-nimbus-27-vs-asics-glideride-max
 /shoes/compare/asics-gel-nimbus-27-vs-asics-nimbus-mirai
 /shoes/compare/asics-gel-nimbus-27-vs-brooks-glycerin-22
+/shoes/compare/asics-gel-nimbus-27-vs-brooks-glycerin-23
 /shoes/compare/asics-gel-nimbus-27-vs-hoka-clifton-10
 /shoes/compare/asics-gel-nimbus-27-vs-hoka-clifton-pro
 /shoes/compare/asics-gel-nimbus-27-vs-puma-magmax-nitro
@@ -2755,6 +2769,7 @@
 /shoes/compare/asics-gel-nimbus-29-vs-nike-vomero-plus
 /shoes/compare/asics-gel-nimbus-29-vs-nike-zoom-fly-6
 /shoes/compare/asics-gel-nimbus-29-vs-puma-magmax-nitro-2
+/shoes/compare/asics-gel-slowcush-vs-asics-superblast-2
 /shoes/compare/asics-gel-slowcush-vs-brooks-glycerin-max
 /shoes/compare/asics-gel-slowcush-vs-brooks-glycerin-max-2
 /shoes/compare/asics-gel-slowcush-vs-brooks-glycerin-max-3
@@ -2896,6 +2911,7 @@
 /shoes/compare/asics-metaspeed-edge-tokyo-vs-brooks-hyperion-elite-5
 /shoes/compare/asics-metaspeed-edge-tokyo-vs-diadora-gara-carbon
 /shoes/compare/asics-metaspeed-edge-tokyo-vs-mizuno-hyperwarp-pure
+/shoes/compare/asics-metaspeed-edge-tokyo-vs-nike-alphafly-4
 /shoes/compare/asics-metaspeed-edge-tokyo-vs-nike-vaporfly-4
 /shoes/compare/asics-metaspeed-edge-tokyo-vs-salomon-s-lab-phantasm-3
 /shoes/compare/asics-metaspeed-ray-vs-asics-metaspeed-sky-tokyo
@@ -2915,6 +2931,7 @@
 /shoes/compare/asics-metaspeed-sky-paris-vs-salomon-s-lab-phantasm-3
 /shoes/compare/asics-metaspeed-sky-paris-vs-topo-athletic-specter-elite
 /shoes/compare/asics-metaspeed-sky-tokyo-vs-mizuno-hyperwarp-elite
+/shoes/compare/asics-metaspeed-sky-tokyo-vs-nike-alphafly-4
 /shoes/compare/asics-metaspeed-sky-tokyo-vs-nike-vaporfly-4
 /shoes/compare/asics-metaspeed-sky-tokyo-vs-on-cloudboom-strike-2
 /shoes/compare/asics-metaspeed-sky-tokyo-vs-on-cloudboom-strike-2-lightspray
@@ -2998,6 +3015,7 @@
 /shoes/compare/brooks-adrenaline-gts-24-vs-brooks-ghost-16
 /shoes/compare/brooks-adrenaline-gts-24-vs-brooks-glycerin-22
 /shoes/compare/brooks-adrenaline-gts-24-vs-mizuno-wave-inspire-20
+/shoes/compare/brooks-adrenaline-gts-24-vs-mizuno-wave-inspire-21
 /shoes/compare/brooks-adrenaline-gts-24-vs-mizuno-wave-inspire-22
 /shoes/compare/brooks-adrenaline-gts-24-vs-new-balance-fresh-foam-x-860-v15
 /shoes/compare/brooks-adrenaline-gts-24-vs-nike-structure-26
@@ -3011,6 +3029,9 @@
 /shoes/compare/brooks-adrenaline-gts-25-vs-mizuno-wave-inspire-21
 /shoes/compare/brooks-adrenaline-gts-25-vs-mizuno-wave-inspire-22
 /shoes/compare/brooks-adrenaline-gts-25-vs-mount-to-coast-p1
+/shoes/compare/brooks-adrenaline-gts-25-vs-new-balance-fresh-foam-x-860-v14
+/shoes/compare/brooks-adrenaline-gts-25-vs-new-balance-fresh-foam-x-860-v15
+/shoes/compare/brooks-adrenaline-gts-25-vs-new-balance-fresh-foam-x-vongo-v6
 /shoes/compare/brooks-adrenaline-gts-25-vs-nike-structure-26
 /shoes/compare/brooks-adrenaline-gts-25-vs-puma-foreverrun-nitro-2
 /shoes/compare/brooks-adrenaline-gts-25-vs-saucony-omni-22
@@ -3050,6 +3071,7 @@
 /shoes/compare/brooks-ghost-16-vs-brooks-revel-7
 /shoes/compare/brooks-ghost-16-vs-hoka-clifton-10
 /shoes/compare/brooks-ghost-16-vs-mizuno-wave-rider-28
+/shoes/compare/brooks-ghost-16-vs-mizuno-wave-rider-29
 /shoes/compare/brooks-ghost-16-vs-mizuno-wave-rider-30
 /shoes/compare/brooks-ghost-16-vs-nike-pegasus-41
 /shoes/compare/brooks-ghost-16-vs-puma-velocity-nitro-4
@@ -3064,11 +3086,16 @@
 /shoes/compare/brooks-ghost-17-vs-mizuno-wave-rider-29
 /shoes/compare/brooks-ghost-17-vs-mizuno-wave-rider-30
 /shoes/compare/brooks-ghost-17-vs-mount-to-coast-s1
+/shoes/compare/brooks-ghost-17-vs-new-balance-fresh-foam-x-880-v15
 /shoes/compare/brooks-ghost-17-vs-nike-pegasus-41
 /shoes/compare/brooks-ghost-17-vs-nike-pegasus-42
+/shoes/compare/brooks-ghost-17-vs-nike-winflo-11
+/shoes/compare/brooks-ghost-17-vs-nike-winflo-12
+/shoes/compare/brooks-ghost-17-vs-puma-velocity-nitro-3
 /shoes/compare/brooks-ghost-17-vs-puma-velocity-nitro-4
 /shoes/compare/brooks-ghost-17-vs-saucony-ride-17
 /shoes/compare/brooks-ghost-17-vs-saucony-ride-18
+/shoes/compare/brooks-ghost-17-vs-under-armour-infinite-pro
 /shoes/compare/brooks-ghost-18-vs-brooks-ghost-max-4
 /shoes/compare/brooks-ghost-18-vs-brooks-glycerin-23
 /shoes/compare/brooks-ghost-18-vs-brooks-launch-12
@@ -3076,10 +3103,12 @@
 /shoes/compare/brooks-ghost-18-vs-hoka-clifton-11
 /shoes/compare/brooks-ghost-18-vs-mizuno-wave-rider-30
 /shoes/compare/brooks-ghost-18-vs-mount-to-coast-s1
+/shoes/compare/brooks-ghost-18-vs-new-balance-fresh-foam-x-880-v15
 /shoes/compare/brooks-ghost-18-vs-nike-pegasus-42
 /shoes/compare/brooks-ghost-18-vs-puma-velocity-nitro-4
 /shoes/compare/brooks-ghost-18-vs-saucony-ride-17
 /shoes/compare/brooks-ghost-18-vs-saucony-ride-19
+/shoes/compare/brooks-ghost-18-vs-under-armour-infinite-pro
 /shoes/compare/brooks-ghost-amp-vs-brooks-glycerin-flex
 /shoes/compare/brooks-ghost-amp-vs-mizuno-wave-rider-28
 /shoes/compare/brooks-ghost-amp-vs-mizuno-wave-rider-29
@@ -3129,25 +3158,36 @@
 /shoes/compare/brooks-glycerin-22-vs-nike-vomero-18
 /shoes/compare/brooks-glycerin-22-vs-puma-deviate-nitro-3
 /shoes/compare/brooks-glycerin-22-vs-puma-magnify-nitro-2
+/shoes/compare/brooks-glycerin-22-vs-salomon-aero-glide-2
 /shoes/compare/brooks-glycerin-22-vs-saucony-triumph-22
+/shoes/compare/brooks-glycerin-22-vs-saucony-triumph-23
+/shoes/compare/brooks-glycerin-22-vs-saucony-triumph-24
 /shoes/compare/brooks-glycerin-22-vs-under-armour-infinite-elite-2
 /shoes/compare/brooks-glycerin-23-gts-vs-diadora-vigore-v
 /shoes/compare/brooks-glycerin-23-gts-vs-hoka-gaviota-6
 /shoes/compare/brooks-glycerin-23-gts-vs-mizuno-wave-horizon-9
 /shoes/compare/brooks-glycerin-23-gts-vs-nike-structure-plus
+/shoes/compare/brooks-glycerin-23-gts-vs-on-cloudrunner-3-max
 /shoes/compare/brooks-glycerin-23-gts-vs-saucony-hurricane-24
 /shoes/compare/brooks-glycerin-23-gts-vs-saucony-hurricane-25
 /shoes/compare/brooks-glycerin-23-gts-vs-saucony-hurricane-26
 /shoes/compare/brooks-glycerin-23-vs-brooks-glycerin-23-gts
+/shoes/compare/brooks-glycerin-23-vs-hoka-clifton-pro
 /shoes/compare/brooks-glycerin-23-vs-mizuno-wave-sky-8
+/shoes/compare/brooks-glycerin-23-vs-new-balance-fresh-foam-x-1080-v14
 /shoes/compare/brooks-glycerin-23-vs-new-balance-fresh-foam-x-1080-v15
+/shoes/compare/brooks-glycerin-23-vs-on-cloudmonster-2
+/shoes/compare/brooks-glycerin-23-vs-on-cloudmonster-3
 /shoes/compare/brooks-glycerin-23-vs-puma-deviate-nitro-3
 /shoes/compare/brooks-glycerin-23-vs-puma-deviate-nitro-4
+/shoes/compare/brooks-glycerin-23-vs-puma-magnify-nitro-2
 /shoes/compare/brooks-glycerin-23-vs-puma-magnify-nitro-3
 /shoes/compare/brooks-glycerin-23-vs-salomon-aero-glide-2
+/shoes/compare/brooks-glycerin-23-vs-saucony-endorphin-trainer
 /shoes/compare/brooks-glycerin-23-vs-saucony-triumph-22
 /shoes/compare/brooks-glycerin-23-vs-saucony-triumph-23
 /shoes/compare/brooks-glycerin-23-vs-saucony-triumph-24
+/shoes/compare/brooks-glycerin-23-vs-under-armour-infinite-elite
 /shoes/compare/brooks-glycerin-23-vs-under-armour-infinite-elite-2
 /shoes/compare/brooks-glycerin-flex-vs-mount-to-coast-r1r
 /shoes/compare/brooks-glycerin-flex-vs-new-balance-ellipse
@@ -3219,6 +3259,7 @@
 /shoes/compare/brooks-hyperion-elite-5-vs-salomon-s-lab-phantasm-2
 /shoes/compare/brooks-hyperion-elite-5-vs-saucony-endorphin-pro-4
 /shoes/compare/brooks-hyperion-elite-5-vs-under-armour-velociti-elite-2
+/shoes/compare/brooks-hyperion-elite-6-vs-nike-vaporfly-4
 /shoes/compare/brooks-hyperion-elite-6-vs-puma-deviate-nitro-elite-3
 /shoes/compare/brooks-hyperion-elite-6-vs-salomon-s-lab-phantasm-2
 /shoes/compare/brooks-hyperion-elite-6-vs-saucony-endorphin-pro-4
@@ -3359,6 +3400,7 @@
 /shoes/compare/diadora-gara-carbon-2-vs-hoka-cielo-x1-2-0
 /shoes/compare/diadora-gara-carbon-2-vs-hoka-cielo-x1-3-0
 /shoes/compare/diadora-gara-carbon-2-vs-new-balance-sc-elite-v4
+/shoes/compare/diadora-gara-carbon-2-vs-nike-alphafly-3
 /shoes/compare/diadora-gara-carbon-2-vs-nike-alphafly-4
 /shoes/compare/diadora-gara-carbon-2-vs-on-cloudboom-strike
 /shoes/compare/diadora-gara-carbon-vs-diadora-gara-carbon-2
@@ -3420,6 +3462,7 @@
 /shoes/compare/hoka-cielo-x1-2-0-vs-hoka-cielo-x1-3-0
 /shoes/compare/hoka-cielo-x1-2-0-vs-hoka-rocket-x-3
 /shoes/compare/hoka-cielo-x1-2-0-vs-new-balance-sc-elite-v4
+/shoes/compare/hoka-cielo-x1-2-0-vs-nike-alphafly-3
 /shoes/compare/hoka-cielo-x1-2-0-vs-nike-alphafly-4
 /shoes/compare/hoka-cielo-x1-2-0-vs-saucony-endorphin-elite-2
 /shoes/compare/hoka-cielo-x1-3-0-vs-hoka-rocket-x-3
@@ -3430,9 +3473,11 @@
 /shoes/compare/hoka-cielo-x1-3-0-vs-saucony-endorphin-elite-3
 /shoes/compare/hoka-cielo-x1-vs-hoka-cielo-x1-2-0
 /shoes/compare/hoka-cielo-x1-vs-hoka-rocket-x-3
+/shoes/compare/hoka-cielo-x1-vs-nike-alphafly-3
 /shoes/compare/hoka-cielo-x1-vs-nike-alphafly-4
 /shoes/compare/hoka-cielo-x1-vs-on-cloudboom-max
 /shoes/compare/hoka-cielo-x1-vs-on-cloudmonster-3-hyper
+/shoes/compare/hoka-cielo-x1-vs-puma-fast-r-nitro-elite-2
 /shoes/compare/hoka-cielo-x1-vs-saucony-endorphin-elite-2
 /shoes/compare/hoka-clifton-10-vs-hoka-clifton-11
 /shoes/compare/hoka-clifton-10-vs-hoka-clifton-pro
@@ -3442,6 +3487,7 @@
 /shoes/compare/hoka-clifton-10-vs-hoka-skyflow
 /shoes/compare/hoka-clifton-10-vs-mizuno-wave-sky-8
 /shoes/compare/hoka-clifton-10-vs-nike-vomero-18
+/shoes/compare/hoka-clifton-10-vs-puma-magnify-nitro-2
 /shoes/compare/hoka-clifton-11-vs-hoka-clifton-pro
 /shoes/compare/hoka-clifton-11-vs-hoka-mach-7
 /shoes/compare/hoka-clifton-11-vs-hoka-rincon-5
@@ -3491,6 +3537,7 @@
 /shoes/compare/hoka-rincon-4-vs-new-balance-fuelcell-rebel-v5
 /shoes/compare/hoka-rincon-4-vs-skechers-aero-spark
 /shoes/compare/hoka-rincon-4-vs-skechers-aero-tempo
+/shoes/compare/hoka-rincon-5-vs-new-balance-fresh-foam-x-880-v15
 /shoes/compare/hoka-rincon-5-vs-new-balance-fuelcell-propel-v5
 /shoes/compare/hoka-rincon-5-vs-nike-winflo-12
 /shoes/compare/hoka-rincon-5-vs-puma-velocity-nitro-3
@@ -3523,6 +3570,7 @@
 /shoes/compare/hoka-skyward-x-vs-new-balance-fresh-foam-x-more-v5
 /shoes/compare/hoka-skyward-x-vs-nike-pegasus-premium
 /shoes/compare/hoka-skyward-x-vs-nike-vomero-premium
+/shoes/compare/hoka-skyward-x-vs-saucony-paramount-max
 /shoes/compare/mizuno-hyperwarp-elite-vs-mizuno-hyperwarp-pure
 /shoes/compare/mizuno-hyperwarp-elite-vs-new-balance-sc-elite-6
 /shoes/compare/mizuno-hyperwarp-elite-vs-on-cloudboom-strike-2
@@ -3535,6 +3583,7 @@
 /shoes/compare/mizuno-hyperwarp-pure-vs-nike-vaporfly-4
 /shoes/compare/mizuno-hyperwarp-pure-vs-on-cloudboom-strike-2-lightspray
 /shoes/compare/mizuno-hyperwarp-pure-vs-on-cloudboom-strike-lightspray
+/shoes/compare/mizuno-hyperwarp-pure-vs-puma-fast-fwd-nitro-elite-2
 /shoes/compare/mizuno-neo-vista-2-vs-mizuno-neo-vista-3
 /shoes/compare/mizuno-neo-vista-2-vs-mount-to-coast-c1
 /shoes/compare/mizuno-neo-vista-2-vs-new-balance-sc-trainer-v3
@@ -3591,6 +3640,7 @@
 /shoes/compare/mizuno-wave-rebellion-pro-3-low-vs-new-balance-sc-rebel-v1
 /shoes/compare/mizuno-wave-rebellion-pro-3-low-vs-topo-athletic-specter-elite
 /shoes/compare/mizuno-wave-rebellion-pro-3-vs-new-balance-sc-elite-v5
+/shoes/compare/mizuno-wave-rebellion-pro-3-vs-nike-vaporfly-4
 /shoes/compare/mizuno-wave-rebellion-pro-3-vs-salomon-s-lab-phantasm-2
 /shoes/compare/mizuno-wave-rebellion-pro-3-vs-under-armour-velociti-elite-3
 /shoes/compare/mizuno-wave-rider-28-vs-mizuno-wave-rider-29
@@ -3709,8 +3759,10 @@
 /shoes/compare/new-balance-fresh-foam-x-880-v14-vs-reebok-floatzig-1
 /shoes/compare/new-balance-fresh-foam-x-880-v14-vs-salomon-aero-blaze-3
 /shoes/compare/new-balance-fresh-foam-x-880-v14-vs-salomon-aero-blaze-4
+/shoes/compare/new-balance-fresh-foam-x-880-v14-vs-saucony-ride-17
 /shoes/compare/new-balance-fresh-foam-x-880-v14-vs-saucony-ride-18
 /shoes/compare/new-balance-fresh-foam-x-880-v14-vs-saucony-ride-19
+/shoes/compare/new-balance-fresh-foam-x-880-v14-vs-under-armour-infinite-pro
 /shoes/compare/new-balance-fresh-foam-x-880-v15-vs-nike-pegasus-41
 /shoes/compare/new-balance-fresh-foam-x-880-v15-vs-puma-magnify-nitro-2
 /shoes/compare/new-balance-fresh-foam-x-880-v15-vs-reebok-floatzig-2
@@ -3776,7 +3828,10 @@
 /shoes/compare/nike-alphafly-3-vs-saucony-endorphin-elite-3
 /shoes/compare/nike-alphafly-4-vs-nike-vaporfly-4
 /shoes/compare/nike-alphafly-4-vs-on-cloudboom-strike
+/shoes/compare/nike-alphafly-4-vs-puma-fast-r-nitro-elite-3
+/shoes/compare/nike-alphafly-4-vs-salomon-s-lab-phantasm-3
 /shoes/compare/nike-alphafly-4-vs-saucony-endorphin-elite-2
+/shoes/compare/nike-alphafly-4-vs-saucony-endorphin-elite-3
 /shoes/compare/nike-downshifter-13-vs-nike-downshifter-14
 /shoes/compare/nike-downshifter-13-vs-nike-interact-run
 /shoes/compare/nike-downshifter-13-vs-nike-quest-6
@@ -3825,6 +3880,8 @@
 /shoes/compare/nike-streakfly-2-vs-skechers-aero-razor
 /shoes/compare/nike-streakfly-2-vs-topo-athletic-cyclone-3
 /shoes/compare/nike-structure-26-vs-puma-foreverrun-nitro-2
+/shoes/compare/nike-vaporfly-4-vs-puma-deviate-nitro-elite-4
+/shoes/compare/nike-vaporfly-4-vs-salomon-s-lab-phantasm-2
 /shoes/compare/nike-vaporfly-4-vs-salomon-s-lab-phantasm-3
 /shoes/compare/nike-vomero-18-vs-nike-vomero-plus
 /shoes/compare/nike-vomero-18-vs-puma-magmax-nitro
@@ -3922,6 +3979,7 @@
 /shoes/compare/puma-deviate-pure-nitro-vs-topo-athletic-specter-3
 /shoes/compare/puma-fast-r-nitro-elite-2-vs-puma-fast-r-nitro-elite-3
 /shoes/compare/puma-fast-r-nitro-elite-2-vs-salomon-s-lab-phantasm-2
+/shoes/compare/puma-fast-r-nitro-elite-2-vs-salomon-s-lab-spectur
 /shoes/compare/puma-fast-r-nitro-elite-2-vs-saucony-endorphin-pro-4
 /shoes/compare/puma-fast-r-nitro-elite-2-vs-under-armour-velociti-elite-2
 /shoes/compare/puma-fast-r-nitro-elite-3-vs-salomon-s-lab-phantasm-3

@@ -23,7 +23,7 @@ The Nike Pegasus 42 is $145 and 9.8 oz with a 37 mm stack and a 10 mm drop. See 
 
 - [Saucony Ride 19](/shoes/saucony-ride-19): $145, 9.3 oz, 35 mm stack. Balanced cushion and a durable upper.
 - [ASICS Gel-Cumulus 28](/shoes/asics-gel-cumulus-28): $145, 9.2 oz, 38 mm stack. Light for its cushion with an accommodating fit.
-- New Balance Fresh Foam X 880 v15: $140, 10.4 oz, 36 mm stack. Heavier but available in several widths.
+- New Balance Fresh Foam X 880 v15: $140, 10.5 oz, 36 mm stack. Heavier but available in several widths.
 
 Moving from 10 mm to 8 mm is a small change. Our [heel drop guide](/rundown/heel-drop-explained-4mm-vs-10mm) covers how to ramp up if your calves feel it.
 

@@ -29,7 +29,7 @@ Real shoes also differ in foam, stack and fit, and the study held those fixed. T
 
 ## Race shoes show the range
 
-Our data puts the [Nike Vaporfly 4](/shoes/nike-vaporfly-4) at 6.0 oz and $260. The [Nike Pegasus 42](/shoes/nike-pegasus-42) is 9.8 oz and $145, a 3.8 oz gap. The heaviest shoe in our data, the [Brooks Beast GTS 26](/shoes/brooks-beast-gts-26), is 12.4 oz.
+Our data puts the [Nike Vaporfly 4](/shoes/nike-vaporfly-4) at 6.7 oz in men's US 10 and $260. The [Nike Pegasus 42](/shoes/nike-pegasus-42) is 9.8 oz and $145, a 3.1 oz difference in the listed weights. The heaviest shoe in our data, the [Brooks Beast GTS 26](/shoes/brooks-beast-gts-26), is 12.4 oz.
 
 Foam and plate design change cost far more than weight in the super shoes, so the Vaporfly's edge is not a weight story. Compare plated and unplated options in [carbon plate shoes for non-elite runners](/rundown/carbon-plate-shoes-for-non-elite-runners).
 

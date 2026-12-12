@@ -1,0 +1,22 @@
+.index :is(label, section) { scroll-margin-top: 96px; }
+.index label { display: grid; gap: 8px; max-width: 32rem; font-weight: 700; }
+.index nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.index nav a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  font-weight: 800;
+}
+.index nav a:hover { background: var(--volt); }
+.index header, .index li a { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.index header { margin: 36px 0 8px; border-bottom: 2px solid var(--ink); }
+.index header a { font-weight: 700; font-size: .9rem; color: var(--lane); }
+.index h2 { margin: 0; }
+.index ul { margin: 0; padding: 0; list-style: none; columns: 18rem auto; column-gap: 32px; }
+.index li { break-inside: avoid; border-bottom: 1px solid var(--border); }
+.index li a { min-height: 44px; padding: 8px 0; font-weight: 700; overflow-wrap: anywhere; }
+.index li span { font-size: .78rem; color: var(--muted); white-space: nowrap; }
+.index li a:hover { color: var(--lane); }

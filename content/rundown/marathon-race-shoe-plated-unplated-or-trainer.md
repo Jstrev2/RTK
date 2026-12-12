@@ -19,11 +19,11 @@ Our [carbon plate guide](/rundown/carbon-plate-shoes-for-non-elite-runners) cove
 
 - Your trainer. The Nike Zoom Fly 6 is a carbon super trainer at $170, 9.4 oz and 42 mm. It is "noticeably heavier than race-day supershoes".
 - Plated, mid-price. The [Endorphin Speed 6](/shoes/saucony-endorphin-speed-6) has a nylon plate, 38 mm stack and 8 mm drop. Our data lists it as durable enough for regular training and says it fits slightly short.
-- Super shoe. The [Vaporfly 4](/shoes/nike-vaporfly-4) is $260 and 6.0 oz. The Adidas Adizero Adios Pro 5 is $250 and 7.6 oz, built for full-effort half marathons and marathons.
+- Super shoe. The [Vaporfly 4](/shoes/nike-vaporfly-4) is $260 and 6.7 oz in men's US 10. The Adidas Adizero Adios Pro 5 is $250 and 7.6 oz, built for full-effort half marathons and marathons.
 
 ## The Endorphin Speed 6 is the default
 
-It costs $75 to $85 less than the super shoes and gives up 1.6 oz to 2.2 oz. It is also firm enough to train in, so the two practice long runs are cheap to do.
+It costs $75 to $85 less than the super shoes in our catalog. Check each brand's sample size when you compare weights. It is also firm enough to train in, so the two practice long runs are cheap to do.
 
 Buy the Zoom Fly 6 instead if you want a single plated shoe for long runs and race day. The [super trainers guide](/rundown/super-trainers-explained) covers that category.
 

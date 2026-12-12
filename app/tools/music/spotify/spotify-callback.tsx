@@ -32,7 +32,7 @@ export default function SpotifyCallback() {
   }, []);
 
   return (
-    <main className="container" style={{ padding: "64px 0 96px", maxWidth: 720 }}>
+    <div className="container" style={{ padding: "64px 0 96px", maxWidth: 720 }}>
       <span className="eyebrow">Music Finder</span>
       {state.kind === "working" && (
         <>
@@ -77,6 +77,6 @@ export default function SpotifyCallback() {
           </Link>
         </>
       )}
-    </main>
+    </div>
   );
 }

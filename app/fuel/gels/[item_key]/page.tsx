@@ -12,7 +12,7 @@ import {
   pairsFor,
   servingsFor
 } from "@/lib/content/fuel";
-import { finishLabel, finishSlug, findRaceDef, isPlannable, unitFor, type FuelProduct } from "@/lib/fueling";
+import { finishLabel, findRaceDef, isPlannable, unitFor, type FuelProduct } from "@/lib/fueling";
 import { Crumbs, FuelJsonLd } from "../../_ui/fuel-ui";
 import FuelBuyLinks from "../../_ui/fuel-buy-links";
 import FuelPhoto from "../../_ui/fuel-photo";
@@ -55,7 +55,7 @@ export default async function ProductPage({ params }: Params) {
 
   const plannable = isPlannable(product);
   const similar = neighboursOf(product, products, 4);
-  const pairs = pairsFor(product, products).slice(0, 6);
+  const pairs = pairsFor(product, products);
   const crumbs = [
     { name: "Home", path: "/" },
     { name: "Race fuel", path: "/fuel" },
@@ -76,7 +76,7 @@ export default async function ProductPage({ params }: Params) {
               {product.brand} · {TYPE_LABEL[product.type]}
               {product.releaseNote ? <span className={s.newTag}>{product.releaseNote}</span> : null}
             </span>
-            <h1 className={s.productTitle}>{product.name}</h1>
+            <h1 className={s.productTitle}>{product.display}</h1>
             <div className={s.bigStats}>
               {product.type !== "electrolyte" ? (
                 <span className="split">
@@ -123,18 +123,25 @@ export default async function ProductPage({ params }: Params) {
               Your exact race
             </Link>
           </div>
+          {product.caffeineMg > 0 && (
+            <p>Check caffeine across all servings and drinks. Where a single product exceeds the planner’s limit, switch to a caffeine-free base.</p>
+          )}
           <div className={s.raceCounts}>
             {PRODUCT_PAGE_RACES.map(({ race: slug, minutes }) => {
               const race = findRaceDef(slug);
               if (!race) return null;
               const n = servingsFor(product, slug, minutes);
               return (
-                <Link key={`${slug}-${minutes}`} className={s.raceCount} href={`/fuel/plan/${slug}/${finishSlug(minutes)}`}>
+                <Link key={`${slug}-${minutes}`} className={s.raceCount} prefetch={false} href={`/tools/fueling?race=${slug}&t=${minutes}&p=${product.key}`}>
                   <span className={s.numLabel}>
                     {race.short} {finishLabel(minutes)}
                   </span>
-                  <b className="clock">{n}</b>
-                  <span>{unitFor(product.type, n)}</span>
+                  {n == null ? <strong>Change fuel</strong> : (
+                    <>
+                      <b className="clock">{n}</b>
+                      <span>{unitFor(product.type, n)}</span>
+                    </>
+                  )}
                 </Link>
               );
             })}
@@ -161,7 +168,7 @@ export default async function ProductPage({ params }: Params) {
               <span className="eyebrow">Side by side</span>
               <div className="chips">
                 {pairs.map((pair) => (
-                  <Link key={pair.slug} className="chip" href={`/fuel/compare/${pair.slug}`}>
+                  <Link key={pair.slug} className="chip" prefetch={false} href={`/fuel/compare/${pair.slug}`}>
                     vs {pair.other.display}
                   </Link>
                 ))}
