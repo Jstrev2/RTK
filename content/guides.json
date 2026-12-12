@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-12T06:17:43.769Z",
-  "count": 133,
+  "generated": "2026-12-12T11:05:11.248Z",
+  "count": 135,
   "guides": [
+    {
+      "slug": "coffee-before-running",
+      "title": "Coffee Before Running: How Much and How Long Before",
+      "excerpt": "Drink coffee about 60 minutes before a hard run or race, with caffeine near 3 mg per kg of body weight. A 70 kg runner needs about 210 mg, and easy runs need none.",
+      "tags": [
+        "fueling",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-12T11:06:00Z",
+      "photo": "seeds-nuts-bread",
+      "body": "**Short answer:** Drink coffee about 60 minutes before a hard run or race, aiming for 3 mg of caffeine per kg of body weight. A 70 kg runner needs 210 mg.\n\n## The dose is 3 to 6 mg per kg, an hour before\n\nThe 2021 position stand of the International Society of Sports Nutrition (Guest and colleagues) says 3 to 6 mg per kg improves performance, most consistently in endurance exercise. It lists 60 minutes before as the common timing.\n\nA 2018 meta-analysis of 46 studies (Southward and colleagues, Sports Medicine) found time trials about 2.2% faster with caffeine. These were mostly lab trials, and a few runners did worse on caffeine.\n\nStart at 3 mg per kg:\n\n- 55 kg: 165 mg\n- 65 kg: 195 mg\n- 75 kg: 225 mg\n- 85 kg: 255 mg\n\nOur [caffeine before a race guide](/rundown/caffeine-before-a-race-how-much-and-when) covers the same dose for gels.\n\n## Cups vary, so check the label\n\nCoffee caffeine depends on the bean, the brew and the cup size. A café's published number or the label on a canned drink beats a guess. Healthy adults are generally told to stay under 400 mg a day (FDA), so a pre-run dose uses about half.\n\nIf you can't measure the coffee, use a product with a printed number instead. The [Maurten Gel 100 CAF 100](/fuel/gels/maurten-gel-100-caf-100) has 100 mg and 25 g of carbs, and the [Hammer Gel Espresso](/fuel/gels/hammer-nutrition-hammer-gel-espresso) has 50 mg and 22 g. The [caffeinated gel list](/fuel/best/caffeinated-gels) has the rest.\n\n## Test it on a hard training run first\n\nCoffee unsettles some stomachs. Never try a new amount on race morning.\n\n- Take your planned dose 60 minutes before a long run or workout.\n- Eat your usual carb breakfast with it. Our [pre-run eating guide](/rundown/what-to-eat-before-a-long-run) has portions.\n- If your stomach complains, halve the dose or switch to a gel mid-run.\n\n## Skip it on easy runs and evening runs\n\nStudies test caffeine in hard efforts, so save it for races and hard sessions.\n\nEvening runners should check the clock. The studies cited here did not test sleep, so if caffeine keeps you up, skip it after midday.\n\nFor a race plan with gels and caffeine timed to your pace, use the [fueling tool](/tools/fueling)."
+    },
+    {
+      "slug": "how-to-start-running",
+      "title": "How to Start Running: The First Two Weeks, Day by Day",
+      "excerpt": "Run 1 minute and walk 2 minutes for 24 minutes, three days a week, at a pace where you can talk. Add a minute of running to each interval in week two.",
+      "tags": [
+        "beginners",
+        "training"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-12T11:05:00Z",
+      "photo": "park-path-jog",
+      "body": "**Short answer:** Run 3 days a week, 1 minute running and 2 minutes walking, repeated 8 times (24 minutes). Keep every run at a pace where you can talk, and add a minute of running to each interval in week two.\n\n## Week one is 1 minute of running, 2 of walking\n\nThis is our starting plan, not a trial result. It is built so a first run ends with energy left, which is what gets you out for the second one.\n\n- Walk 5 minutes to warm up.\n- Run 1 minute, walk 2 minutes, eight times.\n- Walk 5 minutes to cool down.\n- Do it on three days with at least one day off between runs.\n\nIf 1 minute is too hard, run 30 seconds. If you can talk in full sentences, the pace is right. If you can't, slow down or walk sooner.\n\n## Week two adds a minute, not a day\n\nIn week two, run 2 minutes and walk 2 minutes, six times. Keep the three days. Total running goes from 8 minutes to 12 minutes per session.\n\nRepeat a week as often as you need. A plan that takes 6 weeks to reach 20 continuous minutes works as well as one that takes 3.\n\nBuist and colleagues tested pacing in 2008 in the British Journal of Sports Medicine. They randomized 532 novice runners to a standard 8-week program or a slower 13-week one, and the slower one did not lower injury rates (one trial, one 4-mile event). A slower build is fine, but it is not a guarantee. See a doctor or physical therapist for pain that lasts.\n\n## Shoes are the one purchase worth making\n\nAny comfortable trainer works for the first two weeks. If you are buying, a neutral daily trainer that fits is the safe pick. The [Nike Winflo 12](/shoes/nike-winflo-12) is $110 and 9.7 oz, and the [Brooks Ghost 18](/shoes/brooks-ghost-18) is $150 and 9.8 oz.\n\nThe [Shoe Finder](/tools/shoe-selector) narrows the list by your foot and budget.\n\n## Don't add fuel, gear or speed yet\n\nRuns under 30 minutes need no gels, no drink mix and no watch. Water if you're thirsty is plenty. Our [pre-run eating guide](/rundown/what-to-eat-before-a-long-run) says runs under an hour need no pre-run meal.\n\nPace comes later. Once you can run 20 minutes straight, the [pace calculator](/tools/pace-calculator) turns a goal into splits.\n\n## Music can set the run and walk timing\n\nA playlist can mark the intervals for you. The [run-walk playlist guide](/rundown/run-walk-playlist-for-beginners) lists songs that switch at the right moments, and the [Music Finder](/tools/music) builds one for your pace.\n\nAfter two weeks, take one rest day between runs and keep that pattern. The [rest day guide](/rundown/how-many-rest-days-a-week-for-runners) gives the numbers for 4 and 5 runs a week."
+    },
     {
       "slug": "running-playlist-names-that-help-you-find-the-right-one",
       "title": "Running Playlist Names: Plain and Funny Ideas That Are Easy to Find Later",
