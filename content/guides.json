@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-12T11:05:11.248Z",
-  "count": 135,
+  "generated": "2026-12-13T11:04:49.569Z",
+  "count": 137,
   "guides": [
+    {
+      "slug": "running-with-a-metronome-for-cadence",
+      "title": "Running With a Metronome: How to Set One for Your Cadence",
+      "excerpt": "Set the metronome to your own step count, then raise it 5 percent for a trial run. A click track holds a cadence better than a playlist, because it never drifts.",
+      "tags": [
+        "training",
+        "music"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-13T11:11:00Z",
+      "photo": "track-sprint",
+      "body": "**Short answer:** Count your right foot for 30 seconds, multiply by four and set the metronome to that number. To change cadence, raise it 5 percent and hold it for a few easy runs before going further.\n\n## Start at your own number, not a target\n\nCount your right foot for 30 seconds on a flat, steady stretch and multiply by four. The [cadence guide](/rundown/how-to-find-your-running-cadence) covers the count in full. Our [cadence by pace chart](/rundown/running-cadence-by-pace-chart) gives the average for comparison: 162 steps a minute at a 10:00 mile, 168 at 8:00.\n\nSet the metronome to your count first and run a mile with it. This shows whether the click feels natural before you change anything.\n\n## A 5 percent change is the first step\n\nThe best-known study is Heiderscheit and colleagues, 2011, in Medicine & Science in Sports & Exercise. It had 45 recreational runners on a treadmill at a fixed speed, using a metronome to set step rate at 5 and 10 percent above and below their preferred rate. The runners were measured in a lab, so the results do not prove anything about injury outdoors.\n\nA 2024 trial in the International Journal of Sports Physical Therapy set runners' cadence 5 to 10 percent above baseline with a metronome. They held it without a rise in heart rate or perceived effort.\n\n- Count 165: try 173.\n- Count 170: try 179.\n- Count 180: try 189.\n\nStay at the new number for two or three easy runs before adding more.\n\n## A click holds the number better than songs\n\nA song at 170 BPM holds 170 only until it ends, and the next track may sit at 160 or 175. A metronome stays fixed for the whole run. That makes it the better tool for cadence work, and music the better tool for energy.\n\nIf you want songs at a steady BPM, the [Music Finder](/tools/music) returns tracks near any cadence, such as the [170 BPM page](/music/bpm/170).\n\n## How to use one on a run\n\n- Use it on easy runs, 10 to 15 minutes at a time, then switch off.\n- Put one earbud in at low volume so the click does not mask traffic. Our [headphone safety guide](/rundown/running-with-headphones-safely) has the rules.\n- Skip it on hills, where effort sets cadence. See [hill running music](/rundown/hill-running-music-when-to-ignore-the-beat).\n- Skip it on race day. Pace comes from effort and the [pace calculator](/tools/pace-calculator), not a click."
+    },
+    {
+      "slug": "nike-vomero-18-vs-vomero-plus",
+      "title": "Nike Vomero 18 vs Vomero Plus: What the Extra $30 Buys",
+      "excerpt": "The Vomero Plus costs $30 more and weighs 0.4 oz less. Stack and drop are identical, so the Vomero 18 is the better buy unless you want the softest ZoomX ride.",
+      "tags": [
+        "shoes"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-13T11:10:00Z",
+      "photo": "muddy-trail-shoe",
+      "body": "**Short answer:** Buy the Vomero 18 at $150 unless you want the softest, lightest Vomero. The Vomero Plus is $180, 0.4 oz lighter in the men's version, and has the same 46 mm stack and 10 mm drop.\n\n## The specs match except price and weight\n\n- [Nike Vomero 18](/shoes/nike-vomero-18): $150, 10.5 oz (men's), 9.2 oz (women's), 46 mm stack, 10 mm drop. Released February 2025.\n- [Nike Vomero Plus](/shoes/nike-vomero-plus): $180, 10.1 oz (men's), 8.9 oz (women's), 46 mm stack, 10 mm drop. Released July 2025.\n\nBoth are neutral, max-cushion road shoes for daily training, long runs and recovery runs. The gap is $30, 0.4 oz for men and 0.3 oz for women. Our [comparison page](/shoes/compare/nike-vomero-18-vs-nike-vomero-plus) lists every field side by side.\n\n## The foam is the real difference\n\nThe Vomero 18 stacks soft ZoomX over a firmer ReactX base. Our data lists that pairing as soft yet stable, with excellent cushioning for the price.\n\nThe Vomero Plus uses ZoomX through the full midsole. Our data calls it the softest and bounciest shoe in the Vomero family, and lists a lighter weight and great long-run comfort as pros.\n\n## The Plus gives up some stability and durability\n\nThe listed cons for the Plus are a soft platform that can feel unstable in corners and ZoomX durability that is only average. The Vomero 18's listed cons are weight and too much shoe for speed work.\n\nMileage matters here. A shoe that costs $30 more and wears out sooner costs more per mile, and our guide on [how long running shoes last](/rundown/how-long-do-running-shoes-last) explains how to track that.\n\n## Pick by what you want from the shoe\n\n- Easy miles, recovery days and a lower price: Vomero 18.\n- A steadier ride for heavier runners: Vomero 18. See [shoes for heavier runners](/rundown/running-shoes-for-heavier-runners).\n- The softest long-run shoe in the line, with a lighter feel: Vomero Plus.\n- Speed work: neither. Both are listed as too much shoe or too soft for it, and the [lightweight trainers guide](/rundown/lightweight-trainers-for-faster-days) covers the alternatives.\n\n## Check fit before you decide\n\nSpecs this close mean fit and feel decide it. Try both in the sock you run in if you can, or buy online with a return window. The [shoe selector](/tools/shoe-selector) ranks both against your pace and foot, and the [max cushion guide](/rundown/max-cushion-running-shoes-who-they-help) explains who benefits from this much stack."
+    },
     {
       "slug": "coffee-before-running",
       "title": "Coffee Before Running: How Much and How Long Before",
