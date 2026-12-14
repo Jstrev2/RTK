@@ -197,7 +197,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] running-on-an-empty-stomach: Running on an empty stomach | nutrition, training | fasted easy runs, what the studies found, when to eat first | 650/mo across wordings
 - [x] coffee-before-running: Coffee before running | fueling | how long before, how much, and the stomach question | 390/mo
 - [x] do-you-need-electrolytes-on-a-one-hour-run (already covered, skipped): Salt tablets for running: do you need them | fueling | sweat rate and sodium; link the tablet table and the sweat-rate guide | 320/mo
-- [ ] Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data; link /fuel/best/cheapest-gels | 50/mo
+- [x] cheapest-gels-per-25-grams-of-carbs: Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data; link /fuel/best/cheapest-gels | 50/mo
 - [ ] How to carry gels while running | fueling, gear | belts, shorts pockets and vest flasks; link the gel table for packet sizes | 700/mo
 - [ ] What to drink during a half marathon | fueling, race-day | water, drink mix or both, with carbs per bottle from our drink-mix data | 600/mo
 - [ ] How long does a gel take to work | fueling | absorption time from named studies and what that means for timing; link the gel timing guide | 450/mo
@@ -209,7 +209,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] marathon-pace-for-a-3-30-finish: Marathon pace for a 3:30 finish | race-day, training | 8:00 pace and the splits from the pace calculator
 - [x] how-many-miles-is-a-5k: How many miles is a 5K, and how long it takes to run one | beginners, race-day | 3.1 miles; finish times by pace from /pace-chart/5k | 137,400/mo (135,000 plus 2,400 for "how long does it take to run a 5k")
 - [x] how-to-start-running: How to start running | beginners, training | the first two weeks, run-walk, how often, the shoes question; link the Shoe Finder | 74,000/mo
-- [ ] How many miles is a 10K, and how long it takes | beginners, race-day | 6.2 miles; finish times by pace from /pace-chart/10k | 50,400/mo across wordings
+- [x] how-many-miles-is-a-10k: How many miles is a 10K, and how long it takes | beginners, race-day | 6.2 miles; finish times by pace from /pace-chart/10k | 50,400/mo across wordings
 - [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions | 27,100/mo for "couch to 5k plan"
 - [ ] Average mile time, and what counts as a good one | beginners, training | from named sources; by age, sex and fitness; answers "is a 10 minute mile good" too | 23,700/mo across wordings (average mile time 9,900, average time to run a mile 6,600, average mile time for men 2,900, good mile time 3,800)
 - [ ] Boston qualifying times and the pace each one takes | race-day | the BAA standards by age from the BAA's own page, and the per-mile pace for each; link the marathon goal pages such as /pace-chart/marathon/3-30 | 22,200/mo for "boston marathon qualifying times"
