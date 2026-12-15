@@ -100,7 +100,7 @@ export function applyFilters(shoes: ShoeCard[], filters: GridFilters): ShoeCard[
     if (filters.cushion && shoe.cushion !== filters.cushion) return false;
     if (filters.support === "neutral" && shoe.support !== "neutral") return false;
     if (filters.support === "support" && shoe.support === "neutral") return false;
-    if (filters.wide && !["wide", "extra_wide"].includes(shoe.toeBox)) return false;
+    if (filters.wide && !shoe.wideOption && !["wide", "extra_wide"].includes(shoe.toeBox)) return false;
     if (filters.max && (!shoe.price || shoe.price > filters.max)) return false;
     if (filters.brand && shoe.brand !== filters.brand) return false;
     return true;

@@ -235,11 +235,53 @@
 }
 
 .finder-results {
+  min-width: 0;
   margin-top: 30px;
 }
 
 .finder-results .bib-grid {
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.finder-compare {
+  margin: 22px 0 14px;
+}
+.finder-compare summary {
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 800;
+  padding-block: 10px;
+}
+.finder-compare .table-wrap {
+  overflow-x: auto;
+  padding: 4px 3px 12px;
+}
+.finder-compare .vs-table {
+  overflow: visible;
+}
+.finder-compare .vs-table th {
+  min-width: 108px;
+  width: auto;
+}
+.finder-compare .vs-table th:first-child {
+  position: sticky;
+  left: 0;
+  background: var(--paper);
+  min-width: 84px;
+}
+
+@media (max-width: 480px) {
+  .finder-compare .vs-table :is(th, td) {
+    padding: 10px 5px;
+    font-size: .78rem;
+    overflow-wrap: anywhere;
+  }
+  .finder-compare .vs-table th { min-width: 98px; }
+  .finder-compare .vs-table th:first-child {
+    min-width: 80px;
+    font-size: .72rem;
+    overflow-wrap: normal;
+  }
 }
 
 .finder-more {

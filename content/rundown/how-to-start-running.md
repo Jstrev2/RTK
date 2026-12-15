@@ -30,7 +30,7 @@ Buist and colleagues tested pacing in 2008 in the British Journal of Sports Medi
 
 ## Shoes are the one purchase worth making
 
-Any comfortable trainer works for the first two weeks. If you are buying, a neutral daily trainer that fits is the safe pick. The [Nike Winflo 12](/shoes/nike-winflo-12) is $110 and 9.7 oz, and the [Brooks Ghost 18](/shoes/brooks-ghost-18) is $150 and 9.8 oz.
+Any comfortable trainer works for the first two weeks. If you are buying, a neutral daily trainer that fits is the safe pick. The [Nike Winflo 12](/shoes/nike-winflo-12) is $110 and 11.4 oz in a men's US 10, and the [Brooks Ghost 18](/shoes/brooks-ghost-18) is $150 and 10.2 oz.
 
 The [Shoe Finder](/tools/shoe-selector) narrows the list by your foot and budget.
 

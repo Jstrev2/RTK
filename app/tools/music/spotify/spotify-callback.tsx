@@ -1,80 +1,63 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
-import { finishSpotifySave, SpotifyRefused, type SaveResult } from "@/lib/music/spotify-export";
+import { finishSpotifySave, SpotifySaveError, type SaveResult } from "@/lib/music/spotify-export";
 import { trackEvent } from "@/lib/analytics";
 
-type State = { kind: "working" } | { kind: "done"; result: SaveResult } | { kind: "refused" } | { kind: "error"; message: string };
-
 export default function SpotifyCallback() {
-  const [state, setState] = useState<State>({ kind: "working" });
+  const [result, setResult] = useState<SaveResult | SpotifySaveError | null>(null);
   const started = useRef(false);
-
   useEffect(() => {
     if (started.current) return;
     started.current = true;
-    finishSpotifySave(new URLSearchParams(window.location.search))
-      .then((result) => {
-        if (!result.added) {
-          trackEvent("music_spotify_failed", { reason: "empty" });
-          setState({ kind: "error", message: "Spotify created an empty playlist. Go back and copy the song links instead." });
-          return;
-        }
-        setState({ kind: "done", result });
-        trackEvent("music_spotify_saved", { tracks: result.added });
-      })
-      .catch((error: unknown) => {
-        trackEvent("music_spotify_failed", { reason: error instanceof SpotifyRefused ? "refused" : "error" });
-        if (error instanceof SpotifyRefused) setState({ kind: "refused" });
-        else setState({ kind: "error", message: (error as Error).message });
-      });
+    const search = new URLSearchParams(window.location.search);
+    window.history.replaceState(window.history.state, "", window.location.pathname);
+    finishSpotifySave(search).then(saved => {
+      trackEvent("music_spotify_saved", { tracks: saved.added, skipped: saved.missing.length });
+      setResult(saved);
+    }).catch(error => {
+      const failed = error instanceof SpotifySaveError ? error : new SpotifySaveError("network");
+      trackEvent("music_spotify_failed", { reason: failed.reason });
+      setResult(failed);
+    });
   }, []);
 
+  const error = result instanceof SpotifySaveError;
   return (
-    <div className="container" style={{ padding: "64px 0 96px", maxWidth: 720 }}>
+    <div className="container" style={{ paddingBlock: "64px 96px", maxWidth: 720 }} aria-live="polite">
       <span className="eyebrow">Music Finder</span>
-      {state.kind === "working" && (
+      {!result ? (
         <>
-          <h1>Saving to Spotify...</h1>
-          <p className="page-hero-sub">Making the playlist and adding your songs. This takes a few seconds.</p>
+          <h1>Saving to Spotify…</h1>
+          <p className="page-hero-sub">Matching songs, then adding them to a private playlist in order.</p>
         </>
-      )}
-      {state.kind === "done" && (
+      ) : (
         <>
-          <h1>It&apos;s in your Spotify.</h1>
-          <p className="page-hero-sub">
-            &quot;{state.result.name}&quot; is saved as a private playlist with {state.result.added} songs.
-          </p>
-          <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-            <a className="btn btn-flare" href={state.result.url} target="_blank" rel="noreferrer">
-              Open in Spotify
+          {error ? (
+            <>
+              <h1>{result.reason === "cancelled" ? "Save cancelled" : result.url ? "Check your playlist" : "Spotify save paused"}</h1>
+              <p className="page-hero-sub">{result.message}</p>
+              {result.url && <p>Spotify confirmed {result.added} tracks.</p>}
+            </>
+          ) : (
+            <>
+              <h1>Saved to Spotify</h1>
+              <p className="page-hero-sub">“{result.name}” is a private playlist with {result.added} {result.added === 1 ? "song" : "songs"}.</p>
+              {!!result.missing.length && (
+                <details open>
+                  <summary>{result.missing.length} unmatched {result.missing.length === 1 ? "song" : "songs"} stayed in the original mix</summary>
+                  <ul>{result.missing.map((song, i) => <li key={i}>{song}</li>)}</ul>
+                </details>
+              )}
+            </>
+          )}
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
+            {result.url && <a className="btn btn-flare" href={result.url} target="_blank" rel="noreferrer">Open in Spotify</a>}
+            <a className={result.url ? "btn btn-ghost" : "btn btn-flare"}
+              href={"/tools/music" + (error && result.mix ? "?export=copy" : "") + result.mix}>
+              {result.mix ? "Back to this mix" : "Back to Music Finder"}
             </a>
-            <Link className="btn btn-ghost" href="/tools/music">
-              Back to the Music Finder
-            </Link>
           </div>
-        </>
-      )}
-      {state.kind === "refused" && (
-        <>
-          <h1>Spotify said not yet.</h1>
-          <p className="page-hero-sub">
-            Spotify only lets a short list of accounts use new apps while they wait for review, and yours isn&apos;t on it yet. Your
-            playlist is still there: copy the links and paste them into an empty Spotify playlist on a computer, or open each song.
-          </p>
-          <Link className="btn btn-flare" href="/tools/music?export=copy">
-            Back to my playlist
-          </Link>
-        </>
-      )}
-      {state.kind === "error" && (
-        <>
-          <h1>That didn&apos;t work.</h1>
-          <p className="page-hero-sub">{state.message}</p>
-          <Link className="btn btn-flare" href="/tools/music?export=copy">
-            Back to my playlist
-          </Link>
         </>
       )}
     </div>

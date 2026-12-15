@@ -21,7 +21,7 @@ It is not the most stable platform. Runners who want a planted feel should choos
 
 ## More cushion, softer foam or a lower price
 
-- [Nike Vomero 18](/shoes/nike-vomero-18): $150, 10.5 oz, 46 mm stack, 10 mm drop. Taller and softer, heavier.
+- [Nike Vomero 18](/shoes/nike-vomero-18): $155, 11.5 oz in a men's US 10, 46 mm stack, 10 mm drop. Taller and softer, heavier.
 - Saucony Triumph 24: $170, 9.7 oz, 37 mm stack, 10 mm drop. Plush PEBA foam, a higher price.
 - ASICS Gel-Nimbus 28: $165, 10.6 oz, 43 mm stack, 8 mm drop. Plush and durable, a heavy shoe.
 - [Saucony Procyon Max](/shoes/saucony-procyon-max): $120, 10.7 oz, 38 mm stack, 6 mm drop. Max cushion on a budget, stable and broad.

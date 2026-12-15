@@ -50,9 +50,12 @@ export default async function ShoeFinderPage({
             how popular they are with runners, with newer versions first, and we show one version per model.
           </p>
           <p>
-            A budget is a limit: every shoe shown lists at that price or less. If nothing with the feel you picked fits
-            it, the feel varies before the price does, and if nothing fits at all we tell you what the closest costs and
-            leave raising it to you.
+            More room includes roomy toe boxes and models with a separate Wide version. When the result says Wide,
+            select that width at checkout. Older models may be hard to find in your size.
+          </p>
+          <p>
+            Each pick stays within your budget at its US list price. If a different feel opens up a match, we say so.
+            Only you can raise the budget.
           </p>
         </details>
       </section>

@@ -27,7 +27,7 @@ The plush Brooks is the Glycerin 23 at $165 and 10.6 oz, with an 8 mm drop. Stab
 
 ## Hoka is the tallest and softest
 
-The Clifton 11 stands 42 mm tall with a rocker shape, and the Bondi 9 goes to 43 mm at $170 and 10.6 oz. Hoka drops are lower: 8 mm on the Clifton and 5 mm on the Bondi.
+The Clifton 11 stands 42 mm tall with a rocker shape, and the Bondi 9 goes to 43 mm at $175 and 10.6 oz. Hoka drops are lower: 8 mm on the Clifton and 5 mm on the Bondi.
 
 The cost is versatility. Both are heavy and sluggish above easy pace. The lighter Hoka is the [Mach 7](/shoes/hoka-mach-7) at $145 and 8.3 oz, a daily trainer that handles tempo runs.
 

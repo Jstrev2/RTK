@@ -96,7 +96,7 @@ export default function ShoeGrid({ shoes, initial }: { shoes: ShoeCard[]; initia
           ))}
           <span className="chip-gap" aria-hidden="true" />
           <Chip on={filters.wide} onClick={() => set({ wide: !filters.wide })}>
-            Wide toe box
+            Roomy toe box or Wide option
           </Chip>
           <span className="chip-gap" aria-hidden="true" />
           {prices.map((price) => (

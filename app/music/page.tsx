@@ -13,7 +13,7 @@ export const revalidate = 86400;
 export const metadata = pageMetadata({
   title: "Running Songs by Pace, Run and BPM",
   description:
-    "Popular songs matched to your running stride. Browse by pace or the kind of run, search any song for its BPM, or build a playlist that saves to Spotify.",
+    "Popular songs matched to your running stride. Browse by pace or the kind of run, search any song for its BPM, or save and share your own running mix.",
   path: "/music"
 });
 

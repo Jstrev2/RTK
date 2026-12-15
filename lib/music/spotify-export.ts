@@ -1,163 +1,189 @@
-/*
- * "Save to Spotify" from the browser: Spotify's Authorization Code flow with
- * PKCE (no server secret involved). The playlist waits in sessionStorage
- * while the runner signs in to Spotify, then /tools/music/spotify finishes.
- *
- * Spotify keeps apps in development mode limited to allow-listed accounts. A
- * 403 from any step means this account isn't on the list yet; the finder then
- * offers the copy-and-open fallback.
- */
-
+// Spotify Authorization Code with PKCE. Only the in-flight mix and verifier
+// survive the redirect. Never persist tokens or ask to edit public playlists.
 export type PendingPlaylist = {
   name: string;
   description: string;
-  /** Spotify id when we know it; otherwise the song is looked up on Spotify after sign-in. */
   tracks: { id: string | null; title: string; artist: string }[];
+  mix: string;
 };
 
-type Pending = { verifier: string; state: string; clientId: string; redirectUri: string; playlist: PendingPlaylist };
+type Pending = {
+  verifier: string;
+  state: string;
+  clientId: string;
+  redirectUri: string;
+  created: number;
+  playlist: PendingPlaylist;
+};
 
 const KEY = "rtk-spotify-save";
-const SCOPES = "playlist-modify-private playlist-modify-public";
+const TTL = 15 * 60 * 1000;
+const validId = (id: unknown): id is string => typeof id === "string" && /^[A-Za-z0-9]{22}$/.test(id);
 
-/** The two redirect addresses registered with Spotify. */
-export const spotifyRedirectUri = () =>
-  typeof window !== "undefined" && window.location.origin === "http://127.0.0.1:3202"
-    ? "http://127.0.0.1:3202/tools/music/spotify"
-    : "https://runnertoolkit.com/tools/music/spotify";
+export function spotifyRedirectUri() {
+  const origin = window.location.origin;
+  if (origin !== "http://127.0.0.1:3202" && origin !== "https://runnertoolkit.com") return null;
+  return origin + "/tools/music/spotify";
+}
 
 const base64url = (bytes: Uint8Array) =>
-  btoa(String.fromCharCode(...bytes))
-    .replace(/\+/g, "-")
-    .replace(/\//g, "_")
-    .replace(/=+$/, "");
+  btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 
-const randomString = (length: number) => {
-  const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
-  const values = crypto.getRandomValues(new Uint8Array(length));
-  return Array.from(values, (v) => chars[v % chars.length]).join("");
-};
+const random = (size: number) => base64url(crypto.getRandomValues(new Uint8Array(size)));
 
 export async function startSpotifySave(clientId: string, playlist: PendingPlaylist) {
-  const verifier = randomString(64);
-  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier));
-  const challenge = base64url(new Uint8Array(digest));
-  const state = randomString(16);
   const redirectUri = spotifyRedirectUri();
-  const pending: Pending = { verifier, state, clientId, redirectUri, playlist };
+  if (!redirectUri || !clientId || !playlist.tracks.length) throw new Error("Spotify export unavailable here.");
+  const verifier = random(48);
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier));
+  const state = random(24);
+  const pending: Pending = { verifier, state, clientId, redirectUri, playlist, created: Date.now() };
   sessionStorage.setItem(KEY, JSON.stringify(pending));
-  // Also keep it across tabs for the browsers that open the callback in a new one.
   try {
+    // Some mobile browsers return to a different tab.
     localStorage.setItem(KEY, JSON.stringify(pending));
-  } catch {
-    /* private mode */
-  }
+  } catch { /* The same tab can still finish. */ }
   const params = new URLSearchParams({
-    client_id: clientId,
-    response_type: "code",
-    redirect_uri: redirectUri,
-    scope: SCOPES,
-    code_challenge_method: "S256",
-    code_challenge: challenge,
-    state
+    client_id: clientId, response_type: "code", redirect_uri: redirectUri,
+    scope: "playlist-modify-private", code_challenge_method: "S256",
+    code_challenge: base64url(new Uint8Array(digest)), state
   });
   window.location.assign(`https://accounts.spotify.com/authorize?${params}`);
 }
 
-export class SpotifyRefused extends Error {}
+function takePending(state: string | null) {
+  if (!state) return;
+  let found: Pending | undefined;
+  for (const store of ["sessionStorage", "localStorage"] as const) {
+    try {
+      const pending = JSON.parse(window[store].getItem(KEY) || "null") as Pending | null;
+      if (!pending) continue;
+      if (!pending.created || Date.now() - pending.created > TTL) {
+        window[store].removeItem(KEY);
+        continue;
+      }
+      if (pending.state !== state || pending.redirectUri !== spotifyRedirectUri()) continue;
+      window[store].removeItem(KEY);
+      found ??= pending;
+    } catch { /* Storage may be unavailable in private browsing. */ }
+  }
+  return found;
+}
 
-const api = async (token: string, path: string, init: RequestInit = {}) => {
-  const response = await fetch(`https://api.spotify.com/v1${path}`, {
-    ...init,
-    headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", ...(init.headers ?? {}) }
-  });
-  if (response.status === 403) throw new SpotifyRefused("Spotify refused this account");
-  return response;
+type Failure = "expired" | "cancelled" | "refused" | "busy" | "signin" | "unmatched" | "create" | "items" | "network";
+const messages: Record<Failure, string> = {
+  expired: "This sign-in has expired or belongs to another tab. Start again from your playlist.",
+  cancelled: "Spotify sign-in was cancelled. Your mix is still available here.",
+  refused: "Spotify didn’t allow this request. You can still save the mix here or copy the song list.",
+  busy: "Spotify is handling too many requests. Try again later or copy the song list.",
+  signin: "Spotify couldn’t complete sign-in. Start again from your playlist.",
+  unmatched: "We couldn’t match these songs on Spotify. No playlist was created.",
+  create: "Spotify couldn’t confirm playlist creation. Check your library before trying again.",
+  items: "Spotify created the playlist but couldn’t confirm all the songs. Check it before trying again.",
+  network: "The Spotify connection was interrupted. Check your library before trying again."
 };
 
-export type SaveResult = { url: string; name: string; added: number };
+export class SpotifySaveError extends Error {
+  reason: Failure;
+  mix: string;
+  url: string;
+  added: number;
+  constructor(reason: Failure, mix = "", url = "", added = 0) {
+    super(messages[reason]);
+    this.reason = reason;
+    this.mix = mix;
+    this.url = url;
+    this.added = added;
+  }
+}
 
-/** Finish the save on the callback page. */
+export type SaveResult = { url: string; name: string; added: number; missing: string[]; mix: string };
+
+type Match = { id?: string; name?: string; artists?: { name: string }[]; is_playable?: boolean };
+const normalized = (s: string) => s.normalize("NFKD").toLowerCase().replace(/\p{M}|[^\p{L}\p{N}]/gu, "");
+const titleKey = (s: string) => normalized(s.replace(/\s*[([]feat\.?\s+.*?[)\]]/gi, ""));
+const clean = (s: string) => s.replace(/["\r\n]/g, " ").trim().slice(0, 120);
+
+// Reject covers, karaoke versions and alternate mixes instead of trusting
+// the first search result. Uncertain matches stay in the copyable list.
+function matchTrack(items: Match[], track: PendingPlaylist["tracks"][number]) {
+  const title = titleKey(track.title);
+  const artist = normalized(track.artist);
+  if (!title || !artist) return;
+  return items.find(item =>
+    validId(item?.id) && item.is_playable !== false &&
+    titleKey(item.name ?? "") === title &&
+    (item.artists?.some(a => normalized(a.name) === artist) ||
+      normalized(item.artists?.map(a => a.name).join(" ") ?? "") === artist)
+  )?.id;
+}
+
 export async function finishSpotifySave(search: URLSearchParams): Promise<SaveResult> {
-  const raw = sessionStorage.getItem(KEY) ?? localStorage.getItem(KEY);
-  if (!raw) throw new Error("This sign-in has expired. Go back and press Save to Spotify again.");
-  const pending = JSON.parse(raw) as Pending;
-  const clear = () => {
-    sessionStorage.removeItem(KEY);
-    try {
-      localStorage.removeItem(KEY);
-    } catch {
-      /* ignore */
-    }
-  };
-
-  const error = search.get("error");
-  if (error) {
-    clear();
-    if (error === "access_denied") throw new Error("Spotify sign-in was cancelled.");
-    throw new SpotifyRefused(error);
-  }
-  if (search.get("state") !== pending.state) throw new Error("This sign-in doesn't match the playlist. Go back and try again.");
-
-  const tokenResponse = await fetch("https://accounts.spotify.com/api/token", {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({
-      grant_type: "authorization_code",
-      code: search.get("code") ?? "",
-      redirect_uri: pending.redirectUri,
-      client_id: pending.clientId,
-      code_verifier: pending.verifier
-    })
-  });
-  const token = (await tokenResponse.json().catch(() => null)) as { access_token?: string; error?: string } | null;
-  if (!token?.access_token) {
-    clear();
-    if (tokenResponse.status === 403 || tokenResponse.status === 400) throw new SpotifyRefused(token?.error ?? "token refused");
-    throw new Error("Spotify didn't finish the sign-in. Try again.");
-  }
-  const access = token.access_token;
-
-  const me = await api(access, "/me");
-  if (!me.ok) throw new SpotifyRefused("profile refused");
-  const profile = (await me.json()) as { id: string };
-
-  const body = JSON.stringify({ name: pending.playlist.name, description: pending.playlist.description, public: false });
-  let created = await api(access, "/me/playlists", { method: "POST", body });
-  if (created.status === 404 || created.status === 405) {
-    created = await api(access, `/users/${encodeURIComponent(profile.id)}/playlists`, { method: "POST", body });
-  }
-  if (!created.ok) throw new Error(`Spotify couldn't create the playlist (${created.status}).`);
-  const playlist = (await created.json()) as { id: string; external_urls?: { spotify?: string } };
-
-  // Songs we have no Spotify id for yet: search Spotify as the runner.
-  const all: string[] = [];
-  for (const track of pending.playlist.tracks) {
-    if (track.id) {
-      all.push(`spotify:track:${track.id}`);
-      continue;
-    }
-    const q = encodeURIComponent(`track:${track.title.replace(/\s*[([].*?[)\]]/g, "")} artist:${track.artist}`);
-    const found = await api(access, `/search?type=track&limit=1&q=${q}`);
-    if (!found.ok) continue;
-    const item = ((await found.json()) as { tracks?: { items?: { uri: string }[] } }).tracks?.items?.[0];
-    if (item) all.push(item.uri);
-  }
-
+  const pending = takePending(search.get("state"));
+  if (!pending) throw new SpotifySaveError("expired");
+  const { playlist, clientId, redirectUri, verifier } = pending;
+  let url = "";
   let added = 0;
-  for (let i = 0; i < all.length; i += 100) {
-    const uris = all.slice(i, i + 100);
-    let response = await api(access, `/playlists/${playlist.id}/items`, { method: "POST", body: JSON.stringify({ uris }) });
-    if (response.status === 404 || response.status === 405) {
-      response = await api(access, `/playlists/${playlist.id}/tracks`, { method: "POST", body: JSON.stringify({ uris }) });
+  const failure = (reason: Failure) => new SpotifySaveError(reason, playlist.mix, url, added);
+  const code = search.get("code");
+  if (search.get("error") === "access_denied") throw failure("cancelled");
+  if (!code || search.has("error")) throw failure("signin");
+  try {
+    const auth = await fetch("https://accounts.spotify.com/api/token", {
+      method: "POST", signal: AbortSignal.timeout(20000),
+      body: new URLSearchParams({
+        grant_type: "authorization_code", code, redirect_uri: redirectUri,
+        client_id: clientId, code_verifier: verifier
+      })
+    });
+    if (auth.status === 429) throw failure("busy");
+    if (!auth.ok) throw failure(auth.status === 403 ? "refused" : "signin");
+    const { access_token: token } = await auth.json();
+    if (!token) throw failure("signin");
+    const api = async (path: string, body?: object) => {
+      const response = await fetch("https://api.spotify.com/v1" + path, {
+        method: body ? "POST" : "GET",
+        headers: { Authorization: `Bearer ${token}`, ...(body ? { "Content-Type": "application/json" } : {}) },
+        body: body ? JSON.stringify(body) : undefined,
+        signal: AbortSignal.timeout(20000)
+      });
+      if (response.status === 429) throw failure("busy");
+      if (response.status === 403) throw failure("refused");
+      if (response.status === 401) throw failure("signin");
+      return response;
+    };
+
+    const uris: string[] = [];
+    const missing: string[] = [];
+    for (const track of playlist.tracks) {
+      let id = track.id;
+      if (!validId(id)) {
+        const q = new URLSearchParams({ type: "track", limit: "5", q: `track:"${clean(track.title)}" artist:"${clean(track.artist)}"` });
+        const found = await api("/search?" + q);
+        if (!found.ok) throw failure("network");
+        const data = await found.json();
+        id = matchTrack(data.tracks?.items ?? [], track) ?? null;
+      }
+      if (id) uris.push("spotify:track:" + id);
+      else missing.push(track.title + " · " + track.artist);
     }
-    if (!response.ok) throw new Error(`Spotify made the playlist but wouldn't add the songs (${response.status}).`);
-    added += uris.length;
+    if (!uris.length) throw failure("unmatched");
+
+    const created = await api("/me/playlists", { name: playlist.name, description: playlist.description, public: false });
+    if (!created.ok) throw failure("create");
+    const { id } = await created.json();
+    if (!validId(id)) throw failure("create");
+    url = "https://open.spotify.com/playlist/" + id;
+    for (let i = 0; i < uris.length; i += 100) {
+      const batch = uris.slice(i, i + 100);
+      const result = await api(`/playlists/${id}/items`, { uris: batch });
+      if (!result.ok) throw failure("items");
+      added += batch.length;
+    }
+    return { url, name: playlist.name, added, missing, mix: playlist.mix };
+  } catch (error) {
+    if (url) throw failure("items");
+    if (error instanceof SpotifySaveError) throw error;
+    throw failure("network");
   }
-  clear();
-  return {
-    url: playlist.external_urls?.spotify ?? `https://open.spotify.com/playlist/${playlist.id}`,
-    name: pending.playlist.name,
-    added
-  };
 }

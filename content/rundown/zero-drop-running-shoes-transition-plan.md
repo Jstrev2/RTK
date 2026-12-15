@@ -21,7 +21,7 @@ A thin shoe adds two changes at once: less drop and less foam. These are the zer
 
 - [Altra Torin 9](/shoes/altra-torin-9): $150, 10.1 oz, 30 mm. Our notes call it an "easy transition shoe into zero drop".
 - [Topo Magnifly 5](/shoes/topo-athletic-magnifly-5): $140, 9.6 oz, 30 mm. Cushioned, with a wide toe box.
-- [Altra Escalante 5](/shoes/altra-escalante-5): $130, 9.2 oz, 24 mm. Thin, "too thin for high mileage", so a later purchase.
+- [Altra Escalante 5](/shoes/altra-escalante-5): $140, 9.7 oz, 24 mm. Thin, "too thin for high mileage", so a later purchase.
 
 ## Ramp over 6 to 8 weeks
 

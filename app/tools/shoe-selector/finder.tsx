@@ -1,10 +1,10 @@
 "use client";
 
+import { SUPPORT_LABEL, CUSHION_LABEL, modelName, type ShoeCard } from "@/lib/shoe-catalog";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import ShoeBib from "@/components/shoe-bib";
 import { trackEvent } from "@/lib/analytics";
-import type { ShoeCard } from "@/lib/shoe-catalog";
 import { FINDER_BUDGETS, runFinder, type FinderAnswers } from "@/lib/shoe-finder";
 
 const RUNS = [
@@ -26,6 +26,16 @@ const FEET = [
   { id: "support", label: "Support", hint: "Feet roll in, flat feet" },
   { id: "wide", label: "More room", hint: "Wide feet, bunions" }
 ] as const;
+
+const comparisonRows: [string, (shoe: ShoeCard) => string][] = [
+  ["List price", s => s.price ? `$${s.price}` : "Varies"],
+  ["Cushion", s => CUSHION_LABEL[s.cushion]],
+  ["Support", s => SUPPORT_LABEL[s.support]],
+  ["Toe box", s => s.wideOption ? "Select Wide for more room" : s.toeBox === "extra_wide" ? "Extra wide" : s.toeBox.charAt(0).toUpperCase() + s.toeBox.slice(1)],
+  ["Drop", s => s.drop == null ? "Unknown" : s.drop + " mm"],
+  ["Heel stack", s => s.stack ? s.stack + " mm" : "Unknown"],
+  ["Men’s weight", s => s.weight ? s.weight + " oz" : "Unknown"]
+];
 
 const BUDGETS = [0, ...FINDER_BUDGETS];
 
@@ -160,6 +170,30 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
                 <ShoeBib key={pick.shoe.id} shoe={pick.shoe} number={i + 1} badge={pick.badge} reason={pick.reason} eager />
               ))}
             </div>
+            {count > 1 && (
+              <details className="finder-compare" onToggle={e => {
+                if (e.currentTarget.open) trackEvent("shoe_finder_compare");
+              }}>
+                <summary>Compare these {count} shoes</summary>
+                <div className="table-wrap" tabIndex={0} role="region" aria-label="Shoe comparison">
+                  <table className="vs-table">
+                    <thead><tr>
+                      <th scope="col">Model</th>
+                      {result.picks.map(({shoe}) => <th scope="col" key={shoe.id}><Link className="text-link" href={`/shoes/${shoe.id}`}>{shoe.brand} {modelName(shoe)}</Link></th>)}
+                    </tr></thead>
+                    <tbody>
+                      {comparisonRows.map(([label, value]) => (
+                        <tr key={label}>
+                          <th scope="row">{label}</th>
+                          {result.picks.map(({shoe}) => <td key={shoe.id}>{value(shoe)}</td>)}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            )}
+            <p className="brand-sub">US catalog prices. Check your size and width on the model page before buying.</p>
             <div className="finder-more">
               {result.total > 3 ? (
                 <Link className="btn btn-flare" href={result.gridHref}>

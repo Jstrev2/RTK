@@ -25,7 +25,7 @@ A shoe that feels almost right on day one feels wrong by mile four. Keep the box
 ## Three first shoes worth buying
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18), $150, 10.2 oz. Neutral, moderate cushion, a durable outsole and wide sizes. It plays it safe: firmer and less bouncy than max-cushion shoes.
-- [Nike Winflo 12](/shoes/nike-winflo-12), $110, 9.7 oz. Firmer foam and a durable outsole. Not built for workouts, which doesn't matter for three easy runs a week.
+- [Nike Winflo 12](/shoes/nike-winflo-12), $110, 11.4 oz in a men's US 10. Firmer foam and a durable outsole. Not built for workouts, which doesn't matter for three easy runs a week.
 - [Hoka Clifton 11](/shoes/hoka-clifton-11), $150, 9.7 oz, 42 mm stack. The soft one, comfortable for walking and standing too. It feels sluggish at faster paces.
 
 Try on the Ghost and the Clifton side by side and buy the one your feet stop noticing. If $150 is too much, the Winflo is the pick, and [our under-$120 guide](/rundown/good-running-shoes-under-120) has four more.

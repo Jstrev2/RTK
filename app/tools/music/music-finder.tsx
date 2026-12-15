@@ -33,7 +33,8 @@ import {
   type Slot
 } from "@/lib/music/shared";
 import { decodeMix, encodeMix } from "@/lib/music/share";
-import { startSpotifySave } from "@/lib/music/spotify-export";
+import MixLibrary from "./mix-library";
+import { startSpotifySave, spotifyRedirectUri } from "@/lib/music/spotify-export";
 import { readStride, useMyStride } from "@/lib/music/my-stride";
 import StridePicker from "@/components/music/stride-picker";
 import styles from "./finder.module.css";
@@ -125,6 +126,10 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
   const [spotifyResults, setFoundTracks] = useState<FoundTrack[]>([]);
   const [spotifyBusy, setSpotifyBusy] = useState("");
   const [shared, setShared] = useState(false);
+  const [exporting, setExporting] = useState(false);
+  const [exportText, setExportText] = useState("");
+  const [exportMessage, setExportMessage] = useState("");
+  const playlistRef = useRef<HTMLElement>(null);
   const [mixUrl, setMixUrl] = useState("");
   const [message, setMessage] = useState("");
   const [playing, setPlaying] = useState<string | null>(null);
@@ -212,7 +217,10 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
       setPanel("library");
       setQuery(q.slice(0, 120));
     }
-    if (params.get("export") === "copy") setMessage("Spotify wouldn't take the playlist directly. Copy the links below and paste them into an empty Spotify playlist on a computer (Ctrl+V or Cmd+V), or open each song.");
+    const returning = params.get("export") === "copy";
+    if (returning) {
+      setMessage("Your original mix is here. Copy the list or keep it in Saved mixes.");
+    }
     if (window.location.hash.startsWith("#mix=")) {
       const incoming = decodeMix(window.location.hash, byId);
       if (incoming) {
@@ -221,7 +229,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
         setShared(true);
         next = { ...DEFAULTS, minutes: Math.max(20, Math.min(120, minutesOf(incoming.mix))) };
         if (incoming.missing) setMessage(`${incoming.missing} tracks are no longer in the library.`);
-        trackEvent("music_mix_open");
+        if (!returning) trackEvent("music_mix_open");
       } else {
         setMessage("This mix link is incomplete or the songs are no longer available. Showing your usual playlist.");
       }
@@ -275,7 +283,16 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
     }
   }, [inputs, phases, ready, shared]);
 
-  useEffect(() => { setMixUrl(""); }, [phases]);
+  useEffect(() => {
+    setMixUrl("");
+    setExportText("");
+    setExportMessage("");
+  }, [phases]);
+  useEffect(() => {
+    if (ready && new URLSearchParams(window.location.search).has("export")) {
+      playlistRef.current?.scrollIntoView({ block: "start" });
+    }
+  }, [ready]);
 
   /* Songs this runner added. */
   useEffect(() => {
@@ -452,37 +469,59 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
       setMixUrl(link);
     }
   };
-  const playlistName = shared ? "Shared mix · Runner Toolkit" : `${RUN_TYPES.find((r) => r.id === inputs.runType)!.label} · ${steps} steps · Runner Toolkit`;
+  const currentHash = useMemo(() => {
+    try {
+      const hash = encodeMix(phases);
+      return hash.length <= 16000 && hash !== "#mix=.." ? hash : "";
+    } catch { return ""; }
+  }, [phases]);
+  const directTracks = allTracks.filter(t => t.song.s);
+  const runName = RUN_TYPES.find((r) => r.id === inputs.runType)!.label;
+  const playlistName = shared ? "Running mix · Runner Toolkit" : `${runName} · ${steps} steps · Runner Toolkit`;
 
   const saveToSpotify = async () => {
-    const tracks = allTracks.map((t) => ({ id: t.song.s, title: t.song.t, artist: t.song.a }));
-    if (!spotifyClientId || !tracks.length) {
-      setMessage("Spotify saving isn't available right now. Copy the links instead.");
+    if (exporting) return;
+    const tracks = allTracks.map(({ song }) => ({ id: song.s, title: song.t, artist: song.a }));
+    if (!spotifyClientId || !spotifyRedirectUri() || !tracks.length) {
+      setExportMessage("Spotify saving isn’t available here. Copy the list or save this mix in your browser.");
       return;
     }
+    setExporting(true);
+    setExportMessage("");
     trackEvent("music_spotify_start", { tracks: tracks.length });
-    await startSpotifySave(spotifyClientId, {
-      name: playlistName,
-      description: shared ? "Shared at runnertoolkit.com/tools/music" : `${inputs.minutes} minutes at about ${steps} steps a minute. Built at runnertoolkit.com/tools/music`,
-      tracks
-    });
+    try {
+      await startSpotifySave(spotifyClientId, {
+        name: playlistName,
+        description: "Built at runnertoolkit.com/tools/music",
+        mix: currentHash,
+        tracks
+      });
+    } catch {
+      setExporting(false);
+      setExportMessage("Couldn’t start Spotify sign-in. Allow browser storage or copy the song list.");
+    }
   };
 
+  useEffect(() => {
+    const reset = () => setExporting(false);
+    window.addEventListener("pageshow", reset);
+    return () => window.removeEventListener("pageshow", reset);
+  }, []);
+
   const copy = async (kind: "list" | "links") => {
-    const text =
-      kind === "links"
-        ? allTracks.map((t) => spotifyLink(t.song)).join("\n")
-        : allTracks.map((t, i) => `${i + 1}. ${t.song.t} - ${t.song.a} (${t.song.b} BPM)`).join("\n");
+    const text = kind === "links"
+      ? directTracks.map(t => spotifyLink(t.song)).join("\n")
+      : allTracks.map((t, i) => `${i + 1}. ${t.song.t} - ${t.song.a} (${t.song.b} BPM)`).join("\n");
     try {
       await navigator.clipboard.writeText(text);
-      setMessage(
-        kind === "links"
-          ? "Copied. In Spotify on a computer, make a new playlist, click into it and paste (Ctrl+V or Cmd+V): every song drops in."
-          : "Copied the song list."
-      );
+      setExportText("");
+      setExportMessage(kind === "links"
+        ? `Copied ${directTracks.length} of ${allTracks.length} Spotify links. Paste into a playlist in the Spotify desktop app.`
+        : "Copied the full song list.");
       trackEvent("music_copy", { kind });
     } catch {
-      setMessage("Your browser blocked copying. Select the list and copy it by hand.");
+      setExportText(text);
+      setExportMessage("Select the text below to copy it manually.");
     }
   };
 
@@ -585,9 +624,10 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
       <header className={styles.hero}>
         <span className="eyebrow">Free tool</span>
         <h1>Music Finder</h1>
-        <p className="page-hero-sub">Tell us the run. We&apos;ll find songs whose beat lands on your stride, with cover art, previews and a one-tap save to Spotify.</p>
+        <p className="page-hero-sub">Match the beat to your stride. Preview songs, save a mix for your next run or share it with a friend.</p>
         <p className={styles.hint}>
-          Or <Link href="/music" className="text-link">browse every song by pace, run and genre</Link>.
+          <button type="button" className="text-button" onClick={() => playlistRef.current?.scrollIntoView({ block: "start" })}>Jump to your mixes</button>
+          {" "}or <Link href="/music" className="text-link">browse every song by pace, run and genre</Link>.
         </p>
       </header>
 
@@ -749,9 +789,30 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
           </div>
         </aside>
 
-        <section aria-label="Your playlist">
+        <section aria-label="Your playlist" ref={playlistRef} style={{ scrollMarginTop: 86 }}>
+          <MixLibrary current={{
+            name: `${shared ? "My mix" : runName} · ${minutesOf(phases)} min`,
+            hash: currentHash,
+            count: allTracks.length,
+            minutes: minutesOf(phases)
+          }} open={({ hash, name }) => {
+            const decoded = decodeMix(hash, byId);
+            if (!decoded) {
+              setMessage(library ? "This saved mix is unavailable. It’s still saved in this browser." : "The library is loading. Open this mix again in a moment.");
+              return;
+            }
+            audio.current?.pause();
+            setPlaying(null);
+            setSwap(null);
+            setPanel(null);
+            setShared(true);
+            setPhases(decoded.mix);
+            setMessage(`Opened “${name}”.` + (decoded.missing ? ` ${decoded.missing} tracks are no longer in the library.` : ""));
+            window.history.replaceState(window.history.state, "", window.location.pathname + hash);
+            trackEvent("music_mix_reopened");
+          }} />
           <div className={styles.listHead}>
-            <h2>{shared ? "Shared playlist" : "Your playlist"}</h2>
+            <h2>{shared ? "Opened mix" : "Your playlist"}</h2>
             <div className={styles.listStats}>
               <span className="split">
                 <b>{allTracks.length}</b> songs
@@ -767,7 +828,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
 
           {shared && (
             <p className={styles.hint}>
-              You’re viewing someone’s mix. Changing the run settings builds a new one.{" "}
+              This mix is open separately. Changing the run settings builds a new one.{" "}
               <a className="text-link" href="/tools/music">Return to my playlist</a>
             </p>
           )}
@@ -844,7 +905,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
             </div>
           ) : null}
 
-          {message ? <p role="status" className={`form-message ${styles.message}`}>{message}</p> : null}
+          {message ? <p role="status" className={`form-message ${styles.message} ${styles.mixName}`}>{message}</p> : null}
           {loadError ? <p className="empty">{loadError}</p> : null}
 
           {!library && !loadError ? (
@@ -860,17 +921,24 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
               {phases.map((phase, i) => phaseBlock(phase, i))}
                 <div className="panel-dark">
                   <h3>Take it with you</h3>
+                  <p className={styles.exportHint}>
+                    {directTracks.length} of {allTracks.length} {allTracks.length === 1 ? "song has" : "songs have"} direct Spotify links.{" "}
+                    {directTracks.length < allTracks.length && "Spotify will search for the others. "}
+                    Private playlist export depends on Spotify account access. You can always copy the full list.
+                  </p>
                   <div className={styles.actions} style={{ marginBottom: 0 }}>
-                    <button type="button" className="btn btn-volt" onClick={saveToSpotify}>
-                      Save to Spotify
+                    <button type="button" className="btn btn-volt" onClick={saveToSpotify} disabled={exporting || !allTracks.length || !spotifyClientId}>
+                      {exporting ? "Opening Spotify…" : "Save to Spotify"}
                     </button>
-                    <button type="button" className="btn btn-ghost" style={{ color: "#fff", borderColor: "#fff" }} onClick={() => copy("links")}>
+                    <button type="button" className="btn btn-ghost" style={{ color: "#fff", borderColor: "#fff" }} onClick={() => copy("links")} disabled={!directTracks.length}>
                       Copy Spotify links
                     </button>
-                    <button type="button" className="btn btn-ghost" style={{ color: "#fff", borderColor: "#fff" }} onClick={() => copy("list")}>
+                    <button type="button" className="btn btn-ghost" style={{ color: "#fff", borderColor: "#fff" }} onClick={() => copy("list")} disabled={!allTracks.length}>
                       Copy song list
                     </button>
                   </div>
+                  {exportMessage && <p role="status" className={styles.exportHint} style={{ marginTop: 12 }}>{exportMessage}</p>}
+                  {exportText && <textarea aria-label="Copy manually" className={styles.exportList} readOnly value={exportText} onFocus={e => e.target.select()} />}
                 </div>
             </>
           ) : null}

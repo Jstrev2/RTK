@@ -31,10 +31,10 @@ The one difference is drop: 8 mm against the Pegasus's 10 mm.
 
 ## Spend less with the Winflo 12 or the last model
 
-The [Winflo 12](/shoes/nike-winflo-12) is $110 and 9.7 oz with a 36 mm stack and a 10 mm drop, the same drop as the Pegasus. It is firmer than Nike's premium foams and is built for easy running, not workouts.
+The [Winflo 12](/shoes/nike-winflo-12) is $110 and 11.4 oz in a men's US 10 with a 41 mm stack and a 10 mm drop, the same drop as the Pegasus. It is firmer than Nike's premium foams and is built for easy running, not workouts.
 
 The Pegasus 41 is listed at $140 and 9.9 oz. Our [Pegasus 42 vs 41 guide](/rundown/nike-pegasus-42-vs-41) covers what changed between them.
 
 ## Who should skip all of these
 
-Runners who want more cushion should look at the max-cushion tier instead, such as the Nike Vomero 18 at $150 and 46 mm. Runners who want a lighter shoe for workouts should read our [lightweight trainers guide](/rundown/lightweight-trainers-for-faster-days).
+Runners who want more cushion should look at the max-cushion tier instead, such as the Nike Vomero 18 at $155 and 46 mm. Runners who want a lighter shoe for workouts should read our [lightweight trainers guide](/rundown/lightweight-trainers-for-faster-days).

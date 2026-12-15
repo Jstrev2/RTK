@@ -1229,7 +1229,9 @@
     "price": 130,
     "usage_types": [
       "daily_trainer",
-      "recovery_runs"
+      "recovery_runs",
+      "speed_work",
+      "race_day"
     ],
     "foot_strike": [
       "midfoot",
@@ -1248,9 +1250,9 @@
     "weight_range": "all",
     "stack": 24,
     "drop": 0,
-    "weight_mens": 9.3,
-    "weight_womens": 8.2,
-    "description": "Altra's classic zero-drop street shoe pairs a low stack of Ego foam with a stretchy knit upper and the brand's roomiest Original footshape toe box. It's a flexible, ground-feel trainer for natural-running fans, easy miles, and all-day wear.",
+    "weight_mens": 9.5,
+    "weight_womens": 7.5,
+    "description": "The Escalante 4 pairs a flexible 24 mm platform with Altra’s roomy Original toe shape. Runners who already like zero drop can use it for strides or a 5K or 10K. The low stack gives you plenty of ground feel.",
     "pros": [
       "Spacious foot-shaped toe box",
       "Flexible, natural ride",
@@ -1269,7 +1271,7 @@
     "item_key": "altra-escalante-5",
     "name": "Altra Escalante 5",
     "brand": "Altra",
-    "price": 130,
+    "price": 140,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -1291,8 +1293,8 @@
     "weight_range": "all",
     "stack": 24,
     "drop": 0,
-    "weight_mens": 9.2,
-    "weight_womens": 8.1,
+    "weight_mens": 9.7,
+    "weight_womens": 7.8,
     "description": "The fifth Escalante keeps Altra's signature combination of zero drop, a low Ego foam stack, and a sock-like knit upper in the widest Original footshape fit. It remains the go-to for runners who want ground feel and toe splay in a daily shoe.",
     "pros": [
       "Natural, low-to-ground feel",
@@ -2665,7 +2667,7 @@
     "item_key": "asics-gt-1000-15",
     "name": "ASICS GT-1000 15",
     "brand": "ASICS",
-    "price": 100,
+    "price": 115,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -2688,8 +2690,8 @@
     "weight_range": "all",
     "stack": 35,
     "drop": 8,
-    "weight_mens": 9.4,
-    "weight_womens": 8.4,
+    "weight_mens": 9.8,
+    "weight_womens": 8.5,
     "description": "The 2026 version of ASICS's budget stability trainer, continuing the FF Blast midsole and light guidance setup of the GT-1000 13. It stays the value pick for mild overpronators who want dependable support for everyday miles without spending trainer-flagship money.",
     "pros": [
       "Strong value for supported miles",
@@ -5249,7 +5251,7 @@
     "item_key": "brooks-launch-12",
     "name": "Brooks Launch 12",
     "brand": "Brooks",
-    "price": 115,
+    "price": 120,
     "usage_types": [
       "daily_trainer",
       "speed_work"
@@ -5271,9 +5273,9 @@
     ],
     "weight_range": "all",
     "stack": 34,
-    "drop": 10,
-    "weight_mens": 8.5,
-    "weight_womens": 7.5,
+    "drop": 8,
+    "weight_mens": 8.9,
+    "weight_womens": 7.9,
     "description": "The Launch 12 is Brooks's budget-friendly lightweight trainer: a firm, snappy DNA foam midsole in a stripped-down package that can handle daily miles and pick up the pace. It is a good value pick for runners who like a simple, responsive ride without plates or big stacks.",
     "pros": [
       "Affordable and versatile",
@@ -5287,6 +5289,52 @@
     "popularity": 75,
     "release_year": 2026,
     "release_date": "2026-01-01",
+    "product_url": null
+  },
+  {
+    "item_key": "brooks-launch-gts-10",
+    "name": "Brooks Launch GTS 10",
+    "brand": "Brooks",
+    "price": 110,
+    "usage_types": [
+      "speed_work",
+      "race_day",
+      "daily_trainer",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "mild",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 34,
+    "drop": 10,
+    "weight_mens": 8.6,
+    "weight_womens": 7.8,
+    "description": "The Launch GTS 10 adds Brooks GuideRails to a light, firm trainer. It suits tempo runs and short road races. For longer outings it works best if you already enjoy a firmer ride.",
+    "pros": [
+      "GuideRails support at a low weight",
+      "Quick turnover for strides and short races",
+      "$110 original list price"
+    ],
+    "cons": [
+      "Limited sizes left in this older model",
+      "Firm underfoot on long days"
+    ],
+    "popularity": 52,
+    "release_year": 2023,
+    "release_date": "2023-07-01",
     "product_url": null
   },
   {
@@ -6172,7 +6220,7 @@
     "item_key": "hoka-bondi-9",
     "name": "Hoka Bondi 9",
     "brand": "Hoka",
-    "price": 170,
+    "price": 175,
     "usage_types": [
       "recovery_runs",
       "daily_trainer"
@@ -6343,7 +6391,7 @@
     "item_key": "hoka-clifton-10",
     "name": "Hoka Clifton 10",
     "brand": "Hoka",
-    "price": 150,
+    "price": 155,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -6787,7 +6835,8 @@
     "price": 125,
     "usage_types": [
       "daily_trainer",
-      "speed_work"
+      "speed_work",
+      "long_run"
     ],
     "foot_strike": [
       "heel",
@@ -10063,7 +10112,7 @@
     "item_key": "nike-vomero-18",
     "name": "Nike Vomero 18",
     "brand": "Nike",
-    "price": 150,
+    "price": 155,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -10086,9 +10135,9 @@
     "weight_range": "heavyweight",
     "stack": 46,
     "drop": 10,
-    "weight_mens": 10.5,
-    "weight_womens": 9.2,
-    "description": "The Vomero 18 grew into a true max-cushion trainer, stacking soft ZoomX over a stable ReactX base at 46mm in the heel. It delivers one of the best plush-ride values on the market at $150, ideal for recovery days, easy miles, and heavier runners who want protection. It is not light or fast, and it does not pretend to be.",
+    "weight_mens": 11.5,
+    "weight_womens": 9.3,
+    "description": "The Vomero 18 stacks ZoomX over a firmer ReactX base. Its 46 mm heel makes it a cushioned option for easy miles, long runs and recovery days. At 11.5 oz in a men’s US 10 it can feel heavy when the pace picks up.",
     "pros": [
       "Excellent cushioning for the price",
       "ZoomX over ReactX is soft yet stable",
@@ -10130,8 +10179,8 @@
     "weight_range": "all",
     "stack": 46,
     "drop": 10,
-    "weight_mens": 10.1,
-    "weight_womens": 8.9,
+    "weight_mens": 10.3,
+    "weight_womens": 8.5,
     "description": "The Vomero Plus swaps the standard model's dual-foam stack for full-length ZoomX, making it the softest and bounciest shoe in the Vomero family. It is a plush cruiser for long runs and easy days that still feels lively thanks to the all-ZoomX midsole. Softness comes at the cost of some inherent stability, so runners who need a steadier platform may prefer the Vomero 18 or 19.",
     "pros": [
       "Full ZoomX midsole is soft and bouncy",
@@ -10243,6 +10292,7 @@
     "price": 110,
     "usage_types": [
       "daily_trainer",
+      "long_run",
       "recovery_runs"
     ],
     "foot_strike": [
@@ -10255,17 +10305,17 @@
       "average"
     ],
     "toe_box": "standard",
-    "cushion": "moderate",
+    "cushion": "maximum",
     "stability": "neutral",
     "surfaces": [
       "road"
     ],
     "weight_range": "all",
-    "stack": 36,
+    "stack": 41,
     "drop": 10,
-    "weight_mens": 9.7,
-    "weight_womens": 8.5,
-    "description": "The Winflo 12 continues the line's role as Nike's dependable budget-plus trainer, with cushioned foam, a full-length Air Zoom unit, and a refreshed upper. It is built for everyday easy running and gym-to-road versatility rather than performance. A sensible pick for runners who want a real running shoe without flagship pricing.",
+    "weight_mens": 11.4,
+    "weight_womens": 9.2,
+    "description": "Nike pairs a tall Cushlon 3.0 midsole with an Air unit in the Winflo 12. The broad base works for easy days and steady long runs. Choose the separate Wide fit if the standard upper feels tight.",
     "pros": [
       "Affordable daily option",
       "Comfortable step-in feel",

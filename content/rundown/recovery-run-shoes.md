@@ -18,7 +18,7 @@ Recovery runs are short and easy, so weight and pop don't matter. Our data lists
 - [Saucony Triumph 24](/shoes/saucony-triumph-24): $170, 9.7 oz, 37 mm, 10 mm drop. "Plush, energetic PEBA cushioning".
 - [Brooks Ghost Max 4](/shoes/brooks-ghost-max-4): $160, 10.3 oz, 39 mm, 6 mm. "Maximum protection for easy miles" with a stable base.
 - ASICS Gel-Nimbus 29: $170, 9.8 oz, 43 mm, 8 mm. Plush, and lighter than the Nimbus 28.
-- Hoka Bondi 9: $170, 10.6 oz, 43 mm, 5 mm. "Very protective for recovery days", and sluggish above easy pace.
+- Hoka Bondi 9: $175, 10.6 oz, 43 mm, 5 mm. "Very protective for recovery days", and sluggish above easy pace.
 - Saucony Procyon Max: $120, 10.7 oz, 38 mm, 6 mm. The budget pick, with "lots of cushion for $120".
 
 ## The Triumph 24 is the default

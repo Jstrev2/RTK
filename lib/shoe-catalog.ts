@@ -16,6 +16,7 @@ export type ShoeCard = {
   cushion: string;
   support: string;
   toeBox: string;
+  wideOption?: boolean;
   drop: number | null;
   stack: number | null;
   weight: number | null;
@@ -56,6 +57,7 @@ export const toShoeCard = (row: Row): ShoeCard => ({
   uses: row.usage_types ?? [],
   cushion: row.cushion ?? "moderate",
   support: row.stability ?? "neutral",
+  wideOption: shoeSource(row.item_key)?.wideOption,
   toeBox: row.toe_box ?? "standard",
   drop: shoeSource(row.item_key)?.drop ?? row.drop,
   stack: shoeSource(row.item_key)?.stack ?? row.stack,
@@ -102,7 +104,7 @@ export const loadShoeCards = unstable_cache(async (): Promise<ShoeCard[]> => {
     .limit(2000);
   if (error) throw new Error(`Failed to load shoes: ${error.message}`);
   return markSuperseded(((data ?? []) as Row[]).map(toShoeCard));
-}, ["shoe-cards-v4"], { revalidate: 1800, tags: ["shoes"] });
+}, ["shoe-cards-v5"], { revalidate: 1800, tags: ["shoes"] });
 
 /** Model name without the brand in front ("Ghost 18" for "Brooks Ghost 18"). */
 export const modelName = (shoe: { name: string; brand: string }) =>
@@ -131,7 +133,7 @@ export const SUPPORT_LABEL: Record<string, string> = {
 
 /** "Daily · Max cushion · Neutral": the one-line description under a card title. */
 export const cardLine = (shoe: ShoeCard) =>
-  [USE_LABEL[shoe.uses[0]] ?? null, CUSHION_LABEL[shoe.cushion], SUPPORT_LABEL[shoe.support]].filter(Boolean).join(" · ");
+  [USE_LABEL[shoe.uses[0]] ?? null, CUSHION_LABEL[shoe.cushion], SUPPORT_LABEL[shoe.support], shoe.wideOption ? "Wide option" : null].filter(Boolean).join(" · ");
 
 /** The full Shoe record (detail, collection and comparison pages) as a card. */
 export const shoeToCard = (shoe: Shoe): ShoeCard => ({
@@ -143,6 +145,7 @@ export const shoeToCard = (shoe: Shoe): ShoeCard => ({
   cushion: shoe.cushion,
   support: shoe.stability,
   toeBox: shoe.toeBox,
+  wideOption: shoeSource(shoe.id)?.wideOption,
   drop: shoe.drop ?? null,
   stack: shoe.stack || null,
   weight: shoe.weightMens || null,

@@ -1,26 +1,26 @@
 ---
 slug: running-shoes-for-walking-all-day
 title: Running Shoes for Walking All Day: What to Buy
-excerpt: Buy a soft, stable daily trainer with 36 to 43 mm of stack. The Hoka Clifton 11 is 50 and 9.7 oz; skip plated racers and firm flats.
+excerpt: Buy a soft, stable daily trainer with 36 to 43 mm of stack. The Hoka Clifton 11 is $150 and 9.7 oz; skip plated racers and firm flats.
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-25T11:05:24Z
 photo: meadow-trail-run
 ---
-**Short answer:** Buy a cushioned daily trainer, not a racer. The [Hoka Clifton 11](/shoes/hoka-clifton-11) is 50 and 9.7 oz with a 42 mm stack, and our data notes it works for walking and standing all day.
+**Short answer:** Buy a cushioned daily trainer, not a racer. The [Hoka Clifton 11](/shoes/hoka-clifton-11) is $150 and 9.7 oz with a 42 mm stack, and our data notes it works for walking and standing all day.
 
 ## Pick a daily trainer with a 36 to 43 mm stack
 
 A daily trainer has a soft midsole, a durable outsole and a roomy fit. All-day walking asks for the same things, only with more hours on pavement and less speed. These four fit that description in our data:
 
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): 50, 9.7 oz, 42 mm stack, 8 mm drop.
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, 42 mm stack, 8 mm drop.
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz, 36 mm stack, 10 mm drop. Wide sizes are available.
-- [Saucony Triumph 24](/shoes/saucony-triumph-24): 70, 9.7 oz, 37 mm stack, 10 mm drop.
-- [Hoka Bondi 9](/shoes/hoka-bondi-9): 70, 10.6 oz, 43 mm stack, 5 mm drop, with a wide, stable base.
+- [Saucony Triumph 24](/shoes/saucony-triumph-24): $170, 9.7 oz, 37 mm stack, 10 mm drop.
+- [Hoka Bondi 9](/shoes/hoka-bondi-9): $175, 10.6 oz, 43 mm stack, 5 mm drop, with a wide, stable base.
 
 ## The Clifton 11 is the default
 
-It has the highest stack after the Bondi 9 at a lower price, and our data lists smooth rockered transitions. The cons in our data are a ride that gets sluggish at faster paces and ordinary foam for 50. Those matter for a runner and barely matter for a walker.
+It has the highest stack after the Bondi 9 at a lower price, and our data lists smooth rockered transitions. The cons in our data are a ride that gets sluggish at faster paces and ordinary foam for $150. Those matter for a runner and barely matter for a walker.
 
 The Ghost 18 is the pick if you want a firmer, more familiar feel or need a wide size. The Bondi 9 suits heavier walkers who want the most protection.
 

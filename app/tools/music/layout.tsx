@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { pageMetadata } from "@/lib/seo";
 
 const description =
-  "Pick the run and how hard it feels (or your pace). Get a playlist of popular songs whose beat matches your stride, with previews, swaps, any song you add, and a save to Spotify.";
+  "Pick the run and how hard it feels (or your pace). Get a playlist of popular songs whose beat matches your stride, with previews, swaps, saved mixes and sharing.";
 
 export const metadata = pageMetadata({
   title: "Music Finder: Running Playlists Matched to Your Stride",

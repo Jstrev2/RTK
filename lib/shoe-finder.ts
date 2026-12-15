@@ -117,6 +117,20 @@ function topPicks(pool: ShoeCard[], answers: FinderAnswers): FinderPick[] {
     } else if (i > 0 && shoe.drop !== null && top[0].drop !== null && shoe.drop !== top[0].drop) {
       reason = `A ${shoe.drop} mm drop, ${shoe.drop < top[0].drop ? "lower" : "higher"} than the top pick if your calves prefer it.`;
     }
+    if (shoe.id === "brooks-launch-gts-10") {
+      const use = answers.run === "long_run" ? "long runs if you like a firm ride" : answers.run === "race_day" ? "short road races" : RUN_PHRASE[answers.run];
+      reason = `Light GuideRails support for ${use}. Look for GTS. Older model with limited sizes.`;
+    }
+    if (shoe.id === "altra-escalante-4" && ["race_day", "speed_work"].includes(answers.run)) {
+      reason = "Roomy toes for strides or a 5K to 10K if you’re used to zero drop.";
+    }
+    if (answers.feet === "wide" && shoe.wideOption) {
+      reason = shoe.id === "nike-winflo-12" && answers.run === "long_run"
+        ? "Choose the Wide version. Cushioned for steady long runs, with more weight than a speed shoe."
+        : shoe.id === "hoka-rincon-4" && answers.run === "long_run"
+        ? "Choose Wide for extra room. Best for steady miles if you like a firmer ride. Older model with limited sizes."
+        : `Choose the Wide version for extra room. ${reason}`;
+    }
     return { shoe, reason, badge };
   });
 }
@@ -134,7 +148,6 @@ export function runFinder(shoes: ShoeCard[], answers: FinderAnswers): FinderResu
   const budget = full.max;
   const exact = (max: number): GridFilters => ({ ...full, max });
   const anyFeel = (max: number): GridFilters => ({ ...full, cushion: "", max });
-  const runOnly = (max: number): GridFilters => ({ ...EMPTY_FILTERS, use: full.use, max });
 
   // The next budget choice at which one of these filter sets finds a shoe.
   const nextBudget = (...sets: Array<(max: number) => GridFilters>): FinderResult["raise"] => {
@@ -171,13 +184,6 @@ export function runFinder(shoes: ShoeCard[], answers: FinderAnswers): FinderResu
     if (feelVaries) return feelVaries;
   }
 
-  // 3. Only the budget is in the way: say so and offer the next one that works.
-  const closest = nextBudget(exact, anyFeel);
-  if (closest) return none(closest);
-
-  // 4. No shoe fits the run and the feet at any price: match the run type, still in budget.
-  return (
-    result(runOnly(budget), "Nothing fit every answer, so these match the run type only.", null) ??
-    none(nextBudget(runOnly))
-  );
+  // Keep the requested fit even if the catalog changes and no shoe qualifies.
+  return none(nextBudget(exact, anyFeel));
 }

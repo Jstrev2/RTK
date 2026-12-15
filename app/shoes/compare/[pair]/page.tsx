@@ -67,12 +67,13 @@ const specRows: { label: string; value: (shoe: ContentShoe) => string; better?: 
   { label: "Drop", value: (s) => mm(s.drop) },
   { label: "Cushion", value: (s) => cushionLabel(s.cushion) },
   { label: "Support", value: (s) => supportLabel(s.stability) },
-  { label: "Toe box", value: (s) => toeBoxLabel(s.toeBox) },
+  { label: "Toe box", value: (s) => toeBoxLabel(s.toeBox) + (shoeSource(s.id)?.wideOption ? " · Wide version available" : "") },
   { label: "Best for", value: (s) => capitalize(joinWords(s.usageTypes.map(usageWords))) },
   { label: "Released", value: (s) => monthYear(s) }
 ];
 
 function GoodBad({ shoe }: { shoe: ContentShoe }) {
+  const source = shoeSource(shoe.id);
   return (
     <div className="panel">
       <h3>
@@ -97,7 +98,7 @@ function GoodBad({ shoe }: { shoe: ContentShoe }) {
         </div>
       ) : null}
       <div style={{ marginTop: 14 }}>
-        <BuyLinks name={shoeName(shoe)} brand={shoe.brand} brandUrl={shoeSource(shoe.id)?.source} compact />
+        <BuyLinks name={shoeName(shoe)} brand={shoe.brand} brandUrl={source?.source} womenUrl={source?.womenUrl} shopLabel={source?.shopLabel} wideOption={source?.wideOption} compact />
       </div>
     </div>
   );
@@ -187,6 +188,7 @@ export default async function ComparisonPage({ params }: Props) {
 
       <section className="container shoe-section">
         <h2>{upgrade ? "Fit and ride" : "Side by side"}</h2>
+        <p className="brand-sub">Prices are US catalog references. Check the listings below for your size, width and current price.</p>
         {(shoeSource(a.id)?.sample || shoeSource(b.id)?.sample) && (
           <p>Weights vary with sample size. {[a, b].map((shoe) => {
             const sample = shoeSource(shoe.id)?.sample;

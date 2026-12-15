@@ -8,13 +8,22 @@ type Props = {
   brand: string;
   compact?: boolean;
   brandUrl?: string;
+  womenUrl?: string;
+  shopLabel?: string;
+  wideOption?: boolean;
 };
 
-export default function BuyLinks({ name, brand, compact, brandUrl }: Props) {
+export default function BuyLinks({ name, brand, compact, brandUrl, womenUrl, shopLabel, wideOption }: Props) {
   const links = getRetailerLinks({ name, brand });
-  if (brandUrl) {
-    links.unshift({ retailer: "brand", label: brand, url: brandUrl, affiliated: false });
+  if (wideOption && !shopLabel) {
+    const wide = getRetailerLinks({ name: name + " Wide", brand }).find(link => link.retailer === "running_warehouse");
+    if (wide) links.unshift({ ...wide, retailer: "running_warehouse_wide", label: "Wide at Running Warehouse" });
   }
+  const direct = [
+    ...(brandUrl ? [{ retailer: "brand", label: (shopLabel || brand) + (womenUrl ? " · Men" : ""), url: brandUrl, affiliated: false }] : []),
+    ...(womenUrl ? [{ retailer: "brand_women", label: (shopLabel || brand) + " · Women", url: womenUrl, affiliated: false }] : [])
+  ];
+  links.unshift(...direct);
   const trackClick = (retailer: string) => {
     trackEvent("buy_link_click", { retailer, shoe: name, brand });
   };
@@ -28,10 +37,10 @@ export default function BuyLinks({ name, brand, compact, brandUrl }: Props) {
             className="btn btn-xs btn-secondary"
             href={link.url}
             target="_blank"
-            rel={link.retailer === "brand" ? "noopener noreferrer" : "sponsored noopener noreferrer"}
+            rel={direct.includes(link) ? "noopener noreferrer" : "sponsored noopener noreferrer"}
             onClick={() => trackClick(link.retailer)}
           >
-            {link.label}
+            {direct.includes(link) ? link.label : `Search ${link.label}`}
           </a>
         ))}
       </div>
@@ -48,10 +57,10 @@ export default function BuyLinks({ name, brand, compact, brandUrl }: Props) {
             className="btn btn-secondary"
             href={link.url}
             target="_blank"
-            rel={link.retailer === "brand" ? "noopener noreferrer" : "sponsored noopener noreferrer"}
+            rel={direct.includes(link) ? "noopener noreferrer" : "sponsored noopener noreferrer"}
             onClick={() => trackClick(link.retailer)}
           >
-            {link.retailer === "brand" ? `Check sizes at ${brand}` : `Search ${link.label}`}
+            {direct.includes(link) ? `Check sizes at ${link.label}` : `Search ${link.label}`}
           </a>
         ))}
       </div>

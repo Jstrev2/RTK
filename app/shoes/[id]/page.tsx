@@ -304,7 +304,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           </div>
         </div>
         <div className="panel">
-          <BuyLinks name={title} brand={shoe.brand} brandUrl={source?.source} />
+          <BuyLinks name={title} brand={shoe.brand} brandUrl={source?.source} shopLabel={source?.shopLabel} womenUrl={source?.womenUrl} wideOption={source?.wideOption} />
           <p className="brand-sub">Catalog prices are for comparison. Sizes, colors and retailer prices vary.</p>
         </div>
         {shoe.pros.length ? (

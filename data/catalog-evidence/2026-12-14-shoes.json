@@ -1,0 +1,46 @@
+{
+  "note": "US list prices checked December 14. A model can have limited stock. Dates with only a month of release use the first day. Additional men's and women's model links are in lib/shoe-sources.ts.",
+  "shoes": {
+    "nike-winflo-12": {
+      "evidence": "https://www.nike.com/t/winflo-12-mens-road-running-shoes-GYVSurvY/II7229-002",
+      "list_price": 110,
+      "sources": ["https://www.nike.com/t/winflo-12-mens-road-running-shoes-GYVSurvY/HV9272-110", "https://www.rtings.com/running-shoes/reviews/nike/winflo-12", "https://runrepeat.com/nike-winflo-12"],
+      "use": "Steady long runs. Separate Wide fit. Men's weight in US 10 and women's in US 8. Lab heel stack rounded to nearest millimeter."
+    },
+    "brooks-launch-gts-10": {
+      "evidence": "https://www.fleetfeet.com/products/mens-brooks-launch-gts-10",
+      "listed": "2023-07",
+      "list_price": 110,
+      "offset_mm": 10,
+      "weight_oz": { "men": 8.6, "women": 7.8 },
+      "stack": "34 mm heel from Running Shoes Guru",
+      "sources": [
+        "https://www.brooksrunning.com/en_us/blog/advice-tips/brooks-launch-vs-launch-gts-comparison.html",
+        "https://www.runningshoesguru.com/reviews/road/brooks-launch-gts-10-review/",
+        "https://strideindex.com/shoes/brooks-launch-gts-10/",
+        "https://believeintherun.com/shoe-reviews/brooks-launch-gts-10-review/",
+        "https://stores.brooksrunning.com/product/1539387/brooks-running-mens-launch-gts-10?store=10956"
+      ]
+    },
+    "altra-escalante-4": {
+      "evidence": "https://www.altrarunning.com/en-us/products/mens-escalante-4-al0a85ne",
+      "list_price": 130,
+      "sources": ["https://www.rtings.com/running-shoes/reviews/altra/escalante-4", "https://runrepeat.com/altra-escalante-4"],
+      "use": "Short workouts and short road races for runners who already like low-stack, zero-drop shoes."
+    },
+    "hoka-rincon-4": {
+      "evidence": "https://www.runningshoesguru.com/reviews/road/hoka-rincon-4-review/",
+      "list_price": 125,
+      "sources": ["https://nz.hoka.com/products/m-rincon-4-wide-1155132-bwht-bwht", "https://randysshoes.com/products/mens-hoka-rincon-4-black-white"],
+      "use": "Long runs for runners comfortable with a firmer ride. Only the Wide variant qualifies for the extra room filter. Limited remaining sizes."
+    },
+    "hoka-rincon-5": { "evidence": "https://www.footlocker.com/product/~/7512BWHT.html", "list_price": 125, "use": "Men's Wide variant only for extra room." },
+    "brooks-launch-12": { "evidence": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/launch-12/110481.html", "list_price": 120 },
+    "asics-gt-1000-15": { "evidence": "https://www.asics.com/us/en-us/gt-1000-15-wide/p/ANA_1011C232-001.html", "list_price": 115 },
+    "altra-escalante-5": { "evidence": "https://www.altrarunning.com/en-us/products/mens-escalante-5-al0a85t2", "list_price": 140 },
+    "hoka-clifton-10": { "evidence": "https://stores.hoka.com/product/2241802/hoka-mens-clifton-10", "list_price": 155 },
+    "hoka-bondi-9": { "evidence": "https://stores.hoka.com/product/2137133/hoka-mens-bondi-9", "list_price": 175 },
+    "nike-vomero-18": { "evidence": "https://www.nike.com/t/vomero-18-mens-road-running-shoes-RbJFbp/IB4033-102", "list_price": 155 },
+    "nike-vomero-plus": { "evidence": "https://www.nike.com/t/vomero-plus-mens-road-running-shoes-5npsVBwT/HV8150-018", "list_price": 180 }
+  }
+}

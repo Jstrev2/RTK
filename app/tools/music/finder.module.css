@@ -169,6 +169,47 @@
 }
 
 /* Playlist */
+.shelf {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  display: grid;
+  gap: 12px;
+  padding: 14px 16px;
+  margin: 8px 0 22px;
+}
+
+.shelfBar, .shelfRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.shelfBar label, .shelfRow > div {
+  flex: 1 1 180px;
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.shelfBar label {
+  font-size: .86rem;
+  font-weight: 700;
+}
+
+.shelfBar input { width: 100%; }
+.shelfList { display: grid; gap: 10px; }
+.shelfRow { border-top: 1px solid var(--line); padding-top: 12px; }
+.shelfBar:has(input) { align-items: end; }
+.shelfBar:has(input) button { min-height: 42px; }
+.shelfRow button { min-height: 38px; }
+
+.exportHint { color: #eee; font-size: .9rem; margin: 0 0 14px; }
+.exportList { width: 100%; margin-top: 12px; min-height: 10rem; color: var(--asphalt); background: white; }
+.mixName { overflow-wrap: anywhere; }
+
 
 .listHead {
   display: flex;
