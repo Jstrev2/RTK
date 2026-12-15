@@ -1,14 +1,17 @@
 # Search research, December 2026
 
-From a Semrush trial, December 7-8, 2026 (US database). The raw numbers are in
-`data/`:
+From a Semrush trial, December 7-15, 2026 (US database), cancelled after
+December 15. Everything it produced is in `data/semrush/`, and
+`data/semrush/README.md` describes each file. The main ones:
 
-- `semrush-keywords-2026-12.tsv`: 379 searches with monthly volume and
-  keyword difficulty (0 to 100; under 30 is realistic for this site).
-- `semrush-rankings-2026-12-07.tsv`: the 152 searches we ranked for on
-  December 7, with position and page. The baseline to compare against.
-- `semrush-cpc-2026-12.tsv`: what advertisers pay per click on 15 core
-  searches.
+- `data/semrush/keyword-bank.tsv`: 45,521 running searches in one table,
+  with volume, keyword difficulty (0 to 100; under 30 is realistic for this
+  site), our position, and which rivals rank. Use it when adding topics.
+- `data/semrush/keywords-2026-12-08.tsv`: the first 379 searches pulled.
+- `data/semrush/rtk/rankings-2026-12-07.tsv` and `rankings-2026-12-15.tsv`:
+  where we ranked, before and after the December spam update.
+- `data/semrush/cpc-2026-12-08.tsv`: what advertisers pay per click on 15
+  core searches.
 
 ## Where we stand
 
@@ -189,6 +192,65 @@ No broken pages. What it flagged and what came of it:
   70 characters: expected for tables and spec pages. Left alone until Search
   Console shows a page type struggling.
 
+## December 15: after the spam update
+
+The spam update did not hurt. Semrush Organic Research (database of
+December 14) compared with the December 7 baseline:
+
+| | December 7 | December 15 |
+|---|---:|---:|
+| Searches ranked | 144 | 203 |
+| Top 10 | 0 | 1 |
+| Top 20 | 1 | 7 |
+| Top 30 | 5 | 18 |
+| Top 50 | 48 | 87 |
+
+- 134 searches kept their ranking, 69 are new and 10 dropped out. Of those
+  kept, 6 improved and 1 declined.
+- First top-10 result: "split time calculator" at #9 on
+  /tools/pace-calculator (210 a month). "running paces calculator" moved
+  from 78 to 43, and "under armour infinite elite running shoes" from 52 to
+  23.
+- The new rankings are mostly /shoes/best (22) and /shoes/compare pages
+  (18).
+- Dropped (they were at 56-80): a few pace-calculator wordings ("time split
+  calculator", "mileage pace calculator"), "what should i wear to run",
+  "hoka mach 6 weight", "nike zoom alphafly 4", "cloudboom strike 2".
+- The Semrush project summary: estimated search visits 64 a month (up 166%),
+  275 searches ranked (up 68%), Site Health 93%.
+- Position Tracking (155 searches, desktop): 1 in the top 3, 5 in the top
+  20, 48 in the top 100; 21 moved up and 28 down. In the second campaign
+  "gu vs hammer gel" went from #23 to #1 (December 12 to 15).
+- AI Visibility: still 14 out of 100, but ChatGPT citations rose to 61 across
+  72 pages (from 32).
+- Semrush only rechecks low-volume searches every week or two. Search
+  Console is now the scoreboard.
+
+Site audit on December 15 (5,000 pages, which is the crawl limit): 0 errors,
+down from 26. Orphaned sitemap pages and crawl-depth issues are gone. The
+3,876 "broken external links" are Running Warehouse search links: Running
+Warehouse sends Semrush's bot a 404, but serves the same URL to a browser
+with 200. No change.
+
+Saved before cancelling, all in `data/semrush/` (see its README):
+
+- Keyword Magic Tool results for 123 seed searches (KD 0-29).
+- The top-20, KD 0-29 rankings of eight rivals: runhive, marathonhandbook,
+  runrepeat, runnersworld, mcmillanrunning, jog.fm, runnersconnect,
+  believeintherun.
+- 1,000 Backlink Gap prospects.
+- The full Keyword Strategy Builder plan: 479 pages and topics with 4,914
+  searches.
+- On Page SEO Checker ideas for 22 pages.
+- Both Position Tracking campaigns, top pages, organic competitors, and both
+  site audits.
+
+After cancelling, use the free tools instead: Search Console (rankings and
+clicks), Bing Webmaster Tools (its own keyword research and backlinks), GA4,
+Google Keyword Planner (volumes) and Ahrefs Webmaster Tools (free backlink
+and site audit for a verified site). A free Semrush account still allows
+about 10 lookups a day.
+
 ## Semrush tools that need more than the trial
 
 - Semrush One upgrade: Sources Overview (which sites AI answers cite), AI
@@ -208,8 +270,13 @@ No broken pages. What it flagged and what came of it:
 
 - Pruning or noindexing thin pages: wait for Search Console's indexing
   report, about mid-January 2027.
-- Keyword Strategy Builder was still building a plan for the domain when
-  this was written (it takes about two hours, and Semrush emails when it is
-  ready): Keyword Strategy Builder, list "runnertoolkit.com".
-- Compare positions against `data/semrush-rankings-2026-12-07.tsv` after the
-  spam update settles.
+- New guide and page topics: take them from `data/semrush/keyword-bank.tsv`.
+  Look for rows with keyword difficulty 29 or less, no position of ours, and a
+  rival in the top 20 (3,536 rows), and check `best_competitor_url` for the
+  page to beat.
+- Pages close to page one (positions 11-30; 17 searches in the bank, led by
+  "best in running shoes" at #16): work in the related words listed in
+  `data/semrush/rtk/on-page-seo-ideas.md`.
+- Link building: start with the running sites in
+  `data/semrush/competitors/backlink-gap-prospects.tsv` (letsrun.com,
+  the5krunner.com, halfmarathons.net); most other rows are spam directories.

@@ -10,7 +10,14 @@ Each unchecked topic ends with the US searches a month for its main
 wording, from Semrush in December 2026 (several wordings added up where
 noted). They are sorted most searched first, so the first unchecked topic in
 a section is the one worth most. A topic you add goes at the bottom of its
-section, without a number.
+section. End it with its volume when the keyword bank has the search;
+otherwise leave the number off.
+
+Find new topics in `data/semrush/keyword-bank.tsv`: 45,521 running searches
+from Semrush (December 2026), with monthly volume, keyword difficulty, our
+position, and the rival page that ranks. `data/semrush/README.md` explains
+the columns. Prefer rows with difficulty 29 or less, no position of ours, and
+a rival in `competitors_top20`.
 
 One guide per question. No variations of a guide that exists: the same list
 for another product type, most instead of least, or another price or carb
