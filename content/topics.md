@@ -205,7 +205,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] coffee-before-running: Coffee before running | fueling | how long before, how much, and the stomach question | 390/mo
 - [x] do-you-need-electrolytes-on-a-one-hour-run (already covered, skipped): Salt tablets for running: do you need them | fueling | sweat rate and sodium; link the tablet table and the sweat-rate guide | 320/mo
 - [x] cheapest-gels-per-25-grams-of-carbs: Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data; link /fuel/best/cheapest-gels | 50/mo
-- [ ] How to carry gels while running | fueling, gear | belts, shorts pockets and vest flasks; link the gel table for packet sizes | 700/mo
+- [x] how-to-carry-gels-while-running: How to carry gels while running | fueling, gear | belts, shorts pockets and vest flasks; link the gel table for packet sizes | 700/mo
 - [ ] What to drink during a half marathon | fueling, race-day | water, drink mix or both, with carbs per bottle from our drink-mix data | 600/mo
 - [ ] How long does a gel take to work | fueling | absorption time from named studies and what that means for timing; link the gel timing guide | 450/mo
 - [ ] Do energy gels expire | fueling | what the date on the packet means and when to throw one out | 300/mo
@@ -221,7 +221,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Average mile time, and what counts as a good one | beginners, training | from named sources; by age, sex and fitness; answers "is a 10 minute mile good" too | 23,700/mo across wordings (average mile time 9,900, average time to run a mile 6,600, average mile time for men 2,900, good mile time 3,800)
 - [ ] Boston qualifying times and the pace each one takes | race-day | the BAA standards by age from the BAA's own page, and the per-mile pace for each; link the marathon goal pages such as /pace-chart/marathon/3-30 | 22,200/mo for "boston marathon qualifying times"
 - [ ] Average race times: 5K, 10K, half marathon and marathon | race-day, beginners | from named race-result studies only; by age and sex where the source gives it | 20,900/mo across distances
-- [ ] How long is a half marathon, in miles and in time | race-day, beginners | 13.1 miles; typical finish times; link /pace-chart/half-marathon | 18,100/mo
+- [x] how-long-is-a-half-marathon: How long is a half marathon, in miles and in time | race-day, beginners | 13.1 miles; typical finish times; link /pace-chart/half-marathon | 18,100/mo
 - [ ] How to run faster | training | the three workouts that do it and how often | 12,100/mo
 - [ ] How to increase your running cadence | training, music | small steps up, metronome or playlists; link the cadence guides | 9,900/mo
 - [ ] How to train for a 10K | training | weeks, long run, one fast session | 8,980/mo across wordings
