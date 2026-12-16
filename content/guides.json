@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-15T11:05:01.948Z",
-  "count": 141,
+  "generated": "2026-12-16T11:05:46.891Z",
+  "count": 143,
   "guides": [
+    {
+      "slug": "how-long-is-a-half-marathon",
+      "title": "How Long Is a Half Marathon, in Miles and in Time",
+      "excerpt": "A half marathon is 13.1 miles, or 21.0975 kilometers. At 10:00 a mile it takes 2:11:06, and 9:09 a mile gets you under 2 hours.",
+      "tags": [
+        "race-day",
+        "beginners"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-16T11:05:00Z",
+      "photo": "track-team-dusk",
+      "body": "**Short answer:** A half marathon is 13.1 miles (13.1094 exactly). Multiply your mile pace by 13.1094 to get the finish time: 10:00 a mile is 2:11:06, 12:00 is 2:37:19 and 8:00 is 1:44:53.\n\n## The distance is 21.0975 kilometers\n\nA half marathon is exactly half of a 42.195 km marathon, which is 21.0975 km or 13.1094 miles. It is twice a 10K plus 0.7 miles, and four times a 5K plus 0.7 miles. The [10K guide](/rundown/how-many-miles-is-a-10k) has the shorter table.\n\nOn a standard 400 m track it is 52.7 laps. Race courses are measured to the full distance, so a watch that reads 13.0 or 13.3 miles is within normal GPS error.\n\n## Finish time by mile pace\n\nFinish time is mile pace times 13.1094. The [half marathon pace chart](/pace-chart/half-marathon) lists every goal time, and the [pace calculator](/tools/pace-calculator) does it for any pace you type in.\n\n- 7:00 a mile: 1:31:46\n- 8:00 a mile: 1:44:53\n- 9:00 a mile: 1:57:59\n- 10:00 a mile: 2:11:06\n- 11:00 a mile: 2:24:12\n- 12:00 a mile: 2:37:19\n\nRunners who walk part of the way can use the same list. Divide the total time by 13.1094 to get the average pace.\n\n## Goal times and the pace they need\n\nGoing the other way, divide the goal time by 13.1094.\n\n- 1:30:00 needs 6:52 a mile, the fastest goal on this list.\n- 1:45:00 needs 8:01 a mile, just over 8:00.\n- 2:00:00 needs 9:09 a mile, shown in the [2-hour pace chart](/pace-chart/half-marathon/2-hours).\n- 2:15:00 needs 10:18 a mile.\n- 2:30:00 needs 11:27 a mile.\n\nOn a metric watch, 2:00:00 is 5:41 a kilometer, 1:45:00 is 4:59 and 2:30:00 is 7:07. Pace it evenly from the first mile, since a fast opening mile is hard to pay back over 13 more.\n\nThe [2-hour half marathon guide](/rundown/pace-for-a-2-hour-half-marathon) covers what training that pace takes.\n\n## What to plan around it\n\nA half marathon takes between 1:30 and 2:30 for most of the paces above, so shoes and fuel both count. Wear a pair you have already run in, and see the [half marathon shoe guide](/rundown/half-marathon-shoes-what-to-wear-on-race-day) for the middle ground between trainer and racer.\n\nFuel depends on the finish time, and the [half marathon gel guide](/rundown/how-many-gels-for-a-half-marathon) gives the count. The [longest run guide](/rundown/longest-run-for-a-half-marathon) says how far to go in training."
+    },
+    {
+      "slug": "how-to-carry-gels-while-running",
+      "title": "How to Carry Gels While Running: Pockets, Belts and Vests",
+      "excerpt": "Carry up to 4 gels in shorts or a waistband pocket, and use a belt or vest from 5 gels up. Eight 25 g gels weigh 256 to 320 g, so carry two hours of fuel and restock the rest.",
+      "tags": [
+        "fueling",
+        "gear"
+      ],
+      "author": "Runner Toolkit",
+      "published_at": "2026-12-16T11:05:00Z",
+      "photo": "banana-costume-runner",
+      "body": "**Short answer:** Put up to 4 gels in your shorts or a waistband pocket, and use a belt or vest from 5 gels up. Eight 25 g gels weigh 256 to 320 g, so carry about two hours of fuel and pick up the rest on the course.\n\n## Four gels or fewer go in your shorts\n\nFour 25 g gels hold 100 g of carbs, which is 100 minutes at 60 g an hour. A half marathon needs fewer than that, so shorts or a waistband pocket is enough for the distance.\n\n- Split the gels between two pockets so the load stays level.\n- Keep the first gel in the pocket you reach with your stronger hand.\n- Tear the top open before the run so a gel opens with one pull.\n\nOur [half marathon gel guide](/rundown/how-many-gels-for-a-half-marathon) gives the count by finish time.\n\n## Eight gels weigh 256 to 320 g\n\nPacket weights come from our gel table. Eight [GU Energy Gels](/fuel/gels/gu-original-energy-gel) at 32 g each weigh 256 g, and eight Maurten Gel 100 sachets at 40 g each weigh 320 g. In a shorts pocket that much weight bounces.\n\nAt 4:00, a marathon plan takes 8 gels (see the [marathon gel guide](/rundown/how-many-gels-for-a-marathon)). A belt or vest keeps 320 g against your torso instead of swinging from your hips.\n\n## Bigger gels cut the packet count, not the weight\n\nWeight per 60 g of carbs, which is one hour of fuel, barely changes with packet size:\n\n- GU Energy Gel: 83 g (32 g packet, 23 g carbs)\n- [Torq Energy Gel](/fuel/gels/torq-energy-gel): 93 g (45 g packet, 29 g carbs)\n- Maurten Gel 100: 96 g (40 g packet, 25 g carbs)\n- [Maurten Gel 160](/fuel/gels/maurten-gel-160): 98 g (65 g packet, 40 g carbs)\n- [Precision Fuel PF 90](/fuel/gels/precision-fuel-pf-90-gel): 102 g (153 g pouch, 90 g carbs)\n\nThe GU packet is the lightest per gram of carbs here. The Maurten Gel 160 needs 1.5 packets an hour instead of 2.6, which means fewer packets to open, tear and carry. Pick by the number of packets you want to handle, since the weight is close.\n\n## Carry two hours and restock the rest\n\nA 4:00 marathon needs about 8 gels, but you do not have to start with all of them. Carry 4 and collect the rest from a drop bag, a friend on the course or the race's own aid stations.\n\n- Check which gel the race hands out and train on that brand.\n- Leave a labeled bag or give spares to a friend at the halfway mark.\n- On a loop route, stash gels at the start and pass them every lap.\n\nPractice taking a gel on the move before race day, using the steps in the [gel-taking guide](/rundown/how-to-take-a-gel-while-running). The [fueling planner](/tools/fueling) shows how many gels your finish time needs."
+    },
     {
       "slug": "how-to-build-a-running-playlist-with-the-music-finder",
       "title": "How to Build a Running Playlist With the Music Finder",
