@@ -134,6 +134,9 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Finish kick songs: what to play for the last mile | music, race-day | energy over BPM and when to start the kick | under 10/mo
 - [ ] Warm-up playlist: how long and how slow | music, training | ten minutes, rising BPM | under 10/mo
 - [ ] Running playlist length: how many songs for a 5K, 10K and half marathon | music, race-day | pace, distance and song length | under 10/mo
+- [ ] Songs about running | music | titles that mention running, sorted by tempo so each fits a pace; link the Music Finder | 2,900/mo
+- [ ] 140 BPM songs: what pace they suit | music, training | 140 BPM as a cadence or as a half-time 70 beat; which runners it fits | 1,300/mo
+- [ ] 130 BPM songs for running | music | warm-up and walk-run tempo, or half-time 65 | 1,000/mo
 
 ## Fuel
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans
@@ -210,6 +213,8 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] How long does a gel take to work | fueling | absorption time from named studies and what that means for timing; link the gel timing guide | 450/mo
 - [ ] Do energy gels expire | fueling | what the date on the packet means and when to throw one out | 300/mo
 - [ ] Real food vs gels on a long run | fueling, nutrition | carbs per serving of bananas, dates and bagels against our gel data | 250/mo
+- [ ] How many carbs do you need on a run under two hours | fueling | 30 to 60 g an hour by duration, named research only; link the carbs-per-hour guide | 
+- [ ] Gel flavors: how to pick one you can stomach late in a race | fueling | flavor and concentration from our gel data; no taste claims beyond the label | 
 
 
 ## Training and race day
