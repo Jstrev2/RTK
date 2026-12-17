@@ -549,6 +549,19 @@ a.bib:hover {
   margin: 0;
 }
 
+.section-note {
+  margin: 8px 0 0;
+  max-width: 62ch;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+
+.section-note a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Photos in asphalt + volt duotone, so photos from many sources read as one set. */
 .photo-duo {
   position: absolute;
@@ -1303,21 +1316,50 @@ a.bib:hover {
   }
 }
 
-.newsletter-card {
+/* Homepage free-account pitch (components/account-pitch.tsx) */
+.account-pitch-list {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #e6e6e6;
+}
+
+.account-pitch-list li {
+  position: relative;
+  padding-left: 28px;
+}
+
+.account-pitch-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--volt);
+  font-weight: 800;
+}
+
+.account-pitch-card {
+  display: grid;
+  gap: 10px;
+  min-height: 120px;
   padding: 22px;
   border-radius: var(--r-md);
   background: var(--paper);
   color: var(--asphalt);
 }
 
-.newsletter-form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.account-pitch-card > strong {
+  font-size: 1.15rem;
 }
 
-.newsletter-form .input {
-  flex: 1 1 200px;
+.account-pitch-card p {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.account-pitch-card .btn {
+  justify-self: start;
 }
 
 /* ---------- Legacy pieces, restyled (pace calculator, about, account) ---------- */

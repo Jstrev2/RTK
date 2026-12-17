@@ -53,6 +53,21 @@ export default function MethodologyPage() {
         ))}
       </section>
 
+      <section className="section container prose-block" id="popularity" style={{ scrollMarginTop: 86 }}>
+        <span className="eyebrow">Popularity ranking</span>
+        <h2 className="section-title">Where the shoe ranking comes from.</h2>
+        <p>
+          Every shoe in the catalog carries a popularity score from 0 to 100.
+          It&apos;s our own estimate, set when the shoe is added: a brand&apos;s
+          best-known everyday trainers sit around 80 to 95, niche models around
+          45 to 60. It is not sales data, and no brand or retailer can pay to
+          move a shoe up. A shoe that has been replaced by a newer version
+          drops 15 points, so current models lead. The numbered list on the
+          homepage and the default order of the shoe catalog both come from
+          this score.
+        </p>
+      </section>
+
       <section className="section container prose-block">
         <span className="eyebrow">Commercial independence</span>
         <h2 className="section-title">Recommend first. Monetize second.</h2>

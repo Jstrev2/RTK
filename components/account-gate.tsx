@@ -6,7 +6,7 @@ import { useAuth } from "@/components/auth-provider";
 import { trackEvent } from "@/lib/analytics";
 import { createAccount, sendPasswordReset, signIn } from "@/lib/account";
 
-type Tool = "shoes" | "music" | "fuel" | "pace";
+type Tool = "shoes" | "music" | "fuel" | "pace" | "home";
 
 type AccountGateProps = {
   /** What the full result unlocks, e.g. "your other two shoe matches". */
@@ -17,7 +17,7 @@ type AccountGateProps = {
 
 /**
  * Every tool is free and open to everyone. An account is only for keeping
- * things: saved shoes, songs and fuel plans, the practice log, added songs.
+ * things: race plans, running mixes, saved shoes, the practice log, added songs.
  * Signed-in runners see the children; everyone else gets the inline card.
  */
 export default function AccountGate({ unlocks, tool, children }: AccountGateProps) {
@@ -27,7 +27,14 @@ export default function AccountGate({ unlocks, tool, children }: AccountGateProp
   return <SignupCard unlocks={unlocks} tool={tool} />;
 }
 
-export function SignupCard({ unlocks, tool, initialMode = "sign-up" }: { unlocks: string; tool: Tool; initialMode?: "sign-up" | "sign-in" }) {
+export const ACCOUNT_KEEPS = "It keeps your race plans, running mixes and saved shoes on any device you sign in on, plus your fuel practice log.";
+
+/**
+ * The account form with its own pitch beside it. `compact` drops the pitch
+ * and leaves a short title over the form, for places that make the pitch
+ * themselves (the homepage).
+ */
+export function SignupCard({ unlocks, tool, initialMode = "sign-up", compact = false }: { unlocks: string; tool: Tool; initialMode?: "sign-up" | "sign-in"; compact?: boolean }) {
   const { refresh } = useAuth();
   const [mode, setMode] = useState<"sign-up" | "sign-in" | "reset">(initialMode);
   const [email, setEmail] = useState("");
@@ -63,13 +70,19 @@ export function SignupCard({ unlocks, tool, initialMode = "sign-up" }: { unlocks
   const heading =
     mode === "reset" ? "Reset your password." : mode === "sign-in" ? `Sign in to ${unlocks}.` : `Create a free account to ${unlocks}.`;
 
+  const compactHeading = mode === "reset" ? "Reset your password" : mode === "sign-in" ? "Welcome back" : "Create your free account";
+
   return (
-    <div className="account-gate">
-      <div className="account-gate-copy">
-        <span className="eyebrow">Free account</span>
-        <h3>{heading}</h3>
-        <p>Takes ten seconds. No email to confirm, no card, nothing to pay. It keeps the shoes, songs and fuel plans you save.</p>
-      </div>
+    <div className={compact ? "account-pitch-card" : "account-gate"}>
+      {compact ? (
+        <strong>{compactHeading}</strong>
+      ) : (
+        <div className="account-gate-copy">
+          <span className="eyebrow">Free account</span>
+          <h3>{heading}</h3>
+          <p>Takes ten seconds. No email to confirm, no card, nothing to pay. {ACCOUNT_KEEPS}</p>
+        </div>
+      )}
       <form className="account-gate-form" onSubmit={submit}>
         <label className="label" htmlFor={`gate-email-${tool}`}>Email</label>
         <input

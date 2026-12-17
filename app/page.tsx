@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Newsletter from "@/components/newsletter";
+import AccountPitch from "@/components/account-pitch";
 import SiteSearch from "@/components/site-search";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { PHOTOS, allPhotos, guidePhoto } from "@/lib/photos";
 import { loadShoeCards, rankPopularity } from "@/lib/shoe-catalog";
-import { getMusicIndex } from "@/lib/content/music";
 
 export const revalidate = 1800;
 
 export const metadata: Metadata = {
   title: { absolute: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted" },
   description:
-    "Find running shoes that fit how you run, a playlist that matches your pace and a fuel plan for race day. Every current shoe, thousands of songs, every gel.",
+    "Find running shoes that fit how you run, a playlist that matches your pace and a fuel plan for race day. Free tools: hundreds of current shoes, thousands of songs and the gels runners use.",
   alternates: { canonical: "/" }
 };
 
@@ -20,24 +19,34 @@ type Shoe = { item_key: string; name: string; brand: string; price: number | nul
 type Guide = { slug: string; title: string; excerpt: string | null; tags: string[]; cover_image: string | null };
 type Fresh = { label: string; href: string };
 
+/** "Nov" for a YYYY-MM-DD date. Release dates are often only right to the month. */
+const releaseMonth = (date: string) => new Date(`${date}T12:00:00Z`).toLocaleString("en-US", { month: "short", timeZone: "UTC" });
+
+/** How long a shoe counts as new in the ticker. */
+const NEW_SHOE_DAYS = 120;
+
 async function getHomeData() {
   const supabase = getSupabaseAdmin();
-  const empty = { shoes: [] as Shoe[], guides: [] as Guide[], fresh: [] as Fresh[], counts: { shoes: 0, songs: 0, fuel: 0 } };
+  const empty = { shoes: [] as Shoe[], guides: [] as Guide[], fresh: [] as Fresh[] };
   if (!supabase) return empty;
 
-  // Same ranking and song total as /shoes and /music, so the numbers agree.
-  // Nothing here swallows a failed read: the page is regenerated in the
-  // background, and a failure keeps the last good copy. Falling back to empty
-  // lists published a homepage with no shoes and no guides while the database
-  // was unreachable (December 10, 2026).
-  const [cards, music, newest, guides, shoeCount, fuelCount] = await Promise.all([
+  // Same ranking as /shoes, so the order agrees. Nothing here swallows a
+  // failed read: the page is regenerated in the background, and a failure
+  // keeps the last good copy. Falling back to empty lists published a
+  // homepage with no shoes and no guides while the database was unreachable
+  // (December 10, 2026).
+  const now = Date.now();
+  const day = (offset: number) => new Date(now - offset * 86_400_000).toISOString().slice(0, 10);
+  const [cards, newest, guides] = await Promise.all([
     loadShoeCards(),
-    getMusicIndex(),
+    // Only shoes actually out, and only recent ones: "New" must stay true
+    // even if the catalog stops growing.
     supabase
       .from("shoe_models")
       .select("item_key,name,release_date")
       .eq("is_active", true)
-      .lte("release_date", new Date().toISOString().slice(0, 10))
+      .lte("release_date", day(0))
+      .gte("release_date", day(NEW_SHOE_DAYS))
       .order("release_date", { ascending: false })
       .limit(8),
     supabase
@@ -45,11 +54,9 @@ async function getHomeData() {
       .select("slug,title,excerpt,tags,cover_image")
       .eq("is_published", true)
       .order("published_at", { ascending: false })
-      .limit(12),
-    supabase.from("shoe_models").select("*", { count: "exact", head: true }).eq("is_active", true),
-    supabase.from("fuel_gels").select("*", { count: "exact", head: true }).eq("is_active", true)
+      .limit(12)
   ]);
-  for (const [what, result] of Object.entries({ "new shoes": newest, guides, "shoe count": shoeCount, "fuel count": fuelCount })) {
+  for (const [what, result] of Object.entries({ "new shoes": newest, guides })) {
     if (result.error) throw new Error(`homepage: ${what} read failed: ${result.error.message}`);
   }
 
@@ -61,15 +68,17 @@ async function getHomeData() {
     .map((c) => ({ item_key: c.id, name: c.name, brand: c.brand, price: c.price, image_url: c.image, weight_mens: c.weight, drop: c.drop }));
   const guideRows = ((guides.data as Guide[]) ?? []).filter((g) => !g.tags.map((t) => t.toLowerCase()).includes("news"));
   const fresh: Fresh[] = [
-    ...((newest.data as { item_key: string; name: string }[]) ?? []).map((s) => ({ label: `New shoe: ${s.name}`, href: `/shoes/${s.item_key}` })),
+    ...((newest.data as { item_key: string; name: string; release_date: string }[]) ?? []).map((s) => ({
+      label: `New in ${releaseMonth(s.release_date)}: ${s.name}`,
+      href: `/shoes/${s.item_key}`
+    })),
     ...guideRows.slice(0, 6).map((g) => ({ label: `New guide: ${g.title}`, href: `/rundown/${g.slug}` }))
   ];
 
   return {
     shoes,
     guides: guideRows.slice(0, 6),
-    fresh,
-    counts: { shoes: shoeCount.count ?? 0, songs: music.total, fuel: fuelCount.count ?? 0 }
+    fresh
   };
 }
 
@@ -102,11 +111,7 @@ export default async function HomePage() {
           <img src={hero.src} alt={hero.alt} fetchPriority="high" />
         </div>
         <div className="container home-hero2-inner">
-          <span className="home-hero2-bib">
-            <span className="clock">{data.counts.shoes || "300+"}</span> shoes ·{" "}
-            <span className="clock">{data.counts.songs ? data.counts.songs.toLocaleString() : "1,000s of"}</span> songs ·{" "}
-            <span className="clock">{data.counts.fuel || "150+"}</span> fuel picks
-          </span>
+          <span className="home-hero2-bib">Tools that work as hard as you do.</span>
           <h1>
             Shoes. Songs. Gels.<br />
             <span>Sorted.</span>
@@ -147,8 +152,12 @@ export default async function HomePage() {
       <section className="container home-block">
         <div className="section-head">
           <div>
-            <span className="eyebrow">Most popular right now</span>
+            <span className="eyebrow">Our popularity ranking</span>
             <h2>The shoes everyone's running in</h2>
+            <p className="section-note">
+              Ranked by our own popularity score, an estimate we set for each shoe. It isn&apos;t sales data.{" "}
+              <Link href="/methodology#popularity">How we rank</Link>
+            </p>
           </div>
           <Link className="btn" href="/shoes">See every shoe</Link>
         </div>
@@ -231,15 +240,7 @@ export default async function HomePage() {
         </section>
       ) : null}
 
-      <section className="container home-block">
-        <div className="panel-dark home-news">
-          <div>
-            <span className="eyebrow" style={{ color: "var(--volt)" }}>Once a month, never more</span>
-            <h2>New shoes, new songs, one email.</h2>
-          </div>
-          <Newsletter />
-        </div>
-      </section>
+      <AccountPitch />
     </div>
   );
 }
