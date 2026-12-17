@@ -7,6 +7,8 @@ import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { memo } from "@/lib/memo";
 import { SITE_URL } from "@/lib/seo";
 import retainedComparisons from "@/data/shoe-compare-retained.json";
+import retainedCollections from "@/data/shoe-best-retained.json";
+import shoeRedirects from "@/data/shoe-redirects.json";
 import comparisonSearches from "@/data/shoe-compare-searches.json";
 
 /*
@@ -570,6 +572,12 @@ const nameFacets = (facets: Facet[]): Naming | null => {
 
 export const MIN_COLLECTION_SIZE = 4;
 
+// A correction to a price, weight or support level can make a published list
+// repeat another one or fall a shoe short. Lists named in
+// data/shoe-best-retained.json keep their URL while three shoes still fit.
+const RETAINED_COLLECTIONS = new Set<string>(retainedCollections);
+const RETAINED_COLLECTION_SIZE = 3;
+
 export type RankedShoe = {
   shoe: ContentShoe;
   rank: number;
@@ -715,12 +723,13 @@ const buildCollections = (shoes: ContentShoe[], now: number): CollectionIndex =>
     const sets = combo.map((f) => matchSets.get(f.id)!);
     const matched = shoes.filter((s) => sets.every((set) => set.has(s.id)));
     const newest = newestPerFamily(matched);
-    if (newest.length < MIN_COLLECTION_SIZE) continue;
+    const retained = RETAINED_COLLECTIONS.has(naming.slug);
+    if (newest.length < (retained ? RETAINED_COLLECTION_SIZE : MIN_COLLECTION_SIZE)) continue;
 
     const listKey = newest.map((s) => s.id).sort().join(",");
-    if (seenLists.has(listKey)) continue;
+    if (seenLists.has(listKey) && !retained) continue;
 
-    if (combo.length > 1) {
+    if (combo.length > 1 && !retained) {
       // Must cut at least 10% (and two models) from every list it narrows.
       let tooClose = false;
       for (const parentIds of properSubsets(combo.map((f) => f.id))) {
@@ -1262,9 +1271,18 @@ export const otherComparisons = (index: ComparisonIndex, id: string, excludeSlug
   return out;
 };
 
+/**
+ * Shoes whose page was published and then withdrawn, with the current model to
+ * send visitors to (data/shoe-redirects.json). It only applies while the old key
+ * has no row, so when the shoe goes on sale and is added, its own page returns.
+ */
+const SHOE_REDIRECTS: Record<string, string> = shoeRedirects;
+export const retiredShoeTarget = (id: string): string | undefined => SHOE_REDIRECTS[id];
+
 export type PairLookup =
   | { kind: "found"; pair: Pair }
   | { kind: "redirect"; slug: string }
+  | { kind: "moved"; href: string }
   | { kind: "missing" };
 
 /** Resolve "<keyA>-vs-<keyB>", sending the reversed order to the canonical URL. */
@@ -1283,6 +1301,15 @@ export const resolvePair = async (raw: string): Promise<PairLookup> => {
     if (index.shoesById.has(left) && index.shoesById.has(right)) {
       const canonical = pairSlug(left, right);
       if (canonical !== raw && index.bySlug.has(canonical)) return { kind: "redirect", slug: canonical };
+    }
+    // A withdrawn shoe: the same comparison with the current model, or that model's page.
+    const swap = (id: string) => (index.shoesById.has(id) ? id : retiredShoeTarget(id));
+    const a = swap(left);
+    const b = swap(right);
+    if (a && b && (a !== left || b !== right) && index.shoesById.has(a) && index.shoesById.has(b)) {
+      const slug = a === b ? undefined : pairSlug(a, b);
+      if (slug && index.bySlug.has(slug)) return { kind: "moved", href: `/shoes/compare/${slug}` };
+      return { kind: "moved", href: `/shoes/${a === left ? b : a}` };
     }
     from = at + 1;
   }

@@ -72,7 +72,10 @@ compare with similar rows: a brand's flagship trainer 80 to 95, niche models
 - `description`: two or three plain sentences: what the shoe is, what changed,
   who it suits. No em dashes, ever. No hype words. Follow `CONTENT_VOICE.md`.
 - Older versions stay in the file. Remove a row only if it was never a road
-  running shoe or is a duplicate; the sync refuses more than 8 removals.
+  running shoe or is a duplicate; the sync refuses more than 8 removals. A
+  removed shoe's page stops existing: if a current model replaces it, add
+  `"<removed key>": "<current key>"` to `data/shoe-redirects.json` so its
+  visitors land there.
 - Keep the array sorted by `item_key`, two-space JSON, same as now.
 
 Record where every new shoe came from in
@@ -86,13 +89,21 @@ it was first listed, and which numbers were carried over.
 2. `node scripts/catalog/check-audit.mjs --base /tmp/base.json --head data/shoe-models-authored.json`
    must pass. It also enforces at most 40 additions: if you found more, add
    the 40 most popular and list the rest in the PR body for next week.
-3. `git checkout -b catalog-<today>`, commit both files with a plain message
+3. Keep published pages alive. A new shoe or a corrected number changes which
+   comparison and best-of pages the site builds, and pages that were already
+   indexed can vanish. Run `npm ci` if `node_modules` is missing, then
+   `node scripts/catalog/keep-urls.cjs --base /tmp/base.json --write`. It adds
+   every page that would drop to `data/shoe-compare-retained.json` and
+   `data/shoe-best-retained.json`. If it says a page is still dropped, name it
+   in the PR body.
+4. `git checkout -b catalog-<today>`, commit the catalog, the evidence file and
+   the two retained files with a plain message
    ("Shoe catalog: add 6 road shoes (Nimbus 29, ...)"), `git push -u origin catalog-<today>`.
-4. Open the PR with `gh api` (base `main`). The body
+5. Open the PR with `gh api` (base `main`). The body
    lists each shoe added, its evidence URL and any carried-over numbers.
-5. Squash-merge it with `gh api`.
+6. Squash-merge it with `gh api`.
    Do not wait for a review: the check in step 2 is the gate.
-6. If nothing is missing, open no PR and say so in your final message.
+7. If nothing is missing, open no PR and say so in your final message.
 
 Finish with a short report: shoes added (name, release date, evidence),
 shoes you saw but left out and why, and the PR link.

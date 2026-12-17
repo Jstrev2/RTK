@@ -1,7 +1,7 @@
 import BrooksComparisons, { BrooksChanges, isBrooksUpgrade } from "@/components/brooks-comparisons";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { shoeSource } from "@/lib/shoe-sources";
 import BuyLinks from "@/components/buy-links";
 import FinderNudge from "@/components/finder-nudge";
@@ -109,6 +109,7 @@ export default async function ComparisonPage({ params }: Props) {
   const { pair: raw } = await params;
   const found = await resolvePair(raw);
   if (found.kind === "redirect") permanentRedirect(`/shoes/compare/${found.slug}`);
+  if (found.kind === "moved") redirect(found.href);
   if (found.kind !== "found") notFound();
 
   const { a, b, slug } = found.pair;

@@ -108,7 +108,7 @@ const models: Record<string, Source> = {
   },
   "nike-alphafly-4": {
     men: 6.6, women: 6.6, drop: 8, sample: "men’s US 8.5 / women’s US 10",
-    source: "https://www.nike.com/t/alphafly-4-mens-road-racing-shoes-lw5UiD4C/IU4686-002",
+    source: "https://www.nike.com/t/alphafly-4-mens-road-racing-shoes-kMpKnW4b/IM5546-800",
     note: "Nike reports 188 g for a smaller sample than its men’s US 10 Alphafly 3. The two published weights alone can’t tell you how much lighter the 4 is in your size."
   },
   "puma-fast-r-nitro-elite-2": {

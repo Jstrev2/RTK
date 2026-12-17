@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { cache } from "react";
 import { shoes } from "@/lib/data";
 import type { Shoe } from "@/lib/data";
@@ -16,7 +16,7 @@ import ShoeBib from "@/components/shoe-bib";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
 import "@/components/shoes.css";
 import { SITE_URL } from "@/lib/seo";
-import { getComparisonsForShoe, getCollectionIndex, loadContentShoes, similarShoes } from "@/lib/content/shoes";
+import { getComparisonsForShoe, getCollectionIndex, loadContentShoes, retiredShoeTarget, similarShoes } from "@/lib/content/shoes";
 
 export const revalidate = 86400;
 
@@ -95,6 +95,10 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
   const { id } = await params;
   const shoe = await loadShoe(id);
   if (!shoe) {
+    // A page we published for a shoe that is not on sale: send the visitor
+    // to the current model until this one has a row of its own.
+    const current = retiredShoeTarget(id);
+    if (current && (await loadShoe(current))) redirect(`/shoes/${current}`);
     notFound();
   }
 
