@@ -95,7 +95,10 @@ it was first listed, and which numbers were carried over.
    `node scripts/catalog/keep-urls.cjs --base /tmp/base.json --write`. It adds
    every page that would drop to `data/shoe-compare-retained.json` and
    `data/shoe-best-retained.json`. If it says a page is still dropped, name it
-   in the PR body.
+   in the PR body. Then `node scripts/rundown/check-shoe-figures.cjs /tmp/base.json`
+   lists guide sentences that quote a number you just corrected. Fix each figure
+   and anything worked out from it ("$15 more", "the lightest of the four"), run
+   `node scripts/rundown/check-guides.mjs --write`, and commit the guides too.
 4. `git checkout -b catalog-<today>`, commit the catalog, the evidence file and
    the two retained files with a plain message
    ("Shoe catalog: add 6 road shoes (Nimbus 29, ...)"), `git push -u origin catalog-<today>`.
