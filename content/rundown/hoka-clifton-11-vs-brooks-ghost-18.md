@@ -1,19 +1,19 @@
 ---
 slug: hoka-clifton-11-vs-brooks-ghost-18
 title: Hoka Clifton 11 vs Brooks Ghost 18: Which Daily Trainer to Buy
-excerpt: Both cost $150 and weigh within 0.5 oz. The Ghost 18 is the safer default for most runners, and the Clifton 11 is the pick if softer is the goal.
+excerpt: They are $5 apart and weigh within 0.5 oz. The Ghost 18 is the safer default for most runners, and the Clifton 11 is the pick if softer is the goal.
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-23T23:10:00Z
 photo: white-laces-knit
 ---
-**Short answer:** Buy the Brooks Ghost 18 for one dependable shoe on every easy run, or the Hoka Clifton 11 if you want the softest ride and stand a lot. Both are $150.
+**Short answer:** Buy the Brooks Ghost 18 for one dependable shoe on every easy run, or the Hoka Clifton 11 if you want the softest ride and stand a lot. The Ghost is $150 and the Clifton $155.
 
 ## The specs are close except for stack and drop
 
 Price and weight barely separate these two. The difference is how tall and how soft each one is.
 
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz (men's), 42 mm stack, 8 mm drop, maximum cushion.
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz (men's), 42 mm stack, 8 mm drop, maximum cushion.
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz (men's), 36 mm stack, 10 mm drop, moderate cushion.
 
 In women's sizes the Clifton is 8 oz and the Ghost is 9.2 oz, so the weight gap is larger there. The Clifton 11 is newer in our data (July 2026) than the Ghost 18 (May 2026), and both are current models.

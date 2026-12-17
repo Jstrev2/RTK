@@ -1,13 +1,13 @@
 ---
 slug: running-shoes-for-flat-feet
 title: Running Shoes for Flat Feet: What You Need and What You Can Skip
-excerpt: Flat feet don't require a stability shoe. The ASICS GT-1000 15 at $100 is the supported pick if you want one, and a neutral trainer is fine if it feels better.
+excerpt: Flat feet don't require a stability shoe. The ASICS GT-1000 15 at $115 is the supported pick if you want one, and a neutral trainer is fine if it feels better.
 tags: shoes, beginners
 author: Runner Toolkit
 published_at: 2026-11-27T11:05:00Z
 photo: dusty-trail-shoe
 ---
-**Short answer:** Flat feet don't require a stability shoe. If you want support, the ASICS GT-1000 15 is $100 and 9.4 oz, and a neutral trainer is fine if it feels better.
+**Short answer:** Flat feet don't require a stability shoe. If you want support, the ASICS GT-1000 15 is $115 and 9.8 oz, and a neutral trainer is fine if it feels better.
 
 ## Flat feet didn't predict injuries in the main study
 
@@ -17,13 +17,13 @@ Nigg and colleagues (2015, same journal) proposed that runners pick shoes throug
 
 ## The GT-1000 15 is the default
 
-The [ASICS GT-1000 15](/shoes/asics-gt-1000-15) is $100, 9.4 oz, with a 35 mm stack and 8 mm drop. Our data calls it "strong value for supported miles" and lists a basic foam package as its limit. It is the cheapest current stability trainer in the data, so it costs little to find out whether you like the feel.
+The [ASICS GT-1000 15](/shoes/asics-gt-1000-15) is $115, 9.8 oz, with a 35 mm stack and 8 mm drop. Our data calls it "strong value for supported miles" and lists a basic foam package as its limit. It is one of the cheapest stability trainers in the data, so it costs little to find out whether you like the feel.
 
 ## Other supported options from our data
 
 - [Saucony Omni 22](/shoes/saucony-omni-22): $140, 10.1 oz. Our notes call it a pick for "overpronators and flat-footed runners who want structure", with a dull ride and a long break-in.
 - [Brooks Adrenaline GTS 26](/shoes/brooks-adrenaline-gts-26): $155, 10.8 oz, 10 mm drop. Wide sizing options.
-- [Saucony Guide 19](/shoes/saucony-guide-19): $145, 9.4 oz, 6 mm drop. Stable and planted, uninspiring for speed work.
+- [Saucony Guide 19](/shoes/saucony-guide-19): $150, 9.7 oz, 6 mm drop. Stable and planted, uninspiring for speed work.
 - [Saucony Echelon 11](/shoes/saucony-echelon-11): $155, 11.5 oz. Roomy, and our data says it fits custom orthotics.
 
 ## Test it before you commit

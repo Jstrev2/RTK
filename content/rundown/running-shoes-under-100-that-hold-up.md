@@ -17,16 +17,16 @@ Treat these as 3 to 6 mile shoes unless the data says otherwise. A shoe that fee
 
 ## Four that hold up best
 
-- [New Balance Fresh Foam 680 v9](/shoes/new-balance-fresh-foam-680-v9), $85, 9.1 oz, 33 mm stack, 8 mm drop. Soft for the price. The 680 v8 before it is listed as "exceptionally durable".
+- [New Balance Fresh Foam 680 v9](/shoes/new-balance-fresh-foam-680-v9), $85, 9.1 oz, 30 mm stack, 8 mm drop. Soft for the price. The 680 v8 before it is listed as "exceptionally durable".
 - [ASICS GT-1000 13](/shoes/asics-gt-1000-13), $100, 9.5 oz, 35 mm stack. An older stability option. Check the size first. The GT-1000 15 lists for $115.
-- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 8.7 oz. Light enough for easy runs and the gym. Firm over long distances.
+- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 9.5 oz. Quick and flexible for easy runs and the gym. Firm over long distances.
 - Adidas Duramo Speed 2, $90, 9.1 oz, 6.5 mm drop. Light and ordinary underfoot.
 
-The lightest option is the [ASICS Hyper Speed 6](/shoes/asics-hyper-speed-6), $95 and 6.6 oz. It's a fast-day shoe with modest cushioning, so it's a second pair, not a first.
+The lightest option is the [ASICS Hyper Speed 6](/shoes/asics-hyper-speed-6), $95 and 7.8 oz. It's a fast-day shoe with modest cushioning, so it's a second pair, not a first.
 
-## Skip the $70 to $85 shoes built for walking
+## Skip the $75 to $80 shoes built for walking
 
-The [Nike Revolution 8](/shoes/nike-revolution-8) ($70) lists "not built for long runs or speed work". The Nike Downshifter 14 ($85) lists "durability and cushioning limits for real training". Both work for a mile or two and for the gym.
+The [Nike Revolution 8](/shoes/nike-revolution-8) ($75) lists "not built for long runs or speed work". The Nike Downshifter 14 ($80) lists "durability and cushioning limits for real training". Both work for a mile or two and for the gym.
 
 ## When under $100 is the wrong plan
 

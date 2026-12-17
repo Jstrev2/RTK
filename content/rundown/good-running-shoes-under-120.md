@@ -20,10 +20,10 @@ The $110 [Winflo 12](/shoes/nike-winflo-12) weighs 11.4 oz in a men's US 10. Che
 - Nike Winflo 12, $110, 11.4 oz, 10 mm drop. Tall cushioning and a durable outsole. The pick if you're not sure what you want.
 - [ASICS GT-1000 15](/shoes/asics-gt-1000-15), $115, 9.8 oz. A stability trainer with a separate Wide option.
 - [Brooks Launch GTS 10](/shoes/brooks-launch-gts-10), $110, 8.6 oz. Look for GTS if you want light support for tempo runs. Stock is limited. The similar-looking regular Launch leaves out the GuideRails. If a store has only the regular version in your size, try the GT-1000 for support.
-- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 8.7 oz. A flexible, light shoe that doubles as an everyday sneaker. Firm over long distances.
+- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 9.5 oz. A flexible shoe that doubles as an everyday sneaker. Firm over long distances.
 - [New Balance Fresh Foam 680 v9](/shoes/new-balance-fresh-foam-680-v9), $85, 9.1 oz. Soft, comes in several widths, and the best value in the group.
 
-The Nike Revolution 8 at $70 sits one step below: firm, basic cushioning and not built for long runs. Prices are list prices from our data, and all five are often on sale for less. The full list is on [running shoes under $120](/shoes/best/running-shoes-under-120).
+The Nike Revolution 8 at $75 sits one step below: firm, basic cushioning and not built for long runs. Prices are list prices from our data, and all five are often on sale for less. The full list is on [running shoes under $120](/shoes/best/running-shoes-under-120).
 
 ## When paying more makes sense
 

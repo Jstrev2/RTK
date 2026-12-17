@@ -18,9 +18,9 @@ Its limit: our data says it is not for max-cushion lovers, so it is a poor recov
 ## Four others with different trade-offs
 
 - [Saucony Kinvara 16](/shoes/saucony-kinvara-16): $130, 7.0 oz, 29 mm, 4 mm drop. The lightest here, but "low energy return from dated foam" and a narrow fit.
-- [New Balance FuelCell Rebel v5](/shoes/new-balance-fuelcell-rebel-v5): $140, 7.8 oz, 35 mm, 6 mm. "Very light with lively bounce", and rated down for average outsole durability.
+- [New Balance FuelCell Rebel v5](/shoes/new-balance-fuelcell-rebel-v5): $145, 7.8 oz, 35 mm, 6 mm. "Very light with lively bounce", and rated down for average outsole durability.
 - Brooks Launch 11: $120, 7.7 oz, 34 mm, 8 mm. The budget pick, with "basic firm foam" and sparse cushioning for long runs.
-- Skechers Aero Spark: $120, 7.6 oz, 33 mm, 6 mm. "Light and lively for the price", with thin outsole rubber.
+- Skechers Aero Spark: $135, 7.6 oz, 33 mm, 6 mm. "Light and lively for the price", with thin outsole rubber.
 
 ## Pick by what you do on the fast day
 

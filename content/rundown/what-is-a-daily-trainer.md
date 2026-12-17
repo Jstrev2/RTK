@@ -23,8 +23,8 @@ These four are the safe picks in our database:
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz, 36 mm stack, 10 mm drop. Firm and dependable.
 - [Nike Pegasus 42](/shoes/nike-pegasus-42): $145, 9.8 oz, 37 mm stack, 10 mm drop. Durable, accommodating fit.
-- Saucony Ride 19: $145, 9.3 oz, 35 mm stack, 8 mm drop. The lightest of the four.
-- ASICS Novablast 6: $150, 9.0 oz, 41 mm stack, 8 mm drop. Bouncier, and less stable.
+- Saucony Ride 19: $145, 9.3 oz, 35 mm stack, 8 mm drop. Lighter than the Ghost and Pegasus.
+- ASICS Novablast 6: $155, 9.0 oz, 41 mm stack, 8 mm drop. Bouncier, and less stable.
 
 ## Pick by fit, then by feel
 

@@ -1,13 +1,13 @@
 ---
 slug: how-to-choose-your-first-racing-shoe
 title: How to Choose Your First Racing Shoe
-excerpt: Buy a racing shoe once you're training for a time, not just a finish. Start with the $175 Saucony Endorphin Speed 6, and move to a $250 carbon super shoe when you know what you like.
+excerpt: Buy a racing shoe once you're training for a time, not just a finish. Start with the $180 Saucony Endorphin Speed 6, and move to a $250 carbon super shoe when you know what you like.
 tags: shoes, gear, race-day
 author: Runner Toolkit
 published_at: 2026-03-10T09:00:00+00:00
 photo: muddy-trail-shoe
 ---
-**Short answer:** Buy a racing shoe once you're training for a time, not just a finish. The Saucony Endorphin Speed 6 ($175) is the forgiving first pick; carbon super shoes start at $250.
+**Short answer:** Buy a racing shoe once you're training for a time, not just a finish. The Saucony Endorphin Speed 6 ($180) is the forgiving first pick; carbon super shoes start at $250.
 
 ## You need one only when the time matters
 
@@ -26,9 +26,9 @@ That last point matters for buying. Racing shoes wear faster and cost more, so m
 
 ## Four racing shoes from our data
 
-- [Saucony Endorphin Speed 6](/shoes/saucony-endorphin-speed-6), $175, 8.2 oz. A nylon plate makes it more forgiving than carbon, and it's durable enough for regular training. Our pick for a first fast shoe. It fits slightly short, so consider a half size up.
-- [Nike Vaporfly 4](/shoes/nike-vaporfly-4), $260, 6.7 oz in men's US 10. A versatile pick across race distances. Narrow fit and a short-lived outsole.
-- [Adidas Adizero Adios Pro 5](/shoes/adidas-adizero-adios-pro-5), $250, 7.6 oz. Carbon rods instead of a plate and an aggressive forward roll. Best for midfoot and forefoot strikers.
+- [Saucony Endorphin Speed 6](/shoes/saucony-endorphin-speed-6), $180, 8.2 oz. A nylon plate makes it more forgiving than carbon, and it's durable enough for regular training. Our pick for a first fast shoe. It fits slightly short, so consider a half size up.
+- [Nike Vaporfly 4](/shoes/nike-vaporfly-4), $270, 6.7 oz in men's US 10. A versatile pick across race distances. Narrow fit and a short-lived outsole.
+- [Adidas Adizero Adios Pro 5](/shoes/adidas-adizero-adios-pro-5), $275, 6.2 oz. Carbon rods instead of a plate and an aggressive forward roll. Best for midfoot and forefoot strikers.
 - [Hoka Rocket X 3](/shoes/hoka-rocket-x-3), $250, 7.4 oz. A winged carbon plate makes it unusually stable for a super shoe. The pick if other racers feel wobbly.
 
 More options sit on the [race-day shoes](/shoes/best/race-day-shoes) list, with a narrower set on [race-day shoes under $150](/shoes/best/race-day-shoes-under-150).

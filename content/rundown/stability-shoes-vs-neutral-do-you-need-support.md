@@ -20,9 +20,9 @@ It's one study of beginners in one shoe. Researchers such as Benno Nigg argue th
 A stability shoe adds a firmer or wider inner side to limit how far your foot rolls inward. Current models do it gently, and they cost and weigh about the same as the neutral [Brooks Ghost 18](/shoes/brooks-ghost-18) at $150 and 10.2 oz:
 
 - [Brooks Adrenaline GTS 26](/shoes/brooks-adrenaline-gts-26): $155, 10.8 oz, 10 mm drop
-- [ASICS GT-2000 15](/shoes/asics-gt-2000-15): $140, 9.6 oz, 39 mm stack
-- [Hoka Arahi 9](/shoes/hoka-arahi-9): $150, 9.7 oz, roomy forefoot
-- [Saucony Guide 19](/shoes/saucony-guide-19): $145, 9.4 oz, a stable, planted ride
+- [ASICS GT-2000 15](/shoes/asics-gt-2000-15): $150, 9.1 oz, 39 mm stack
+- [Hoka Arahi 9](/shoes/hoka-arahi-9): $155, 9.7 oz, roomy forefoot
+- [Saucony Guide 19](/shoes/saucony-guide-19): $150, 9.7 oz, a stable, planted ride
 
 The heavy end is the [Brooks Beast GTS 24](/shoes/brooks-beast-gts-24): $160, 12.0 oz and motion control. Our data calls it overbuilt for mild pronation, so most runners shouldn't start there.
 

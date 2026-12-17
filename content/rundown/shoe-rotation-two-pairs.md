@@ -21,7 +21,7 @@ Durable, comfortable at easy pace and stable when you're tired. Three well-known
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz
 - [Nike Pegasus 42](/shoes/nike-pegasus-42): $145, 9.8 oz
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, the softest of the three
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz, the softest of the three
 
 ## Pair two is lighter, for fast days
 
@@ -34,7 +34,7 @@ Wear the daily trainer most days and the fast shoe on workout days. With two qua
 
 ## A third pair earns its place in three cases
 
-- You have a goal race within three months and want a plated racer. The [Nike Vaporfly 4](/shoes/nike-vaporfly-4) is $260 and a poor daily trainer, so buy it for races, practice in it twice and save it.
+- You have a goal race within three months and want a plated racer. The [Nike Vaporfly 4](/shoes/nike-vaporfly-4) is $270 and a poor daily trainer, so buy it for races, practice in it twice and save it.
 - Your daily trainer is past 300 miles and you've started its replacement. Overlapping old and new is the most useful rotation there is.
 - You run trails. Road shoes on wet roots and rock give little grip.
 

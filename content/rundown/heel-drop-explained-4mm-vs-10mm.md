@@ -11,15 +11,15 @@ photo: trail-shoe-log
 
 ## Drop is heel height minus forefoot height
 
-A 12 mm drop means your heel sits 12 mm higher than the ball of your foot. Zero drop means they sit level. Shoes at the same price cover the whole range:
+A 12 mm drop means your heel sits 12 mm higher than the ball of your foot. Zero drop means they sit level. Shoes at similar prices cover the whole range:
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): 10 mm, $150
 - [Nike Pegasus 42](/shoes/nike-pegasus-42): 10 mm, $145
-- [Saucony Guide 19](/shoes/saucony-guide-19): 6 mm, $145
+- [Saucony Guide 19](/shoes/saucony-guide-19): 6 mm, $150
 - Saucony Kinvara 16: 4 mm, $130
-- [Altra Torin 9](/shoes/altra-torin-9): 0 mm, $150
+- [Altra Torin 9](/shoes/altra-torin-9): 0 mm, $160
 
-Brands have house habits. In our data, Nike's running shoes run 6 to 10 mm, Hoka's 5 to 8 and Altra's 0 to 4. Brooks ranges from 6 to 12. If you've only bought one brand, you may have run in a narrow slice of this range without knowing it.
+Brands have house habits. In our data, Nike's running shoes run 4 to 10 mm, Hoka's 5 to 8 and Altra's 0 to 4. Brooks ranges from 6 to 12. If you've only bought one brand, you may have run in a narrow slice of this range without knowing it.
 
 ## What drop changes
 

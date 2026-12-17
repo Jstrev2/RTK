@@ -23,14 +23,16 @@ The rule is written for World Athletics competition.
 
 ## Racing shoes cluster just under the line
 
-In our data, 81 of 339 shoes have a stack of 39 to 40 mm. The race models:
+In our data, 88 of 362 shoes have a stack of 39 to 40 mm. The race models:
 
-- [Nike Alphafly 4](/shoes/nike-alphafly-4): 40 mm, $285, 6.6 oz in men's US 8.5.
-- [Nike Vaporfly 4](/shoes/nike-vaporfly-4): 39 mm, $260, 6.7 oz in men's US 10.
+- [Nike Alphafly 4](/shoes/nike-alphafly-4): 40 mm, $280, 6.6 oz in men's US 8.5.
+- [ASICS Metaspeed Sky Tokyo](/shoes/asics-metaspeed-sky-tokyo): 39 mm, $270, 6.2 oz.
 - [Adidas Adizero Adios Pro 4](/shoes/adidas-adizero-adios-pro-4): 39 mm, $250, 7.7 oz.
 - [ASICS Magic Speed 4](/shoes/asics-magic-speed-4): 39 mm, $160, 8.1 oz.
 
-Taller trainers are not restricted: 51 shoes in our data list more than 40 mm, including the Hoka Bondi 9 at 43.
+Not every racer sits at the line. The [Nike Vaporfly 4](/shoes/nike-vaporfly-4) is 35 mm at the heel.
+
+Taller trainers are not restricted: 65 shoes in our data list more than 40 mm, including the Hoka Bondi 9 at 43.
 
 ## For most runners the number is about cushion, not legality
 

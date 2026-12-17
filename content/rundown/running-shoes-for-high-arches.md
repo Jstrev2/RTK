@@ -1,13 +1,13 @@
 ---
 slug: running-shoes-for-high-arches
 title: Running Shoes for High Arches: Pick Cushion and Comfort First
-excerpt: High arches don't need a special shoe type. The Hoka Clifton 11 at $150 and 42 mm is a soft default, and the Skechers Aero Burst at $130 is the cheaper cushioned option.
+excerpt: High arches don't need a special shoe type. The Hoka Clifton 11 at $155 and 42 mm is a soft default, and the ASICS Dynablast 6 at $120 is the cheaper cushioned option.
 tags: shoes, beginners
 author: Runner Toolkit
 published_at: 2026-11-27T11:05:00Z
 photo: colored-laces
 ---
-**Short answer:** High arches don't call for a special shoe. Pick a cushioned neutral trainer that feels comfortable, such as the Hoka Clifton 11 at $150, 9.7 oz and 42 mm.
+**Short answer:** High arches don't call for a special shoe. Pick a cushioned neutral trainer that feels comfortable, such as the Hoka Clifton 11 at $155, 9.7 oz and 42 mm.
 
 ## No study we can name ties arch height to a shoe type
 
@@ -19,16 +19,16 @@ It is one study of beginners. It supports choosing by comfort, which Nigg and co
 
 Cushion is the one spec you can check in our data. These are all neutral, maximum-cushion trainers:
 
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, 42 mm, 8 mm drop. "Familiar plush Clifton ride".
-- [Brooks Glycerin 23](/shoes/brooks-glycerin-23): $165, 10.6 oz, 38 mm, 8 mm drop. "Plush, premium ride".
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz, 42 mm, 8 mm drop. "Familiar plush Clifton ride".
+- [Brooks Glycerin 23](/shoes/brooks-glycerin-23): $175, 10.1 oz, 38 mm, 10 mm drop. "Plush, premium ride".
 - [ASICS Gel-Nimbus 29](/shoes/asics-gel-nimbus-29): $170, 9.8 oz, 43 mm, 8 mm drop. Too soft for fast workouts.
-- [Skechers Aero Burst](/shoes/skechers-aero-burst): $130, 9.0 oz, 38 mm, 6 mm drop. Soft and cheap, with an upper that runs warm.
+- [ASICS Dynablast 6](/shoes/asics-dynablast-6): $120, 9.7 oz, 41 mm, 8 mm drop. "High stack for the price", with limited energy return.
 
 ## The Clifton 11 is the default
 
-It is $15 under the Glycerin 23 and lighter. Our data lists "smooth rockered transitions" as a strength and says it isn't versatile for faster paces.
+It is $20 under the Glycerin 23 and lighter. Our data lists "smooth rockered transitions" as a strength and says it isn't versatile for faster paces.
 
-Buy the Aero Burst instead if $130 is the ceiling. Our data lists limited run-specialty distribution, so check the return policy before you order.
+Buy the Dynablast 6 instead if $120 is the ceiling. Our data calls it a lower-priced take on the Novablast and suits it to easy daily miles.
 
 ## Check three things on day one
 

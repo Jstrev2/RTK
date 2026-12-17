@@ -19,7 +19,7 @@ Our notes flag several shoes for weak wet grip. A belt is dry, so that weakness 
 
 - ASICS Gel-Cumulus 26: $140, 9.0 oz, 38.5 mm. "Outsole grip average in wet".
 - [Reebok Floatzig 2](/shoes/reebok-floatzig-2): $120, 10.3 oz, 33 mm. "Wet traction issues from open Zig outsole", and it is "great for easy and recovery miles".
-- Topo Athletic Cyclone 3: $150, 6.9 oz, 28 mm. "Limited wet-surface traction", and a good light shoe for treadmill intervals.
+- Topo Athletic Cyclone 3: $155, 6.9 oz, 28 mm. "Limited wet-surface traction", and a good light shoe for treadmill intervals.
 
 Using them indoors also saves your outdoor shoes for the road. It also means the grip flaw that rules them out for rain, covered in the [rain shoes guide](/rundown/running-shoes-for-rain), never comes up. A belt does not get wet, so only the cushion and weight of the shoe matter.
 

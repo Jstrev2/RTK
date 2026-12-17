@@ -1,13 +1,13 @@
 ---
 slug: zero-drop-running-shoes-transition-plan
 title: Zero Drop Running Shoes: How to Switch Without Wrecking Your Calves
-excerpt: Switch to zero drop over 6 to 8 weeks, starting with one easy run a week in a cushioned pair like the Altra Torin 9 at $150. Skip it if your calves or Achilles already complain.
+excerpt: Switch to zero drop over 6 to 8 weeks, starting with one easy run a week in a cushioned pair like the Altra Torin 9 at $160. Skip it if your calves or Achilles already complain.
 tags: shoes, training
 author: Runner Toolkit
 published_at: 2026-11-26T23:30:00Z
 photo: elite-stride
 ---
-**Short answer:** Spend 6 to 8 weeks moving into zero drop, one easy run a week at first. Start in a cushioned shoe like the Altra Torin 9 ($150, 10.1 oz, 30 mm stack), not a thin one.
+**Short answer:** Spend 6 to 8 weeks moving into zero drop, one easy run a week at first. Start in a cushioned shoe like the Altra Torin 9 ($160, 10.1 oz, 28 mm stack), not a thin one.
 
 ## Zero drop moves work to your calves
 
@@ -19,7 +19,7 @@ The research on drop and injury is thin, as the [heel drop guide](/rundown/heel-
 
 A thin shoe adds two changes at once: less drop and less foam. These are the zero-drop shoes in our data worth starting in:
 
-- [Altra Torin 9](/shoes/altra-torin-9): $150, 10.1 oz, 30 mm. Our notes call it an "easy transition shoe into zero drop".
+- [Altra Torin 9](/shoes/altra-torin-9): $160, 10.1 oz, 28 mm. Our notes call it an "easy transition shoe into zero drop".
 - [Topo Magnifly 5](/shoes/topo-athletic-magnifly-5): $140, 9.6 oz, 30 mm. Cushioned, with a wide toe box.
 - [Altra Escalante 5](/shoes/altra-escalante-5): $140, 9.7 oz, 24 mm. Thin, "too thin for high mileage", so a later purchase.
 
@@ -40,6 +40,6 @@ Runners coming from 10 or 12 mm shoes can step down in two stages. The [Altra Ex
 
 - Runners with calves or Achilles tendons that already flare up in current shoes.
 - Anyone training for a race inside 8 weeks. Change shoes after the race, not before.
-- Runners who want one shoe for racing. The zero-drop [Altra Vanish Pulse](/shoes/altra-vanish-pulse) is 6.9 oz with a 22 mm stack, and our data limits it to shorter efforts.
+- Runners who want one shoe for racing. The zero-drop [Altra Vanish Pulse](/shoes/altra-vanish-pulse) is 8.4 oz with a 22 mm stack, and our data limits it to shorter efforts.
 
 The [Shoe Finder](/tools/shoe-selector) filters by cushion and toe room, and lists the drop of each shoe it suggests.

@@ -7,7 +7,7 @@ author: Runner Toolkit
 published_at: 2026-11-27T23:05:32Z
 photo: lake-trail-race
 ---
-**Short answer:** For cold roads, buy a shoe with proven wet grip, since winter is wet. The Puma Velocity Nitro 5 is $140 and 8.1 oz, with "great grip in the wet".
+**Short answer:** For cold roads, buy a shoe with proven wet grip, since winter is wet. The Puma Velocity Nitro 5 is $140 and 8.6 oz, with "great grip in the wet".
 
 ## Our data flags one shoe for cold foam
 
@@ -19,7 +19,7 @@ The Ellipse and Velocity Nitro 5 notes list no cold-weather issue, though that i
 
 Rain and slush matter more than temperature for most winter runs, and wet pavement is where weak rubber slips. Check the outsole notes before the foam notes. Shoes our notes list as good in the wet:
 
-- [Puma Velocity Nitro 5](/shoes/puma-velocity-nitro-5): $140, 8.1 oz, 37 mm.
+- [Puma Velocity Nitro 5](/shoes/puma-velocity-nitro-5): $140, 8.6 oz, 35 mm.
 - [New Balance Ellipse](/shoes/new-balance-ellipse): $145, 9.6 oz, 38 mm.
 - Craft Nordlite Tempo: $180, 9.5 oz, 40 mm, with "excellent wet-road grip". The fit runs narrow and slightly small, so it suits runners who already know they fit Craft.
 

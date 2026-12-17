@@ -1,18 +1,18 @@
 ---
 slug: asics-novablast-6-vs-hoka-clifton-11
 title: ASICS Novablast 6 vs Hoka Clifton 11: Which Daily Trainer to Buy
-excerpt: Both cost $150 with an 8 mm drop. The Novablast 6 is lighter and suits one-shoe runners, and the Clifton 11 is the softer easy-day pick.
+excerpt: Both cost $155 with an 8 mm drop. The Novablast 6 is lighter and suits one-shoe runners, and the Clifton 11 is the softer easy-day pick.
 tags: shoes
 author: Runner Toolkit
 published_at: 2026-12-08T11:07:00Z
 photo: jogging-pair-legs
 ---
-**Short answer:** Buy the Novablast 6 if one shoe covers easy runs, long runs and some faster miles, and the Clifton 11 if it is for easy days and walking. Both are $150.
+**Short answer:** Buy the Novablast 6 if one shoe covers easy runs, long runs and some faster miles, and the Clifton 11 if it is for easy days and walking. Both are $155.
 
 ## The specs are close except weight
 
-- [ASICS Novablast 6](/shoes/asics-novablast-6): $150, 9.0 oz (men's), 7.9 oz (women's), 41 mm stack, 8 mm drop. Released July 2026.
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz (men's), 8.0 oz (women's), 42 mm stack, 8 mm drop. Released July 2026.
+- [ASICS Novablast 6](/shoes/asics-novablast-6): $155, 9.0 oz (men's), 7.9 oz (women's), 41 mm stack, 8 mm drop. Released July 2026.
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz (men's), 8.0 oz (women's), 42 mm stack, 8 mm drop. Released July 2026.
 
 Both are neutral road shoes with maximum cushion in our data. The gap is 0.7 oz for men and 0.1 oz for women, and 1 mm of stack. Our [comparison page](/shoes/compare/asics-novablast-6-vs-hoka-clifton-11) lists every field side by side.
 

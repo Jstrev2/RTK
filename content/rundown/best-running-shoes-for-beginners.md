@@ -7,7 +7,7 @@ author: Runner Toolkit
 published_at: 2026-11-23T17:10:00Z
 photo: race-start-legs
 ---
-**Short answer:** Buy a neutral daily trainer that fits the day you try it on. The Brooks Ghost 18 ($150) is our default, the Nike Winflo 12 ($110) the cheaper pick and the Hoka Clifton 11 ($150) the softer one.
+**Short answer:** Buy a neutral daily trainer that fits the day you try it on. The Brooks Ghost 18 ($150) is our default, the Nike Winflo 12 ($110) the cheaper pick and the Hoka Clifton 11 ($155) the softer one.
 
 ## Fit decides it, because the specs barely differ
 
@@ -26,7 +26,7 @@ A shoe that feels almost right on day one feels wrong by mile four. Keep the box
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18), $150, 10.2 oz. Neutral, moderate cushion, a durable outsole and wide sizes. It plays it safe: firmer and less bouncy than max-cushion shoes.
 - [Nike Winflo 12](/shoes/nike-winflo-12), $110, 11.4 oz in a men's US 10. Firmer foam and a durable outsole. Not built for workouts, which doesn't matter for three easy runs a week.
-- [Hoka Clifton 11](/shoes/hoka-clifton-11), $150, 9.7 oz, 42 mm stack. The soft one, comfortable for walking and standing too. It feels sluggish at faster paces.
+- [Hoka Clifton 11](/shoes/hoka-clifton-11), $155, 9.7 oz, 42 mm stack. The soft one, comfortable for walking and standing too. It feels sluggish at faster paces.
 
 Try on the Ghost and the Clifton side by side and buy the one your feet stop noticing. If $150 is too much, the Winflo is the pick, and [our under-$120 guide](/rundown/good-running-shoes-under-120) has four more.
 
@@ -34,7 +34,7 @@ Try on the Ghost and the Clifton side by side and buy the one your feet stop not
 
 - Carbon-plated racers. They're built for race day and cost $250 and up. [Choosing your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe) covers when one makes sense.
 - Stability shoes, unless a neutral shoe has given you a reason. [Stability vs neutral](/rundown/stability-shoes-vs-neutral-do-you-need-support) explains who needs support.
-- The lightest shoe on the wall. At 9.7 to 9.8 oz, all three picks are light enough for easy running.
+- The lightest shoe on the wall. Our three picks weigh 9.7 to 11.4 oz, and at easy pace that gap matters far less than fit.
 
 ## Your second pair will be a better buy
 

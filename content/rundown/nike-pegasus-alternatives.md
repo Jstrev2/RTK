@@ -23,11 +23,11 @@ The one difference is drop: 8 mm against the Pegasus's 10 mm.
 
 ## Other neutral trainers that fit the same job
 
-- [Mizuno Wave Rider 30](/shoes/mizuno-wave-rider-30): $145, 9.8 oz, 38 mm stack, 12 mm drop. Structured and built to last, with a firmer feel.
+- [Mizuno Wave Rider 30](/shoes/mizuno-wave-rider-30): $150, 9.3 oz, 42.5 mm stack, 8 mm drop. Structured and built to last, with a firmer feel.
 - [ASICS Gel-Cumulus 28](/shoes/asics-gel-cumulus-28): $145, 9.2 oz, 38 mm stack, 8 mm drop. Light for its cushion.
 - Brooks Ghost 18: $150, 10.2 oz, 36 mm stack, 10 mm drop. The safest fit for most feet.
-- [Puma Velocity Nitro 5](/shoes/puma-velocity-nitro-5): $140, 8.1 oz, 37 mm stack, 8 mm drop. The lightest of the group, with good wet grip.
-- New Balance Fresh Foam X 880 v15: $140, 10.5 oz, 36 mm stack, 6 mm drop. Heavier, with width options.
+- [Puma Velocity Nitro 5](/shoes/puma-velocity-nitro-5): $140, 8.6 oz, 35 mm stack, 8 mm drop. The lightest of the group, with good wet grip.
+- New Balance Fresh Foam X 880 v15: $150, 10.4 oz, 40.5 mm stack, 6 mm drop. Heavier, with width options.
 
 ## Spend less with the Winflo 12 or the last model
 
