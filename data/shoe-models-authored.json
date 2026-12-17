@@ -3,7 +3,7 @@
     "item_key": "adidas-adizero-adios-9",
     "name": "Adidas Adizero Adios 9",
     "brand": "Adidas",
-    "price": 130,
+    "price": 140,
     "usage_types": [
       "speed_work",
       "race_day"
@@ -89,7 +89,7 @@
     "item_key": "adidas-adizero-adios-pro-5",
     "name": "Adidas Adizero Adios Pro 5",
     "brand": "Adidas",
-    "price": 250,
+    "price": 275,
     "usage_types": [
       "race_day"
     ],
@@ -109,9 +109,9 @@
     ],
     "weight_range": "lightweight",
     "stack": 39,
-    "drop": 6,
-    "weight_mens": 7.6,
-    "weight_womens": 6.6,
+    "drop": 4,
+    "weight_mens": 6.2,
+    "weight_womens": 5.3,
     "description": "The next iteration of Adidas's Lightstrike Pro and Energyrods marathon super shoe, refining the Adios Pro 4 formula. Built for full-effort half marathons and marathons with an aggressive forward-rolling ride. Best for efficient midfoot and forefoot strikers chasing PRs.",
     "pros": [
       "Race-proven Energyrods platform",
@@ -195,10 +195,10 @@
     "drop": 3,
     "weight_mens": 3.4,
     "weight_womens": 3.4,
-    "description": "The third generation of Adidas' pinnacle road racer, introduced April 2026 at a staggering 97 grams with a 39/36mm Lightstrike Pro Evo platform. Released April 25, 2026 in limited quantities at $500, with wider availability expected later in the year. Strictly an elite marathon race-day shoe, and not a purchase most runners will ever be able to make, or should.",
+    "description": "The third generation of Adidas' top road racer weighs about 97 grams. It pairs Lightstrike Pro Evo foam with a carbon EnergyRim that runs around the edge of the shoe in place of EnergyRods, on a 39/36 mm stack. Released April 25, 2026 in limited quantities at $500, it is strictly an elite marathon race-day shoe.",
     "pros": [
-      "Lightest marathon supershoe ever at 97g",
-      "Full 39mm race-legal stack",
+      "About 97 grams, roughly 30% lighter than its predecessor",
+      "Full 39 mm race-legal stack",
       "Direct successor to WR-setting Evo line"
     ],
     "cons": [
@@ -286,7 +286,7 @@
     "drop": 6.5,
     "weight_mens": 7.9,
     "weight_womens": 6.9,
-    "description": "A plateless super trainer with a full slab of Lightstrike Pro foam in the Adios Pro Evo silhouette. It delivers a bouncy, fast, fun ride at a remarkable weight and price, which made it one of the most hyped shoes of 2025. Great for everything from easy days to workouts and even racing on a budget.",
+    "description": "A plateless super trainer with a full slab of Lightstrike Pro foam in the Adios Pro Evo silhouette. It delivers a bouncy, fast ride at a low 7.9 oz and a $150 price. Great for everything from easy days to workouts and even racing on a budget.",
     "pros": [
       "Outstanding foam for the price",
       "Very light for a max-stack trainer",
@@ -299,6 +299,51 @@
     "popularity": 90,
     "release_year": 2025,
     "release_date": "2025-02-01",
+    "product_url": null
+  },
+  {
+    "item_key": "adidas-adizero-evo-sl-2",
+    "name": "Adidas Adizero Evo SL 2",
+    "brand": "Adidas",
+    "price": 150,
+    "usage_types": [
+      "daily_trainer",
+      "speed_work",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 39,
+    "drop": 6,
+    "weight_mens": 8.5,
+    "weight_womens": 7.2,
+    "description": "The second Evo SL keeps the plateless Lightstrike Pro formula with a 39 mm heel and a 6 mm drop. Adidas reworked the foam, added a woven upper with a gusseted tongue and put more Continental rubber under the forefoot. It is heavier and more planted than the original and suits daily miles through tempo runs.",
+    "pros": [
+      "More stable base than the first version",
+      "More outsole rubber and grip",
+      "Price stays at $150"
+    ],
+    "cons": [
+      "Heavier than the original Evo SL",
+      "Firmer, less lively ride than the first version"
+    ],
+    "popularity": 84,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
     "product_url": null
   },
   {
@@ -546,7 +591,7 @@
     ],
     "weight_range": "lightweight",
     "stack": 33,
-    "drop": 6,
+    "drop": 7,
     "weight_mens": 6.5,
     "weight_womens": 5.1,
     "description": "A stripped-down, low-slung 5K/10K racer with Lightstrike Pro and Energy Rods that rewards fast, efficient midfoot and forefoot strikers. It keeps the Takumi line's speed-first character while adding a touch more stack than the Sen 10. Marathoners and runners who want protective high-stack cushioning should look to the Adios Pro line instead.",
@@ -719,7 +764,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 34,
+    "stack": 38,
     "drop": 6,
     "weight_mens": 8.6,
     "weight_womens": 7.4,
@@ -898,8 +943,8 @@
     "weight_range": "all",
     "stack": 36,
     "drop": 10,
-    "weight_mens": 10,
-    "weight_womens": 9,
+    "weight_mens": 9.4,
+    "weight_womens": 8.4,
     "description": "Adidas's mainstream daily trainer with Dreamstrike+ foam and support rods that give a stable, comfortable ride. It is aimed at everyday runners logging easy and steady miles rather than the Adizero speed crowd. A dependable, well-priced workhorse comparable to the Pegasus and Ghost.",
     "pros": [
       "Comfortable, stable everyday ride",
@@ -911,8 +956,8 @@
       "Heavier than premium foams allow"
     ],
     "popularity": 80,
-    "release_year": 2025,
-    "release_date": "2025-01-01",
+    "release_year": 2024,
+    "release_date": "2024-12-03",
     "product_url": null
   },
   {
@@ -943,9 +988,9 @@
     ],
     "weight_range": "all",
     "stack": 36,
-    "drop": 10,
-    "weight_mens": 10,
-    "weight_womens": 9,
+    "drop": 8,
+    "weight_mens": 9.3,
+    "weight_womens": 8.4,
     "description": "The third generation of Adidas's core daily trainer, continuing the Dreamstrike+ midsole and stable, easygoing ride of the Rise 2. It targets everyday mileage, from recovery jogs to weekend long runs, for a wide range of runners. A safe first recommendation at a fair price.",
     "pros": [
       "Reliable daily workhorse",
@@ -1314,7 +1359,7 @@
     "item_key": "altra-escalante-racer-2",
     "name": "Altra Escalante Racer 2",
     "brand": "Altra",
-    "price": 140,
+    "price": 145,
     "usage_types": [
       "speed_work",
       "race_day"
@@ -1487,6 +1532,49 @@
     "product_url": null
   },
   {
+    "item_key": "altra-experience-flow-st",
+    "name": "Altra Experience Flow ST",
+    "brand": "Altra",
+    "price": 145,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "wide",
+    "cushion": "moderate",
+    "stability": "moderate",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 32,
+    "drop": 4,
+    "weight_mens": 8.1,
+    "weight_womens": 7.2,
+    "description": "The Experience Flow ST is Altra's 4 mm drop stability trainer, the shoe previously sold as the Experience Form. It adds a medial GuideRail and a broader midfoot to the Experience Flow 3 platform, with EGO P35 foam that is a little softer than before. It suits overpronators who want an Altra toe box without going to zero drop.",
+    "pros": [
+      "GuideRail support in a light 8.1 oz shoe",
+      "Wide toe box with an easy 4 mm drop",
+      "Softer foam than the Experience Form"
+    ],
+    "cons": [
+      "Not zero drop, unlike Altra's traditional models",
+      "Built for daily miles, not speed work"
+    ],
+    "popularity": 55,
+    "release_year": 2026,
+    "release_date": "2026-02-01",
+    "product_url": null
+  },
+  {
     "item_key": "altra-experience-form",
     "name": "Altra Experience Form",
     "brand": "Altra",
@@ -1620,6 +1708,50 @@
     "product_url": null
   },
   {
+    "item_key": "altra-fwd-via-2",
+    "name": "Altra FWD VIA 2",
+    "brand": "Altra",
+    "price": 165,
+    "usage_types": [
+      "daily_trainer",
+      "long_run",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "wide",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 37,
+    "drop": 4,
+    "weight_mens": 9.7,
+    "weight_womens": 8.7,
+    "description": "The FWD VIA 2 is Altra's most cushioned road trainer, with a 37 mm heel, a 4 mm drop and a rocker shape. The main change is a switch from EGO FLO to the softer EGO P35 foam. It suits runners who want a high-cushion daily shoe with a wide toe box.",
+    "pros": [
+      "Softer midsole than the first FWD VIA",
+      "Rocker helps heel-to-toe roll",
+      "Lighter than the original"
+    ],
+    "cons": [
+      "Not zero drop",
+      "Tall stack gives little ground feel"
+    ],
+    "popularity": 60,
+    "release_year": 2025,
+    "release_date": "2025-10-01",
+    "product_url": null
+  },
+  {
     "item_key": "altra-paradigm-7",
     "name": "Altra Paradigm 7",
     "brand": "Altra",
@@ -1690,7 +1822,7 @@
     "weight_range": "heavyweight",
     "stack": 30,
     "drop": 0,
-    "weight_mens": 10.9,
+    "weight_mens": 9.8,
     "weight_womens": 8.6,
     "description": "Altra's zero-drop stability trainer, with GuideRail sidewalls and a softer EGO MAX midsole. The FootShape toe box gives toes room to spread on long runs.",
     "pros": [
@@ -1700,7 +1832,7 @@
     ],
     "cons": [
       "Zero drop needs a calf transition",
-      "Heavy"
+      "Extra-wide fit can feel loose on narrow feet"
     ],
     "popularity": 58,
     "release_year": 2025,
@@ -1711,7 +1843,7 @@
     "item_key": "altra-torin-8",
     "name": "Altra Torin 8",
     "brand": "Altra",
-    "price": 150,
+    "price": 160,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -1755,7 +1887,7 @@
     "item_key": "altra-torin-9",
     "name": "Altra Torin 9",
     "brand": "Altra",
-    "price": 150,
+    "price": 160,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -1776,7 +1908,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 30,
+    "stack": 28,
     "drop": 0,
     "weight_mens": 10.1,
     "weight_womens": 9,
@@ -1791,6 +1923,50 @@
       "Heavier than similar neutral trainers"
     ],
     "popularity": 72,
+    "release_year": 2026,
+    "release_date": "2026-07-01",
+    "product_url": null
+  },
+  {
+    "item_key": "altra-torin-st",
+    "name": "Altra Torin ST",
+    "brand": "Altra",
+    "price": 160,
+    "usage_types": [
+      "daily_trainer",
+      "long_run",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "wide",
+    "cushion": "maximum",
+    "stability": "moderate",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 32,
+    "drop": 0,
+    "weight_mens": 9.9,
+    "weight_womens": 8.4,
+    "description": "The Torin ST is Altra's zero-drop stability trainer, the shoe previously sold as the Paradigm. It keeps the Paradigm 8's EGO MAX midsole and GuideRail support and adds a refreshed upper. It suits overpronators who want a zero-drop platform with a wide toe box for daily and long runs.",
+    "pros": [
+      "Zero-drop stability, which few brands offer",
+      "GuideRail support that stays out of the way",
+      "Wide toe box"
+    ],
+    "cons": [
+      "Zero drop needs a calf transition",
+      "Same midsole as the Paradigm 8, so little new underfoot"
+    ],
+    "popularity": 58,
     "release_year": 2026,
     "release_date": "2026-07-01",
     "product_url": null
@@ -1908,20 +2084,65 @@
     "weight_range": "lightweight",
     "stack": 22,
     "drop": 0,
-    "weight_mens": 6.9,
-    "weight_womens": 5.9,
-    "description": "Announced zero-drop speed shoe debuting Altra's new FastPace supercritical foam, positioned as a lighter, bouncier successor to the Vanish line for tempo and race efforts. Aimed at zero-drop devotees who race short-to-mid distances. Firm launch specs (22mm stack, $150, Aug 2026) come from Altra's 2026 lineup previews; weight is an estimate pending launch.",
+    "weight_mens": 8.4,
+    "weight_womens": 7.1,
+    "description": "A plate-free, zero-drop road speed shoe that debuts Altra's FAST PCE midsole foam on a low 22 mm stack. At 8.4 oz and $150, it is built for tempo runs, intervals and shorter races. It suits runners already used to zero drop who want ground feel rather than a tall plated shoe.",
     "pros": [
-      "New FastPace supercritical foam",
-      "Very light zero-drop speed platform"
+      "New FAST PCE midsole foam",
+      "Zero drop with no plate",
+      "Low 22 mm stack for ground feel"
     ],
     "cons": [
       "Low stack limits it to shorter efforts",
-      "Not yet widely reviewed"
+      "Zero drop needs a calf transition"
     ],
     "popularity": 52,
     "release_year": 2026,
     "release_date": "2026-08-17",
+    "product_url": null
+  },
+  {
+    "item_key": "altra-vanish-tempo-2",
+    "name": "Altra Vanish Tempo 2",
+    "brand": "Altra",
+    "price": 200,
+    "usage_types": [
+      "speed_work",
+      "long_run",
+      "race_day"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "wide",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 34,
+    "drop": 4,
+    "weight_mens": 8.4,
+    "weight_womens": 7.2,
+    "description": "The Vanish Tempo 2 is Altra's plated speed trainer, with two layers of PEBA foam and a split Pebax plate over a 34 mm heel and a 4 mm drop. The first Vanish Tempo had no plate, so this version is a stiffer, faster shoe. It suits runners who want Altra's roomy toe box for tempo runs, intervals and long workouts.",
+    "pros": [
+      "Split Pebax plate and PEBA foam for fast training",
+      "Roomy toe box for a plated shoe",
+      "Full-coverage rubber outsole"
+    ],
+    "cons": [
+      "$200 is a lot for a training shoe",
+      "4 mm drop, not Altra's traditional zero drop"
+    ],
+    "popularity": 58,
+    "release_year": 2026,
+    "release_date": "2026-09-25",
     "product_url": null
   },
   {
@@ -1964,6 +2185,48 @@
     "popularity": 50,
     "release_year": 2025,
     "release_date": "2025-08-01",
+    "product_url": null
+  },
+  {
+    "item_key": "asics-dynablast-6",
+    "name": "ASICS Dynablast 6",
+    "brand": "ASICS",
+    "price": 120,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 41,
+    "drop": 8,
+    "weight_mens": 9.7,
+    "weight_womens": 8.4,
+    "description": "ASICS' $120 daily trainer, a lower-priced take on the Novablast shape with a single layer of FF Blast Plus foam. Version 6 has a new engineered mesh upper, a roomier toe box and more forefoot stack, and it is a little heavier and stiffer than the Dynablast 5. It suits newer runners and easy daily miles on a budget.",
+    "pros": [
+      "High stack for the price",
+      "Roomier toe box than the Dynablast 5",
+      "Stable for a neutral shoe"
+    ],
+    "cons": [
+      "Limited energy return",
+      "Heavier and stiffer than version 5"
+    ],
+    "popularity": 50,
+    "release_year": 2026,
+    "release_date": "2026-08-01",
     "product_url": null
   },
   {
@@ -2013,7 +2276,7 @@
     "item_key": "asics-gel-cumulus-27",
     "name": "ASICS Gel-Cumulus 27",
     "brand": "ASICS",
-    "price": 145,
+    "price": 140,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -2125,7 +2388,7 @@
     "drop": 8,
     "weight_mens": 10.2,
     "weight_womens": 9,
-    "description": "Entry-level $90 neutral trainer for walkers, gym-goers, and beginner runners doing short easy miles. Comfortable enough and cheap, with surprising stack for the price. Regular runners logging real mileage should spend up, because the foam is basic and the shoe is heavy for its class. Release month approximate (anchored to first lab review, Dec 2025).",
+    "description": "Entry-level $90 neutral trainer for walkers, gym-goers, and beginner runners doing short easy miles. Comfortable enough and cheap, with surprising stack for the price. Regular runners logging real mileage should spend up, because the foam is basic and the shoe is heavy for its class.",
     "pros": [
       "Very affordable",
       "Comfortable for walking/easy miles"
@@ -2208,9 +2471,9 @@
     ],
     "weight_range": "heavyweight",
     "stack": 40,
-    "drop": 10,
+    "drop": 8,
     "weight_mens": 10.7,
-    "weight_womens": 9.5,
+    "weight_womens": 9,
     "description": "The benchmark premium stability trainer, pairing soft FF Blast Plus Eco foam with ASICS's 4D Guidance System instead of a hard medial post. It guides overpronators gently while still feeling plush, making it a go-to for runners who need support over high mileage. It is protective rather than quick.",
     "pros": [
       "Supportive without feeling intrusive",
@@ -2231,7 +2494,7 @@
     "item_key": "asics-gel-kayano-33",
     "name": "ASICS Gel-Kayano 33",
     "brand": "ASICS",
-    "price": 165,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "recovery_runs",
@@ -2253,17 +2516,18 @@
     ],
     "weight_range": "heavyweight",
     "stack": 40,
-    "drop": 10,
+    "drop": 8,
     "weight_mens": 10.6,
     "weight_womens": 9.4,
-    "description": "The 2026 Kayano carries forward the FF Blast Plus Eco midsole and 4D Guidance System formula that made recent versions the standard for plush stability. Expect the same supportive, high-cushion ride for overpronators logging daily and long-run miles, with minor upper and weight refinements.",
+    "description": "The Kayano 33 swaps the Kayano 32's 4D Guidance System for ASICS's Fluid Support system and adds a dual-foam midsole, with softer FF Blast Max over firmer FF Blast Plus, under a new engineered mesh upper. The ride is firmer and less responsive than the 32's. It suits overpronators who want a supportive, well-cushioned shoe for daily miles and long runs.",
     "pros": [
-      "Reliable adaptive stability",
-      "Plush daily comfort",
+      "Reliable Fluid Support stability",
+      "Tall, well-cushioned platform",
       "Fits a wide range of runners"
     ],
     "cons": [
       "Still heavy",
+      "Firmer ride than the Kayano 32",
       "Premium price for a daily trainer"
     ],
     "popularity": 90,
@@ -2363,7 +2627,7 @@
     "item_key": "asics-gel-nimbus-28",
     "name": "ASICS Gel-Nimbus 28",
     "brand": "ASICS",
-    "price": 165,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "recovery_runs",
@@ -2445,6 +2709,49 @@
     "popularity": 88,
     "release_year": 2026,
     "release_date": "2026-12-01",
+    "product_url": null
+  },
+  {
+    "item_key": "asics-gel-pulse-17",
+    "name": "ASICS Gel-Pulse 17",
+    "brand": "ASICS",
+    "price": 105,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "average"
+    ],
+    "toe_box": "narrow",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 41.5,
+    "drop": 8,
+    "weight_mens": 9.7,
+    "weight_womens": 8.4,
+    "description": "ASICS' budget neutral trainer, now on FF Blast foam with GEL in the heel in place of the FlyteFoam used in the Gel-Pulse 16. It has a taller stack and better energy return than before, but it is heavier and the forefoot is narrow. It suits beginners and heel strikers who want a stable, cushioned shoe at $105.",
+    "pros": [
+      "Stable, well-cushioned ride for the price",
+      "More energy return than the Gel-Pulse 16",
+      "Durable heel rubber"
+    ],
+    "cons": [
+      "Narrow forefoot",
+      "Heavier than the previous version",
+      "Not a bouncy ride"
+    ],
+    "popularity": 45,
+    "release_year": 2026,
+    "release_date": "2026-07-01",
     "product_url": null
   },
   {
@@ -2559,7 +2866,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 44,
+    "stack": 46,
     "drop": 6,
     "weight_mens": 9.4,
     "weight_womens": 8.4,
@@ -2692,7 +2999,7 @@
     "drop": 8,
     "weight_mens": 9.8,
     "weight_womens": 8.5,
-    "description": "The 2026 version of ASICS's budget stability trainer, continuing the FF Blast midsole and light guidance setup of the GT-1000 13. It stays the value pick for mild overpronators who want dependable support for everyday miles without spending trainer-flagship money.",
+    "description": "ASICS's entry-level stability trainer pairs FF Blast foam with PureGEL in the heel and the 3D Guidance System, with no plate. This version adds full-length AHARPLUS outsole rubber, a wider forefoot and heel platform and a new engineered mesh upper, at the same $115 price. It suits mild overpronators who want dependable support for everyday miles on a budget.",
     "pros": [
       "Strong value for supported miles",
       "Dependable everyday fit",
@@ -2700,7 +3007,7 @@
     ],
     "cons": [
       "Basic foam package",
-      "Little changed from prior versions"
+      "Slightly heavier than the previous version"
     ],
     "popularity": 72,
     "release_year": 2026,
@@ -2796,7 +3103,7 @@
     "item_key": "asics-gt-2000-15",
     "name": "ASICS GT-2000 15",
     "brand": "ASICS",
-    "price": 140,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -2819,9 +3126,9 @@
     "weight_range": "all",
     "stack": 39,
     "drop": 8,
-    "weight_mens": 9.6,
-    "weight_womens": 8.5,
-    "description": "The 2026 edition of ASICS's mid-tier stability trainer, expected to continue the FF Blast Plus midsole and guidance-based support of recent versions. It remains the value-minded alternative to the Kayano for overpronators who want a lighter everyday shoe.",
+    "weight_mens": 9.1,
+    "weight_womens": 7.8,
+    "description": "The GT-2000 15 is ASICS's mid-tier stability trainer, now with a full-length FF Blast Max midsole and the 3D Guidance System. Against the GT-2000 14 it has a slightly taller stack, softer foam, a new engineered woven upper and a larger Achilles split in the heel tab. It is the value-minded, lighter alternative to the Kayano for overpronators logging daily miles.",
     "pros": [
       "Balanced stability at a fair price",
       "Comfortable for daily mileage",
@@ -2829,7 +3136,7 @@
     ],
     "cons": [
       "Unremarkable at faster paces",
-      "Specs are largely carried over"
+      "Moderate support only, not for severe overpronation"
     ],
     "popularity": 80,
     "release_year": 2026,
@@ -2860,7 +3167,7 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 34,
+    "stack": 39,
     "drop": 8,
     "weight_mens": 10.9,
     "weight_womens": 8.6,
@@ -2950,7 +3257,7 @@
     "drop": 7,
     "weight_mens": 7.6,
     "weight_womens": 6.5,
-    "description": "Budget lightweight speed trainer/racer (215 g) with simple FlyteFoam and a traditional low-stack feel. Great value for intervals, tempo days, and racers who don't want to spend supershoe money. Skip it if you want plate propulsion or modern max-stack cushioning; this is an old-school flat. Note: low-profile release with minimal US media coverage; US pricing estimated from line pricing ($90-110) and stack height is disputed across retailers (29.5-32 mm).",
+    "description": "Budget lightweight speed trainer/racer (215 g) with simple FlyteFoam and a traditional low-stack feel. Great value for intervals, tempo days, and racers who don't want to spend supershoe money. Skip it if you want plate propulsion or modern max-stack cushioning; this is an old-school flat.",
     "pros": [
       "Very affordable speed shoe",
       "Light and flexible",
@@ -2958,7 +3265,7 @@
     ],
     "cons": [
       "No plate, modest foam",
-      "Thin coverage/limited colorway availability"
+      "Heavier than the Hyper Speed 3"
     ],
     "popularity": 47,
     "release_year": 2024,
@@ -2993,7 +3300,7 @@
     "drop": 7,
     "weight_mens": 7.5,
     "weight_womens": 6.4,
-    "description": "Fifth-gen budget speed trainer (212 g, 32/25 mm, no plate) for tempo runs and intervals at a fraction of supershoe cost. Best for runners who like a direct, flexible fast-day shoe. Skip if you want plated pop or long-run cushion. Note: quiet release with little Western review coverage; release month approximated (line launches Jul 2024 / Jul 2026 bracket it).",
+    "description": "Fifth-gen budget speed trainer with FlyteFoam cushioning (212 g, 32/25 mm, no plate) for tempo runs and intervals at a fraction of supershoe cost. Best for runners who like a direct, flexible fast-day shoe. Skip if you want plated pop or long-run cushion.",
     "pros": [
       "Excellent value",
       "Light with usable cushion",
@@ -3033,8 +3340,8 @@
     ],
     "weight_range": "lightweight",
     "stack": 33,
-    "drop": 5,
-    "weight_mens": 6.6,
+    "drop": 6,
+    "weight_mens": 7.8,
     "weight_womens": 5.6,
     "description": "The 2026 entry in ASICS's budget racing line keeps the recipe simple: a light, plateless FlyteFoam package for fast workouts and races at a fraction of super-shoe cost. It remains a workhorse flat for speed sessions and shorter race distances.",
     "pros": [
@@ -3099,7 +3406,7 @@
     "item_key": "asics-magic-speed-5",
     "name": "ASICS Magic Speed 5",
     "brand": "ASICS",
-    "price": 160,
+    "price": 180,
     "usage_types": [
       "speed_work",
       "race_day"
@@ -3121,9 +3428,9 @@
     ],
     "weight_range": "all",
     "stack": 39,
-    "drop": 8,
-    "weight_mens": 8,
-    "weight_womens": 7,
+    "drop": 7,
+    "weight_mens": 6.9,
+    "weight_womens": 6.2,
     "description": "The 2026 Magic Speed continues the value super-shoe formula: a full carbon plate between layers of FF Turbo Plus and FF Blast Plus foam. It stays the workout-day plated shoe in the ASICS range and a legitimate racer for runners who want plate benefits without Metaspeed pricing.",
     "pros": [
       "Strong plated performance per dollar",
@@ -3232,7 +3539,7 @@
     "item_key": "asics-metaspeed-edge-tokyo",
     "name": "ASICS Metaspeed Edge Tokyo",
     "brand": "ASICS",
-    "price": 275,
+    "price": 270,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -3363,7 +3670,7 @@
     "item_key": "asics-metaspeed-sky-tokyo",
     "name": "ASICS Metaspeed Sky Tokyo",
     "brand": "ASICS",
-    "price": 275,
+    "price": 270,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -3494,7 +3801,7 @@
     "item_key": "asics-noosa-tri-16",
     "name": "ASICS Noosa Tri 16",
     "brand": "ASICS",
-    "price": 140,
+    "price": 135,
     "usage_types": [
       "speed_work",
       "race_day"
@@ -3518,7 +3825,7 @@
     "drop": 5,
     "weight_mens": 7.8,
     "weight_womens": 6.8,
-    "description": "The 2025 Noosa keeps the FF Blast Plus midsole, elastic laces, and barefoot-friendly interior that make it the default short-course triathlon shoe. It doubles as a light uptempo trainer for road runners who want something quicker than a daily shoe without going full race flat.",
+    "description": "The Noosa Tri 16 keeps the FF Blast Plus midsole, elastic laces, and barefoot-friendly interior built for short-course triathlon. It doubles as a light uptempo trainer for road runners who want something quicker than a daily shoe without going full race flat.",
     "pros": [
       "Transition-ready design",
       "Light and energetic at tempo paces",
@@ -3531,49 +3838,6 @@
     "popularity": 71,
     "release_year": 2024,
     "release_date": "2024-07-01",
-    "product_url": null
-  },
-  {
-    "item_key": "asics-noosa-tri-17",
-    "name": "ASICS Noosa Tri 17",
-    "brand": "ASICS",
-    "price": 140,
-    "usage_types": [
-      "speed_work",
-      "race_day"
-    ],
-    "foot_strike": [
-      "midfoot",
-      "forefoot"
-    ],
-    "cadence": [
-      "average",
-      "high"
-    ],
-    "toe_box": "standard",
-    "cushion": "moderate",
-    "stability": "neutral",
-    "surfaces": [
-      "road"
-    ],
-    "weight_range": "lightweight",
-    "stack": 36,
-    "drop": 5,
-    "weight_mens": 7.8,
-    "weight_womens": 6.8,
-    "description": "The 2026 edition of ASICS's long-running triathlon speedster carries forward FF Blast Plus cushioning, stretch laces, and a sockless-ready fit. It stays the go-to for short-course triathletes and a fun tempo-day option for road runners.",
-    "pros": [
-      "Quick transitions and sockless comfort",
-      "Light, poppy tempo ride",
-      "Proven multisport pedigree"
-    ],
-    "cons": [
-      "Limited cushion for long runs",
-      "Largely unchanged formula"
-    ],
-    "popularity": 70,
-    "release_year": 2026,
-    "release_date": "2026-05-01",
     "product_url": null
   },
   {
@@ -3606,7 +3870,7 @@
     "drop": 8,
     "weight_mens": 9.1,
     "weight_womens": 8,
-    "description": "One of the best-selling daily trainers anywhere, the Novablast 5 moves to soft, bouncy FF Blast Max foam on a tall trampoline-shaped midsole. It is light for its stack and lively enough to handle everything from easy days to uptempo long runs. Few shoes offer this much fun per dollar.",
+    "description": "The Novablast 5 moves to soft, bouncy FF Blast Max foam on a tall trampoline-shaped midsole. It is light for its stack and lively enough to handle everything from easy days to uptempo long runs. Few shoes offer this much fun per dollar.",
     "pros": [
       "Bouncy, energetic ride",
       "Light for a max-stack trainer",
@@ -3625,7 +3889,7 @@
     "item_key": "asics-novablast-6",
     "name": "ASICS Novablast 6",
     "brand": "ASICS",
-    "price": 150,
+    "price": 155,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -3651,7 +3915,7 @@
     "drop": 8,
     "weight_mens": 9,
     "weight_womens": 7.9,
-    "description": "The 2026 follow-up to ASICS's hugely popular do-everything trainer, keeping the tall, bouncy FF Blast Max midsole that made the 5 a bestseller. It remains a light, energetic neutral shoe for daily miles and long runs at a mainstream price.",
+    "description": "The Novablast 6 keeps ASICS's tall FF Blast Max midsole and adds an FF Turbo Squared insert in the forefoot, with no plate. It also gets a woven upper, AsicsGrip rubber in the forefoot with AHAR LO at the heel, and reworked midsole geometry. It suits runners who want one bouncy neutral shoe for daily miles and long runs.",
     "pros": [
       "Fun, versatile ride",
       "Light for the cushion on offer",
@@ -3659,11 +3923,54 @@
     ],
     "cons": [
       "Not the most stable platform",
-      "Incremental update over the 5"
+      "No plate, so less pop for fast workouts"
     ],
     "popularity": 93,
     "release_year": 2026,
     "release_date": "2026-07-01",
+    "product_url": null
+  },
+  {
+    "item_key": "asics-s4-yogiri",
+    "name": "ASICS S4+ Yogiri",
+    "brand": "ASICS",
+    "price": 200,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "average"
+    ],
+    "toe_box": "narrow",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 40,
+    "drop": 6,
+    "weight_mens": 8.3,
+    "weight_womens": 6.6,
+    "description": "An entry-level carbon-plated racer for recreational marathoners. It uses a PEBA-based FF Turbo+ layer over FlyteFoam with a stiff full-length carbon plate, and the ride is firmer than a top-tier super shoe. It suits heel strikers and first-time plated-shoe buyers who want stability over maximum bounce.",
+    "pros": [
+      "Full-length carbon plate for $200",
+      "Strong traction",
+      "Friendly to heel strikers"
+    ],
+    "cons": [
+      "Firm ride",
+      "Less energy return than top super shoes",
+      "Poor breathability"
+    ],
+    "popularity": 50,
+    "release_year": 2025,
+    "release_date": "2025-04-01",
     "product_url": null
   },
   {
@@ -3844,6 +4151,92 @@
     "product_url": null
   },
   {
+    "item_key": "asics-yogiri-speed",
+    "name": "ASICS Yogiri Speed",
+    "brand": "ASICS",
+    "price": 225,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 43,
+    "drop": 5,
+    "weight_mens": 8.1,
+    "weight_womens": 6.6,
+    "description": "A carbon-plated marathon racer aimed at recreational runners, the follow-up to the S4+ Yogiri. It pairs an FF Leap top layer with FF Blast Plus underneath and a full-length carbon plate, on a 43 mm heel with a 5 mm drop. It suits runners targeting roughly a four-hour marathon who want a steadier ride than a typical super shoe.",
+    "pros": [
+      "Firm, stable platform for a plated racer",
+      "Cushioning holds up over marathon distance",
+      "Lighter than the S4+ Yogiri despite more stack"
+    ],
+    "cons": [
+      "Stiff heel collar",
+      "Unisex sizing can be hard to fit",
+      "Narrow outsole for the stack height"
+    ],
+    "popularity": 55,
+    "release_year": 2026,
+    "release_date": "2026-09-01",
+    "product_url": null
+  },
+  {
+    "item_key": "brooks-addiction-gts-15",
+    "name": "Brooks Addiction GTS 15",
+    "brand": "Brooks",
+    "price": 140,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "moderate",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "heavyweight",
+    "stack": 36,
+    "drop": 12,
+    "weight_mens": 12.2,
+    "weight_womens": 11.1,
+    "description": "A firm, heavy support shoe that has been in the Brooks lineup since 2021. GuideRails control overpronation and the fit leaves room for custom orthotics. It suits bigger runners who want a lot of structure and do not mind the weight.",
+    "pros": [
+      "Plenty of stability",
+      "Very durable outsole",
+      "Room for custom orthotics"
+    ],
+    "cons": [
+      "Heavy",
+      "Firm, stiff ride"
+    ],
+    "popularity": 50,
+    "release_year": 2021,
+    "release_date": "2021-09-01",
+    "product_url": null
+  },
+  {
     "item_key": "brooks-adrenaline-gts-24",
     "name": "Brooks Adrenaline GTS 24",
     "brand": "Brooks",
@@ -3871,7 +4264,7 @@
     "drop": 12,
     "weight_mens": 10.3,
     "weight_womens": 8.8,
-    "description": "Brooks' flagship stability trainer of 2024, using GuideRails that only engage when your stride wanders. A safe pick for overpronators and heel strikers logging easy daily miles. Neutral runners and anyone chasing a light, energetic ride will find it heavy and conservative. Exact launch month is approximate (~Aug 2024; RoadTrailRun's review landed Sep 7, 2024).",
+    "description": "Brooks' flagship stability trainer of 2024, using GuideRails that only engage when your stride wanders. A safe pick for overpronators and heel strikers logging easy daily miles. Neutral runners and anyone chasing a light, energetic ride will find it heavy and conservative.",
     "pros": [
       "Unobtrusive GuideRails support",
       "Reliable, well-padded daily ride",
@@ -3890,7 +4283,7 @@
     "item_key": "brooks-adrenaline-gts-25",
     "name": "Brooks Adrenaline GTS 25",
     "brand": "Brooks",
-    "price": 145,
+    "price": 155,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -4186,7 +4579,7 @@
     ],
     "popularity": 86,
     "release_year": 2024,
-    "release_date": "2024-02-01",
+    "release_date": "2024-05-01",
     "product_url": null
   },
   {
@@ -4215,10 +4608,10 @@
     ],
     "weight_range": "all",
     "stack": 36,
-    "drop": 12,
-    "weight_mens": 9.8,
-    "weight_womens": 8.8,
-    "description": "The Ghost 17 keeps Brooks's best-selling formula: full-length nitrogen-infused DNA Loft v3 in a smooth, no-surprises daily trainer. It is a high-drop, heel-striker-friendly shoe that handles easy miles and long runs without demanding anything from your form.",
+    "drop": 10,
+    "weight_mens": 10.1,
+    "weight_womens": 9,
+    "description": "The Ghost 17 keeps Brooks's long-running formula: full-length nitrogen-infused DNA Loft v3 in a smooth, no-surprises daily trainer. Its 10 mm drop favors heel strikers, and it handles easy miles and long runs without demanding anything from your form.",
     "pros": [
       "Extremely reliable daily workhorse",
       "Smooth heel-to-toe transition",
@@ -4226,7 +4619,7 @@
     ],
     "cons": [
       "Not lively enough for speed work",
-      "High 12mm drop won't suit forefoot strikers"
+      "10 mm drop won't suit forefoot strikers"
     ],
     "popularity": 96,
     "release_year": 2025,
@@ -4259,9 +4652,9 @@
     ],
     "weight_range": "all",
     "stack": 36,
-    "drop": 12,
-    "weight_mens": 9.8,
-    "weight_womens": 8.8,
+    "drop": 10,
+    "weight_mens": 10.2,
+    "weight_womens": 9.2,
     "description": "The Ghost 18 is a refinement of the Ghost 17 with the same nitrogen-infused DNA Loft v3 midsole and a lightly updated engineered mesh upper. It remains the default recommendation for new runners and anyone who wants a dependable, protective daily trainer.",
     "pros": [
       "Dependable ride for every easy run",
@@ -4281,7 +4674,7 @@
     "item_key": "brooks-ghost-amp",
     "name": "Brooks Ghost AMP",
     "brand": "Brooks",
-    "price": 170,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -4302,19 +4695,19 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 38,
-    "drop": 10,
-    "weight_mens": 9.5,
-    "weight_womens": 8.5,
-    "description": "The Ghost AMP is a new, more energetic spin on the Ghost platform, pairing a livelier nitrogen-infused midsole with a higher stack than the standard Ghost. It targets runners who love the Ghost fit but want more bounce for long runs and moderate-pace days.",
+    "stack": 36,
+    "drop": 6,
+    "weight_mens": 9,
+    "weight_womens": 8,
+    "description": "The Ghost AMP is a livelier spin on the Ghost, with a DNA Hype midsole (a PEBA and EVA blend) and a SpringRamp forefoot rocker, no plate. Against the Ghost 18 it has a 6 mm drop instead of 10 mm and weighs about 1.2 oz less, at the same $150. It suits Ghost fans who want more bounce for long runs and moderate-pace days.",
     "pros": [
       "Livelier ride than the standard Ghost",
       "Familiar accommodating Brooks fit",
       "Versatile across easy and moderate paces"
     ],
     "cons": [
-      "Costs more than the proven Ghost",
-      "New model with no track record yet"
+      "6 mm drop takes adjusting after the 10 mm Ghost",
+      "No plate, so less pop for fast workouts"
     ],
     "popularity": 70,
     "release_year": 2026,
@@ -4415,7 +4808,7 @@
     "item_key": "brooks-ghost-max-4",
     "name": "Brooks Ghost Max 4",
     "brand": "Brooks",
-    "price": 160,
+    "price": 165,
     "usage_types": [
       "daily_trainer",
       "recovery_runs",
@@ -4551,7 +4944,7 @@
     "item_key": "brooks-glycerin-23",
     "name": "Brooks Glycerin 23",
     "brand": "Brooks",
-    "price": 165,
+    "price": 175,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -4596,7 +4989,7 @@
     "item_key": "brooks-glycerin-23-gts",
     "name": "Brooks Glycerin 23 GTS",
     "brand": "Brooks",
-    "price": 175,
+    "price": 180,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -4619,7 +5012,7 @@
     ],
     "weight_range": "all",
     "stack": 38,
-    "drop": 10,
+    "drop": 8,
     "weight_mens": 10.4,
     "weight_womens": 9.3,
     "description": "The Glycerin 23 GTS pairs the plush DNA Tuned midsole with GuideRails holistic support for runners who need pronation control in a premium cushioned trainer. It is one of the most comfortable stability options on the market for easy and long-run days.",
@@ -4641,7 +5034,7 @@
     "item_key": "brooks-glycerin-flex",
     "name": "Brooks Glycerin Flex",
     "brand": "Brooks",
-    "price": 160,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -4664,17 +5057,17 @@
     ],
     "weight_range": "all",
     "stack": 36,
-    "drop": 8,
+    "drop": 6,
     "weight_mens": 9.4,
     "weight_womens": 8.4,
-    "description": "The Glycerin Flex is a new, more flexible take on the Glycerin platform, trading the rigid rockered geometry of the Max models for a softer forefoot flex and a lower 8mm drop. It suits runners who want plush Glycerin comfort with a more natural, less structured ride.",
+    "description": "The Glycerin Flex is a more flexible take on the Glycerin, with a DNA Tuned midsole (two densities in one slab) cut with deep flex grooves, no plate and a 6 mm drop. It is about 12% lighter than the Glycerin 23, with a narrower toe box. It suits runners who want Glycerin cushioning with a more natural, flexible ride.",
     "pros": [
       "Natural-feeling flexible forefoot",
       "Plush Glycerin-family cushioning",
       "Lighter than the standard Glycerin"
     ],
     "cons": [
-      "Brand-new model with no track record",
+      "Narrower toe box than the Glycerin 23",
       "Less propulsive than rockered rivals"
     ],
     "popularity": 65,
@@ -4801,9 +5194,9 @@
     "weight_range": "heavyweight",
     "stack": 45,
     "drop": 6,
-    "weight_mens": 11,
-    "weight_womens": 9.9,
-    "description": "The third version of Brooks's tallest, softest trainer, with nitrogen-infused DNA Tuned foam and a rocker for long, easy miles. Specs below carry over from the Glycerin Max 2 until Brooks publishes the new ones.",
+    "weight_mens": 10.7,
+    "weight_womens": 9.6,
+    "description": "The third version of Brooks's tallest, softest trainer, with nitrogen-infused DNA Tuned foam and a rocker for long, easy miles. It stands 45 mm at the heel with a 6 mm drop. It suits runners who want maximum protection on recovery days and slow long runs more than speed.",
     "pros": [
       "Huge, soft stack",
       "Smooth rocker",
@@ -4994,7 +5387,7 @@
     "item_key": "brooks-hyperion-elite-5",
     "name": "Brooks Hyperion Elite 5",
     "brand": "Brooks",
-    "price": 250,
+    "price": 275,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -5037,7 +5430,7 @@
     "item_key": "brooks-hyperion-elite-6",
     "name": "Brooks Hyperion Elite 6",
     "brand": "Brooks",
-    "price": 250,
+    "price": 275,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -5058,7 +5451,7 @@
     ],
     "weight_range": "lightweight",
     "stack": 40,
-    "drop": 8,
+    "drop": 7,
     "weight_mens": 7,
     "weight_womens": 6,
     "description": "The Hyperion Elite 6 is Brooks's latest carbon-plated marathon racer, building on the Elite 5 with updated foam and a refined plate geometry. It aims squarely at race day, offering a light, stable platform at the legal 40mm stack limit.",
@@ -5123,7 +5516,7 @@
     "item_key": "brooks-hyperion-max-3",
     "name": "Brooks Hyperion Max 3",
     "brand": "Brooks",
-    "price": 180,
+    "price": 200,
     "usage_types": [
       "speed_work",
       "long_run"
@@ -5137,20 +5530,20 @@
       "high"
     ],
     "toe_box": "standard",
-    "cushion": "moderate",
+    "cushion": "maximum",
     "stability": "neutral",
     "surfaces": [
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 36,
+    "stack": 45,
     "drop": 6,
-    "weight_mens": 8.3,
-    "weight_womens": 7.3,
+    "weight_mens": 9.9,
+    "weight_womens": 8.8,
     "description": "The Hyperion Max 3 is Brooks's super-trainer: a higher stack of DNA Flash v2 with the SpeedVault plate and a rapid-roll rocker. It bridges the gap between daily trainer and race shoe, handling tempos, long workouts, and even race day for runners who don't want a full carbon racer.",
     "pros": [
       "Fast, rockered ride with plate assistance",
-      "Light for its stack height",
+      "Tall 45 mm stack for long workouts",
       "Versatile workout-to-race option"
     ],
     "cons": [
@@ -5166,7 +5559,7 @@
     "item_key": "brooks-hyperion-max-4",
     "name": "Brooks Hyperion Max 4",
     "brand": "Brooks",
-    "price": 180,
+    "price": 200,
     "usage_types": [
       "speed_work",
       "long_run"
@@ -5180,16 +5573,16 @@
       "high"
     ],
     "toe_box": "standard",
-    "cushion": "moderate",
+    "cushion": "maximum",
     "stability": "neutral",
     "surfaces": [
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 36,
+    "stack": 45,
     "drop": 6,
-    "weight_mens": 8.2,
-    "weight_womens": 7.2,
+    "weight_mens": 10.1,
+    "weight_womens": 8.8,
     "description": "The Hyperion Max 4 refines Brooks's plated super-trainer with DNA Flash v2 foam, the SpeedVault plate, and an aggressive rocker. It is the pick for uptempo long runs and workouts when you want speed-shoe geometry with trainer durability.",
     "pros": [
       "Plated pop for workouts",
@@ -5198,7 +5591,7 @@
     ],
     "cons": [
       "Firm ride divides opinion",
-      "Not as cushioned as rival super trainers"
+      "At 10.1 oz, not a light shoe"
     ],
     "popularity": 75,
     "release_year": 2026,
@@ -5233,13 +5626,13 @@
     "drop": 8,
     "weight_mens": 7.7,
     "weight_womens": 6.5,
-    "description": "The value-priced lightweight trainer that kept the Launch line alive into 2025: updated supercritical foam, low weight, no frills. Suits budget-minded runners who rotate one shoe for daily miles and occasional pickups. Skip it if you want plush cushioning; the release month (~Jan 2025, per RoadTrailRun's Jan 4, 2025 review) is approximate.",
+    "description": "A lightweight neutral trainer with no plate that swaps the Launch 10's plain EVA midsole for nitrogen-injected DNA Flash foam, adds a redesigned outsole, and costs $10 more at $120. At 7.7 oz with an 8 mm drop, it suits runners who want one shoe for daily miles and occasional pickups. Skip it if you want plush cushioning.",
     "pros": [
       "Light and quick-feeling for the price",
       "Good budget do-everything option"
     ],
     "cons": [
-      "Basic firm foam",
+      "Firm ride",
       "Sparse cushioning for long runs"
     ],
     "popularity": 55,
@@ -5449,8 +5842,8 @@
     "weight_range": "all",
     "stack": 33,
     "drop": 8,
-    "weight_mens": 8.7,
-    "weight_womens": 7.7,
+    "weight_mens": 9.5,
+    "weight_womens": 8.6,
     "description": "The Revel 9 continues Brooks's budget trainer line with updated DNA foam and a cleaner knit upper. It is a firm, no-frills shoe for shorter daily runs, new runners, and anyone who wants one affordable shoe for running and everything else.",
     "pros": [
       "Affordable entry into running",
@@ -5502,9 +5895,8 @@
       "Backed by real ultrarunning development pedigree"
     ],
     "cons": [
-      "Curved, snugger toe box - some reviewers size up",
-      "No plate or aggressive rocker, so it's flat for tempo work",
-      "New-to-market shoe with limited long-term durability data"
+      "Curved, snugger toe box; some reviewers size up",
+      "No plate or aggressive rocker, so it's flat for tempo work"
     ],
     "popularity": 55,
     "release_year": 2026,
@@ -5648,7 +6040,7 @@
     "item_key": "diadora-atomo-star",
     "name": "Diadora Atomo Star",
     "brand": "Diadora",
-    "price": 240,
+    "price": 245,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -5673,7 +6065,7 @@
     "drop": 6,
     "weight_mens": 9.6,
     "weight_womens": 7.4,
-    "description": "A made-in-Italy premium max-cushion trainer (40/34mm) with springy supercritical foam and no plate, scored 9.58/10 by RoadTrailRun. For runners who want deep, vibration-absorbing cushion with a distinct rebound at relaxed paces. The $240 price and warm, lined upper are the trade-offs.",
+    "description": "A made-in-Italy premium max-cushion trainer (40/34 mm) with springy supercritical foam and no plate, scored 9.58/10 by RoadTrailRun. For runners who want deep, vibration-absorbing cushion with a distinct rebound at relaxed paces. The $245 price and warm, lined upper are the trade-offs.",
     "pros": [
       "Springy, vibration-absorbing supercritical foam",
       "Light for its 40mm stack",
@@ -5813,7 +6205,7 @@
       "Affordable for the category"
     ],
     "cons": [
-      "Narrow, tapered fit - wide feet may need to size up",
+      "Narrow, tapered fit; wide feet may need to size up",
       "Stiffer heel counter"
     ],
     "popularity": 60,
@@ -5868,7 +6260,7 @@
     "item_key": "diadora-frequenza-2",
     "name": "Diadora Frequenza 2",
     "brand": "Diadora",
-    "price": 190,
+    "price": 195,
     "usage_types": [
       "speed_work",
       "daily_trainer",
@@ -5894,7 +6286,7 @@
     "drop": 8,
     "weight_mens": 7.9,
     "weight_womens": 6.7,
-    "description": "A 7.9 oz plateless tempo shoe with a very soft, gently rebounding 36/28mm midsole, happiest at faster workouts and 5K-10K races. A fun pick for efficient neutral runners who dislike plates. The soft platform offers zero support and the minimal outsole raises durability questions.",
+    "description": "A 7.9 oz plateless tempo shoe with a very soft, gently rebounding 36/28 mm midsole, happiest at faster workouts and 5K-10K races. A fun pick for efficient neutral runners who dislike plates. The soft platform offers zero support, and the outsole has minimal rubber coverage.",
     "pros": [
       "Very light for its stack",
       "Fun, soft, energetic tempo ride",
@@ -5999,10 +6391,54 @@
     "product_url": null
   },
   {
+    "item_key": "diadora-gara-carbon-3",
+    "name": "Diadora Gara Carbon 3",
+    "brand": "Diadora",
+    "price": 320,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "narrow",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 39,
+    "drop": 5,
+    "weight_mens": 7,
+    "weight_womens": 6.6,
+    "description": "The Gara Carbon 3 is Diadora's road racing shoe, with a supercritical ANIMA PBX midsole, a full-length carbon plate and a Matryx upper. It is lighter and stiffer than the Gara Carbon 2, with a denser midsole and a narrower toe box. It suits efficient runners racing from 5K to the marathon.",
+    "pros": [
+      "Light at about 7 oz",
+      "Stiff, fast-feeling plate",
+      "Matryx mesh upper"
+    ],
+    "cons": [
+      "$320 is among the highest prices for a racer",
+      "Narrow, low-volume toe box",
+      "Stiffer ride than the Gara Carbon 2"
+    ],
+    "popularity": 55,
+    "release_year": 2026,
+    "release_date": "2026-03-09",
+    "product_url": null
+  },
+  {
     "item_key": "diadora-nucleo-2",
     "name": "Diadora Nucleo 2",
     "brand": "Diadora",
-    "price": 160,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -6023,11 +6459,11 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 40,
+    "stack": 35,
     "drop": 5,
     "weight_mens": 9.9,
-    "weight_womens": 8.4,
-    "description": "A 40mm DD Anima-foam trainer that blends measured bounce with geometry-based stability that neutral runners will not notice. RTR scored it 9.5/10 as a do-everything mileage shoe. Marketing straddles neutral and stability, and it could be $10-20 cheaper.",
+    "weight_womens": 7.7,
+    "description": "A big-stack DD Anima-foam trainer that blends measured bounce with geometry-based stability that neutral runners will not notice. RTR scored it 9.5/10 as a do-everything mileage shoe. Marketing straddles neutral and stability, and at $170 it is priced on the high side.",
     "pros": [
       "Leg-saving bounce with big stack",
       "Unobtrusive geometry-based stability",
@@ -6043,10 +6479,54 @@
     "product_url": null
   },
   {
+    "item_key": "diadora-nucleo-3",
+    "name": "Diadora Nucleo 3",
+    "brand": "Diadora",
+    "price": 170,
+    "usage_types": [
+      "daily_trainer",
+      "long_run",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 35,
+    "drop": 5,
+    "weight_mens": 9.5,
+    "weight_womens": 7.7,
+    "description": "The Nucleo 3 is Diadora's everyday trainer for easy runs, recovery miles and high-volume weeks. It has an ANIMA midsole with an updated rocker, an asymmetric midsole shape for control and a redesigned, leaner upper. It suits runners who put comfort first on easy days.",
+    "pros": [
+      "Smooth, well-cushioned ride for easy miles",
+      "Stable platform for a neutral shoe",
+      "Gusseted tongue and breathable mesh"
+    ],
+    "cons": [
+      "$170 is high for a non-plated daily trainer",
+      "Not a fast-day shoe"
+    ],
+    "popularity": 52,
+    "release_year": 2026,
+    "release_date": "2026-11-01",
+    "product_url": null
+  },
+  {
     "item_key": "diadora-vigore-v",
     "name": "Diadora Vigore V",
     "brand": "Diadora",
-    "price": 190,
+    "price": 180,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -6177,7 +6657,7 @@
     "item_key": "hoka-arahi-9",
     "name": "Hoka Arahi 9",
     "brand": "Hoka",
-    "price": 150,
+    "price": 155,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -6190,7 +6670,7 @@
       "low",
       "average"
     ],
-    "toe_box": "wide",
+    "toe_box": "standard",
     "cushion": "moderate",
     "stability": "moderate",
     "surfaces": [
@@ -6201,13 +6681,14 @@
     "drop": 8,
     "weight_mens": 9.7,
     "weight_womens": 8.2,
-    "description": "The Arahi 9 keeps Hoka's J-Frame midsole guide for light stability while trimming weight and widening the forefoot for a roomier fit than the 8. It rides like Hoka's neutral trainers with just enough structure to check overpronation on easy-to-moderate days. A good pick for runners who found the Arahi 8's toe box too narrow, but not for anyone chasing a fast, snappy ride.",
+    "description": "The Arahi 9 keeps Hoka's J-Frame midsole guide for light stability while trimming weight from the 8. It rides like Hoka's neutral trainers with just enough structure to check overpronation on easy-to-moderate days. The toe box is tapered and suits normal to narrow feet best (wider feet should take the wide version), and it is not for anyone chasing a fast, snappy ride.",
     "pros": [
       "Lighter than the Arahi 8",
-      "Wider, roomier forefoot fit",
-      "Subtle stability without a harsh post"
+      "Subtle stability without a harsh post",
+      "Wide version available"
     ],
     "cons": [
+      "Tapered toe box",
       "Still unexciting at faster paces",
       "Firmer ride than Hoka's max-cushion neutrals"
     ],
@@ -6368,15 +6849,15 @@
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 40,
+    "stack": 37,
     "drop": 7,
-    "weight_mens": 7.9,
-    "weight_womens": 6.9,
-    "description": "The Cielo X1 3.0 carries forward Hoka's top-tier marathon racer formula: dual PEBA foam layers, a winged carbon plate, and an extreme rocker built for committed race pace. Updates over the 2.0 are iterative, aimed at fit and small weight savings. It stays a race-day-only tool for runners chasing PRs from 10K to the marathon.",
+    "weight_mens": 7.5,
+    "weight_womens": 6.2,
+    "description": "Hoka's carbon-plated road racer, now with a single full-length PEBA midsole in place of the 2.0's dual-density one, an updated carbon fiber plate and a 37 mm heel. The medial cutout is gone for stability, the leno-weave upper is redesigned with asymmetrical lacing, and Hoka says it sheds significant weight from the last Cielo. It is a race-day tool for runners chasing PRs from 10K to the marathon.",
     "pros": [
       "Elite-level propulsion and bounce",
       "Refined fit over the 2.0",
-      "Race-legal 40mm super shoe"
+      "Light at 7.5 oz in a men's 10"
     ],
     "cons": [
       "Very expensive",
@@ -6436,7 +6917,7 @@
     "item_key": "hoka-clifton-11",
     "name": "Hoka Clifton 11",
     "brand": "Hoka",
-    "price": 150,
+    "price": 155,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -6525,7 +7006,7 @@
     "item_key": "hoka-gaviota-6",
     "name": "Hoka Gaviota 6",
     "brand": "Hoka",
-    "price": 175,
+    "price": 180,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -6680,7 +7161,7 @@
     "drop": 5,
     "weight_mens": 8.2,
     "weight_womens": 6.8,
-    "description": "The Mach 6 moved to a supercritical EVA midsole and became one of the best value daily trainers on the market: light, responsive, and happy at everything from easy runs to tempo. It is the pick in Hoka's lineup for runners who want one shoe that can do most things. Durability of the exposed midsole outsole sections is its main weakness.",
+    "description": "The Mach 6 moved to a supercritical EVA midsole and became a light, responsive daily trainer at $140, happy at everything from easy runs to tempo. It is the pick in Hoka's lineup for runners who want one shoe that can do most things. Durability of the outsole, with its exposed midsole sections, is its main weakness.",
     "pros": [
       "Light and responsive for the price",
       "Handles easy miles and workouts alike",
@@ -6724,7 +7205,7 @@
     "drop": 5,
     "weight_mens": 8.3,
     "weight_womens": 7,
-    "description": "The Mach 7 continues the supercritical EVA formula that made the Mach 6 a favorite, with an updated upper and slightly improved outsole coverage. It stays a light, versatile daily trainer that can pick up the pace without a plate. If the Clifton is Hoka's easy shoe, this is the do-everything one.",
+    "description": "The Mach 7 keeps the supercritical EVA midsole of the Mach 6, with an updated upper and slightly improved outsole coverage. It stays a light, versatile daily trainer that can pick up the pace without a plate. If the Clifton is Hoka's easy shoe, this is the do-everything one.",
     "pros": [
       "Versatile from easy pace to tempo",
       "Light for a full daily trainer",
@@ -7314,7 +7795,7 @@
     "item_key": "mizuno-neo-vista-3",
     "name": "Mizuno Neo Vista 3",
     "brand": "Mizuno",
-    "price": 190,
+    "price": 200,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -7336,10 +7817,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 42,
-    "drop": 4,
+    "stack": 44.5,
+    "drop": 8,
     "weight_mens": 9.4,
-    "weight_womens": 8.3,
+    "weight_womens": 7.8,
     "description": "The third Neo Vista continues Mizuno's max-stack super-trainer recipe: springy Enerzy NXT foam, a flexible nylon plate, and a knit upper. It remains one of the most versatile high-cushion trainers for runners who want one shoe for most of the week.",
     "pros": [
       "Lively cushioning for daily miles",
@@ -7384,7 +7865,7 @@
     "stack": 39,
     "drop": 6,
     "weight_mens": 8.9,
-    "weight_womens": 7.8,
+    "weight_womens": 7.1,
     "description": "A plateless sibling to the Neo Vista, the Neo Zen delivers a full stack of soft, bouncy Enerzy NXT foam in a surprisingly light package. It's an easy recommendation for runners who want max-cushion fun without a plate or a super-trainer price.",
     "pros": [
       "Light for its stack height",
@@ -7404,7 +7885,7 @@
     "item_key": "mizuno-neo-zen-2",
     "name": "Mizuno Neo Zen 2",
     "brand": "Mizuno",
-    "price": 150,
+    "price": 160,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -7430,7 +7911,7 @@
     "drop": 6,
     "weight_mens": 8.9,
     "weight_womens": 7.8,
-    "description": "The second Neo Zen keeps the plate-free Enerzy NXT midsole that made the original a sleeper hit, with refinements to the upper and outsole. It stays a light, soft, everyday cruiser for runners who like a bouncy ride at a fair price.",
+    "description": "The second Neo Zen keeps the plate-free Enerzy NXT midsole of the original, with refinements to the upper and outsole. It stays a light, soft, everyday cruiser for runners who like a bouncy ride at a fair price.",
     "pros": [
       "Lightweight max-cushion trainer",
       "Energetic unplated foam",
@@ -7470,7 +7951,7 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 38,
+    "stack": 41,
     "drop": 8,
     "weight_mens": 11.3,
     "weight_womens": 10.2,
@@ -7579,7 +8060,7 @@
     "item_key": "mizuno-wave-inspire-22",
     "name": "Mizuno Wave Inspire 22",
     "brand": "Mizuno",
-    "price": 145,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -7616,6 +8097,49 @@
     "popularity": 77,
     "release_year": 2026,
     "release_date": "2026-01-01",
+    "product_url": null
+  },
+  {
+    "item_key": "mizuno-wave-inspire-23",
+    "name": "Mizuno Wave Inspire 23",
+    "brand": "Mizuno",
+    "price": 155,
+    "usage_types": [
+      "daily_trainer",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "moderate",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 39,
+    "drop": 8,
+    "weight_mens": 10.3,
+    "weight_womens": 8.8,
+    "description": "Mizuno's stability daily trainer moves to a new 8 mm drop. It stacks nitrogen-infused Enerzy NXT+ foam over a firmer Enerzy NXT layer, with a Wave plate between them for support. It suits heel and midfoot strikers who want steady guidance for everyday miles.",
+    "pros": [
+      "Wave plate support without a hard medial post",
+      "Lower 8 mm drop than earlier Inspires",
+      "Sold in a wide (2E) width"
+    ],
+    "cons": [
+      "Heavier than most daily trainers at 10.3 oz",
+      "More structure than neutral runners need"
+    ],
+    "popularity": 75,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
     "product_url": null
   },
   {
@@ -7879,7 +8403,7 @@
     "item_key": "mizuno-wave-rider-29",
     "name": "Mizuno Wave Rider 29",
     "brand": "Mizuno",
-    "price": 145,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -7901,10 +8425,10 @@
     ],
     "weight_range": "all",
     "stack": 38,
-    "drop": 12,
+    "drop": 10,
     "weight_mens": 9.9,
     "weight_womens": 8.8,
-    "description": "Mizuno's long-running neutral daily trainer pairs Enerzy NXT foam with the signature Wave plate for a smooth, slightly firm heel-to-toe ride. The high 12mm drop and stable rearfoot make it a natural fit for heel strikers logging everyday miles.",
+    "description": "Mizuno's long-running neutral daily trainer pairs Enerzy NXT foam with the signature Wave plate for a smooth, slightly firm heel-to-toe ride. The 10 mm drop and stable rearfoot make it a natural fit for heel strikers logging everyday miles.",
     "pros": [
       "Dependable everyday workhorse",
       "Durable outsole and upper",
@@ -7923,7 +8447,7 @@
     "item_key": "mizuno-wave-rider-30",
     "name": "Mizuno Wave Rider 30",
     "brand": "Mizuno",
-    "price": 145,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -7944,18 +8468,18 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 38,
-    "drop": 12,
-    "weight_mens": 9.8,
-    "weight_womens": 8.7,
-    "description": "The 30th edition of Mizuno's flagship daily trainer keeps the Enerzy NXT midsole and Wave plate formula that made the Rider a staple. It remains a balanced, durable pick for runners who want structure and a traditional high-drop feel over marshmallow softness.",
+    "stack": 42.5,
+    "drop": 8,
+    "weight_mens": 9.3,
+    "weight_womens": 8.1,
+    "description": "The 30th edition of Mizuno's flagship daily trainer keeps the Enerzy NXT midsole and Wave plate, but the drop falls to 8 mm from the 29's 10 mm and the heel rises to 42.5 mm. It remains a balanced, durable pick for runners who want structure over marshmallow softness.",
     "pros": [
       "Proven daily-trainer formula",
       "Stable, structured ride",
       "Built to last high mileage"
     ],
     "cons": [
-      "Conservative update",
+      "Lower drop than earlier Riders, a change for longtime fans",
       "Not soft enough for recovery-day lovers"
     ],
     "popularity": 85,
@@ -7988,8 +8512,8 @@
     ],
     "weight_range": "all",
     "stack": 41,
-    "drop": 10,
-    "weight_mens": 9.6,
+    "drop": 8,
+    "weight_mens": 9.9,
     "weight_womens": 8.2,
     "description": "Mizuno's max-cushion cruiser before the Sky 9 redesign, with a big soft Enerzy NXT midsole built for long, easy miles. Exceptionally comfortable for recovery days and high-mileage heel strikers. Skip it if you want a stable platform or a shoe that can pick up the pace.",
     "pros": [
@@ -8075,7 +8599,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 40,
+    "stack": 47,
     "drop": 6,
     "weight_mens": 10.3,
     "weight_womens": 8.9,
@@ -8165,7 +8689,7 @@
     "drop": 6,
     "weight_mens": 8.5,
     "weight_womens": 7.9,
-    "description": "The brand's bestseller: a road-to-gravel hybrid with a smooth, bouncy CircleCell midsole, Kevlar-reinforced upper, and grip that is happy on pavement, gravel, and light trail. A strong one-shoe answer for mixed-surface runners. Fit runs large and roomy (many go a half size down), and it is not built for mud or technical terrain.",
+    "description": "A road-to-gravel hybrid with a smooth, bouncy CircleCell midsole, Kevlar-reinforced upper, and grip that is happy on pavement, gravel, and light trail. A strong one-shoe answer for mixed-surface runners. Fit runs large and roomy (many go a half size down), and it is not built for mud or technical terrain.",
     "pros": [
       "Bouncy, durable CircleCell midsole",
       "Light for a hybrid",
@@ -8245,7 +8769,7 @@
     ],
     "toe_box": "standard",
     "cushion": "moderate",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -8258,7 +8782,7 @@
     "pros": [
       "Light and responsive for long efforts",
       "Dual-zone lacing adapts to foot swelling",
-      "Modest stability insert supports late-race form"
+      "Balanced ride, neither soft nor firm"
     ],
     "cons": [
       "Audible clicking noise from outsole",
@@ -8306,7 +8830,7 @@
     ],
     "cons": [
       "Heavier than the R1",
-      "Little third-party review coverage"
+      "Niche road-ultra focus"
     ],
     "popularity": 48,
     "release_year": 2024,
@@ -8466,7 +8990,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 33,
+    "stack": 30,
     "drop": 8,
     "weight_mens": 9.1,
     "weight_womens": 7.7,
@@ -8535,7 +9059,7 @@
     "item_key": "new-balance-fresh-foam-x-1080-v15",
     "name": "New Balance Fresh Foam X 1080 v15",
     "brand": "New Balance",
-    "price": 165,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -8624,7 +9148,7 @@
     "item_key": "new-balance-fresh-foam-x-860-v15",
     "name": "New Balance Fresh Foam X 860 v15",
     "brand": "New Balance",
-    "price": 140,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -8644,9 +9168,9 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 34,
-    "drop": 8,
-    "weight_mens": 10.5,
+    "stack": 40,
+    "drop": 6,
+    "weight_mens": 11.6,
     "weight_womens": 9.4,
     "description": "The newest 860 continues as New Balance's structured daily trainer for runners who need medial support. It carries forward the v14's Fresh Foam X platform and guidance geometry with a refreshed upper and minor weight savings. A steady, durable pick for overpronators logging everyday miles.",
     "pros": [
@@ -8710,7 +9234,7 @@
     "item_key": "new-balance-fresh-foam-x-880-v15",
     "name": "New Balance Fresh Foam X 880 v15",
     "brand": "New Balance",
-    "price": 140,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -8732,10 +9256,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 36,
-    "drop": 8,
+    "stack": 40.5,
+    "drop": 6,
     "weight_mens": 10.4,
-    "weight_womens": 9.3,
+    "weight_womens": 8.3,
     "description": "The 880 is New Balance's no-drama neutral workhorse, with a balanced Fresh Foam X midsole that is neither mushy nor harsh. The v15 keeps the formula: durable outsole, secure mesh upper, and a predictable ride that handles daily miles for years of versions. It is the sensible pick for runners who want one reliable shoe for most of their running.",
     "pros": [
       "Dependable everyday ride",
@@ -8800,7 +9324,7 @@
     "item_key": "new-balance-fresh-foam-x-more-v5",
     "name": "New Balance Fresh Foam X More v5",
     "brand": "New Balance",
-    "price": 165,
+    "price": 155,
     "usage_types": [
       "recovery_runs",
       "long_run",
@@ -8825,7 +9349,7 @@
     "stack": 43,
     "drop": 4,
     "weight_mens": 10.9,
-    "weight_womens": 9.8,
+    "weight_womens": 9.2,
     "description": "New Balance's biggest-stack trainer, with a tall, wide slab of Fresh Foam X and a pronounced rocker to keep the huge platform rolling forward. The v5 is softer and smoother than earlier Mores and shines on recovery days and slow long runs, especially for bigger runners. The broad base gives it an inherently stable feel despite the height.",
     "pros": [
       "Huge, protective cushioning",
@@ -8845,7 +9369,7 @@
     "item_key": "new-balance-fresh-foam-x-more-v6",
     "name": "New Balance Fresh Foam X More v6",
     "brand": "New Balance",
-    "price": 165,
+    "price": 160,
     "usage_types": [
       "recovery_runs",
       "long_run",
@@ -8870,8 +9394,8 @@
     "stack": 43,
     "drop": 4,
     "weight_mens": 10.7,
-    "weight_womens": 9.7,
-    "description": "The newest More keeps the formula of the v5: a very tall, very wide Fresh Foam X platform with a strong rocker, tuned for comfort above all. It is a recovery-day and easy-long-run specialist that suits runners who want maximum protection underfoot. Expect small refinements in weight and upper fit rather than a new ride.",
+    "weight_womens": 8.5,
+    "description": "A max-cushion trainer with a tall, wide Fresh Foam X midsole, a 4 mm drop and no plate, tuned for comfort above all. Against the v5, RunRepeat's lab review found a less pronounced rocker, about 3 percent less weight, higher energy return and a wider midfoot, with slightly less heel shock absorption and grip. It suits recovery days and easy long runs for runners who want maximum protection underfoot.",
     "pros": [
       "Maximum cushioning for easy days",
       "Stable despite the tall stack",
@@ -9024,7 +9548,7 @@
     "item_key": "new-balance-fuelcell-rebel-v5",
     "name": "New Balance FuelCell Rebel v5",
     "brand": "New Balance",
-    "price": 140,
+    "price": 145,
     "usage_types": [
       "speed_work",
       "daily_trainer",
@@ -9049,7 +9573,7 @@
     "stack": 35,
     "drop": 6,
     "weight_mens": 7.8,
-    "weight_womens": 6.8,
+    "weight_womens": 6.3,
     "description": "The Rebel v5 is a light, bouncy, plate-free speed trainer built on a PEBA-blend FuelCell midsole that got taller and softer than the v4. It is one of the most fun do-it-all fast shoes on the market, handling tempos, intervals, and even daily miles for lighter runners. No plate means it stays flexible and natural underfoot.",
     "pros": [
       "Very light with lively bounce",
@@ -9069,7 +9593,7 @@
     "item_key": "new-balance-sc-elite-6",
     "name": "New Balance SC Elite 6",
     "brand": "New Balance",
-    "price": 250,
+    "price": 275,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -9090,14 +9614,14 @@
     ],
     "weight_range": "lightweight",
     "stack": 40,
-    "drop": 4,
-    "weight_mens": 7.1,
-    "weight_womens": 6.1,
-    "description": "The next generation of New Balance's carbon-plated marathon super shoe, continuing the PEBA FuelCell and Energy Arc plate combination at the legal 40mm limit. It builds on the well-received v5 with incremental weight and foam tuning rather than a reinvention. A race-day-only tool for runners chasing PRs from 10K to the marathon.",
+    "drop": 8,
+    "weight_mens": 6.7,
+    "weight_womens": 5.5,
+    "description": "New Balance's marathon racer, sold as the SuperComp Elite v6: Infinion foam (New Balance calls it its lightest Infinion foam) around a redesigned carbon-fiber plate, with a 40 mm heel, an 8 mm drop and a weight of 6.7 oz in a men's 9.5. New Balance says the new foam platform, plate and ultra-lightweight upper make it lighter and more marathon-focused than the v5. It is a race-day shoe built above all for the marathon.",
     "pros": [
       "Top-end race-day propulsion",
       "Light, aggressive platform",
-      "Proven Energy Arc plate design"
+      "Lighter than the v5"
     ],
     "cons": [
       "Premium super-shoe price",
@@ -9197,7 +9721,7 @@
     "item_key": "new-balance-sc-pacer-v2",
     "name": "New Balance SC Pacer v2",
     "brand": "New Balance",
-    "price": 180,
+    "price": 200,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -9240,7 +9764,7 @@
     "item_key": "new-balance-sc-rebel-v1",
     "name": "New Balance SC Rebel v1",
     "brand": "New Balance",
-    "price": 190,
+    "price": 200,
     "usage_types": [
       "speed_work",
       "daily_trainer",
@@ -9265,16 +9789,15 @@
     "drop": 4,
     "weight_mens": 7.7,
     "weight_womens": 6.1,
-    "description": "The reboot of the Rebel franchise as the plated SuperComp training partner to the SC Elite v6: a 40mm Infinion foam stack with a propulsion plate at just 218g. RoadTrailRun's July 2026 multi-tester review calls it 'a Rebelation' for uptempo and long sessions; it releases August 20, 2026. It is a big price and geometry jump from the $140 unplated Rebel v5, which simpler-trainer fans may prefer while stock lasts.",
+    "description": "The reboot of the Rebel line as a plated SuperComp trainer and training partner to the SC Elite v6: a 40 mm Infinion foam stack with a propulsion plate at 7.7 oz. RoadTrailRun's July 2026 multi-tester review calls it 'a Rebelation' for uptempo and long sessions. At $200 it is a big price and geometry jump from the unplated Rebel v5, which simpler-trainer fans may prefer.",
     "pros": [
       "Bouncy 40mm Infinion stack with plate pop",
       "Very light for its stack (7.7 oz)",
       "Versatile from daily miles to race-adjacent workouts"
     ],
     "cons": [
-      "$50 price jump over Rebel v5",
-      "Low 4mm drop and plate won't suit everyone",
-      "Not released until Aug 20, 2026"
+      "Much pricier than the unplated Rebel v5",
+      "Low 4mm drop and plate won't suit everyone"
     ],
     "popularity": 78,
     "release_year": 2026,
@@ -9373,7 +9896,7 @@
     "item_key": "nike-alphafly-4",
     "name": "Nike Alphafly 4",
     "brand": "Nike",
-    "price": 285,
+    "price": 280,
     "usage_types": [
       "race_day"
     ],
@@ -9396,7 +9919,7 @@
     "drop": 8,
     "weight_mens": 7.4,
     "weight_womens": 6.4,
-    "description": "The Alphafly 4 continues Nike's max-tech marathon racer formula: ZoomX foam, a full-length carbon Flyplate, and forefoot Air Zoom units at the 40mm legal limit. Expect the same aggressive, bouncy propulsion as the 3 with updated geometry and upper. It exists for one job, racing 10K to the marathon as fast as possible.",
+    "description": "Nike's marathon racer: new ZoomX LT foam layered with standard ZoomX above and below a carbon-fiber Flyplate, dual forefoot Air Zoom units, a seamless Atomknit upper and a Fast Shot outsole, at $280. Nike says it is 5 percent lighter than the Alphafly 3 in a men's 8.5 and returns 10 percent more energy. It exists for one job: racing 10K to the marathon as fast as possible.",
     "pros": [
       "Top-tier race-day propulsion",
       "Race-legal 40mm max stack",
@@ -9458,7 +9981,7 @@
     "item_key": "nike-downshifter-14",
     "name": "Nike Downshifter 14",
     "brand": "Nike",
-    "price": 85,
+    "price": 80,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -9544,7 +10067,7 @@
     "item_key": "nike-journey-run",
     "name": "Nike Journey Run",
     "brand": "Nike",
-    "price": 90,
+    "price": 95,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -9568,14 +10091,14 @@
     "drop": 10,
     "weight_mens": 10.8,
     "weight_womens": 9.5,
-    "description": "A value-focused daily trainer with a wide, planted base that RunRepeat rates as exceptional value with rock-solid stability. Best for beginners and budget-minded runners doing short, easy runs that also want an everyday shoe. The midsole runs firmer than expected and the sharply tapered toe box will bother wide-footed runners; it's not the shoe for long distances or speed work.",
+    "description": "A value-focused daily trainer with a wide, planted base that RunRepeat rates as exceptional value with rock-solid stability. Best for beginners and budget-minded runners doing short, easy runs who also want an everyday shoe. The midsole is firm and the sharply tapered toe box will bother wide-footed runners; it's not the shoe for long distances or speed work.",
     "pros": [
       "Excellent value",
       "Stable, planted ride",
       "Comfortable for easy miles"
     ],
     "cons": [
-      "Firmer midsole than expected",
+      "Firm midsole",
       "Sharply tapered toe box",
       "Not for long runs or speed work"
     ],
@@ -9660,15 +10183,15 @@
     "drop": 10,
     "weight_mens": 9.8,
     "weight_womens": 8.7,
-    "description": "The latest Pegasus keeps the ReactX midsole and dual Air Zoom units of the 41 with a refined upper and small fit tweaks. It stays true to the line's identity: a durable, moderately cushioned daily trainer that handles everything from easy days to steady long runs. Runners wanting maximum softness or a super-light ride should look elsewhere in Nike's range.",
+    "description": "The Pegasus 42 pairs a ReactX midsole with one curved, full-length Air Zoom unit running heel to toe, replacing the separate heel and forefoot units of the 41, with no plate and a Waffle outsole. It adds more toe spring, a little extra room at the toes and forefoot, and a softer mesh upper. It stays a durable, moderately cushioned daily trainer for easy days through steady long runs.",
     "pros": [
       "Proven all-rounder formula",
       "Durable for high mileage",
       "Accommodating fit"
     ],
     "cons": [
-      "Incremental update over the 41",
-      "Middle-of-the-pack weight"
+      "Slightly heavier than the 41",
+      "Not plush enough for runners who want maximum softness"
     ],
     "popularity": 95,
     "release_year": 2026,
@@ -9704,7 +10227,7 @@
     "drop": 10,
     "weight_mens": 8.9,
     "weight_womens": 7.7,
-    "description": "Essentially the successor to the Pegasus Turbo, the Pegasus Plus pairs a full-length ZoomX midsole with a stripped-down Flyknit upper. It is a light, energetic trainer that livens up uptempo days and shorter races without a plate. The thin upper and price put it in enthusiast territory rather than everyday-value territory.",
+    "description": "The Pegasus Plus pairs a full-length ZoomX midsole with a stripped-down Flyknit upper. It is a light, energetic trainer that livens up uptempo days and shorter races without a plate. The thin upper and price put it in enthusiast territory rather than everyday-value territory.",
     "pros": [
       "Full ZoomX ride at a trainer height",
       "Light and versatile for tempo work",
@@ -9723,7 +10246,7 @@
     "item_key": "nike-pegasus-plus-2",
     "name": "Nike Pegasus Plus 2",
     "brand": "Nike",
-    "price": 180,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "speed_work"
@@ -9748,11 +10271,11 @@
     "drop": 10,
     "weight_mens": 8.8,
     "weight_womens": 7.6,
-    "description": "The second Pegasus Plus continues the formula of full-length ZoomX foam in a light, plate-free trainer built for faster daily miles. Expect the same energetic, flexible ride as the original with an updated upper for a more secure lockdown. It sits between the standard Pegasus and Nike's plated speed shoes in both feel and price.",
+    "description": "The second Pegasus Plus is a light, plate-free trainer with a ZoomX midsole and, new for this version, an exposed, curved forefoot Air Zoom unit. It swaps the original's Flyknit upper for engineered mesh with a midfoot containment band, adds more toe spring and a reshaped forefoot, and costs $10 less at $170. It sits between the standard Pegasus and Nike's plated speed shoes in feel and price.",
     "pros": [
       "Bouncy ZoomX midsole",
       "Light enough for workouts",
-      "More secure upper than v1"
+      "$10 cheaper than the first Pegasus Plus"
     ],
     "cons": [
       "Durability trails the standard Pegasus",
@@ -9767,7 +10290,7 @@
     "item_key": "nike-pegasus-premium",
     "name": "Nike Pegasus Premium",
     "brand": "Nike",
-    "price": 210,
+    "price": 220,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -9877,7 +10400,7 @@
     "drop": 10,
     "weight_mens": 8.8,
     "weight_womens": 7.5,
-    "description": "The Revolution 7 is Nike's cheapest running shoe, a soft-ish EVA cruiser aimed at beginners, walkers, and everyday wear. It is comfortable enough for short easy runs and is one of the best-selling shoes in the world on price alone. There is no advanced foam or structure here, and it shows on longer or faster efforts.",
+    "description": "The Revolution 7 is one of Nike's cheapest running shoes, a soft-ish EVA cruiser aimed at beginners, walkers, and everyday wear. It is comfortable enough for short easy runs, but there is no advanced foam or structure here, and it shows on longer or faster efforts.",
     "pros": [
       "Bargain price",
       "Comfortable for walking and short runs",
@@ -9896,7 +10419,7 @@
     "item_key": "nike-revolution-8",
     "name": "Nike Revolution 8",
     "brand": "Nike",
-    "price": 70,
+    "price": 75,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -9939,7 +10462,7 @@
     "item_key": "nike-streakfly-2",
     "name": "Nike Streakfly 2",
     "brand": "Nike",
-    "price": 170,
+    "price": 190,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -9959,11 +10482,11 @@
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 32,
-    "drop": 6,
-    "weight_mens": 6.2,
-    "weight_womens": 5.3,
-    "description": "The Streakfly 2 is Nike's short-distance road racer, a featherweight ZoomX shoe built for the 5K and 10K where ground feel and turnover beat max stack. A midfoot plate adds some snap without the stiffness of a full carbon racer. It is a specialist: fantastic for short races and intervals, undercushioned for most runners beyond 10K.",
+    "stack": 27,
+    "drop": 4,
+    "weight_mens": 5.1,
+    "weight_womens": 4.1,
+    "description": "The Streakfly 2 is Nike's short-distance road racer, a featherweight ZoomX shoe built for the 5K and 10K where ground feel and turnover beat max stack. A midfoot plate adds some snap without the stiffness of a full carbon racer. It is a specialist: suited to short races and intervals, undercushioned for most runners beyond 10K.",
     "pros": [
       "Extremely light and nimble",
       "Great ground feel for 5K-10K racing",
@@ -10069,7 +10592,7 @@
     "item_key": "nike-vaporfly-4",
     "name": "Nike Vaporfly 4",
     "brand": "Nike",
-    "price": 260,
+    "price": 270,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -10089,7 +10612,7 @@
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 39,
+    "stack": 35,
     "drop": 6,
     "weight_mens": 6,
     "weight_womens": 5.1,
@@ -10225,7 +10748,7 @@
     "drop": 10,
     "weight_mens": 11.6,
     "weight_womens": 10.3,
-    "description": "Nike's tallest trainer, the Vomero Premium piles ZoomX and large Zoom Air units into a towering max-stack platform aimed at ultimate long-run comfort. The ride is enormous, soft, and surprisingly bouncy, but the shoe is heavy and the price is steep. It is for runners who want the most cushioning Nike sells and do not care about the scale.",
+    "description": "Nike's tallest trainer, the Vomero Premium piles ZoomX and large Zoom Air units into a towering max-stack platform built for long-run comfort. The ride is enormous, soft, and surprisingly bouncy, but the shoe is heavy and the price is steep. It is for runners who want the most cushioning Nike sells and do not care about the scale.",
     "pros": [
       "Massive, plush cushioning",
       "Bouncy Air-assisted ride for its size",
@@ -10245,7 +10768,7 @@
     "item_key": "nike-winflo-11",
     "name": "Nike Winflo 11",
     "brand": "Nike",
-    "price": 105,
+    "price": 110,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -10269,10 +10792,10 @@
     "stack": 36,
     "drop": 10,
     "weight_mens": 9.8,
-    "weight_womens": 8.4,
+    "weight_womens": 9.2,
     "description": "The Winflo 11 is Nike's mid-budget daily trainer, combining Cushlon foam with a full-length Air Zoom unit for a firm but smooth ride. It covers easy miles reliably and holds up well for the price. The foam is basic compared with ReactX or ZoomX, so it suits newer runners and value shoppers more than performance seekers.",
     "pros": [
-      "Solid value under $110",
+      "Solid value at $110",
       "Durable build",
       "Smooth, predictable ride"
     ],
@@ -10334,7 +10857,7 @@
     "item_key": "nike-zoom-fly-6",
     "name": "Nike Zoom Fly 6",
     "brand": "Nike",
-    "price": 170,
+    "price": 180,
     "usage_types": [
       "speed_work",
       "long_run",
@@ -10466,7 +10989,7 @@
     "item_key": "on-cloudboom-strike-2",
     "name": "On Cloudboom Strike 2",
     "brand": "On",
-    "price": 280,
+    "price": 250,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -10487,14 +11010,14 @@
     ],
     "weight_range": "lightweight",
     "stack": 40,
-    "drop": 4,
+    "drop": 5,
     "weight_mens": 7.1,
     "weight_womens": 6.1,
-    "description": "The second generation of On's carbon-plated marathon racer, keeping the tall Helion HF PEBA stack and aggressive rocker of the original. Expect small refinements to the upper and geometry rather than a rework. Still a snug-fitting shoe aimed at efficient racers.",
+    "description": "The second Cloudboom Strike is On's carbon-plated marathon racer, with a PEBA-based Helion HF midsole, a curved carbon Speedboard under a removable PEBA insole, and CloudTec Sphere channels in the midsole. It gets a new Helion HF formulation (On says the midsole is 15% lighter), new geometry, a lighter and stiffer Speedboard, and a price of $250 against the original's $280. The snug fit suits efficient racers.",
     "pros": [
       "Fast, rockered carbon-plate ride",
       "High-energy PEBA foam",
-      "Race-proven platform"
+      "Lighter midsole than the original"
     ],
     "cons": [
       "Narrow fit",
@@ -10750,7 +11273,7 @@
     "stack": 34,
     "drop": 6,
     "weight_mens": 10.8,
-    "weight_womens": 9.3,
+    "weight_womens": 8.1,
     "description": "On's biggest CloudTec trainer, with oversized Helion-foam pods and a pronounced rocker for easy and long miles. It rides softer and smoother than the original but stays on the heavy side for a daily shoe. Best for runners who want a protective cruiser rather than anything fast.",
     "pros": [
       "Smooth rockered ride for long miles",
@@ -10770,7 +11293,7 @@
     "item_key": "on-cloudmonster-3",
     "name": "On Cloudmonster 3",
     "brand": "On",
-    "price": 180,
+    "price": 190,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -10836,7 +11359,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 40,
+    "stack": 37,
     "drop": 6,
     "weight_mens": 9.3,
     "weight_womens": 7.6,
@@ -11079,7 +11602,7 @@
     "item_key": "on-cloudsurfer-2",
     "name": "On Cloudsurfer 2",
     "brand": "On",
-    "price": 170,
+    "price": 160,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -11124,7 +11647,7 @@
     "item_key": "on-cloudsurfer-3",
     "name": "On Cloudsurfer 3",
     "brand": "On",
-    "price": 170,
+    "price": 160,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -11140,25 +11663,25 @@
       "high"
     ],
     "toe_box": "standard",
-    "cushion": "moderate",
+    "cushion": "maximum",
     "stability": "neutral",
     "surfaces": [
       "road"
     ],
     "weight_range": "all",
-    "stack": 32,
-    "drop": 10,
-    "weight_mens": 8.5,
-    "weight_womens": 7.5,
-    "description": "The third version of On's soft CloudTec Phase daily trainer, continuing the smooth, collapsing-pod ride of its predecessors. It stays a comfort-first shoe for easy miles and recovery days. Expect modest refinements to the upper and foam rather than a redesign.",
+    "stack": 45,
+    "drop": 8,
+    "weight_mens": 10.1,
+    "weight_womens": 8.6,
+    "description": "The third Cloudsurfer becomes a max-cushion daily trainer, with On's new Surreal foam (an EVA-based supercritical foam) shaped in CloudTec Phase geometry, a 45 mm heel and an 8 mm drop. The ride is softer than the firm Cloudsurfer 2, the collar and tongue are more padded, and the shoe is about an ounce heavier. It suits easy miles and recovery days.",
     "pros": [
       "Smooth, soft everyday ride",
-      "Reasonable weight",
+      "Padded collar and tongue",
       "Step-in comfort"
     ],
     "cons": [
       "Not built for speed",
-      "Outsole coverage is limited"
+      "About an ounce heavier than the Cloudsurfer 2"
     ],
     "popularity": 75,
     "release_year": 2026,
@@ -11169,7 +11692,7 @@
     "item_key": "on-cloudsurfer-max",
     "name": "On Cloudsurfer Max",
     "brand": "On",
-    "price": 190,
+    "price": 180,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -11194,16 +11717,16 @@
     "weight_range": "all",
     "stack": 38,
     "drop": 6,
-    "weight_mens": 9.9,
+    "weight_mens": 10.3,
     "weight_womens": 8.9,
-    "description": "The max-stack version of the Cloudsurfer, stacking more CloudTec Phase foam under a rockered platform. It delivers a plush, smooth ride for long easy runs and recovery days. Heavier and more expensive than the standard Cloudsurfer without adding versatility.",
+    "description": "The max-stack version of the Cloudsurfer, with more CloudTec Phase foam than the Cloudsurfer 2 under a rockered platform. It delivers a plush, smooth ride for long easy runs and recovery days. Heavier and more expensive than the Cloudsurfer 2 without adding versatility.",
     "pros": [
       "Plush high-stack cushioning",
       "Smooth rocker geometry",
       "Comfortable for long easy miles"
     ],
     "cons": [
-      "Noticeably heavier than the regular Cloudsurfer",
+      "Noticeably heavier than the Cloudsurfer 2",
       "One-pace ride"
     ],
     "popularity": 70,
@@ -11215,7 +11738,7 @@
     "item_key": "on-cloudsurfer-next",
     "name": "On Cloudsurfer Next",
     "brand": "On",
-    "price": 160,
+    "price": 150,
     "usage_types": [
       "daily_trainer"
     ],
@@ -11281,7 +11804,7 @@
     "stack": 33,
     "drop": 8,
     "weight_mens": 9.9,
-    "weight_womens": 9.5,
+    "weight_womens": 8.1,
     "description": "On's city running shoe, with dual-density Helion foam over a nylon-blend Speedboard and a knit upper. It is a cushioned daily trainer that also looks right off the run.",
     "pros": [
       "Comfortable knit upper",
@@ -11346,7 +11869,7 @@
     "item_key": "puma-deviate-nitro-4",
     "name": "Puma Deviate Nitro 4",
     "brand": "Puma",
-    "price": 160,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -11369,10 +11892,10 @@
     ],
     "weight_range": "all",
     "stack": 39,
-    "drop": 10,
-    "weight_mens": 9.2,
-    "weight_womens": 8,
-    "description": "The fourth Deviate Nitro continues the plated super-trainer formula with Nitro Elite foam and a PWRPLATE for versatile training. It remains a strong single-shoe option covering easy days through tempo work. Expect refinement over revolution versus version 3.",
+    "drop": 8,
+    "weight_mens": 8.8,
+    "weight_womens": 7.3,
+    "description": "The fourth Deviate Nitro is a plated trainer with a NITROFOAM midsole, a carbon composite PWRPLATE and a PUMAGRIP outsole. It is about 8% lighter than version 3, swaps the knit upper for engineered mesh and updates the forefoot rocker. It remains a strong single-shoe option covering easy days through tempo work.",
     "pros": [
       "Versatile plated training ride",
       "Durable and grippy outsole",
@@ -11380,7 +11903,7 @@
     ],
     "cons": [
       "Not as light as dedicated speed shoes",
-      "High drop"
+      "Standard NITROFOAM rather than Nitro Elite"
     ],
     "popularity": 80,
     "release_year": 2026,
@@ -11434,7 +11957,7 @@
     "item_key": "puma-deviate-nitro-elite-4",
     "name": "Puma Deviate Nitro Elite 4",
     "brand": "Puma",
-    "price": 230,
+    "price": 250,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -11457,8 +11980,8 @@
     "stack": 40,
     "drop": 8,
     "weight_mens": 6.9,
-    "weight_womens": 6.1,
-    "description": "The fourth Deviate Nitro Elite keeps Puma's approachable carbon-racer formula: Nitro Elite foam, a full PWRPLATE, and a manageable geometry. It targets racers who want super-shoe speed without the instability of more extreme designs. Expect incremental foam and upper updates.",
+    "weight_womens": 5,
+    "description": "The fourth Deviate Nitro Elite is Puma's carbon racer, with a NITROFOAM Elite midsole (an updated A-TPU compound), a carbon fiber PWRPLATE, an ULTRAWEAVE upper and a PUMAGRIP outsole. The new foam is softer, lighter and bouncier, stack and drop are unchanged, and the price rose from $230 to $250. It targets racers who want super-shoe speed without the instability of more extreme designs.",
     "pros": [
       "Fast, stable racing platform",
       "Competitive price for a super shoe",
@@ -11586,7 +12109,7 @@
     "drop": 8,
     "weight_mens": 8.2,
     "weight_womens": 7.2,
-    "description": "Puma's split-sole marathon racer with an exposed carbon PWRPLATE and Nitro Elite foam in a decoupled two-part midsole. The aggressive geometry drives strong forward roll for efficient racers. It ran on many podiums but is heavier than the best in class.",
+    "description": "Puma's split-sole marathon racer with an exposed carbon PWRPLATE and Nitro Elite foam in a decoupled two-part midsole. The aggressive geometry drives strong forward roll for efficient racers. At 8.2 oz it is heavier than most carbon racers.",
     "pros": [
       "Aggressive propulsive geometry",
       "High-energy Nitro Elite foam",
@@ -11641,6 +12164,49 @@
     "popularity": 85,
     "release_year": 2025,
     "release_date": "2025-04-01",
+    "product_url": null
+  },
+  {
+    "item_key": "puma-fast-rb-nitro-elite-2",
+    "name": "Puma Fast-RB Nitro Elite 2",
+    "brand": "Puma",
+    "price": 350,
+    "usage_types": [
+      "speed_work",
+      "long_run"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 55,
+    "drop": 8,
+    "weight_mens": 8.8,
+    "weight_womens": 7.3,
+    "description": "Puma's rule-breaking road shoe, with a 55 mm heel, Nitrofoam Elite foam and two fused carbon fibre plates. It is not legal for competition under World Athletics rules because of its stack height and plate design. It suits runners who want the tallest, most propulsive ride for fast training and events where those rules do not apply.",
+    "pros": [
+      "Two carbon plates and a very tall Nitrofoam Elite midsole",
+      "Ultraweave upper is lighter than the first version",
+      "Pumagrip outsole"
+    ],
+    "cons": [
+      "Not legal under World Athletics competition rules",
+      "Costs $350"
+    ],
+    "popularity": 45,
+    "release_year": 2026,
+    "release_date": "2026-10-28",
     "product_url": null
   },
   {
@@ -11806,7 +12372,7 @@
     "stack": 46,
     "drop": 8,
     "weight_mens": 9.7,
-    "weight_womens": 8.4,
+    "weight_womens": 7.9,
     "description": "The second MagMax trims about half an ounce, reworks the outsole, and keeps the huge 46 mm NitroFoam stack, earning strong reviews as a do-it-all max-cushion trainer. It stays composed from recovery pace through steady uptempo running and works well for bigger runners. The midfoot runs narrow and the ride leans firm-for-max, so plush-foam seekers may be disappointed.",
     "pros": [
       "Responsive max cushioning across paces",
@@ -11890,11 +12456,11 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 38,
+    "stack": 40,
     "drop": 10,
-    "weight_mens": 8.7,
+    "weight_mens": 9.2,
     "weight_womens": 7.7,
-    "description": "Puma's max-cushion long run shoe, now lighter with an updated NITROFOAM midsole and a stretchier knit upper. PUMAGRIP rubber gives it real traction and durability for high mileage.",
+    "description": "Puma's max-cushion long run shoe, with an updated NITROFOAM midsole and a stretchier knit upper. PUMAGRIP rubber gives it real traction and durability for high mileage.",
     "pros": [
       "Light for a max-cushion shoe",
       "Excellent PUMAGRIP traction",
@@ -12025,11 +12591,11 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 37,
+    "stack": 35,
     "drop": 8,
-    "weight_mens": 8.1,
-    "weight_womens": 6.7,
-    "description": "Puma's all-round daily trainer, lighter again with full-length NITROFOAM and PUMAGRIP rubber. It handles easy days, long runs and some tempo work for a fair price.",
+    "weight_mens": 8.6,
+    "weight_womens": 7.4,
+    "description": "Puma's all-round daily trainer, with full-length NITROFOAM and PUMAGRIP rubber. It handles easy days, long runs and some tempo work for a fair price.",
     "pros": [
       "Light, versatile trainer",
       "Great grip in the wet",
@@ -12397,7 +12963,7 @@
     "item_key": "salomon-aero-glide-3",
     "name": "Salomon Aero Glide 3",
     "brand": "Salomon",
-    "price": 140,
+    "price": 160,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -12426,7 +12992,7 @@
     "pros": [
       "Plush, protective cushioning for long easy miles",
       "Stable for a max-stack shoe",
-      "Good value against $160+ max-cushion rivals"
+      "Gently rockered ride"
     ],
     "cons": [
       "Foam is not especially bouncy",
@@ -12441,7 +13007,7 @@
     "item_key": "salomon-aero-glide-4",
     "name": "Salomon Aero Glide 4",
     "brand": "Salomon",
-    "price": 140,
+    "price": 160,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -12568,6 +13134,49 @@
     "product_url": null
   },
   {
+    "item_key": "salomon-s-lab-phantasm-3-sc",
+    "name": "Salomon S/Lab Phantasm 3 SC",
+    "brand": "Salomon",
+    "price": 250,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "narrow",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 39,
+    "drop": 6,
+    "weight_mens": 6,
+    "weight_womens": 5.4,
+    "description": "The S/Lab Phantasm 3 SC is a version of Salomon's carbon-plated road racer with a different upper and a lower price. The 39 mm stack, OptiFoam Plus midsole and carbon plate carry over from the S/Lab Phantasm 3. It suits runners who want the Phantasm 3 ride with an easier-fitting upper.",
+    "pros": [
+      "Very light at about 6 oz",
+      "Same midsole and plate as the S/Lab Phantasm 3 for $30 less",
+      "Upper is easier to get on"
+    ],
+    "cons": [
+      "Narrow racing fit",
+      "Unisex sizing only"
+    ],
+    "popularity": 52,
+    "release_year": 2026,
+    "release_date": "2026-11-01",
+    "product_url": null
+  },
+  {
     "item_key": "salomon-s-lab-spectur",
     "name": "Salomon S/Lab Spectur",
     "brand": "Salomon",
@@ -12587,7 +13196,7 @@
     ],
     "toe_box": "standard",
     "cushion": "moderate",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -12678,7 +13287,7 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 35,
+    "stack": 40,
     "drop": 8,
     "weight_mens": 11.5,
     "weight_womens": 10.3,
@@ -12747,7 +13356,7 @@
     "item_key": "saucony-endorphin-elite-2",
     "name": "Saucony Endorphin Elite 2",
     "brand": "Saucony",
-    "price": 275,
+    "price": 290,
     "usage_types": [
       "race_day"
     ],
@@ -12789,7 +13398,7 @@
     "item_key": "saucony-endorphin-elite-3",
     "name": "Saucony Endorphin Elite 3",
     "brand": "Saucony",
-    "price": 275,
+    "price": 290,
     "usage_types": [
       "race_day"
     ],
@@ -12811,8 +13420,8 @@
     "stack": 40,
     "drop": 8,
     "weight_mens": 7,
-    "weight_womens": 6,
-    "description": "The third-generation Elite, due August 2026, continues Saucony's top-of-the-line marathon racer with PWRRUN HG foam and an aggressive carbon plate at the maximum legal stack. Expect small weight and geometry refinements aimed at elite and serious amateur marathoners. Strictly a race-day tool.",
+    "weight_womens": 6.5,
+    "description": "The third Endorphin Elite is Saucony's top marathon racer, with two layers of IncrediRUN foam around a redesigned carbon plate. Against the Elite 2 it adds foam at the heel and lateral side for stability, uses a stiffer plate, drops the midsole cutouts and gets a new stretch-knit upper, with the price unchanged at $290. Strictly a race-day shoe.",
     "pros": [
       "Top-shelf foam and plate technology",
       "Built purely for fast marathon racing",
@@ -12874,7 +13483,7 @@
     "item_key": "saucony-endorphin-pro-5",
     "name": "Saucony Endorphin Pro 5",
     "brand": "Saucony",
-    "price": 230,
+    "price": 240,
     "usage_types": [
       "race_day",
       "speed_work"
@@ -13007,7 +13616,7 @@
     "item_key": "saucony-endorphin-speed-6",
     "name": "Saucony Endorphin Speed 6",
     "brand": "Saucony",
-    "price": 175,
+    "price": 180,
     "usage_types": [
       "speed_work",
       "long_run",
@@ -13183,7 +13792,7 @@
     "item_key": "saucony-guide-19",
     "name": "Saucony Guide 19",
     "brand": "Saucony",
-    "price": 145,
+    "price": 150,
     "usage_types": [
       "daily_trainer",
       "long_run"
@@ -13207,9 +13816,9 @@
     "weight_range": "all",
     "stack": 35,
     "drop": 6,
-    "weight_mens": 9.4,
-    "weight_womens": 8.4,
-    "description": "The 2026 version of Saucony's long-running stability trainer, continuing the CenterPath guidance approach with PWRRUN+ foam on a broad, stable platform. It's built for overpronators and heel strikers who want structured daily mileage. Expect an evolution of the Guide 18 rather than a redesign.",
+    "weight_mens": 9.7,
+    "weight_womens": 8.9,
+    "description": "Saucony's long-running stability trainer, now with a softer PWRRUN midsole and CenterPath guidance, which uses a wide base and raised sidewalls instead of a medial post. Against the Guide 18 it has slightly more stack, a steeper rocker and more outsole rubber, and it is a little heavier. It's built for overpronators and heel strikers who want structured daily mileage.",
     "pros": [
       "Proven guidance system for overpronators",
       "Stable, planted ride",
@@ -13217,7 +13826,7 @@
     ],
     "cons": [
       "Uninspiring for speed work",
-      "Modest update over the previous version"
+      "A little heavier than the Guide 18"
     ],
     "popularity": 84,
     "release_year": 2026,
@@ -13272,7 +13881,7 @@
     "item_key": "saucony-hurricane-25",
     "name": "Saucony Hurricane 25",
     "brand": "Saucony",
-    "price": 160,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -13316,7 +13925,7 @@
     "item_key": "saucony-hurricane-26",
     "name": "Saucony Hurricane 26",
     "brand": "Saucony",
-    "price": 165,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -13337,19 +13946,19 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 38,
+    "stack": 41,
     "drop": 6,
-    "weight_mens": 10.6,
-    "weight_womens": 9.6,
-    "description": "The 2026 Hurricane continues the formula of a soft PWRRUN PB core inside a supportive frame with CenterPath guidance. It's Saucony's flagship stability trainer for runners who want maximum cushion and structure in one shoe. Released mid-2026 as an incremental refinement of the Hurricane 25.",
+    "weight_mens": 9.2,
+    "weight_womens": 8.1,
+    "description": "Saucony's flagship max-cushion stability trainer, now with a top layer of IncrediLUX foam set in a firmer PWRRUN frame with CenterPath guidance. Against the Hurricane 25 it swaps PWRRUN PB for IncrediLUX, rises to a 41 mm heel, gets a wider base and drops to 9.2 oz. It suits runners who want maximum cushion and structure in one shoe.",
     "pros": [
       "Max cushion plus real stability",
       "Comfortable for long, easy miles",
       "Built to last under bigger runners"
     ],
     "cons": [
-      "One of the heavier trainers in the lineup",
-      "Premium price"
+      "Premium price",
+      "Tall stack is not built for speed work"
     ],
     "popularity": 76,
     "release_year": 2026,
@@ -13487,6 +14096,50 @@
     "product_url": null
   },
   {
+    "item_key": "saucony-omni-st-23",
+    "name": "Saucony Omni ST 23",
+    "brand": "Saucony",
+    "price": 170,
+    "usage_types": [
+      "daily_trainer",
+      "long_run",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "moderate",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 40,
+    "drop": 8,
+    "weight_mens": 10.1,
+    "weight_womens": 8.9,
+    "description": "Saucony's traditional stability trainer, rebuilt for 2026 with a full-length PWRRUN PB midsole in place of the EVA foam used in earlier Omni models. A TPU stability frame with a long medial post controls overpronation. It suits runners who want firm guidance under the arch with a softer ride than the Omni 22.",
+    "pros": [
+      "Soft, bouncy PWRRUN PB midsole",
+      "Stability that does not feel intrusive",
+      "Durable"
+    ],
+    "cons": [
+      "Some heel slippage",
+      "Slightly tapered forefoot"
+    ],
+    "popularity": 55,
+    "release_year": 2026,
+    "release_date": "2026-02-01",
+    "product_url": null
+  },
+  {
     "item_key": "saucony-paramount-max",
     "name": "Saucony Paramount Max",
     "brand": "Saucony",
@@ -13555,7 +14208,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 38,
+    "stack": 36,
     "drop": 6,
     "weight_mens": 10.7,
     "weight_womens": 9.4,
@@ -13867,11 +14520,11 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 37,
+    "stack": 43,
     "drop": 10,
-    "weight_mens": 9.7,
-    "weight_womens": 8.7,
-    "description": "The newest Triumph keeps the full PWRRUN PB midsole that transformed the line and refines the upper and outsole. It remains Saucony's plushest neutral trainer, aimed at long runs, high mileage, and runners who want a soft but lively ride. Freshly released for mid-2026.",
+    "weight_mens": 8.8,
+    "weight_womens": 7.6,
+    "description": "The 2026 Triumph keeps the full PWRRUN PB midsole that transformed the line, with a 43 mm heel, a 10 mm drop and a weight of 8.8 oz. It remains Saucony's plushest neutral trainer, aimed at long runs, high mileage, and runners who want a soft but lively ride.",
     "pros": [
       "Plush, energetic PEBA cushioning",
       "Excellent for long easy miles",
@@ -13890,7 +14543,7 @@
     "item_key": "skechers-aero-burst",
     "name": "Skechers Aero Burst",
     "brand": "Skechers",
-    "price": 130,
+    "price": 155,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -13915,9 +14568,9 @@
     "drop": 6,
     "weight_mens": 9,
     "weight_womens": 8,
-    "description": "The cushioned pillar of Skechers' performance-focused Aero line, with a tall Hyper Burst Ice midsole for soft, high-mileage comfort. It targets easy days and long runs, undercutting most max-cushion competitors on price.",
+    "description": "The cushioned pillar of Skechers' performance-focused Aero line, with a tall Hyper Burst Ice midsole for soft, high-mileage comfort. It targets easy days and long runs and lists at $155.",
     "pros": [
-      "Soft, high-stack cushioning at a value price",
+      "Soft, high-stack cushioning",
       "Lighter than most max-cushion trainers",
       "Smooth rockered ride"
     ],
@@ -13931,10 +14584,53 @@
     "product_url": null
   },
   {
+    "item_key": "skechers-aero-elite",
+    "name": "Skechers Aero Elite",
+    "brand": "Skechers",
+    "price": 225,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 40,
+    "drop": 4,
+    "weight_mens": 5.9,
+    "weight_womens": 5,
+    "description": "The Aero Elite is Skechers' road racing shoe, with a Hyper Burst Pro midsole and a full-length carbon-infused Quantum Plate. It has a 40 mm heel and a stated 4 mm offset and weighs 5.9 oz in a men's 9. It suits runners who want a very light racer for 5K to marathon efforts.",
+    "pros": [
+      "One of the lightest plated racers at 5.9 oz",
+      "Lower price than many carbon racers",
+      "Full 40 mm stack"
+    ],
+    "cons": [
+      "Built for racing, not daily training",
+      "4 mm offset is lower than most marathon racers"
+    ],
+    "popularity": 60,
+    "release_year": 2026,
+    "release_date": "2026-10-01",
+    "product_url": null
+  },
+  {
     "item_key": "skechers-aero-razor",
     "name": "Skechers Aero Razor",
     "brand": "Skechers",
-    "price": 145,
+    "price": 140,
     "usage_types": [
       "speed_work",
       "daily_trainer"
@@ -13954,9 +14650,9 @@
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 34,
-    "drop": 6,
-    "weight_mens": 7.4,
+    "stack": 36,
+    "drop": 4,
+    "weight_mens": 6.9,
     "weight_womens": 6.4,
     "description": "The Razor name returns inside the Aero line as a light, unplated speed trainer built on Hyper Burst foam. Like past Razors it is a workout specialist that efficient runners can also use as a fast daily shoe.",
     "pros": [
@@ -13977,7 +14673,7 @@
     "item_key": "skechers-aero-spark",
     "name": "Skechers Aero Spark",
     "brand": "Skechers",
-    "price": 120,
+    "price": 135,
     "usage_types": [
       "daily_trainer",
       "speed_work"
@@ -14021,7 +14717,7 @@
     "item_key": "skechers-aero-tempo",
     "name": "Skechers Aero Tempo",
     "brand": "Skechers",
-    "price": 150,
+    "price": 165,
     "usage_types": [
       "speed_work",
       "race_day"
@@ -14045,9 +14741,9 @@
     "drop": 6,
     "weight_mens": 8,
     "weight_womens": 7,
-    "description": "The plated speed shoe of the Aero line, combining Hyper Burst Ice foam with a stiffening plate for tempo runs and workouts. It plays the budget super-trainer role, giving plated pop well below the price of most competitors.",
+    "description": "The plated speed shoe of the Aero line, combining Hyper Burst Ice foam with a stiffening plate for tempo runs and workouts. At $165 it costs a little less than most plated super trainers.",
     "pros": [
-      "Plated propulsion at a low price",
+      "Plated propulsion for $165",
       "Light enough to race in",
       "Bouncy Hyper Burst midsole"
     ],
@@ -14109,7 +14805,7 @@
     "item_key": "topo-athletic-atmos-2",
     "name": "Topo Athletic Atmos 2",
     "brand": "Topo Athletic",
-    "price": 165,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "recovery_runs",
@@ -14133,7 +14829,7 @@
     "stack": 40,
     "drop": 5,
     "weight_mens": 10,
-    "weight_womens": 8.5,
+    "weight_womens": 8,
     "description": "Topo's max-cushion road trainer gets softer in v2 with a 40/35mm ZipFoam stack, leaning into easy days, recovery miles, and all-day comfort. Great for runners wanting a broad-toe-box Bondi alternative. It lost some uptempo versatility, and its EVA-based foam is heavier than supercritical rivals.",
     "pros": [
       "Deep, soft max cushioning",
@@ -14151,10 +14847,54 @@
     "product_url": null
   },
   {
+    "item_key": "topo-athletic-aura-2",
+    "name": "Topo Athletic Aura 2",
+    "brand": "Topo Athletic",
+    "price": 175,
+    "usage_types": [
+      "daily_trainer",
+      "long_run",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "wide",
+    "cushion": "maximum",
+    "stability": "moderate",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 38,
+    "drop": 5,
+    "weight_mens": 10.6,
+    "weight_womens": 8.7,
+    "description": "The Aura 2 is Topo's max-cushion stability trainer, with a 38 mm heel, a 5 mm drop and a Y-Frame guidance system aimed at overpronation. It suits runners and walkers who want a plush, supportive shoe with a wide toe box.",
+    "pros": [
+      "High cushioning with real stability",
+      "Roomy toe box, wide sizes offered",
+      "Stable platform for long easy miles"
+    ],
+    "cons": [
+      "Heavy at 10.6 oz",
+      "Priced above most stability trainers"
+    ],
+    "popularity": 52,
+    "release_year": 2026,
+    "release_date": "2026-08-01",
+    "product_url": null
+  },
+  {
     "item_key": "topo-athletic-cyclone-3",
     "name": "Topo Athletic Cyclone 3",
     "brand": "Topo Athletic",
-    "price": 150,
+    "price": 155,
     "usage_types": [
       "speed_work",
       "race_day"
@@ -14192,6 +14932,49 @@
     "popularity": 60,
     "release_year": 2025,
     "release_date": "2025-02-01",
+    "product_url": null
+  },
+  {
+    "item_key": "topo-athletic-fli-lyte-6",
+    "name": "Topo Athletic Fli-Lyte 6",
+    "brand": "Topo Athletic",
+    "price": 130,
+    "usage_types": [
+      "daily_trainer",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "wide",
+    "cushion": "minimal",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 23,
+    "drop": 3,
+    "weight_mens": 7.8,
+    "weight_womens": 6.5,
+    "description": "The Fli-Lyte 6 is Topo's low-stack lightweight trainer, with a 23 mm heel and a 3 mm drop. It keeps the previous stack and adds a new mesh upper and an updated ZipFoam midsole. It suits runners who mix short runs, uptempo work and gym sessions in one shoe.",
+    "pros": [
+      "Light and flexible with good ground feel",
+      "Works for both running and gym use",
+      "Lower price than most Topo road shoes"
+    ],
+    "cons": [
+      "Too little cushioning for long runs",
+      "Not suited to runners who need stability"
+    ],
+    "popularity": 50,
+    "release_year": 2025,
+    "release_date": "2025-07-01",
     "product_url": null
   },
   {
@@ -14238,6 +15021,49 @@
     "product_url": null
   },
   {
+    "item_key": "topo-athletic-magnifly-6",
+    "name": "Topo Athletic Magnifly 6",
+    "brand": "Topo Athletic",
+    "price": 140,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "wide",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 26,
+    "drop": 0,
+    "weight_mens": 9,
+    "weight_womens": 7.3,
+    "description": "The Magnifly 6 is Topo's zero-drop road trainer, now on 26 mm of softer, lighter ZipFoam with a redesigned upper and outsole. It suits runners who want a level platform and a roomy toe box with moderate cushioning for daily miles.",
+    "pros": [
+      "Zero drop with moderate cushioning",
+      "Softer, lighter foam than the Magnifly 5",
+      "Anatomical toe box"
+    ],
+    "cons": [
+      "Zero drop takes adaptation",
+      "Modest energy return"
+    ],
+    "popularity": 52,
+    "release_year": 2026,
+    "release_date": "2026-03-01",
+    "product_url": null
+  },
+  {
     "item_key": "topo-athletic-phantom-4",
     "name": "Topo Athletic Phantom 4",
     "brand": "Topo Athletic",
@@ -14265,7 +15091,7 @@
     "stack": 35,
     "drop": 5,
     "weight_mens": 9.5,
-    "weight_womens": 8.1,
+    "weight_womens": 7.6,
     "description": "Topo's cushioned daily trainer gains 2mm of ZipFoam stack for a softer but not mushy ride. A dependable high-mileage cruiser for runners who want plush cushioning with a natural toe box and moderate 5mm drop. Runners chasing supercritical-foam bounce will find it a bit traditional.",
     "pros": [
       "Softer, pleasant ZipFoam ride",
@@ -14285,7 +15111,7 @@
     "item_key": "topo-athletic-specter-2",
     "name": "Topo Athletic Specter 2",
     "brand": "Topo Athletic",
-    "price": 165,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -14355,7 +15181,7 @@
     "stack": 39,
     "drop": 5,
     "weight_mens": 7.7,
-    "weight_womens": 6.8,
+    "weight_womens": 6.3,
     "description": "The Specter 3 launches Topo's Pro Series as a 39mm, 7.7 oz unplated super trainer with bouncy A-TPU RevFoam and an aggressive rocker. Excellent for marathon-pace work and steady long runs for efficient neutral runners. Its narrow midfoot platform gets tippy at recovery paces.",
     "pros": [
       "High-energy A-TPU foam",
@@ -14413,6 +15239,136 @@
     "popularity": 62,
     "release_year": 2026,
     "release_date": "2026-08-13",
+    "product_url": null
+  },
+  {
+    "item_key": "topo-athletic-st-6",
+    "name": "Topo Athletic ST-6",
+    "brand": "Topo Athletic",
+    "price": 125,
+    "usage_types": [
+      "daily_trainer",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "wide",
+    "cushion": "minimal",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 14,
+    "drop": 0,
+    "weight_mens": 6.6,
+    "weight_womens": 5.2,
+    "description": "The ST-6 is Topo's most minimal road shoe, with a 14 mm zero-drop platform, a thin layer of ZipFoam and a collapsible heel. Topo lists it for daily running and gym training. It suits experienced minimalist runners or anyone easing toward barefoot-style shoes on short runs.",
+    "pros": [
+      "Very light at 6.6 oz",
+      "Close-to-ground, flexible feel",
+      "Doubles as a gym shoe"
+    ],
+    "cons": [
+      "Very little cushioning for most runners",
+      "Snug midfoot fit"
+    ],
+    "popularity": 45,
+    "release_year": 2025,
+    "release_date": "2025-12-01",
+    "product_url": null
+  },
+  {
+    "item_key": "topo-athletic-ultrafly-6",
+    "name": "Topo Athletic Ultrafly 6",
+    "brand": "Topo Athletic",
+    "price": 150,
+    "usage_types": [
+      "daily_trainer",
+      "long_run",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "wide",
+    "cushion": "moderate",
+    "stability": "mild",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 32,
+    "drop": 5,
+    "weight_mens": 9.6,
+    "weight_womens": 7.5,
+    "description": "The Ultrafly 6 is Topo's light stability road trainer, with a 32 mm heel, a 5 mm drop and a medial post that now wraps around the heel. This version adds cushioning and outsole rubber over the Ultrafly 5. It suits runners who want mild support and a roomy toe box for everyday miles.",
+    "pros": [
+      "Light, unobtrusive stability",
+      "Roomy toe box with a secure midfoot",
+      "More cushioning than the Ultrafly 5"
+    ],
+    "cons": [
+      "Uses ZipFoam, not a newer high-rebound foam",
+      "Not built for fast running"
+    ],
+    "popularity": 56,
+    "release_year": 2026,
+    "release_date": "2026-03-01",
+    "product_url": null
+  },
+  {
+    "item_key": "tracksmith-eliot-racer",
+    "name": "Tracksmith Eliot Racer",
+    "brand": "Tracksmith",
+    "price": 280,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 38,
+    "drop": 7.5,
+    "weight_mens": 7.7,
+    "weight_womens": 6.6,
+    "description": "The Eliot Racer is Tracksmith's carbon-plated road racing shoe, with a 38 mm heel and a 7.5 mm drop. It uses a drop-in foam midsole over a plated chassis, so it looks lower than it is. It suits runners who want a marathon racer with Tracksmith's classic styling.",
+    "pros": [
+      "Responsive drop-in midsole",
+      "Light at 7.7 oz",
+      "Understated look for a super shoe"
+    ],
+    "cons": [
+      "Expensive at $280",
+      "Sold through few retailers"
+    ],
+    "popularity": 55,
+    "release_year": 2025,
+    "release_date": "2025-03-01",
     "product_url": null
   },
   {
@@ -14526,9 +15482,9 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 38,
+    "stack": 40,
     "drop": 8,
-    "weight_mens": 10.5,
+    "weight_mens": 11.6,
     "weight_womens": 9.5,
     "description": "Under Armour's max-cushion flagship trainer with a thick HOVR+ supercritical midsole and a broad, stable platform. It is a plush cruiser for easy days and long runs, and its durable build suits bigger runners, though it carries noticeable weight.",
     "pros": [
@@ -14878,7 +15834,7 @@
     "weight_range": "lightweight",
     "stack": 34,
     "drop": 8.5,
-    "weight_mens": 9.5,
+    "weight_mens": 8.9,
     "weight_womens": 8.2,
     "description": "A plated uptempo trainer with a supercritical UA Flow midsole, a full-length Pebax plate and no rubber outsole. It feels close to the ground and snappy for tempo runs and workouts.",
     "pros": [

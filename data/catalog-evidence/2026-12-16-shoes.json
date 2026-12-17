@@ -1,0 +1,2426 @@
+{
+  "note": "Full check of the catalog on December 16, 2026, brand by brand, against brand pages, press releases, Running Warehouse, Zappos, Marathon Sports, RunRepeat (brand-stated figures), Believe in the Run and Doctors of Running. Each correction lists the page it came from and what that page says. High confidence means the number was seen on two pages or on the brand's own; medium means one page. Medium prices were applied only from a brand or retailer page, medium stacks only when 3 mm or more out, medium weights only when 0.5 oz or more out, because sample sizes differ (brands quote men's 9 or 10 and women's 7 or 8). Release dates for added shoes are the first of the month when only a month or a first review was found; first_listed says which. Corrections seen but not applied, and shoes seen but not added, are in the commit message.",
+  "shoes": {
+    "asics-gel-cumulus-27": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 145,
+          "now": 140,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/asics-gel-cumulus-27-review/",
+          "source_says": "\"You can pick up the Asics Gel-Cumulus 27 for $140 at Running Warehouse\"; RunRepeat (https://runrepeat.com/asics-gel-cumulus-27) also lists $140"
+        }
+      ]
+    },
+    "asics-gel-kayano-32": {
+      "corrected": [
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/ASICS_Gel_Kayano_32/descpage-AGK32M6.html",
+          "source_says": "RW: \"Heel Stack: 40 mm / Forefoot Stack: 32 mm / Heel-Toe Offset: 8 mm\". Believe in the Run: \"40 mm in heel, 32 mm in forefoot (8 mm drop)\". RunRepeat brand-stated drop 8.0 mm."
+        },
+        {
+          "field": "weight_womens",
+          "was": 9.5,
+          "now": 9,
+          "confidence": "medium",
+          "source": "https://believeintherun.com/shoe-reviews/asics-gel-kayano-32-review/",
+          "source_says": "\"10.5 oz. (298 g) for a US M9 / 9.0 oz. (255 g) for a US W7.5\"; RunRepeat brand-stated \"Women: 9 oz / 256g\"",
+          "sample_size": "women's US 7.5 (BITR); RunRepeat does not state a size"
+        }
+      ]
+    },
+    "asics-gel-kayano-33": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://runrepeat.com/asics-gel-kayano-33",
+          "source_says": "RunRepeat \"$170\"; Running Warehouse $169.95 (https://www.runningwarehouse.com/ASICS_Gel_Kayano_33/descpage-AGK33M2.html); Zappos $169.95"
+        },
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/asics-gel-kayano-33-review-2026/",
+          "source_says": "\"Stack Height: (M) 39 mm heel / 31 mm forefoot; (W) 38 mm heel / 30 mm forefoot\" \"Drop: 8 mm\". RW: \"Heel Stack: 41 mm / Forefoot Stack: 33 mm / Heel-Toe Offset: 8 mm\". RunRepeat brand-stated 8 mm."
+        }
+      ]
+    },
+    "asics-glideride-max-2": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 44,
+          "now": 46,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/ASICS_GlideRide_Max_2/descpage-AGRM2M1.html",
+          "source_says": "RW: \"Heel Stack: 46 mm / Forefoot Stack: 40 mm / Heel-Toe Offset: 6 mm\"; RunRepeat brand-stated heel 46 mm, forefoot 40 mm (https://runrepeat.com/asics-glideride-max-2)"
+        }
+      ]
+    },
+    "asics-gt-2000-15": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/ASICS_GT_2000_15/descpage-AG215M5.html",
+          "source_says": "RW \"$149.95\" (not a sale price); Zappos $149.95; RunRepeat \"$150\"; Doctors of Running \"$149.95 at Running Warehouse\""
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.6,
+          "now": 9.1,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/asics-gt-2000-15-review/",
+          "source_says": "\"9.1 oz, 258 g (men's size 9), 7.8 oz, 221 g (women's size 8)\"; RW men's page \"Weight: 9.1 oz | 258 g\"; RunRepeat brand-stated men 8.9 oz / 252 g",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.5,
+          "now": 7.8,
+          "confidence": "medium",
+          "source": "https://www.doctorsofrunning.com/asics-gt-2000-15-review/",
+          "source_says": "\"7.8 oz, 221 g (women's size 8)\"; RunRepeat brand-stated \"Women: 7.8 oz / 221g\". (RW's women's page shows 9.1 oz / 258 g, identical to the men's page, which looks like a page error.)",
+          "sample_size": "women's US 8"
+        }
+      ]
+    },
+    "asics-gt-4000-4": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 34,
+          "now": 39,
+          "confidence": "medium",
+          "source": "https://www.doctorsofrunning.com/asics-gt-4000-4-review-2025",
+          "source_says": "\"Stack Height: 39 mm heel / 31 mm forefoot\" \"Drop: 8 mm\""
+        }
+      ]
+    },
+    "asics-hyper-speed-6": {
+      "corrected": [
+        {
+          "field": "drop",
+          "was": 5,
+          "now": 6,
+          "confidence": "high",
+          "source": "https://www.asics.com/ca/en-ca/hyper-speed-6-1013a237-100",
+          "source_says": "ASICS (Canada site): \"Heel drop: 6 mm\". RTINGS measured \"Heel-To-Toe Drop 6.0 mm\". Reviewer: \"6mm, down from 7mm on the previous model\"."
+        },
+        {
+          "field": "weight_mens",
+          "was": 6.6,
+          "now": 7.8,
+          "confidence": "high",
+          "source": "https://www.asics.com/ca/en-ca/hyper-speed-6-1013a237-100",
+          "source_says": "ASICS: \"220g / 7.7603oz\" (unisex listing). RTINGS measured 211.9 g (7.47 oz) for a men's US 9 (https://www.rtings.com/running-shoes/reviews/asics/hyper-speed-6). The catalog's 6.6 / 5.6 oz, 33 mm, 5 mm drop match the old Hyper Speed 3 row, not this shoe.",
+          "sample_size": "brand figure, size not stated; RTINGS men's US 9"
+        }
+      ]
+    },
+    "asics-metaspeed-sky-tokyo": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 275,
+          "now": 270,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/asics-metaspeed-sky-tokyo-review/",
+          "source_says": "\"Available July 25 for $270\"; Running Warehouse $269.95; RunRepeat $270"
+        }
+      ]
+    },
+    "asics-noosa-tri-16": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 135,
+          "confidence": "high",
+          "source": "https://runrepeat.com/asics-noosa-tri-16",
+          "source_says": "RunRepeat \"$135\"; Zappos lists Noosa Tri 16 at $99.95, \"was $135\" (https://www.zappos.com/asics-running-shoes)"
+        }
+      ]
+    },
+    "asics-novablast-6": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 155,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/asics-novablast-6-review/",
+          "source_says": "\"Available July 1, 2026, for $155\"; RunRepeat \"$155\"; Running Warehouse and Zappos $154.95"
+        }
+      ]
+    },
+    "mizuno-neo-vista-3": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 190,
+          "now": 200,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/mizuno-neo-vista-3-review/",
+          "source_says": "\"Available June 20, 2026, for $200\"; Running Warehouse $199.95; Zappos $200; RunRepeat $200"
+        },
+        {
+          "field": "drop",
+          "was": 4,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/mizuno-neo-vista-3-review/",
+          "source_says": "\"44.5mm in heel, 36.5mm in forefoot (8mm drop)\"; RW \"Heel-Toe Offset: 8 mm\"; RunRepeat brand-stated 8 mm"
+        },
+        {
+          "field": "stack",
+          "was": 42,
+          "now": 44.5,
+          "confidence": "medium",
+          "source": "https://believeintherun.com/shoe-reviews/mizuno-neo-vista-3-review/",
+          "source_says": "\"44.5mm in heel, 36.5mm in forefoot\" (same in RunRepeat's brand-stated figures). Running Warehouse lists \"Heel Stack: 50 mm / Forefoot Stack: 42 mm\", a different measuring method; the catalog's 42 equals RW's forefoot number."
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.3,
+          "now": 7.8,
+          "confidence": "high",
+          "source": "https://runrepeat.com/mizuno-neo-vista-3",
+          "source_says": "Brand-stated \"Women: 7.8 oz / 220g\"; BITR \"7.9 oz. (223g) for a US W7.5\"; RW women's page \"7.9 oz | 224 g\" (women's 8)",
+          "sample_size": "BITR women's US 7.5; RW women's US 8"
+        }
+      ]
+    },
+    "mizuno-neo-zen": {
+      "corrected": [
+        {
+          "field": "weight_womens",
+          "was": 7.8,
+          "now": 7.1,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/mizuno-neo-zen",
+          "source_says": "Brand-stated \"Men: 8.5 oz / 240g | Women: 7.1 oz / 201g\"; Believe in the Run \"6.7 oz. (198 g) for a US W7.5\" (198 g is 7.0 oz). Men's weight sources conflict (BITR 9 oz / 255 g for M9, RunRepeat 8.5 oz), so I left the catalog's 8.9.",
+          "sample_size": "BITR women's US 7.5"
+        }
+      ]
+    },
+    "mizuno-wave-horizon-9": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 38,
+          "now": 41,
+          "confidence": "medium",
+          "source": "https://www.doctorsofrunning.com/2026/04/mizuno-wave-horizon-9-review-2026.html",
+          "source_says": "\"Stack Height: 41 mm heel / 33 mm forefoot\" \"Drop: 8 mm\"; Running Warehouse \"Heel Stack: 42 mm / Forefoot Stack: 34 mm\""
+        }
+      ]
+    },
+    "mizuno-wave-rider-30": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 145,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://usa.mizuno.com/running-wave-rider-30-mens/",
+          "source_says": "Mizuno USA: \"$150.00\"; Running Warehouse $149.95; Zappos $150; RunRepeat $150"
+        },
+        {
+          "field": "drop",
+          "was": 12,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/Mizuno_Wave_Rider_30/descpage-MIZWR01.html",
+          "source_says": "\"Heel-Toe Offset: 8 mm\". RW review: \"Shifted from a 10 mm heel-toe drop to 8 mm\" (https://www.runningwarehouse.com/reviews/mizuno-shoe-reviews/mizuno-wave-rider-30.html). RunRepeat brand-stated 8 mm."
+        },
+        {
+          "field": "stack",
+          "was": 38,
+          "now": 42.5,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/mizuno-wave-rider-30",
+          "source_says": "RunRepeat brand-stated heel \"42.5 mm\", forefoot \"34.5 mm\" (lab 42.8 mm). Running Warehouse lists \"Heel Stack: 44 mm / Forefoot Stack: 36 mm\". Either way the catalog's 38 is the old Wave Rider 29 figure."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.8,
+          "now": 9.3,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/Mizuno_Wave_Rider_30/descpage-MIZWR01.html",
+          "source_says": "\"Weight: 9.3 oz | 264 g\"; RunRepeat brand-stated \"9.3 oz / 265g\"",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.7,
+          "now": 8.1,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/mizuno-wave-rider-30",
+          "source_says": "Brand-stated \"Women: 8.1 oz / 230g\"; Running Warehouse women's page \"Weight: 7.9 oz | 224 g\" (women's 8)",
+          "sample_size": "RW women's US 8; RunRepeat size not stated"
+        }
+      ]
+    },
+    "mizuno-wave-sky-8": {
+      "corrected": [
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://usa.mizuno.com/running-wave-sky-8-mens",
+          "source_says": "Mizuno USA: \"Drop: 8mm\", \"Stack Height: Forefoot 33mm / Heel 41mm\". (RunRepeat's lab measured 10.0 mm, which is probably where the catalog's 10 came from.)"
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.6,
+          "now": 9.9,
+          "confidence": "high",
+          "source": "https://usa.mizuno.com/running-wave-sky-8-mens",
+          "source_says": "Mizuno USA: \"Weight: 9.9 oz (Size 9)\"; RunRepeat brand-stated 9.8 oz, lab 9.6 oz",
+          "sample_size": "men's US 9"
+        }
+      ]
+    },
+    "mizuno-wave-sky-prime": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 40,
+          "now": 47,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/mizuno-sky-prime-review/",
+          "source_says": "\"Stack Height: 47 mm heel / 41 mm forefoot\" \"Drop: 6 mm\" (same figures in marathons.com launch article). Running Warehouse: \"Heel Stack: 46 mm / Forefoot Stack: 40 mm\". The catalog's 40 is a forefoot number."
+        }
+      ]
+    },
+    "asics-gel-nimbus-28": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/ASICS_Mens_Running_Shoes/catpage-MASICSRS.html",
+          "source_says": "Non-priority row. RW lists Gel Nimbus 28 on clearance at $129.96 against a $170.00 list price; Zappos shows \"was $170\" (https://www.zappos.com/asics-running-shoes)"
+        }
+      ]
+    },
+    "asics-magic-speed-5": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 160,
+          "now": 180,
+          "confidence": "high",
+          "source": "https://runrepeat.com/asics-magic-speed-5",
+          "source_says": "Non-priority row. RunRepeat \"$180\"; Running Warehouse $179.95 (not marked as a sale)"
+        },
+        {
+          "field": "drop",
+          "was": 8,
+          "now": 7,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/asics-magic-speed-5",
+          "source_says": "Non-priority row. Brand-stated heel stack \"37.5 mm\", drop \"7 mm\" (catalog has 39 mm / 8 mm)"
+        },
+        {
+          "field": "weight_mens",
+          "was": 8,
+          "now": 6.9,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/asics-magic-speed-5",
+          "source_says": "Non-priority row. Brand-stated \"Men: 6.9 oz / 196g\"; women \"6.2 oz / 176g\" (catalog has 8.0 / 7.0, which look carried over from the Magic Speed 4)",
+          "sample_size": "not stated"
+        },
+        {
+          "field": "weight_womens",
+          "was": 7,
+          "now": 6.2,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/asics-magic-speed-5",
+          "source_says": "Non-priority row. Brand-stated \"Women: 6.2 oz / 176g\"",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "asics-metaspeed-edge-tokyo": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 275,
+          "now": 270,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/ASICS_Mens_Running_Shoes/catpage-MASICSRS.html",
+          "source_says": "Non-priority row. RW lists METASPEED Edge Tokyo at $269.95 with no sale marking, the same price as the Sky Tokyo, which Believe in the Run gives as $270 at launch"
+        }
+      ]
+    },
+    "mizuno-neo-zen-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 160,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSMIZUNO.html",
+          "source_says": "Non-priority row. RW $159.95 (not a sale price); Zappos $160.00 (https://www.zappos.com/mizuno-running-shoes)"
+        }
+      ]
+    },
+    "mizuno-wave-inspire-22": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 145,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSMIZUNO.html",
+          "source_says": "Non-priority row. RW clearance $119.96 against a $150.00 list price; Zappos $150.00"
+        }
+      ]
+    },
+    "mizuno-wave-rider-29": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 145,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-WRSMIZUNO.html",
+          "source_says": "Non-priority row. RW clearance $79.88 against a $150.00 list price; Zappos shows MSRP $149.95"
+        },
+        {
+          "field": "drop",
+          "was": 12,
+          "now": 10,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/reviews/mizuno-shoe-reviews/mizuno-wave-rider-30.html",
+          "source_says": "Non-priority row. RW's Wave Rider 30 review says the 30 \"Shifted from a 10 mm heel-toe drop to 8 mm\", so the Wave Rider 29 was 10 mm, not 12"
+        }
+      ]
+    },
+    "brooks-ghost-amp": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 170,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-ghost-amp-review/",
+          "source_says": "BITR spec box: 'Available now for $150'. Running Warehouse and Zappos both list $149.95."
+        },
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 6,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-ghost-amp-review/",
+          "source_says": "BITR: '36mm in heel, 30mm in forefoot (6mm drop)'. Doctors of Running: 'Drop: 6 mm'. RunRepeat: brand 6 mm, lab 8.4 mm."
+        },
+        {
+          "field": "stack",
+          "was": 38,
+          "now": 36,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-ghost-amp-review/",
+          "source_says": "BITR: '36mm in heel, 30mm in forefoot'. RunRepeat: brand 36.0 mm, lab 35.4 mm. Running Warehouse lists 37/31."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.5,
+          "now": 9,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-ghost-amp-review/",
+          "source_says": "BITR: '9.0 oz. (255g) for a US M9'. RunRepeat brand claim 9.0 oz, lab 8.8 oz. Running Warehouse measured 8.9 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.5,
+          "now": 8,
+          "confidence": "medium",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-ghost-amp-review/",
+          "source_says": "BITR: '8.0oz. (227g) for a US W7'. Doctors of Running (Running Warehouse figure): '7.7 oz, 218 g (women's size 8)'.",
+          "sample_size": "women's US 7 (BITR); RW/DoR figure is US 8"
+        }
+      ]
+    },
+    "brooks-ghost-max-4": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 160,
+          "now": 165,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-ghost-max-4-review/",
+          "source_says": "BITR: 'Available August 1 for $165'. RunRepeat $165. Running Warehouse and Zappos $164.95."
+        }
+      ]
+    },
+    "brooks-glycerin-23-gts": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 175,
+          "now": 180,
+          "confidence": "high",
+          "source": "https://www.soleretriever.com/news/articles/brooks-glycerin-gts-23-release-date-february-2026",
+          "source_says": "Sole Retriever: 'the retail price is set at $180'. BITR: 'Available now for $180'. Running Warehouse clearance shows 'was $180.00'; Zappos MSRP $180."
+        },
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-glycerin-gts-23-review",
+          "source_says": "BITR: '39 mm in heel, 31 mm in forefoot (8 mm drop)'."
+        }
+      ]
+    },
+    "brooks-glycerin-max-3": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 11,
+          "now": 10.7,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-glycerin-max-3-review/",
+          "source_says": "BITR: '10.7 oz. (303 g) for a US M9, 9.6 oz. (272 g) for a US W7.5'. RunRepeat: brand 10.7 oz, lab 11.0 oz. RTINGS measured 10.84 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 9.9,
+          "now": 9.6,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-glycerin-max-3-review/",
+          "source_says": "BITR: '9.6 oz. (272 g) for a US W7.5'. RunRepeat brand women's 9.6 oz.",
+          "sample_size": "women's US 7.5"
+        }
+      ]
+    },
+    "brooks-hyperion-elite-6": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 250,
+          "now": 275,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-hyperion-elite-6-review/",
+          "source_says": "BITR: 'Available August 1 for $275'. RunRepeat $275. Running Warehouse $274.95."
+        },
+        {
+          "field": "drop",
+          "was": 8,
+          "now": 7,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-hyperion-elite-6-review/",
+          "source_says": "BITR: '40mm in heel, 33mm in forefoot (7mm drop)'. Doctors of Running: 'Drop: 7 mm'. RunRepeat: brand 7.0 mm, lab 10.6 mm."
+        }
+      ]
+    },
+    "brooks-hyperion-max-4": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 180,
+          "now": 200,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-hyperion-max-4-review/",
+          "source_says": "BITR: 'Available July 1 for $200'. Running Warehouse and Zappos $199.95."
+        },
+        {
+          "field": "stack",
+          "was": 36,
+          "now": 45,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-hyperion-max-4-review/",
+          "source_says": "BITR: '45 mm in heel, 39 mm in forefoot (6 mm drop)'. Doctors of Running: '45 mm heel / 39 mm forefoot'. RunRepeat lab heel 44.8 mm."
+        },
+        {
+          "field": "weight_mens",
+          "was": 8.2,
+          "now": 10.1,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-hyperion-max-4-review/",
+          "source_says": "BITR: '10.1 oz. (286 g) for a US M9'. Doctors of Running same. RunRepeat lab 10.3 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 7.2,
+          "now": 8.8,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/brooks-hyperion-max-4-review/",
+          "source_says": "BITR: '8.8 oz. (249 g) for a US W8'. Doctors of Running: '8.8oz, 250 g (women's size 8)'.",
+          "sample_size": "women's US 8"
+        },
+        {
+          "field": "cushion",
+          "was": "moderate",
+          "now": "maximum",
+          "confidence": "medium",
+          "source": "https://www.doctorsofrunning.com/brooks-hyperion-max-4-review-2026/",
+          "source_says": "Doctors of Running: 'Shoe purpose: Maximal Plated Super Trainer', 45 mm heel stack."
+        }
+      ]
+    },
+    "brooks-revel-9": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 8.7,
+          "now": 9.5,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/brooks-revel-9",
+          "source_says": "RunRepeat: brand 'Men's: 9.5 oz (269 g); Women's: 8.6 oz (244 g)', lab 9.3 oz. RTINGS measured 9.31 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 7.7,
+          "now": 8.6,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/brooks-revel-9",
+          "source_says": "RunRepeat brand specs: women's 8.6 oz (244 g).",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "brooks-ghost-16": {
+      "corrected": [
+        {
+          "field": "release_date",
+          "was": "2024-02-01",
+          "now": "2024-05-01",
+          "confidence": "high",
+          "source": "https://weartesters.com/brooks-ghost-16-performance-review",
+          "source_says": "WearTesters: 'Release Date: May 1, 2024' (the article itself was published February 22, 2024, which may be where the February date came from)."
+        }
+      ]
+    },
+    "brooks-ghost-17": {
+      "corrected": [
+        {
+          "field": "drop",
+          "was": 12,
+          "now": 10,
+          "confidence": "high",
+          "source": "https://www.believeintherun.com/brooks-ghost-17-review",
+          "source_says": "BITR: '36.5 mm in heel, 26.5 mm in forefoot (10 mm drop)'. RunRepeat brand 10.0 mm. Running Warehouse 'Heel-Toe Offset: 10 mm'."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.8,
+          "now": 10.1,
+          "confidence": "high",
+          "source": "https://www.believeintherun.com/brooks-ghost-17-review",
+          "source_says": "BITR: '10.1 oz. (286 g) for a US M9'. RunRepeat brand 10.1 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.8,
+          "now": 9,
+          "confidence": "high",
+          "source": "https://www.believeintherun.com/brooks-ghost-17-review",
+          "source_says": "BITR: '8.9 oz. (255 g) for a US W7.5' (body text: '9 oz. (255 g) for a US W7'). RunRepeat brand women's 9 oz (255 g).",
+          "sample_size": "women's US 7 to 7.5"
+        }
+      ]
+    },
+    "brooks-ghost-18": {
+      "corrected": [
+        {
+          "field": "drop",
+          "was": 12,
+          "now": 10,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/brooks-ghost-18-review/",
+          "source_says": "Doctors of Running: 'Drop: 10 mm', '36 mm heel / 26 mm forefoot'. RunRepeat brand 10.0 mm."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.8,
+          "now": 10.2,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/brooks-ghost-18-review/",
+          "source_says": "Doctors of Running: '10.2 oz, 289g (men's size 9)'. RunRepeat brand and lab 10.2 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.8,
+          "now": 9.2,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/brooks-ghost-18-review/",
+          "source_says": "Doctors of Running: '9.2 oz, 260g (women's size 8)'. RunRepeat brand women's 9.2 oz.",
+          "sample_size": "women's US 8"
+        }
+      ]
+    },
+    "brooks-adrenaline-gts-25": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 145,
+          "now": 155,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSBROOKS.html",
+          "source_says": "Running Warehouse clearance: '$109.96 (was $155.00)'. Zappos: MSRP $155.00."
+        }
+      ]
+    },
+    "brooks-glycerin-23": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 175,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSBROOKS.html",
+          "source_says": "Running Warehouse clearance: '$129.96 (was $175.00)'. Zappos: MSRP $175.00."
+        }
+      ]
+    },
+    "brooks-glycerin-flex": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 160,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://runrepeat.com/brooks-glycerin-flex",
+          "source_says": "RunRepeat: price $170. Running Warehouse clearance 'was $170.00'. Zappos MSRP $170.00."
+        },
+        {
+          "field": "drop",
+          "was": 8,
+          "now": 6,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/brooks-glycerin-flex",
+          "source_says": "RunRepeat: drop 6 mm (brand), 9.3 mm (measured). Stack 36 / 30 mm (brand)."
+        }
+      ]
+    },
+    "brooks-hyperion-elite-5": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 250,
+          "now": 275,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSBROOKS.html",
+          "source_says": "Running Warehouse clearance: '$179.88 (was $275.00)'. Zappos: MSRP $275.00."
+        }
+      ]
+    },
+    "brooks-hyperion-max-3": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 180,
+          "now": 200,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSBROOKS.html",
+          "source_says": "Running Warehouse clearance: '$124.88 (was $200.00)'. Zappos: MSRP $200.00."
+        },
+        {
+          "field": "stack",
+          "was": 36,
+          "now": 45,
+          "confidence": "high",
+          "source": "https://stores.brooksrunning.com/product/2315856/brooks-running-mens-hyperion-max-3",
+          "source_says": "Brooks: heel stack 45 mm, 6 mm drop. The row carried the Hyperion Max 2's low stack."
+        },
+        {
+          "field": "weight_mens",
+          "was": 8.3,
+          "now": 9.9,
+          "confidence": "high",
+          "source": "https://stores.brooksrunning.com/product/2315856/brooks-running-mens-hyperion-max-3",
+          "source_says": "Brooks: 9.9 oz (men's size 9) / 280 g."
+        },
+        {
+          "field": "weight_womens",
+          "was": 7.3,
+          "now": 8.8,
+          "confidence": "high",
+          "source": "https://stores.brooksrunning.com/product/2315863/brooks-running-womens-hyperion-max-3",
+          "source_says": "Brooks: 8.8 oz (249.5 g) women's."
+        },
+        {
+          "field": "cushion",
+          "was": "moderate",
+          "now": "maximum",
+          "confidence": "high",
+          "source": "https://stores.brooksrunning.com/product/2315856/brooks-running-mens-hyperion-max-3",
+          "source_says": "45 mm heel: every other 40 mm+ row is 'maximum'."
+        }
+      ]
+    },
+    "saucony-echelon-11": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 35,
+          "now": 40,
+          "confidence": "medium",
+          "source": "https://www.marathonsports.com/products/saucony-mens-echelon-11",
+          "source_says": "Marathon Sports: stack '40mm/32mm', offset '8 mm', weight '11.5 oz.'. RTINGS measured heel 39.3 mm. saucony.com does not list stack."
+        }
+      ]
+    },
+    "saucony-endorphin-elite-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 275,
+          "now": 290,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/catpage-MRSSAUCONY.html",
+          "source_says": "Running Warehouse clearance: '$149.88 (was $290.00)'. RunRepeat lists $290."
+        }
+      ]
+    },
+    "saucony-endorphin-elite-3": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 275,
+          "now": 290,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-endorphin-elite-3-review/",
+          "source_says": "BITR: 'Available June 1 for $290'. saucony.com men's running listing: $290.00. Running Warehouse $289.95."
+        },
+        {
+          "field": "weight_womens",
+          "was": 6,
+          "now": 6.5,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-endorphin-elite-3-review/",
+          "source_says": "BITR: '7.2 oz. (207 g) for a US M9 / 6.5 oz. (184 g) for a US W7.5'. Doctors of Running: '6.5 oz, 184 g (women's size 8)'.",
+          "sample_size": "women's US 7.5 to 8"
+        }
+      ]
+    },
+    "saucony-endorphin-pro-5": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 230,
+          "now": 240,
+          "confidence": "high",
+          "source": "https://www.saucony.com/en/endorphin-pro-5/60803M.html",
+          "source_says": "saucony.com product page: '$240.00', no sale price. BITR spec box '$240'. Running Warehouse $239.95."
+        }
+      ]
+    },
+    "saucony-endorphin-speed-6": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 175,
+          "now": 180,
+          "confidence": "high",
+          "source": "https://www.saucony.com/en/endorphin-speed-6/61331M.html",
+          "source_says": "saucony.com product page: '$180.00'. BITR: 'Available now for $180'. Running Warehouse and Zappos $179.95."
+        }
+      ]
+    },
+    "saucony-hurricane-26": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-hurricane-26-review/",
+          "source_says": "BITR: 'Available July 1 for $170'. saucony.com listing $170.00. Running Warehouse $169.95."
+        },
+        {
+          "field": "stack",
+          "was": 38,
+          "now": 41,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-hurricane-26-review/",
+          "source_says": "BITR: '41 mm in heel, 35 mm in forefoot (6 mm drop)'. Doctors of Running: '41 mm heel / 35 mm forefoot'. RunRepeat: brand 41.0 mm, lab 38.3 mm."
+        },
+        {
+          "field": "weight_mens",
+          "was": 10.6,
+          "now": 9.2,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-hurricane-26-review/",
+          "source_says": "BITR: '9.2 oz. (262 g) for a US M9'. Doctors of Running same. RunRepeat lab 9.6 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 9.6,
+          "now": 8.1,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-hurricane-26-review/",
+          "source_says": "BITR: '8.1 oz. (232g) for a US W8'. Doctors of Running: '8.1 oz, 232 g (women's size 8)'.",
+          "sample_size": "women's US 8"
+        }
+      ]
+    },
+    "saucony-procyon-max": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 38,
+          "now": 36,
+          "confidence": "high",
+          "source": "https://www.saucony.com/en/procyon-max/61252M.html",
+          "source_says": "saucony.com feature bullet: 'Offset: 6mm (36/30mm)'. RTINGS lists heel 38.2 mm."
+        }
+      ]
+    },
+    "saucony-triumph-24": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 37,
+          "now": 43,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/2026/05/saucony-triumph-24-review.html",
+          "source_says": "Doctors of Running: 'Stack Height: 43 mm heel / 33 mm forefoot'. BITR: '43 mm in heel, 33 mm in forefoot (10 mm drop)'. RunRepeat: brand 43 mm, lab 41.6 mm."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.7,
+          "now": 8.8,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/2026/05/saucony-triumph-24-review.html",
+          "source_says": "Doctors of Running: 'Weight: 8.8oz, 250g (men's size 9)'. BITR: '8.8 oz. (250 g) for a US M9'. RunRepeat lab 9.1 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.7,
+          "now": 7.6,
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/2026/05/saucony-triumph-24-review.html",
+          "source_says": "Doctors of Running: '7.6oz, 216g (women's size 8)'. RunRepeat brand women's 7.6 oz (216 g).",
+          "sample_size": "women's US 8"
+        }
+      ]
+    },
+    "saucony-guide-19": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 145,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://www.saucony.com/en/mens-running-shoes/",
+          "source_says": "saucony.com men's running listing: Guide 19 $150.00. Running Warehouse and Zappos $149.95."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.4,
+          "now": 9.7,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-guide-19-review/",
+          "source_says": "BITR: '9.7 oz. (275 g) for a US M9'. Doctors of Running same.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.4,
+          "now": 8.9,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/saucony-guide-19-review/",
+          "source_says": "BITR: '8.9 oz. (252 g) for a US W8'. Doctors of Running same.",
+          "sample_size": "women's US 8"
+        }
+      ]
+    },
+    "saucony-hurricane-25": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 160,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-WRSSAUCONY.html",
+          "source_says": "Running Warehouse women's clearance: '$99.88 (was $170.00)'. Zappos: MSRP $170.00."
+        }
+      ]
+    },
+    "adidas-adizero-adios-pro-5": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 250,
+          "now": 275,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/adidas_adizero_Adios_Pro_5/descpage-A5AAPM1.html",
+          "source_says": "Running Warehouse $274.95; Marathon Sports $274.99; RunRepeat $275"
+        },
+        {
+          "field": "drop",
+          "was": 6,
+          "now": 4,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/adidas_adizero_Adios_Pro_5/descpage-A5AAPM1.html",
+          "source_says": "Running Warehouse: heel 38 mm, forefoot 34 mm, heel-toe offset 4 mm. Marathon Sports: 39mm/35mm, offset 4 mm. RunRepeat brand claim 4.0 mm (lab 5.6).",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_mens",
+          "was": 7.6,
+          "now": 6.2,
+          "confidence": "high",
+          "source": "https://www.runrepeat.com/adidas-adizero-adios-pro-5",
+          "source_says": "RunRepeat: brand claim 6.2 oz (177 g) men's, lab 6.2 oz (176 g). Running Warehouse: 6.0 oz / 170 g (men's size 9). Marathon Sports lists 6.7 oz. All are far below the catalog's 7.6.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 6.6,
+          "now": 5.3,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/adidas-adizero-adios-pro-5",
+          "source_says": "RunRepeat brand claim: women's 5.3 oz (150 g). Only one source for the women's figure.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "adidas-adizero-takumi-sen-11": {
+      "corrected": [
+        {
+          "field": "drop",
+          "was": 6,
+          "now": 7,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/adidas_adizero_Takumi_Sen_11/descpage-A11TSM5.html",
+          "source_says": "Running Warehouse: heel 32 mm, forefoot 25 mm, heel-toe offset 7 mm. Doctors of Running: 33 mm / 26 mm, drop 7 mm. RunRepeat brand claim 7.0 mm.",
+          "sample_size": "men's US 9"
+        }
+      ]
+    },
+    "adidas-hyperboost-run": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 34,
+          "now": 38,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/adidas_Hyperboost_Run/descpage-ADHBRM1.html",
+          "source_says": "Running Warehouse: heel stack 38 mm, forefoot 32 mm, offset 6 mm. Marathon Sports: 38mm/32mm. T3 launch article: 'a 38mm heel stack and a 6mm drop'. RunRepeat brand claim 38.0 mm.",
+          "sample_size": "men's US 9"
+        }
+      ]
+    },
+    "adidas-supernova-rise-2": {
+      "corrected": [
+        {
+          "field": "release_date",
+          "was": "2025-01-01",
+          "now": "2024-12-03",
+          "confidence": "high",
+          "source": "https://news.adidas.com/running/adidas-launches-supernova-rise-2---built-to-provide-even-more-comfort-all-in-a-lighter-package/s/664bbf38-10a6-449e-b2b9-b9b7d3cdeb86",
+          "source_says": "adidas press release dated 19 Nov 2024: available 'from 3rd December 2024' in stores and online, 'from €150 / $140'. release_year should be 2024."
+        },
+        {
+          "field": "weight_mens",
+          "was": 10,
+          "now": 9.4,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/adidas-supernova-rise-2",
+          "source_says": "RunRepeat: brand claim Men's 9.4 oz / 266g, lab 9.1 oz (257g).",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 9,
+          "now": 8.4,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/adidas-supernova-rise-2",
+          "source_says": "RunRepeat brand claim: Women's 8.4 oz / 237g.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "adidas-supernova-rise-3": {
+      "corrected": [
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://www.marathonsports.com/products/adidas-mens-supernova-rise-3",
+          "source_says": "Marathon Sports: 36 mm/28 mm, Offset 8 mm. RunRepeat: brand claim 8.0 mm (lab 7.8 mm)."
+        },
+        {
+          "field": "weight_mens",
+          "was": 10,
+          "now": 9.3,
+          "confidence": "high",
+          "source": "https://www.marathonsports.com/products/adidas-mens-supernova-rise-3",
+          "source_says": "Marathon Sports: 9.3 oz. RunRepeat: brand and lab both 9.3 oz (264g).",
+          "sample_size": "men's US 9 (RunRepeat lab); retailer does not state size"
+        },
+        {
+          "field": "weight_womens",
+          "was": 9,
+          "now": 8.4,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/adidas-supernova-rise-3",
+          "source_says": "RunRepeat brand specs: Women: 8.4 oz / 238g.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "nike-alphafly-4": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 285,
+          "now": 280,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/alphafly-4-mens-road-racing-shoes-kMpKnW4b/IM5546-800",
+          "source_says": "nike.com men's and women's pages both list $280. Running Warehouse $279.95. RunRepeat $280. ($285 was the Alphafly 3 price.)"
+        }
+      ]
+    },
+    "nike-pegasus-plus-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 180,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/pegasus-plus-2-mens-road-running-shoes-p9ePl101/IM2541-700",
+          "source_says": "nike.com men's and women's pages list $170. Running Warehouse $169.95. RunRepeat: $170, 'costs $10 less than its predecessor'."
+        }
+      ]
+    },
+    "nike-revolution-8": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 70,
+          "now": 75,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/revolution-8-mens-road-running-shoes-U0b8oy8S/HJ9198-003",
+          "source_says": "nike.com men's and women's pages show list price $75 (struck through, on sale). $70 was the launch MSRP (RunRepeat still shows $70)."
+        }
+      ]
+    },
+    "nike-streakfly-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 170,
+          "now": 190,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/streakfly-2-road-racing-shoes-I1ybhouy/HF6416-601",
+          "source_says": "nike.com lists $190. Running Warehouse $189.95 (clearance colorway 'was $190.00'). Launch MSRP was $180 (RunRepeat)."
+        },
+        {
+          "field": "drop",
+          "was": 6,
+          "now": 4,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/streakfly-2-road-racing-shoes-I1ybhouy/HF6416-601",
+          "source_says": "nike.com: heel-to-toe drop '4mm'. Nike newsroom (Feb 25, 2025): '4mm heel-to-toe offset'. RunRepeat brand claim 4.0 mm, lab 3.7 mm."
+        },
+        {
+          "field": "weight_mens",
+          "was": 6.2,
+          "now": 5.1,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/streakfly-2-road-racing-shoes-I1ybhouy/HF6416-601",
+          "source_says": "nike.com: 'Approx. 145g/5.1oz (Men's US 10)'. RunRepeat: brand claim men's 5.1 oz (144g), lab 4.5 oz (128g). Nike newsroom: 'tips the scales at just 126 grams'.",
+          "sample_size": "men's US 10 (Nike)"
+        },
+        {
+          "field": "weight_womens",
+          "was": 5.3,
+          "now": 4.1,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/nike-streakfly-2",
+          "source_says": "RunRepeat brand claim: Women's 4.1 oz (117g). The shoe is sold in unisex sizing on nike.com, which gives only the men's US 10 weight.",
+          "sample_size": "not stated"
+        },
+        {
+          "field": "stack",
+          "was": 32,
+          "now": 27,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/nike-streakfly-2",
+          "source_says": "RunRepeat: heel stack brand claim 27.0 mm, lab 27.0 mm; forefoot 23.0 mm. nike.com does not state stack."
+        }
+      ]
+    },
+    "nike-vaporfly-4": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 260,
+          "now": 270,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/vaporfly-4-womens-road-racing-shoes-hVz16nSu/HF6412-300",
+          "source_says": "nike.com women's page: list $270 (on sale $216.97). nike.com road-racing listing: 'Nike Vaporfly 4 - $270'. Running Warehouse $269.95. Some men's colorways list $280 (II7203-100). Launch MSRP was $260."
+        },
+        {
+          "field": "stack",
+          "was": 39,
+          "now": 35,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/nike-vaporfly-4",
+          "source_says": "RunRepeat: heel stack brand claim 35.0 mm, lab 34.1 mm; forefoot brand 29.0 mm; drop brand 6.0 mm. nike.com does not state stack."
+        }
+      ]
+    },
+    "nike-winflo-11": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 105,
+          "now": 110,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/winflo-11-mens-road-running-shoes-sZJDFJ/FJ9509-100",
+          "source_says": "nike.com men's and women's pages list $110. $105 was the launch MSRP (RunRepeat still shows $105)."
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.4,
+          "now": 9.2,
+          "confidence": "high",
+          "source": "https://www.nike.com/t/winflo-11-womens-road-running-shoes-slS3PS/FJ9510-001",
+          "source_says": "nike.com: 'Approx. 262g/9.2oz (Women's US 8)'. RunRepeat brand claim women's 9.2 oz / 262g.",
+          "sample_size": "women's US 8"
+        }
+      ]
+    },
+    "puma-magmax-nitro-2": {
+      "corrected": [
+        {
+          "field": "weight_womens",
+          "was": 8.4,
+          "now": 7.9,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/puma-magmax-nitro-2-review/",
+          "source_says": "Believe in the Run: '9.7 oz. (275 g) for a US M9 / 7.9 oz. (225 g) for a US W6.5'. RunRepeat brand claim women's 7.9 oz / 225g. Marathon Sports women's page 7.94 oz.",
+          "sample_size": "women's US 6.5"
+        }
+      ]
+    },
+    "puma-magnify-nitro-3": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 8.7,
+          "now": 9.2,
+          "confidence": "high",
+          "source": "https://us.puma.com/us/en/pd/magnify-nitro-3-mens-road-running-shoes/311046",
+          "source_says": "us.puma.com: 'Weight (UK8): 260g' (9.17 oz). Marathon Sports 9.17 oz. Doctors of Running: 9.3 oz, 264 g (men's size 9).",
+          "sample_size": "UK 8 (men's US 9)"
+        },
+        {
+          "field": "stack",
+          "was": 38,
+          "now": 40,
+          "confidence": "high",
+          "source": "https://us.puma.com/us/en/pd/magnify-nitro-3-mens-road-running-shoes/311046",
+          "source_says": "us.puma.com: 'Stack height: 40mm / 30mm', drop 10mm. Marathon Sports and Doctors of Running also list 40 / 30. (RunRepeat lab measured 37.4 mm.)"
+        }
+      ]
+    },
+    "puma-velocity-nitro-5": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 37,
+          "now": 35,
+          "confidence": "high",
+          "source": "https://us.puma.com/us/en/pd/velocity-nitro-5-running-shoes-women-womens-road-running-shoes/312945",
+          "source_says": "us.puma.com (women's page): stack height '35mm / 27mm', drop 8mm. Marathon Sports men's and women's: 35mm/27mm. RunRepeat brand claim 35.0 mm (lab 31.3). Doctors of Running lists 33 / 25."
+        },
+        {
+          "field": "weight_mens",
+          "was": 8.1,
+          "now": 8.6,
+          "confidence": "medium",
+          "source": "https://www.doctorsofrunning.com/puma-velocity-nitro-5-review/",
+          "source_says": "Doctors of Running: 8.6 oz, 244g (men's size 9). RunRepeat: brand claim 8.6 oz (244g), lab 8.4 oz (238g). Marathon Sports lists 8.1 oz (the catalog's value); us.puma.com does not state weight.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "weight_womens",
+          "was": 6.7,
+          "now": 7.4,
+          "confidence": "medium",
+          "source": "https://www.doctorsofrunning.com/puma-velocity-nitro-5-review/",
+          "source_says": "Doctors of Running: 7.4 oz, 210g (women's size 8). RunRepeat brand claim women's 7.4 oz (210g). Marathon Sports lists 6.7 oz (the catalog's value).",
+          "sample_size": "women's US 8"
+        }
+      ]
+    },
+    "adidas-adizero-adios-9": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 130,
+          "now": 140,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/catpage-MRSADIDAS.html",
+          "source_says": "NON-PRIORITY ROW. Running Warehouse lists three Adios 9 colorways at $139.95 with no markdown (the Adios 10 is also $139.95). Listing page only."
+        }
+      ]
+    },
+    "nike-zoom-fly-6": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 170,
+          "now": 180,
+          "confidence": "high",
+          "source": "https://www.nike.com/w?q=road%20racing%20shoes&vst=road%20racing%20shoes",
+          "source_says": "NON-PRIORITY ROW. nike.com listing: 'Nike Zoom Fly 6 - $180' (one men's colorway $190). Running Warehouse $179.95, clearance colorways 'was $180.00'."
+        }
+      ]
+    },
+    "nike-pegasus-premium": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 210,
+          "now": 220,
+          "confidence": "high",
+          "source": "https://www.nike.com/w?q=pegasus%2041&vst=pegasus%2041",
+          "source_says": "NON-PRIORITY ROW. nike.com: Pegasus Premium men's and women's list $220 (special colorways $230). Running Warehouse $219.95, clearance 'was $220.00'."
+        }
+      ]
+    },
+    "nike-downshifter-14": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 85,
+          "now": 80,
+          "confidence": "medium",
+          "source": "https://www.nike.com/w?q=winflo%2011&vst=winflo%2011",
+          "source_says": "NON-PRIORITY ROW. nike.com listings show Downshifter 14 men's and women's at $80 list."
+        }
+      ]
+    },
+    "nike-journey-run": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 90,
+          "now": 95,
+          "confidence": "medium",
+          "source": "https://www.nike.com/w?q=winflo%2011&vst=winflo%2011",
+          "source_says": "NON-PRIORITY ROW. nike.com listings show Journey Run men's and women's at $95 list."
+        }
+      ]
+    },
+    "puma-deviate-nitro-4": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 160,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123",
+          "source_says": "NON-PRIORITY ROW. us.puma.com $170.00. Running Warehouse $169.95. RunRepeat $170."
+        },
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123",
+          "source_says": "NON-PRIORITY ROW. us.puma.com: 'Stack height: 38mm/30mm', heel-to-toe drop 8mm. RunRepeat brand claim 8.0 mm."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.2,
+          "now": 8.8,
+          "confidence": "high",
+          "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123",
+          "source_says": "NON-PRIORITY ROW. us.puma.com: 'Weight: 250g (UK 8)' (8.8 oz). RunRepeat: brand 8.6 oz (245g), lab 8.7 oz (247g).",
+          "sample_size": "UK 8 (men's US 9)"
+        },
+        {
+          "field": "weight_womens",
+          "was": 8,
+          "now": 7.3,
+          "confidence": "medium",
+          "source": "https://www.runrepeat.com/puma-deviate-nitro-4",
+          "source_says": "NON-PRIORITY ROW. RunRepeat brand claim: women's 7.3 oz / 208g.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "puma-deviate-nitro-elite-4": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 230,
+          "now": 250,
+          "confidence": "high",
+          "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-4-mens-road-running-shoes/312127",
+          "source_says": "NON-PRIORITY ROW. us.puma.com $250.00. Running Warehouse $249.95. Believe in the Run: $250, up from last year's $230."
+        },
+        {
+          "field": "weight_womens",
+          "was": 6.1,
+          "now": 5,
+          "confidence": "medium",
+          "source": "https://believeintherun.com/shoe-reviews/puma-deviate-nitro-elite-4-review/",
+          "source_says": "NON-PRIORITY ROW. Believe in the Run: '6.5 oz. (184 g) for a US M10.5 / 5 oz. (141 g) for a US W7.5'; women's weight fell from 5.8 oz to 5 oz. The catalog men's 6.9 also looks high against 6.5 oz at US M10.5, but no US 9 figure was seen on an opened page.",
+          "sample_size": "women's US 7.5"
+        }
+      ]
+    },
+    "new-balance-fresh-foam-x-860-v15": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/New_Balance_Fresh_Foam_X_860_v15/descpage-NBFFXM4.html",
+          "source_says": "Running Warehouse: 'Price: $149.95' (no sale tag, all six men's colorways). Zappos men's and women's both $149.95. RunRepeat: $150. Marathon Sports: 'Price: $149.95'."
+        },
+        {
+          "field": "weight_mens",
+          "was": 10.5,
+          "now": 11.6,
+          "confidence": "high",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-860-v-15",
+          "source_says": "RunRepeat brand spec: 'Men: 11.6 oz / 329g'. Marathon Sports: 'Weight: 11.6 oz (M)'. Running Warehouse: 'Weight: 11.8 oz | 335 g' (men's 9). RTINGS measured 329.3 g (11.62 oz), men's US 9. A search-engine snippet of newbalance.com's men's page says 331 g (11.7 oz), but newbalance.com returns 403 to automated requests so that page was not opened.",
+          "sample_size": "RW and RTINGS: men's US 9. RunRepeat/Marathon Sports do not state the size."
+        },
+        {
+          "field": "drop",
+          "was": 8,
+          "now": 6,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-860-v-15",
+          "source_says": "RunRepeat: 'Drop: Lab 7.6 mm; brand claim 6.0 mm'. Marathon Sports: '6 mm drop'. RTINGS spec block: 'Heel-To-Toe Drop 6.0 mm'. Conflict: Running Warehouse lists 'Heel-Toe Offset: 8 mm' and Doctors of Running (which quotes RW) lists 'Drop: 8 mm'. The v14 was 8 mm."
+        },
+        {
+          "field": "stack",
+          "was": 34,
+          "now": 40,
+          "confidence": "high",
+          "source": "https://www.marathonsports.com/blog/new-balance-860-v15-review-a-stable-and-reliable-favorite",
+          "source_says": "Marathon Sports: 'Stack height: 40 mm in the heel, 34 mm in the forefoot'. RunRepeat: heel 'brand claim 40.0 mm', lab 39.7 mm. RTINGS: 'Heel Stack Height 40.6 mm'. Running Warehouse lists its own measurement 'Heel Stack: 43 mm / Forefoot Stack: 35 mm'. The catalog's 34 is the forefoot number, not the heel.",
+          "sample_size": "RW: men's US 9"
+        }
+      ]
+    },
+    "new-balance-fresh-foam-x-880-v15": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 150,
+          "confidence": "medium",
+          "source": "https://www.zappos.com/p/new-balance-fresh-foam-x-880-v15-nb-103-white-blue-agate-black/product/9982268/color/1108408",
+          "source_says": "Zappos men's: '$149.95', no MSRP strike-through; Zappos women's listing also $149.95. Running Warehouse sells every men's colorway at $99.88 'Clearance -33%', which back-calculates to $149.95. Launch price was $140 (RunRepeat '$140', WearTesters 'Price: $140'), so the list price appears to have gone up $10 since launch. newbalance.com could not be opened (403)."
+        },
+        {
+          "field": "stack",
+          "was": 36,
+          "now": 40.5,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-880-v-15",
+          "source_says": "RunRepeat: 'Heel stack: Lab 39.7 mm | Brand 40.5 mm'. WearTesters: 'Drop: 6mm (40.5mm heel, 34.5mm forefoot)' and 'the specs for v15 are listed at 40.5mm in the heel and 34.5mm in the forefoot'. Running Warehouse lists 'Heel Stack: 38 mm / Forefoot Stack: 32 mm' (its own figure, men's 9). No source gives 36.",
+          "sample_size": "RW: men's US 9"
+        },
+        {
+          "field": "drop",
+          "was": 8,
+          "now": 6,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/New_Balance_Fresh_Foam_X_880_v15/descpage-N15B8M3.html",
+          "source_says": "Running Warehouse: 'Heel-Toe Offset: 6 mm'. RunRepeat: 'Drop: Lab 4.3 mm | Brand 6.0 mm'. WearTesters: 'Drop: 6mm'. The shoe-sources.ts override (6) is right; the underlying catalog row still says 8 and should be brought in line."
+        },
+        {
+          "field": "weight_womens",
+          "was": 9.3,
+          "now": 8.3,
+          "confidence": "high",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-880-v-15",
+          "source_says": "RunRepeat brand spec: 'Women: 8.3 oz / 235g'. WearTesters: 'Women's Weight: 8.4 oz. / 238 g'. The shoe-sources.ts override (8.3) is right; the catalog row's 9.3 is wrong and only hidden by the override.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "new-balance-sc-elite-6": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 250,
+          "now": 275,
+          "confidence": "high",
+          "source": "https://newbalance.newsmarket.com/latest-news/new-balance-introduces-the-supercomp-elite-v6-and-supercomp-rebel--a-package-for-training-and-race-d/s/e6428fd7-e1be-4ceb-86b0-0053e841ba07",
+          "source_says": "New Balance press release, 21 Jul 2026: SuperComp Elite v6 'Suggested Retail Price $275'. Running Warehouse $274.95. RunRepeat $275. House of Heat: 'for $275'."
+        },
+        {
+          "field": "drop",
+          "was": 4,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://newbalance.newsmarket.com/latest-news/new-balance-introduces-the-supercomp-elite-v6-and-supercomp-rebel--a-package-for-training-and-race-d/s/e6428fd7-e1be-4ceb-86b0-0053e841ba07",
+          "source_says": "New Balance press release: stack 40mm/32mm, 8mm drop. Running Warehouse: 'Heel-Toe Offset: 8 mm' (39/31). RunRepeat: brand-claimed 8 mm (lab 13.9 mm)."
+        },
+        {
+          "field": "weight_mens",
+          "was": 7.1,
+          "now": 6.7,
+          "confidence": "high",
+          "source": "https://newbalance.newsmarket.com/latest-news/new-balance-introduces-the-supercomp-elite-v6-and-supercomp-rebel--a-package-for-training-and-race-d/s/e6428fd7-e1be-4ceb-86b0-0053e841ba07",
+          "source_says": "New Balance press release: 'Men's 9.5 D: 6.7 oz (190g)'. Running Warehouse: 'Weight: 6.5 oz | 184 g' (men's 9). RunRepeat lab 6.7 oz (190 g).",
+          "sample_size": "New Balance: men's US 9.5. RW: men's US 9."
+        },
+        {
+          "field": "weight_womens",
+          "was": 6.1,
+          "now": 5.5,
+          "confidence": "high",
+          "source": "https://newbalance.newsmarket.com/latest-news/new-balance-introduces-the-supercomp-elite-v6-and-supercomp-rebel--a-package-for-training-and-race-d/s/e6428fd7-e1be-4ceb-86b0-0053e841ba07",
+          "source_says": "New Balance press release: 'Women's 7 B: 5.5oz (155g)'.",
+          "sample_size": "women's US 7"
+        }
+      ]
+    },
+    "new-balance-sc-rebel-v1": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 190,
+          "now": 200,
+          "confidence": "high",
+          "source": "https://newbalance.newsmarket.com/latest-news/new-balance-introduces-the-supercomp-elite-v6-and-supercomp-rebel--a-package-for-training-and-race-d/s/e6428fd7-e1be-4ceb-86b0-0053e841ba07",
+          "source_says": "New Balance press release: SuperComp Rebel suggested retail price $200. Believe in the Run: 'Available August 6 for $200'. Running Warehouse $199.95. RunRepeat $200. (House of Heat said 'priced at $190'; it is the outlier.)"
+        }
+      ]
+    },
+    "new-balance-fuelcell-rebel-v5": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 145,
+          "confidence": "medium",
+          "source": "https://www.zappos.com/p/new-balance-fuelcell-rebel-v5-nb-white-pink-heat/product/10004197/color/1119226",
+          "source_says": "Zappos men's: '$144.95', no strike-through; women's also $144.95. Running Warehouse has every colorway at $109.96 'Clearance -24%', which back-calculates to $144.95. Launch price was $140 (RunRepeat). List price appears to have risen $5; newbalance.com not opened (403)."
+        },
+        {
+          "field": "weight_womens",
+          "was": 6.8,
+          "now": 6.3,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/new-balance-fuel-cell-rebel-v-5",
+          "source_says": "RunRepeat brand spec: 'Men: 7.9 oz / 225g; Women: 6.3 oz / 180g'.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "new-balance-fresh-foam-x-more-v5": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 155,
+          "confidence": "high",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-more-v5",
+          "source_says": "RunRepeat: '$155'. Zappos men's and women's both $154.95 with no strike-through. (The More v6 also launched at $155.)"
+        },
+        {
+          "field": "weight_womens",
+          "was": 9.8,
+          "now": 9.2,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-more-v5",
+          "source_says": "RunRepeat brand spec: 'Men: 10.7 oz / 303g | Women: 9.2 oz / 260g'.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "new-balance-fresh-foam-680-v9": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 33,
+          "now": 30,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-680-v9",
+          "source_says": "RunRepeat: 'Heel stack: Lab 33.2 mm; brand 30.0 mm'. The catalog's 33 is RunRepeat's lab measurement, not the brand figure."
+        }
+      ]
+    },
+    "hoka-arahi-9": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 155,
+          "confidence": "high",
+          "source": "https://www.zappos.com/hoka-arahi-9",
+          "source_says": "Zappos: Arahi 9 men's and women's '$154.95' (Arahi 8 shown with MSRP $150). Running Warehouse listing: $154.95. RunRepeat: $155. (Doctors of Running, 29 Oct 2026, quoted '$149.95 at Running Warehouse'; current listings are $154.95.)"
+        },
+        {
+          "field": "toe_box",
+          "was": "wide",
+          "now": "standard",
+          "confidence": "medium",
+          "source": "https://www.doctorsofrunning.com/hoka-arahi-9/",
+          "source_says": "Doctors of Running: cons list 'tapered toe box'; 'suits normal to narrow feet best', wider feet should take the wide version. RunRepeat measured the toebox at 70.5 mm vs a 73.2 mm average and calls it 'super-tapered'."
+        }
+      ]
+    },
+    "hoka-clifton-11": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 155,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/hoka-clifton-11-review/",
+          "source_says": "Believe in the Run: 'Available July 16 for $155'. Running Warehouse $154.95. Zappos $154.95. RunRepeat $155."
+        }
+      ]
+    },
+    "hoka-cielo-x1-3-0": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 7.9,
+          "now": 7.5,
+          "confidence": "high",
+          "source": "https://ir.deckers.com/news-events/press-releases/detail/610/introducing-the-cielo-x1-3-0-a-propulsive-ride-built-for-race-day",
+          "source_says": "Hoka press release, 29 Jan 2026: '7.52 oz (213g) for US Men's size 10'. Believe in the Run: '7.5 oz. (212 g) for a US M10'.",
+          "sample_size": "men's US 10"
+        },
+        {
+          "field": "weight_womens",
+          "was": 6.9,
+          "now": 6.2,
+          "confidence": "high",
+          "source": "https://ir.deckers.com/news-events/press-releases/detail/610/introducing-the-cielo-x1-3-0-a-propulsive-ride-built-for-race-day",
+          "source_says": "Hoka press release: '6.17 oz (175g) for US Women's size 8'. Believe in the Run: '6.2 oz. (175 g) for a US W8'.",
+          "sample_size": "women's US 8"
+        },
+        {
+          "field": "stack",
+          "was": 40,
+          "now": 37,
+          "confidence": "high",
+          "source": "https://ir.deckers.com/news-events/press-releases/detail/610/introducing-the-cielo-x1-3-0-a-propulsive-ride-built-for-race-day",
+          "source_says": "Hoka press release: '37mm heel / 30mm forefoot'. Believe in the Run lists '38 mm in heel, 31 mm in forefoot (7 mm drop)'. RunRepeat lists brand heel 38 mm."
+        }
+      ]
+    },
+    "on-cloudsurfer-3": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 170,
+          "now": 160,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/on-cloudsurfer-3-review/",
+          "source_says": "Believe in the Run: 'Available Fall 2026 for $160'. Running Warehouse listing: $159.95. RunRepeat: $160. Doctors of Running: '$159.95 at Running Warehouse'."
+        },
+        {
+          "field": "stack",
+          "was": 32,
+          "now": 45,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/on-cloudsurfer-3-review/",
+          "source_says": "Believe in the Run: '45mm in heel, 37mm in forefoot (8mm drop)'. Doctors of Running: 'Stack Height: 45 mm heel / 37 mm forefoot'. RunRepeat: brand 45.0 mm, lab 43.1 mm."
+        },
+        {
+          "field": "drop",
+          "was": 10,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/on-cloudsurfer-3-review/",
+          "source_says": "Believe in the Run: '(8mm drop)'. Doctors of Running: 'Drop: 8 mm'. RunRepeat: brand 8.0 mm (lab 10.9 mm)."
+        },
+        {
+          "field": "weight_mens",
+          "was": 8.5,
+          "now": 10.1,
+          "confidence": "high",
+          "source": "https://runrepeat.com/on-cloudsurfer-3",
+          "source_says": "RunRepeat brand spec: 'Men: 10.1 oz / 285g | Women: 8.6 oz / 245g'; lab 10.7 oz (303 g) men's US 9. Believe in the Run: '10.6 oz. (300g) for a US M10'. Doctors of Running: '10.6 oz, 300 g (weighed men's size 10)'. The shoe is roughly an ounce heavier than the Cloudsurfer 2; the catalog row looks like it was copied from the 2.",
+          "sample_size": "RunRepeat brand figure: size not stated. BITR/DoR: men's US 10. RunRepeat lab: men's US 9."
+        },
+        {
+          "field": "weight_womens",
+          "was": 7.5,
+          "now": 8.6,
+          "confidence": "high",
+          "source": "https://runrepeat.com/on-cloudsurfer-3",
+          "source_says": "RunRepeat brand spec: 'Women: 8.6 oz / 245g'. Believe in the Run: '8.9 oz. (253 g) for a US W7.5'.",
+          "sample_size": "RunRepeat: not stated. BITR: women's US 7.5."
+        },
+        {
+          "field": "cushion",
+          "was": "moderate",
+          "now": "maximum",
+          "confidence": "medium",
+          "source": "https://believeintherun.com/shoe-reviews/on-cloudsurfer-3-review/",
+          "source_says": "45 mm heel / 37 mm forefoot. Every other 40 mm+ row in the catalog is 'maximum'. Follows from the stack correction."
+        }
+      ]
+    },
+    "on-cloudboom-strike-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 280,
+          "now": 250,
+          "confidence": "high",
+          "source": "https://believeintherun.com/on-cloudboom-strike-2-review/",
+          "source_says": "Believe in the Run, 30 Jul 2026: 'Available now for $250'. Running Warehouse listing: $249.95 (both colorways, no sale tag). $280 was the price of the original Strike."
+        },
+        {
+          "field": "drop",
+          "was": 4,
+          "now": 5,
+          "confidence": "high",
+          "source": "https://believeintherun.com/on-cloudboom-strike-2-review/",
+          "source_says": "Believe in the Run: '40mm in heel, 35mm in forefoot (5mm drop)'. On's press release for the LightSpray version of the same shoe also states '5mm'."
+        }
+      ]
+    },
+    "on-cloudsurfer-max": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 190,
+          "now": 180,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/on-cloudsurfer-max-review/",
+          "source_says": "Believe in the Run, 22 Jul 2025: 'Available now for $180'. on.com US shows 'Original price: $180.00' on a last-season colorway. Zappos $180.00. Running Warehouse $179.95. RunRepeat $180."
+        },
+        {
+          "field": "weight_mens",
+          "was": 9.9,
+          "now": 10.3,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/on-cloudsurfer-max-review/",
+          "source_says": "Believe in the Run: '10.3 oz. (292 g) for a US M9'. RunRepeat brand spec: 'Men: 10.3 oz / 292g'; lab 10.3 oz.",
+          "sample_size": "men's US 9"
+        }
+      ]
+    },
+    "on-cloudmonster-2": {
+      "corrected": [
+        {
+          "field": "weight_womens",
+          "was": 9.3,
+          "now": 8.1,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/on-cloudmonster-2",
+          "source_says": "RunRepeat brand spec: 'Men: 10.4 oz / 295g | Women: 8.1 oz / 229g'.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "on-cloudswift-4": {
+      "corrected": [
+        {
+          "field": "weight_womens",
+          "was": 9.5,
+          "now": 8.1,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/on-cloudswift-4",
+          "source_says": "RunRepeat brand spec: 'Men: 9.8 oz / 278g; Women: 8.1 oz / 230g'. A 0.4 oz gap between men's and women's (9.9 / 9.5) is not plausible.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "on-cloudmonster-3-hyper": {
+      "corrected": [
+        {
+          "field": "stack",
+          "was": 40,
+          "now": 37,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/on-cloudmonster-3-hyper",
+          "source_says": "RunRepeat: heel stack brand 37.0 mm, lab 43.4 mm. No source gives 40."
+        }
+      ]
+    },
+    "new-balance-fresh-foam-x-1080-v15": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSNB.html",
+          "source_says": "(non-priority row) Running Warehouse: every 1080 v15 colorway $169.95, none on sale. Zappos men's and women's $169.95. RunRepeat $170. Retailers and RunRepeat call it 'New Balance 1080 v15' with no 'Fresh Foam X'."
+        }
+      ]
+    },
+    "new-balance-fresh-foam-x-more-v6": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 160,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/catpage-MRSNB.html",
+          "source_says": "(non-priority row) Running Warehouse full-price colorways $159.95. Zappos men's and women's $159.95. RunRepeat lists $155."
+        },
+        {
+          "field": "weight_womens",
+          "was": 9.7,
+          "now": 8.5,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-more-v-6",
+          "source_says": "(non-priority row) RunRepeat brand spec: 'Men: 10.8 oz / 306g; Women: 8.5 oz / 241g'.",
+          "sample_size": "not stated"
+        }
+      ]
+    },
+    "new-balance-sc-pacer-v2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 180,
+          "now": 200,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/catpage-MRSNB.html",
+          "source_says": "(non-priority row) Running Warehouse full-price colorway $199.95. RunRepeat $200."
+        }
+      ]
+    },
+    "hoka-gaviota-6": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 175,
+          "now": 180,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-HOKAM.html",
+          "source_says": "(non-priority row) Running Warehouse $179.95. Zappos $179.95. RunRepeat $180."
+        }
+      ]
+    },
+    "on-cloudmonster-3": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 180,
+          "now": 190,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSON.html",
+          "source_says": "(non-priority row) Running Warehouse: all four colorways $189.95. Zappos $189.96. RunRepeat $190."
+        }
+      ]
+    },
+    "on-cloudsurfer-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 170,
+          "now": 160,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSON.html",
+          "source_says": "(non-priority row) Running Warehouse $159.95. Zappos MSRP $160.00. RunRepeat $160."
+        }
+      ]
+    },
+    "on-cloudsurfer-next": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 160,
+          "now": 150,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSON.html",
+          "source_says": "(non-priority row) Running Warehouse $149.95. Zappos $149.96. RunRepeat $150."
+        }
+      ]
+    },
+    "altra-torin-9": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 160,
+          "confidence": "high",
+          "source": "https://www.altrarunning.com/en-us/pages/torin-9",
+          "source_says": "Altra's Torin 9 page lists $160.00 for men's and women's. Running Warehouse and Zappos both sell it at $159.95."
+        },
+        {
+          "field": "stack",
+          "was": 30,
+          "now": 28,
+          "confidence": "high",
+          "source": "https://www.altrarunning.com/en-us/pages/torin-9",
+          "source_says": "Altra: stack height \"28mm\", drop \"0mm\". Running Warehouse also lists 28 mm heel / 28 mm forefoot. RunRepeat lab measured 25.8 mm."
+        }
+      ]
+    },
+    "altra-vanish-pulse": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 6.9,
+          "now": 8.4,
+          "confidence": "high",
+          "source": "https://runrepeat.com/altra-vanish-pulse",
+          "source_says": "RunRepeat lab review: brand claim 8.4 oz (238 g) men's, lab scale 8.5 oz (241 g). Running Warehouse lists 8.8 oz / 249 g for a men's 9. The catalog's 6.9 was a pre-launch estimate.",
+          "sample_size": "men's (RunRepeat does not state size; Running Warehouse uses men's US 9)"
+        },
+        {
+          "field": "weight_womens",
+          "was": 5.9,
+          "now": 7.1,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/altra-vanish-pulse",
+          "source_says": "RunRepeat lists the brand claim as 7.1 oz (200 g) for women's.",
+          "sample_size": "women's, size not stated"
+        }
+      ]
+    },
+    "altra-paradigm-8": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 10.9,
+          "now": 9.8,
+          "confidence": "medium",
+          "source": "https://runrepeat.com/altra-paradigm-8",
+          "source_says": "RunRepeat lab review: brand-stated men's 9.8 oz (278 g), lab-measured 9.8 oz (278 g); women's 8.6 oz (244 g) matches the catalog. The successor Torin ST (same midsole) is 9.9 oz at Running Warehouse. A search-result summary of Fleet Feet's page (not opened; Fleet Feet refuses automated requests) quoted 10.8 oz, so one retailer may disagree.",
+          "sample_size": "men's, size not stated by RunRepeat"
+        }
+      ]
+    },
+    "diadora-nucleo-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 160,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://www.diadora.com/en/us/nucleo_2/101.181846_C0509.html",
+          "source_says": "Diadora US product page: $170.00, no sale price shown. Running Warehouse shows MSRP $170.00 on its clearance listing. (RunRepeat still lists $160.)"
+        },
+        {
+          "field": "stack",
+          "was": 40,
+          "now": 35,
+          "confidence": "medium",
+          "source": "https://www.diadora.com/en/us/nucleo_2/101.181846_C0509.html",
+          "source_says": "Diadora US page lists stack \"35-30\" with a 5 mm drop. RunRepeat lists the brand claim as 38/33 and lab-measured 38.7 mm heel. Neither supports 40."
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.4,
+          "now": 7.7,
+          "confidence": "high",
+          "source": "https://www.diadora.com/en/us/nucleo_2_w/101.181847_C0511.html",
+          "source_says": "Diadora US women's page: \"220 g / 7.7 oz (+/- 3%)\" for a US women's 7.5. RunRepeat lists the brand claim as 7.8 oz. Men's page: 280 g = 9.8 oz at US men's 10, which is in line with the catalog's 9.9.",
+          "sample_size": "women's US 7.5 (men's figure is US 10)"
+        }
+      ]
+    },
+    "topo-athletic-atmos-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 170,
+          "confidence": "high",
+          "source": "https://www.topoathletic.com/mens-atmos-2",
+          "source_says": "Topo product page: $170.00 (men's and women's). Running Warehouse sells it at $169.95. RunRepeat still shows the older $165."
+        },
+        {
+          "field": "weight_womens",
+          "was": 8.5,
+          "now": 8,
+          "confidence": "high",
+          "source": "https://www.topoathletic.com/womens-atmos-2",
+          "source_says": "Topo women's page: 8.0 oz (W7). Men's page: 9.9 oz (M9), which matches the catalog's 10.0 closely.",
+          "sample_size": "women's US 7"
+        }
+      ]
+    },
+    "topo-athletic-phantom-4": {
+      "corrected": [
+        {
+          "field": "weight_womens",
+          "was": 8.1,
+          "now": 7.6,
+          "confidence": "high",
+          "source": "https://www.topoathletic.com/womens-phantom-4",
+          "source_says": "Topo women's page: \"7.6 OZ (W7)\". Believe in the Run and RunRepeat list the same 7.6 oz. Men's is 9.3 oz (M9) vs the catalog's 9.5.",
+          "sample_size": "women's US 7"
+        }
+      ]
+    },
+    "topo-athletic-specter-3": {
+      "corrected": [
+        {
+          "field": "weight_womens",
+          "was": 6.8,
+          "now": 6.3,
+          "confidence": "high",
+          "source": "https://www.topoathletic.com/womens-specter",
+          "source_says": "Topo women's page: \"6.3 OZ (W7)\". Believe in the Run lists 6.3 oz (178 g) for a US W7. Men's 7.7 oz (M9) matches.",
+          "sample_size": "women's US 7"
+        }
+      ]
+    },
+    "under-armour-infinite-elite": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 10.5,
+          "now": 11.6,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/under-armour-infinite-elite-review/",
+          "source_says": "Believe in the Run spec box: \"11.6 oz. (329 g) for a US M9 / 9.6 oz. (272 g) for a US W8\". RunRepeat lists the same brand claim (11.6 oz / 329 g men's, 9.7 oz women's) and measured 11.1 oz.",
+          "sample_size": "men's US 9"
+        },
+        {
+          "field": "stack",
+          "was": 38,
+          "now": 40,
+          "confidence": "high",
+          "source": "https://believeintherun.com/shoe-reviews/under-armour-infinite-elite-review/",
+          "source_says": "Believe in the Run: \"40 mm in heel, 32 mm in forefoot (8 mm drop)\". RunRepeat: brand 40.0 mm, lab 39.9 mm."
+        }
+      ]
+    },
+    "under-armour-velociti-pro": {
+      "corrected": [
+        {
+          "field": "weight_mens",
+          "was": 9.5,
+          "now": 8.9,
+          "confidence": "high",
+          "source": "https://www.underarmour.com/en-us/p/running/unisex_ua_velociti_pro_running_shoes/3027560.html",
+          "source_says": "Under Armour product page (UA Velociti Pro Unisex Running Shoes, style 3027560): \"Weight: 8.9 oz\", offset 8.5mm, list price $160, neutral.",
+          "sample_size": "size not stated by Under Armour"
+        }
+      ]
+    },
+    "mount-to-coast-r1": {
+      "corrected": [
+        {
+          "field": "stability",
+          "was": "mild",
+          "now": "neutral",
+          "confidence": "high",
+          "source": "https://www.doctorsofrunning.com/mount-to-coast-r1-review/",
+          "source_says": "Doctors of Running: \"The Mount to Coast R1 is a neutral shoe.\" and \"The Mount to Coast R1 is definitely neutral.\" Running Warehouse describes it as a road running shoe with no stability label. It is not sold as a stability shoe."
+        }
+      ]
+    },
+    "salomon-s-lab-spectur": {
+      "corrected": [
+        {
+          "field": "stability",
+          "was": "mild",
+          "now": "neutral",
+          "confidence": "high",
+          "source": "https://runrepeat.com/salomon-s-lab-spectur",
+          "source_says": "RunRepeat lists arch support as Neutral and calls it \"mildly supportive for a neutral, speed-oriented shoe\". It is a carbon-plated racer with a stable heel, not a stability shoe. (MSRP $220, brand stack 38.5 mm, drop 8 mm all match the catalog.)"
+        }
+      ]
+    },
+    "salomon-aero-glide-4": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 160,
+          "confidence": "high",
+          "source": "https://www.runningwarehouse.com/catpage-MRSSALOMON.html",
+          "source_says": "Running Warehouse lists every Aero Glide 4 colorway at $159.95; Zappos lists $159.95 to $160."
+        }
+      ]
+    },
+    "salomon-aero-glide-3": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 160,
+          "confidence": "medium",
+          "source": "https://www.zappos.com/salomon-running-shoes",
+          "source_says": "Zappos lists the Aero Glide 3 at $160 (full price)."
+        }
+      ]
+    },
+    "skechers-aero-razor": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 145,
+          "now": 140,
+          "confidence": "high",
+          "source": "https://www.skechers.com/skechers-aero-razor/246240_BKMT.html",
+          "source_says": "Skechers product page: $140.00, \"Excluded from promotions\". Running Warehouse shows MSRP $140.00."
+        },
+        {
+          "field": "drop",
+          "was": 6,
+          "now": 4,
+          "confidence": "high",
+          "source": "https://www.skechers.com/skechers-aero-razor/246240_BKMT.html",
+          "source_says": "Skechers: \"Offset: 4mm\", \"Stack height: 36mm - 32mm\"."
+        },
+        {
+          "field": "stack",
+          "was": 34,
+          "now": 36,
+          "confidence": "high",
+          "source": "https://www.skechers.com/skechers-aero-razor/246240_BKMT.html",
+          "source_says": "Skechers: \"Stack height: 36mm - 32mm\"."
+        },
+        {
+          "field": "weight_mens",
+          "was": 7.4,
+          "now": 6.9,
+          "confidence": "high",
+          "source": "https://www.skechers.com/skechers-aero-razor/246240_BKMT.html",
+          "source_says": "Skechers: \"6.9oz/196g in a men's size 9\".",
+          "sample_size": "men's US 9"
+        }
+      ]
+    },
+    "skechers-aero-burst": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 130,
+          "now": 155,
+          "confidence": "high",
+          "source": "https://www.skechers.com/aero-running/aero-running-styles/",
+          "source_says": "Skechers lists the standard Aero Burst at $155.00 (Slip-ins version $165). Running Warehouse shows MSRP $155.00."
+        }
+      ]
+    },
+    "skechers-aero-spark": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 120,
+          "now": 135,
+          "confidence": "high",
+          "source": "https://www.skechers.com/aero-running/aero-running-styles/",
+          "source_says": "Skechers lists the Aero Spark at $135.00. Running Warehouse shows MSRP $135.00."
+        }
+      ]
+    },
+    "skechers-aero-tempo": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 165,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/catpage-MRSSKECHERS.html",
+          "source_says": "Running Warehouse clearance listing shows MSRP $165.00 for the Aero Tempo. Not checked on skechers.com."
+        }
+      ]
+    },
+    "diadora-atomo-star": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 240,
+          "now": 245,
+          "confidence": "high",
+          "source": "https://www.diadora.com/en/us/men-shoes-running/",
+          "source_says": "Diadora US lists ATOMO STAR at $245.00; Running Warehouse shows MSRP $245.00."
+        }
+      ]
+    },
+    "diadora-frequenza-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 190,
+          "now": 195,
+          "confidence": "high",
+          "source": "https://www.diadora.com/en/us/men-shoes-running/?start=16&sz=60",
+          "source_says": "Diadora US lists FREQUENZA 2 at $195.00; Running Warehouse shows MSRP $195.00."
+        }
+      ]
+    },
+    "diadora-vigore-v": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 190,
+          "now": 180,
+          "confidence": "medium",
+          "source": "https://www.diadora.com/en/us/men-shoes-running/",
+          "source_says": "Diadora US lists \"MYTHOS BLUSHIELD VIGORE V\" at $180.00. The brand's full name for this shoe is Mythos Blushield Vigore V."
+        }
+      ]
+    },
+    "topo-athletic-cyclone-3": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 155,
+          "confidence": "high",
+          "source": "https://www.topoathletic.com/men/mens-shoes/activity/Road?page=1",
+          "source_says": "Topo lists the Cyclone 3 at $155.00; Running Warehouse sells it at $154.95."
+        }
+      ]
+    },
+    "topo-athletic-specter-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 165,
+          "now": 170,
+          "confidence": "medium",
+          "source": "https://www.topoathletic.com/men/mens-shoes/activity/Road?page=1",
+          "source_says": "Topo shows the Specter 2 marked down to $109.00 from an original $170.00 (\"going away soon\")."
+        }
+      ]
+    },
+    "altra-torin-8": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 150,
+          "now": 160,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/catpage-ALTRAMS.html",
+          "source_says": "Running Warehouse clearance listing shows MSRP $160.00 for the Torin 8."
+        }
+      ]
+    },
+    "altra-escalante-racer-2": {
+      "corrected": [
+        {
+          "field": "price",
+          "was": 140,
+          "now": 145,
+          "confidence": "medium",
+          "source": "https://www.runningwarehouse.com/catpage-ALTRAWS.html",
+          "source_says": "Running Warehouse women's clearance listing shows MSRP $145.00 for the Escalante Racer 2."
+        }
+      ]
+    },
+    "mizuno-wave-inspire-23": {
+      "added": true,
+      "evidence": "https://www.runningwarehouse.com/Mizuno_Wave_Inspire_23/descpage-WIM23M1.html",
+      "first_listed": "Labelled New and in stock at Running Warehouse ($154.95) and in stock at usa.mizuno.com ($155.00, https://usa.mizuno.com/running-wave-inspire-23-mens) on 2026-12-16. No launch date is published and no independent review exists yet, so release_date 2026-12-01 is a month-level estimate.",
+      "carried_over": [],
+      "sources": []
+    },
+    "asics-dynablast-6": {
+      "added": true,
+      "evidence": "https://runrepeat.com/asics-dynablast-6",
+      "first_listed": "On sale at Zappos ($99.95, was $120; https://www.zappos.com/p/asics-dynablast-6-moonlight-fog-fresh-blackberry/product/10083163/color/1152144) and Running Warehouse ($99.95, list $120) on 2026-12-16. No launch date is published. RunRepeat's lab review is dated Nov 20, 2026; the Zappos listing id sits next to the GT-2000 15 (August 2026), so release_date 2026-08-01 is an estimate.",
+      "carried_over": [],
+      "sources": []
+    },
+    "asics-yogiri-speed": {
+      "added": true,
+      "evidence": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/asics-yogiri-speed.html",
+      "first_listed": "Listed at Running Warehouse at $224.95 (no pre-order label) on 2026-12-16; RW's review is dated Nov 25, 2026 and RTINGS reviewed a pair on Sep 28, 2026 (https://www.rtings.com/running-shoes/reviews/asics/yogiri-speed). No launch date is published, so release_date 2026-09-01 is a month-level estimate. I could not open RW's product page for size-level stock (RW began refusing product-page requests).",
+      "carried_over": [
+        "weight_womens: 6.6 oz carried from the S4+ Yogiri (RunRepeat brand-stated). The Yogiri Speed is sold in unisex sizing and only one weight is published (8.1 oz, men's 9)."
+      ],
+      "sources": []
+    },
+    "asics-s4-yogiri": {
+      "added": true,
+      "evidence": "https://www.runrepeat.com/asics-s-4-yogiri",
+      "first_listed": "A 2025 shoe the catalog skipped. Running Warehouse's ASICS men's and women's listings show it at $199.95 with no clearance or pre-order label on 2026-12-16 (https://www.runningwarehouse.com/ASICS_Mens_Running_Shoes/catpage-MASICSRS.html); I could not open the product page to confirm size-level stock. Release month April 2025 is from a search-result listing of RoadTrailRun's review dated April 11, 2025, which I did not open; treat it as unconfirmed.",
+      "carried_over": [],
+      "sources": []
+    },
+    "asics-gel-pulse-17": {
+      "added": true,
+      "evidence": "https://runrepeat.com/asics-gel-pulse-17",
+      "first_listed": "On sale at Zappos ($89.95, was $105; https://www.zappos.com/p/asics-gel-pulse-17-cloud-grey-gravel/product/10056649/color/1137639), earliest customer review Sep 5, 2026. RunRepeat's lab review is dated Jul 28, 2026. No launch date is published, so release_date 2026-07-01 is an estimate.",
+      "carried_over": [],
+      "sources": []
+    },
+    "saucony-omni-st-23": {
+      "added": true,
+      "evidence": "https://www.doctorsofrunning.com/2026/03/saucony-omni-23-st-review-2026.html",
+      "first_listed": "Doctors of Running review dated March 13, 2026: $169.95, '10.1 oz, 286 g (men's size 9)', '8.9 oz, 252 g (women's size 8)', '40 mm heel / 32 mm forefoot', 8 mm. In stock today at Running Warehouse ($169.95), saucony.com ($170.00) and Zappos ($169.95). The Feb 1, 2026 date comes from a search-result snippet of Running Warehouse ('available to order February 1, 2026'); I did not open a page that states it.",
+      "carried_over": [],
+      "sources": []
+    },
+    "brooks-addiction-gts-15": {
+      "added": true,
+      "evidence": "https://runrepeat.com/brooks-addiction-gts-15",
+      "first_listed": "RunRepeat: release Sep 2021, $140, brand 12.2 oz men's / 11.1 oz women's, 36 / 24 mm, 12 mm, stability. Still sold new at Zappos for $139.95 (men's and women's) on 2026-12-16.",
+      "carried_over": [],
+      "sources": []
+    },
+    "adidas-adizero-evo-sl-2": {
+      "added": true,
+      "evidence": "https://www.marathonsports.com/products/adidas-mens-adizero-evo-sl-2",
+      "first_listed": "2026-12-01 (Complex, November 30, 2026: on sale 'December 1' at $150). In stock at Marathon Sports ($149.99, men's and women's) and listed 'New' at Running Warehouse ($149.95).",
+      "carried_over": [],
+      "sources": [
+        "https://www.marathonsports.com/products/adidas-mens-adizero-evo-sl-2",
+        "https://www.marathonsports.com/products/adidas-womens-adizero-evo-sl-2",
+        "https://believeintherun.com/shoe-reviews/adidas-adizero-evo-sl-2-review/",
+        "https://www.complex.com/sneakers/a/victor-deng/adidas-adizero-evo-sl-2-everything-you-need-to-know",
+        "https://www.runningwarehouse.com/catpage-MRSADIDAS.html"
+      ],
+      "spec_notes": "Marathon Sports: 8.5 oz men's, 7.2 oz women's, 39 mm / 33 mm, 6 mm, neutral. Believe in the Run: '8.5 oz. (241 g) for a US M9, 6.5 oz. (184 g) for a US W7.5', 39/33, 6mm. The two women's figures disagree; the retailer's 7.2 is used. Complex quotes adidas at 220 grams, which conflicts with both."
+    },
+    "puma-fast-rb-nitro-elite-2": {
+      "added": true,
+      "evidence": "https://us.puma.com/us/en/pd/fast-rb-nitro-elite-2-womens-running-shoes/314985",
+      "first_listed": "2026-10-28 (The Running Channel, 23 October 2026: availability date '28 October 2026'). On sale now: us.puma.com women's page at $350.00 with sizes 6.5 to 11 selectable; Running Warehouse men's Black/Lime at $349.95, size 11.5 only.",
+      "carried_over": [],
+      "sources": [
+        "https://us.puma.com/us/en/pd/fast-rb-nitro-elite-2-womens-running-shoes/314985",
+        "https://therunningchannel.com/puma-fast-rb-2/",
+        "https://www.runningwarehouse.com/catpage-PUMAMS.html"
+      ],
+      "spec_notes": "us.puma.com: $350.00, 'Stack height: 47mm/55mm' (read as forefoot/heel), drop 8mm, 'Weight: 206g (size UK 8)' on the women's page, NITROFOAM Elite, two fused carbon-fibre PWRPLATEs, ULTRAWEAVE upper. The Running Channel: '250g in UK8', 8mm drop, 'not race legal'. Men's 8.8 oz is the 250 g UK 8 figure; women's 7.3 oz is the 206 g figure from the women's page, whose 'UK 8' label is probably a copy error. toe_box, usage_types and popularity are judgement calls: usage leaves out race_day on purpose because the shoe is not competition legal."
+    },
+    "altra-vanish-tempo-2": {
+      "added": true,
+      "evidence": "https://www.runningwarehouse.com/Altra_Vanish_Tempo_2/descpage-ALVT2M4.html",
+      "first_listed": "On sale by 2026-09-25: T3's launch piece of that date says it is \"available now\" at Altra US. In stock at Running Warehouse on 2026-12-16 at $199.95. Specs: Running Warehouse (8.4 oz men's 9, 34/30 mm, 4 mm) and Doctors of Running, Oct 13 2026 (8.4 oz men's 9, 7.2 oz women's 8). Price note: T3 quoted $190 at launch; Running Warehouse sells at $199.95 and Believe in the Run says $200.",
+      "carried_over": [],
+      "sources": []
+    },
+    "altra-experience-flow-st": {
+      "added": true,
+      "evidence": "https://www.runningwarehouse.com/Altra_Experience_Flow_ST/descpage-AEFSTM5.html",
+      "first_listed": "RunRepeat's brand-spec field gives the release as Feb 2026 (day not stated, so the 1st is a placeholder). In stock at Running Warehouse on 2026-12-16 at $144.95. Weights from RunRepeat's brand specs (men's 8.1 oz / 230 g, women's 7.2 oz / 204 g); Running Warehouse lists the same 8.1 oz for a men's 9.",
+      "carried_over": [],
+      "sources": []
+    },
+    "altra-fwd-via-2": {
+      "added": true,
+      "evidence": "https://www.runningwarehouse.com/Altra_FWD_VIA_2/descpage-AFV02M5.html",
+      "first_listed": "Exact launch date not found. Running Warehouse customer reviews on the product page start on 2025-10-11, so it was on sale by early October 2025 (the 1st is a placeholder). Still sold at $164.95 on 2026-12-16 (Running Warehouse, Zappos). Weights are the brand claims as RunRepeat lists them (9.7 / 8.7 oz); Running Warehouse lists 9.9 oz for a men's 9.",
+      "carried_over": [],
+      "sources": []
+    },
+    "altra-torin-st": {
+      "added": true,
+      "evidence": "https://www.runningwarehouse.com/Altra_Torin_ST/descpage-ATRSTM5.html",
+      "first_listed": "On sale 2026-07-01: Altra press release dated July 1, 2026 (https://outdoorindustry.org/?p=154923) launches the Torin 9 and Torin ST \"beginning July 1, 2026\" at $160 MSRP. Running Warehouse: 9.9 oz men's 9, 32/32 mm, 0 mm, \"Formerly known and loved as the Paradigm\". Doctors of Running (Nov 7, 2026): 9.9 oz men's 9, 8.4 oz women's 8.",
+      "carried_over": [
+        "cushion value mirrors the altra-paradigm-8 row (same midsole); not a published number"
+      ],
+      "sources": []
+    },
+    "topo-athletic-ultrafly-6": {
+      "added": true,
+      "evidence": "https://www.topoathletic.com/mens-ultrafly-6",
+      "first_listed": "Exact launch date not found. Believe in the Run's review dated March 12, 2026 says \"Available now for $150\" (the 1st is a placeholder). Topo product pages on 2026-12-16: $150.00, 9.6 oz (M9), 7.5 oz (W7), 32 x 27 mm, 5 mm, Support: Stability.",
+      "carried_over": [],
+      "sources": []
+    },
+    "topo-athletic-aura-2": {
+      "added": true,
+      "evidence": "https://www.topoathletic.com/mens-aura",
+      "first_listed": "RunRepeat's brand-spec field gives the release as Aug 2026 (day not stated, the 1st is a placeholder). Topo product pages on 2026-12-16: $175.00, 10.6 oz (M9), 8.7 oz (W7), 38 x 33 mm, 5 mm, Support: Stability. RunRepeat lists $165 and 10.7 oz; the brand page is used here. Running Warehouse sells it at $174.95.",
+      "carried_over": [],
+      "sources": []
+    },
+    "topo-athletic-magnifly-6": {
+      "added": true,
+      "evidence": "https://www.topoathletic.com/mens-magnifly",
+      "first_listed": "Exact launch date not found. Believe in the Run's review spec box says \"Available Spring 2026 for $140\" (March 1 is a placeholder for spring 2026). Topo product pages on 2026-12-16: $140.00, 9.0 oz (M9), 7.3 oz (W7), 26 mm (0-drop). Running Warehouse sells it at $139.95.",
+      "carried_over": [],
+      "sources": []
+    },
+    "topo-athletic-fli-lyte-6": {
+      "added": true,
+      "evidence": "https://www.topoathletic.com/mens-fli-lyte-6",
+      "first_listed": "Exact launch date not found. Doctors of Running reviewed it on July 8, 2025 with a Running Warehouse price (the 1st is a placeholder). Topo product pages on 2026-12-16: $130.00 list (one color marked down), 7.8 oz (M9), 6.5 oz (W7), 23 x 20 mm, 3 mm. Doctors of Running lists the women's weight as 6.3 oz (women's 7).",
+      "carried_over": [],
+      "sources": []
+    },
+    "topo-athletic-st-6": {
+      "added": true,
+      "evidence": "https://www.topoathletic.com/mens-st-6",
+      "first_listed": "Exact launch date not found. Doctors of Running published its evaluation on December 16, 2025 (the 1st is a placeholder). Topo product pages on 2026-12-16: $125.00, 6.6 oz (M9), 5.2 oz (W7), 14 mm, 0 mm; best uses listed as \"Daily Running, Gym & Training\". Doctors of Running listed $120 at the time.",
+      "carried_over": [],
+      "sources": []
+    },
+    "diadora-nucleo-3": {
+      "added": true,
+      "evidence": "https://www.diadora.com/en/us/nucleo_3/101.183490_C7406.html",
+      "first_listed": "Exact launch date not found; November 1 is a placeholder. Running Warehouse flags both men's colorways as \"New\" at $169.95 on 2026-12-16, and the earliest coverage I saw is a Road Trail Run review URL dated November 2026 (search result; the page would not load in full). Diadora US page: $170.00, 270 g / 9.5 oz at US men's 10, women's 220 g / 7.7 oz at US women's 7.5, stack \"35 mm - 30mm\", drop 5, Support: neutral. The Black/White colorway I opened on diadora.com was sold out, so check stock per colorway.",
+      "carried_over": [
+        "weights are on Diadora's size basis (men's US 10, women's US 7.5), not US 9 / US 7"
+      ],
+      "sources": []
+    },
+    "diadora-gara-carbon-3": {
+      "added": true,
+      "evidence": "https://www.diadora.com/en/us/gara_carbon_3/101.182724_C0380.html",
+      "first_listed": "Launched 2026-03-09: Active.com's launch article of that date says it is \"available on Diadora.com and in select retailers\" (MSRP then $300). Now $320.00 on diadora.com US and $319.95 at Running Warehouse. Doctors of Running (Mar 10, 2026): 7 oz / 198 g for men's 9 / women's 10.5, 39/34 mm, 5 mm. Diadora's page lists 205 g / 7.2 oz at US men's 10 and no stack. The colorway I opened on diadora.com was sold out; Running Warehouse lists it without a sold-out flag.",
+      "carried_over": [
+        "weight_womens 6.6 carried over from Gara Carbon 2: the shoe is all-gender and Diadora publishes one weight"
+      ],
+      "sources": []
+    },
+    "salomon-s-lab-phantasm-3-sc": {
+      "added": true,
+      "evidence": "https://believeintherun.com/shoe-reviews/salomon-s-lab-phantasm-3-sc-review/",
+      "first_listed": "Launch date not found; November 1 is a placeholder from the earliest dated coverage (a Road Trail Run review URL from November 2026, search result only). Running Warehouse lists it in stock at $249.95 on 2026-12-16. Believe in the Run spec box: \"6 oz.\", 39/33 mm, 6 mm drop, \"Available now for $250\". salomon.com refuses automated requests, so the brand page was not read.",
+      "carried_over": [
+        "weight_mens 6.0 is Believe in the Run's single unisex figure with no size stated",
+        "weight_womens 5.4 carried over from S/Lab Phantasm 3: unisex shoe, no women's figure published"
+      ],
+      "sources": []
+    },
+    "skechers-aero-elite": {
+      "added": true,
+      "evidence": "https://www.skechers.com/skechers-aero-elite/172270_WMLT.html",
+      "first_listed": "RunRepeat's brand-spec field gives the release as Oct 2026 (day not stated, the 1st is a placeholder); Active.com's guide of Oct 15, 2026 links to it for purchase. Skechers women's page: $225.00, 5 oz / 142 g in a women's 7, stack 40mm - 36mm, offset 4mm. RunRepeat brand specs: men's 5.9 oz / 167 g. Stock: the men's page on skechers.com said sold out on 2026-12-16; Running Warehouse lists the men's shoe at $224.95 with no sold-out flag.",
+      "carried_over": [],
+      "sources": []
+    },
+    "tracksmith-eliot-racer": {
+      "added": true,
+      "evidence": "https://www.runningwarehouse.com/catpage-MRSTRKSMTH.html",
+      "first_listed": "Launched March 2025: Believe in the Run's review of March 28, 2025 says \"Available now for $280\" (search results put the launch at March 14 to 18; the 1st is a placeholder). Still sold on 2026-12-16: Running Warehouse lists two colorways at $280.00 under a \"25% Off, see price in cart\" banner. Believe in the Run: 7.7 oz (218 g) US M9, 6.6 oz (187 g) US W7.5, 38/30.5 mm, 7.5 mm drop.",
+      "carried_over": [
+        "weight_womens is for a US women's 7.5, the only women's figure published"
+      ],
+      "sources": []
+    },
+    "asics-noosa-tri-17": {
+      "removed": true,
+      "evidence": "No brand, retailer or lab page for a Noosa Tri 17 on 2026-12-16: Zappos and Running Warehouse sell only the Noosa Tri 16 and RunRepeat has no page for a 17. The row repeated the 16's numbers under a 2026-05-01 date. /shoes/asics-noosa-tri-17 now redirects to the Noosa Tri 16 until a 17 goes on sale."
+    }
+  }
+}
