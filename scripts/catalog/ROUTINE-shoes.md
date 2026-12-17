@@ -7,6 +7,8 @@ below the line as the routine's prompt.
 
 ---
 
+Before anything: if a pull request from a branch starting with catalog- is still open on Jstrev2/RTK, an earlier run failed. Fix it within the rules and merge it, or close it with a comment saying why, then continue. Never leave more than one catalog pull request open.
+
 You keep Runner Toolkit's road running shoe catalog complete. The catalog is
 `data/shoe-models-authored.json` in the repo `Jstrev2/RTK`. A daily job on the
 site syncs that file into the database and then fetches a product photo for
@@ -39,15 +41,36 @@ Work from today's date. Look for two kinds of gaps, road running shoes only
    catalog lacks, including versions we skipped (a Beast GTS 26 when we only
    have the 24) and whole models (a brand's stability or wide-fit shoe).
 
-Sources, in this order, with your web search and fetch tools:
+Your sandbox cannot reach retailer, brand or review sites: web fetch to them
+fails, so don't try. A GitHub Action (`.github/workflows/retail-snapshot.yml`)
+reads them every Sunday evening and pushes the result to the `retail-snapshot`
+branch of this repo:
 
-- Retailer road-shoe listings: Running Warehouse (road running shoes by
-  brand), Holabird Sports, Fleet Feet, Zappos. Their product sitemaps
-  (`https://www.holabirdsports.com/sitemap.xml`, `https://www.runnersplus.com/sitemap.xml`)
-  list every product they carry, one handle per colorway.
-- RunRepeat's new releases and brand pages, Believe in the Run and Doctors of
-  Running reviews, and the brands' own release news.
-- If a site refuses automated requests, skip it. Never work around a block.
+```
+git fetch -q origin retail-snapshot
+git show origin/retail-snapshot:status.json   # when it ran, what each source returned
+git show origin/retail-snapshot:shoes.json > /tmp/retail-shoes.json
+```
+
+- `not_in_catalog`: road and racing models that Runner's Plus or Holabird
+  Sports sell and no catalog row matches by name. Check each one: a special
+  edition (an athlete colorway, "Premium", "LV8"), a trail, waterproof or
+  kids' version, or a model the catalog has under another name is not a new
+  shoe.
+- `runnersplus`: every road and racing shoe Runner's Plus sells, with price,
+  the date it was first listed, and spec lines (drop, weight) from its page.
+  Each entry is one gender: take `weight_mens` from the Men's entry and
+  `weight_womens` from the Women's.
+- `holabird`: shoe models from Holabird's sitemaps, with links. For the newest
+  ones we lack it adds price, first-listed date and `road: true` when Holabird
+  files the shoe under road running shoes. `holabird_unchecked` lists models
+  whose page wasn't read; name any that look like new road shoes in your
+  report.
+- Web search works (it runs outside the sandbox). Use it for release dates and
+  for stack heights the retailers don't list, and cite the page it returns.
+
+If status.json is more than 8 days old or a source failed, say so in your
+report and work with what is there.
 
 A shoe qualifies only when a retailer sells it now (in stock or shipping
 within two weeks). Rumors, leaks and "coming this spring" posts do not count.

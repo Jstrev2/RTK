@@ -41,19 +41,29 @@ rules and merge it, or close it with a comment saying why, then continue.
   treadmills; beginners: weekend 5Ks, park jogging; race-day: starts,
   finishes, crowds.
 
-## 2. Find candidates on Wikimedia Commons
+## 2. Look at this month's candidates
+
+Your sandbox cannot reach Wikimedia Commons. On the 1st, a GitHub Action
+(`.github/workflows/photo-candidates.yml`) searches Commons and pushes the
+candidates to the `photo-candidates` branch of this repo:
 
 ```
-node scripts/photos/find.mjs /tmp/photos "<search>" "<search>" ...
+git fetch -q origin photo-candidates
+git worktree add --detach /tmp/photos origin/photo-candidates
+git log -1 --format=%cd origin/photo-candidates
 ```
 
-Search in plain words ("marathon water station", "trail running shoes",
-"parkrun"). The script keeps only licenses that allow commercial use (CC0,
-public domain, CC BY, CC BY-SA), at least 1800 px wide, landscape, and not
-already in the set. It writes /tmp/photos/candidates.json and numbered contact
-sheets /tmp/photos/sheet-N.jpg. Open each sheet with the Read tool and look.
-If a search gives nothing good, try other words. Commons rate-limits: if a
-search is skipped, wait a minute and run it again.
+If the branch is missing or more than 10 days old, stop: open no pull request
+and say so in your summary.
+
+/tmp/photos/candidates.json lists every candidate with its license, author
+and the search that found it. /tmp/photos/sheet-N.jpg are numbered contact
+sheets: tile n is candidates.json[n]. Only candidates with `cached` can be
+added; /tmp/photos/files/n.webp is the finished photo. The script already kept
+only licenses that allow commercial use (CC0, public domain, CC BY, CC BY-SA),
+at least 1800 px wide, landscape, and not already in the set. Open each sheet
+with the Read tool and look, then open the files/n.webp of the ones you like.
+If none fit what the set needs, add fewer or none and say so.
 
 Choose photos a running site would put at the top of a guide:
 
@@ -81,20 +91,17 @@ Write /tmp/photos/picks.json:
 beginners, nutrition: the guides the photo suits, best first. Then:
 
 ```
-node scripts/photos/add.mjs /tmp/photos/picks.json
+node scripts/photos/add.mjs /tmp/photos/picks.json --cache /tmp/photos
 ```
 
-It reads each photo's license and author from Commons, refuses any license
-that doesn't allow commercial use, saves public/photos/<key>.webp and adds
-the entry to lib/photo-credits.json (which also credits it on /credits). If it
-says "skip ... run again to retry", run it again. Open each new
+With --cache it takes the license, author and finished photo from the
+candidates folder (it refuses any license that doesn't allow commercial use),
+saves public/photos/<key>.webp and adds
+the entry to lib/photo-credits.json (which also credits it on /credits). Open each new
 public/photos/<key>.webp with the Read tool: it must be the photo you meant,
 upright and sharp. If one isn't, delete its file and its entry and pick
 another. Finish with `node scripts/photos/check-photos.mjs`, which must print
 OK.
-
-If Commons can't be reached at all (the sandbox blocks the network), stop:
-open no pull request and say so in your summary.
 
 ## 4. Branch, commit, pull request, merge
 
@@ -104,6 +111,7 @@ point at them by key.
 
 ```
 git checkout -b photos-<YYYY-MM>
+git worktree remove --force /tmp/photos
 git add public/photos lib/photo-credits.json
 git commit -m "Guide photos: <the keys>"
 git push -u origin HEAD

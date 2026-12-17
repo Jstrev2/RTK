@@ -24,12 +24,23 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", ".
 const CREDITS = path.join(ROOT, "lib", "photo-credits.json");
 const DIR = path.join(ROOT, "public", "photos");
 
-const [picksFile] = process.argv.slice(2);
+const [picksFile, ...rest] = process.argv.slice(2);
 if (!picksFile) {
-  console.error("usage: node scripts/photos/add.mjs <picks.json>");
+  console.error("usage: node scripts/photos/add.mjs <picks.json> [--cache <photo-candidates dir>]");
   process.exit(1);
 }
 const picks = JSON.parse(fs.readFileSync(picksFile, "utf8"));
+// --cache: a folder written by prefetch.mjs (the photo-candidates branch). Its
+// candidates already carry the license check and the finished WebP, so picks
+// from it need no network.
+const cacheDir = rest.includes("--cache") ? rest[rest.indexOf("--cache") + 1] : null;
+const cached = new Map(
+  cacheDir
+    ? JSON.parse(fs.readFileSync(path.join(cacheDir, "candidates.json"), "utf8"))
+        .filter((c) => c.cached && c.info)
+        .map((c) => [c.title, c])
+    : []
+);
 const credits = JSON.parse(fs.readFileSync(CREDITS, "utf8"));
 const today = new Date().toISOString().slice(0, 10);
 
@@ -50,7 +61,12 @@ for (const pick of picks) {
 
   let info;
   let original;
-  try {
+  const hit = cached.get(title);
+  if (hit) {
+    info = hit.info;
+    original = fs.readFileSync(path.join(cacheDir, hit.cached));
+  }
+  if (!hit) try {
     info = await fileInfo(title, { thumbWidth: 1920 });
   } catch (err) {
     console.error(`skip ${key} for now (${err.message.slice(0, 60)}); run again to retry`);
@@ -64,14 +80,15 @@ for (const pick of picks) {
     console.error(`skip ${key}: only ${info.width} px wide`);
     continue;
   }
-  try {
+  if (!hit) try {
     original = await download(info.thumb);
   } catch (err) {
     console.error(`skip ${key} for now (${err.message.slice(0, 60)}); run again to retry`);
     continue;
   }
   const out = path.join(DIR, `${key}.webp`);
-  await sharp(original).rotate().resize({ width: 1920, withoutEnlargement: true }).webp({ quality: 76 }).toFile(out);
+  if (hit) fs.writeFileSync(out, original); // already the finished 1920 px WebP
+  else await sharp(original).rotate().resize({ width: 1920, withoutEnlargement: true }).webp({ quality: 76 }).toFile(out);
   const meta = await sharp(out).metadata();
 
   credits.push({

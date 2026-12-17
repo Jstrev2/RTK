@@ -51,7 +51,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
   const [gut, setGut] = useState<Gut>("standard");
   const [productKey, setProductKey] = useState(fallbackKey);
   const [caffeineLate, setCaffeineLate] = useState(false);
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState("");
   const kitRef = useRef<HTMLElement>(null);
   const [ready, setReady] = useState(false);
   const [linkedTime, setLinkedTime] = useState<number | null>(null);
@@ -136,7 +136,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
   const choose = (next: FuelProduct) => {
     setProductKey(next.key);
     setCaffeineLate(false);
-    setCopied(false);
+    setCopied("");
     trackEvent("fuel_product_select", { product: next.key });
   };
 
@@ -375,14 +375,21 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
                     type="button"
                     className="btn btn-sm"
                     onClick={() => {
-                      navigator.clipboard?.writeText(packingText).then(() => {
+                      const show = (label: string) => {
+                        setCopied(label);
+                        setTimeout(() => setCopied(""), 2400);
+                      };
+                      const copiedOk = () => {
                         trackEvent("fuel_list_copy");
-                        setCopied(true);
-                        setTimeout(() => setCopied(false), 1600);
-                      });
+                        show("Copied");
+                      };
+                      // Older browsers and non-secure pages have no clipboard API.
+                      const fallback = () => (copyWithSelection(packingText) ? copiedOk() : show("Couldn't copy"));
+                      if (navigator.clipboard) navigator.clipboard.writeText(packingText).then(copiedOk, fallback);
+                      else fallback();
                     }}
                   >
-                    {copied ? "Copied" : "Copy list"}
+                    {copied || "Copy list"}
                   </button>
                 </div>
               </div>}
@@ -412,6 +419,25 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
       </section>
     </div>
   );
+}
+
+/** Copies text through a hidden text box; true when the browser says it worked. */
+function copyWithSelection(text: string): boolean {
+  const box = document.createElement("textarea");
+  box.value = text;
+  box.setAttribute("readonly", "");
+  box.style.position = "fixed";
+  box.style.opacity = "0";
+  document.body.appendChild(box);
+  box.select();
+  let ok = false;
+  try {
+    ok = document.execCommand("copy");
+  } catch {
+    ok = false;
+  }
+  box.remove();
+  return ok;
 }
 
 function PracticeLog({ productName, race, minutes }: { productName: string; race: string; minutes: number }) {
