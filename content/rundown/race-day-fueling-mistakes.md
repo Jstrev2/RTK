@@ -27,7 +27,7 @@ Taking a gel with sports drink instead stacks sugar on sugar, which upsets some 
 
 ## Add sodium when the day is hot
 
-Sweat salt varies a lot from runner to runner. Our [Fuel Finder](/tools/fueling) suggests 300 to 500 mg of sodium an hour in cool weather and 500 to 700 mg in heat. Gels in our table carry 0 to 245 mg each, so on a hot day a [high-sodium gel](/fuel/best/high-sodium-gels) or an electrolyte drink fills the gap.
+Sweat salt varies a lot from runner to runner. The [Fuel Finder](/tools/fueling) shows the sodium an hour your plan delivers, so you can see the gap. Gels in our table carry 0 to 450 mg each, so on a hot day a [high-sodium gel](/fuel/best/high-sodium-gels) or an electrolyte drink fills the gap.
 
 The evidence that salt prevents cramps is weak. Late-race cramps track more with fatigue and pace than with sodium, so don't expect salt tabs to fix a race run too fast.
 

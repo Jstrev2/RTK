@@ -17,7 +17,7 @@ The evidence is one study: 264 runners over 22 weeks, where those who rotated mo
 
 ## Pair one is a daily trainer
 
-Durable, comfortable at easy pace and stable when you're tired. Popular choices from our data:
+Durable, comfortable at easy pace and stable when you're tired. Three well-known choices from our data:
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz
 - [Nike Pegasus 42](/shoes/nike-pegasus-42): $145, 9.8 oz
@@ -42,4 +42,4 @@ A dedicated recovery shoe isn't on the list. If your daily trainer isn't comfort
 
 ## One pair is fine if you run three or four easy days
 
-The second shoe only helps if it gets used. Four easy runs a week works on one good pair plus an early replacement. Foam ages with time as well as miles, so a pair sitting in the closet still wears out. The [Shoe Finder](/tools/shoe-selector) picks a daily trainer and a fast shoe from your answers.
+The second shoe only helps if it gets used. Four easy runs a week works on one good pair plus an early replacement. Foam ages with time as well as miles, so a pair sitting in the closet still wears out. Run the [Shoe Finder](/tools/shoe-selector) twice: once for Everyday miles and once for Fast workouts.

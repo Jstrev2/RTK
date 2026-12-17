@@ -11,7 +11,7 @@ photo: aid-volunteer-paris
 
 ## Count grams first, then divide by your gel
 
-The gels in our [gel table](/fuel) carry 17 to 40 grams of carbs each, so the number of packets depends on which gel you carry. Start from grams per hour and divide.
+The gels in our [gel table](/fuel) carry 12 to 90 grams of carbs each, and most sit between 20 and 30, so the number of packets depends on which gel you carry. Start from grams per hour and divide.
 
 60 grams an hour is the usual target for races of two to three hours (Jeukendrup, Sports Medicine, 2014). Runners out for four hours or more can build toward 90 grams an hour, but only with gels that mix glucose and fructose, and only after practicing it.
 

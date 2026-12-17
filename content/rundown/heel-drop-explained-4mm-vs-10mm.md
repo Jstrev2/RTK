@@ -46,4 +46,4 @@ The exception: if your knees complain on downhills in a 12 mm shoe but your calv
 - Add a second run after two weeks without soreness. Do long runs in it last.
 - Sore calves the next day mean slow down. Sharp pain, or soreness that lasts several days, means see a professional.
 
-Going from 10 mm to 4 mm usually takes a month on this plan. Going to zero, give it two. The [Shoe Finder](/tools/shoe-selector) filters by drop alongside cushion and fit.
+Going from 10 mm to 4 mm usually takes a month on this plan. Going to zero, give it two. The [Shoe Finder](/tools/shoe-selector) lists the drop of each shoe it suggests, next to cushion and fit.

@@ -41,4 +41,4 @@ Some updates swap the midsole, and then weight and price hide the real differenc
 - Anyone with a fit problem in the old version that the update fixed. Our Arahi 9 note says "wider, roomier forefoot fit" over the Arahi 8.
 - Runners with a race coming up. Do not change shoes inside two weeks of it.
 
-Filter by price, drop and cushion in the [Shoe Finder](/tools/shoe-selector) before comparing versions.
+Set a feel and a budget in the [Shoe Finder](/tools/shoe-selector) before comparing versions. Its comparison table lists each shoe's drop.

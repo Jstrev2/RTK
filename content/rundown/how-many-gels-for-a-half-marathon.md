@@ -13,7 +13,7 @@ photo: finish-bottle
 
 Sports nutrition guidance puts races of one to two and a half hours at 30 to 60 grams of carbs an hour. Under an hour the benefit is small. A half marathon sits in that middle band for almost everyone, so it needs far less than a marathon plan.
 
-Most gels in our [gel table](/fuel) carry 22 to 25 grams. Two 25 g gels in a 1:45 race is 50 grams, about 29 grams an hour. That's the low end of the band, and enough for most runners at that distance.
+Most gels in our [gel table](/fuel) carry 20 to 30 grams. Two 25 g gels in a 1:45 race is 50 grams, about 29 grams an hour. That's the low end of the band, and enough for most runners at that distance.
 
 ## Gels by finish time
 
@@ -27,7 +27,7 @@ Each of these finish times has a full plan with miles and a packing list: [1:45]
 ## Choose the gel by caffeine, sodium and thickness
 
 - Caffeine: the [caffeinated gels](/fuel/best/caffeinated-gels) in our table range from 25 to 100 mg. If you don't drink coffee, take half a dose or skip it.
-- Sodium: our gels carry 0 to 245 mg each. A salty gel helps on a hot day and makes little difference on a cool one.
+- Sodium: our gels carry 0 to 450 mg each. A salty gel helps on a hot day and makes little difference on a cool one.
 - Thickness: the 40 g Maurten Gel 160 is a lot to swallow at once. Thinner gels go down easier. Take any gel with a few sips of water.
 
 For more carbs per packet, the [30 g gels](/fuel/best/30g-carb-gels) let two packets do the work of three.

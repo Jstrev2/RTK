@@ -11,7 +11,7 @@ photo: legs-grass-trail
 
 ## The three flagships cost the same and weigh within 0.6 oz
 
-Each brand has one daily trainer that most runners buy first. Numbers are from our shoe data, men's sizes.
+Each brand has one daily trainer it is best known for. Numbers are from our shoe data, men's sizes.
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz, 36 mm stack, 10 mm drop
 - [Hoka Clifton 11](/shoes/hoka-clifton-11): $150, 9.7 oz, 42 mm stack, 8 mm drop

@@ -52,7 +52,7 @@ export default async function CollectionPage({ params }: Params) {
           <Crumbs crumbs={crumbs} />
           <h1>{collection.h1}</h1>
           <p className="page-hero-sub">
-            {list.length} products, ranked. Tap one for flavors, price and how many your race takes.
+            {list.length} products, {collection.order}. Tap one for flavors, price and how many your race takes.
           </p>
         </div>
       </section>
@@ -80,8 +80,8 @@ export default async function CollectionPage({ params }: Params) {
         <details className="fineprint">
           <summary>How this list is built</summary>
           <p>
-            Every current product in our catalog that fits, ranked by the number in the title. Numbers per serving from each
-            brand&apos;s own page, checked monthly.
+            Every current product in our catalog that fits, {collection.order}. It is a sorted list, not a test or a
+            rating. Numbers per serving are from each brand&apos;s own page, last checked in full in November 2026.
           </p>
         </details>
       </section>

@@ -6,6 +6,16 @@ import type { FuelProduct, FuelType } from "@/lib/fueling";
 import FuelPhoto from "./fuel-photo";
 import s from "../fuel.module.css";
 
+/**
+ * A release note such as "New in 2026" for the card badge, while it is still
+ * true: once the year in it has passed, the badge goes.
+ */
+const freshNote = (note?: string) => {
+  if (!note) return null;
+  const year = Number(note.match(/\b(20\d\d)\b/)?.[1]);
+  return year && year < new Date().getFullYear() ? null : note;
+};
+
 const TYPE_CHIPS: { id: FuelType | "all"; label: string }[] = [
   { id: "all", label: "All" },
   { id: "gel", label: "Gels" },
@@ -77,7 +87,7 @@ export function ProductBib({
     <>
       <span className="bib-pins" />
       {number ? <span className="bib-number">{number.toString().padStart(2, "0")}</span> : null}
-      {badge || product.releaseNote ? <span className="bib-badge">{badge ?? "New"}</span> : null}
+      {badge || freshNote(product.releaseNote) ? <span className="bib-badge">{badge ?? freshNote(product.releaseNote)}</span> : null}
       <span className="bib-photo">
         <FuelPhoto product={product} className={s.fill} />
       </span>

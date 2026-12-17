@@ -55,8 +55,8 @@ export default async function FuelHubPage() {
         <details className="fineprint">
           <summary>Where the numbers come from</summary>
           <p>
-            Carbs, caffeine, sodium, calories, serving size and price come from each brand&apos;s own US product page and are
-            checked every month. Photos are the brand&apos;s own. Where a number varies by flavor, the card shows the flagship
+            Carbs, caffeine, sodium, calories, serving size and price come from each brand&apos;s own US product page, last
+            checked in full in November 2026. Photos are the brand&apos;s own. Where a number varies by flavor, the card shows the flagship
             flavor.
           </p>
         </details>

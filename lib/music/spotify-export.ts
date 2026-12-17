@@ -74,7 +74,7 @@ type Failure = "expired" | "cancelled" | "refused" | "busy" | "signin" | "unmatc
 const messages: Record<Failure, string> = {
   expired: "This sign-in has expired or belongs to another tab. Start again from your playlist.",
   cancelled: "Spotify sign-in was cancelled. Your mix is still available here.",
-  refused: "Spotify didn’t allow this request. You can still save the mix here or copy the song list.",
+  refused: "Saving straight to Spotify is still in testing, and Spotify only lets a few accounts use it so far, so this one didn’t go through. Your mix is safe. Go back to it and copy the Spotify links or the song list.",
   busy: "Spotify is handling too many requests. Try again later or copy the song list.",
   signin: "Spotify couldn’t complete sign-in. Start again from your playlist.",
   unmatched: "We couldn’t match these songs on Spotify. No playlist was created.",

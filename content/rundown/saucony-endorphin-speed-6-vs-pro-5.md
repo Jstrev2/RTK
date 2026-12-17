@@ -33,4 +33,4 @@ Research on carbon-plated shoes is mixed on who benefits. The best-known study f
 - Speed 6: not the pick if you want a max-stack, carbon-plated racer.
 - Pro 5: not for wide feet, daily training or a tight budget.
 
-If you are weighing the older model, the [Pro 4 vs Pro 5](/shoes/compare/saucony-endorphin-pro-4-vs-saucony-endorphin-pro-5) page lists the changes. For picking a first racing shoe, see [how to choose your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe), and the [shoe selector](/tools/shoe-selector) filters by race distance.
+If you are weighing the older model, the [Pro 4 vs Pro 5](/shoes/compare/saucony-endorphin-pro-4-vs-saucony-endorphin-pro-5) page lists the changes. For picking a first racing shoe, see [how to choose your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe), and the [Shoe Finder](/tools/shoe-selector) has a Race day option.

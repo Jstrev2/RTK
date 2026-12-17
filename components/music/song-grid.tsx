@@ -170,7 +170,7 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
                         <b>{fit.steps}</b> steps
                       </span>
                     ) : null}
-                    <span className="split">{ENERGY_WORDS[song.e]}</span>
+                    <span className="split">{ENERGY_WORDS[song.e]} energy</span>
                   </div>
                 </div>
                 <div className={styles.foot}>
@@ -180,7 +180,7 @@ export default function SongGrid({ songs, steps, artistPages = [], first = SHOW_
                         ? stride
                           ? "On your stride"
                           : "On stride"
-                        : `${Math.abs(fit.steps - target)} ${fit.steps > target ? "quicker" : "slower"}`
+                        : `${Math.abs(fit.steps - target)} steps ${fit.steps > target ? "quicker" : "slower"}`
                       : fit
                         ? `${fit.steps} steps`
                         : "Off the beat"}

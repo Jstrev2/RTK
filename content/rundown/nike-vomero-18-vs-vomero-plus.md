@@ -37,4 +37,4 @@ Mileage matters here. The cost per mile depends on how long each pair lasts. Our
 
 ## Check fit before you decide
 
-Specs this close mean fit and feel decide it. Try both in the sock you run in if you can, or buy online with a return window. The [shoe selector](/tools/shoe-selector) ranks both against your pace and foot, and the [max cushion guide](/rundown/max-cushion-running-shoes-who-they-help) explains who benefits from this much stack.
+Specs this close mean fit and feel decide it. Try both in the sock you run in if you can, or buy online with a return window. The [Shoe Finder](/tools/shoe-selector) suggests up to three shoes for your runs and your feet, and the [max cushion guide](/rundown/max-cushion-running-shoes-who-they-help) explains who benefits from this much stack.

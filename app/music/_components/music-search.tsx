@@ -49,7 +49,8 @@ export default function MusicSearch({ total, artistPages }: { total: number; art
             <SongGrid songs={results} artistPages={artistPages} />
           ) : (
             <p className="empty">
-              Not in the library yet. <Link href="/tools/music" className="text-link">Add it in the Music Finder</Link> and we&apos;ll read its BPM.
+              Not in the library yet. With a free account you can{" "}
+              <Link href="/tools/music" className="text-link">add it in the Music Finder</Link> (Add any song) and we&apos;ll read its BPM.
             </p>
           )}
         </div>

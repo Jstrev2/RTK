@@ -136,7 +136,7 @@ export default async function ProductPage({ params }: Params) {
                   <span className={s.numLabel}>
                     {race.short} {finishLabel(minutes)}
                   </span>
-                  {n == null ? <strong>Change fuel</strong> : (
+                  {n == null ? <strong>Too much caffeine for every serving</strong> : (
                     <>
                       <b className="clock">{n}</b>
                       <span>{unitFor(product.type, n)}</span>
@@ -182,7 +182,7 @@ export default async function ProductPage({ params }: Params) {
         <details className="fineprint">
           <summary>Where these numbers come from</summary>
           <p>
-            Label numbers, flavors and price are from {product.brand}&apos;s own product page, checked monthly. Race counts use
+            Label numbers, flavors and price are from {product.brand}&apos;s own product page, last checked in full in November 2026. Race counts use
             the Fuel Finder&apos;s math with a normal stomach. Runner Toolkit may earn a commission from retailer links; it never
             changes the numbers.
           </p>

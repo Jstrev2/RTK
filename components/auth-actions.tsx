@@ -19,7 +19,7 @@ export default function AuthActions() {
   };
 
   if (!supabaseAvailable) {
-    return <span className="brand-sub">Auth setup needed</span>;
+    return <span className="brand-sub">Accounts are offline</span>;
   }
 
   if (loading) {

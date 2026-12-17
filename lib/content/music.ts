@@ -62,6 +62,11 @@ const nearStride = (songs: LibSong[], target: number, window: number) =>
 /* ---------- Paces ---------- */
 
 const KM_PER_MILE = 1.609344;
+
+const exactClock = (seconds: number) => {
+  const whole = Math.round(seconds);
+  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, "0")}`;
+};
 /**
  * A pace page covers the typical range at that pace, not one number:
  * runners at the same pace can be 15 or more steps apart.
@@ -81,7 +86,8 @@ const makePace = (unit: "mile" | "km", seconds: number): PaceInfo => {
     unit,
     seconds,
     label: unit === "mile" ? `${minutes}:${secs} a mile` : `${minutes}:${secs} per km`,
-    otherLabel: unit === "mile" ? `${clock(other)} per km` : `${clock(other)} a mile`,
+    // To the second: clock() rounds to five, which turned 6:13 per km into 6:15.
+    otherLabel: unit === "mile" ? `${exactClock(other)} per km` : `${exactClock(other)} a mile`,
     center,
     low: center - PACE_WINDOW,
     high: center + PACE_WINDOW
@@ -276,6 +282,7 @@ export async function getBpmPage(raw: string): Promise<MusicPageModel | null> {
   const index = await getMusicIndex();
   const half = songs.filter((s) => s.b !== bpm).length;
   const pace = index.paces.find((p) => p.unit === "mile" && Math.abs(p.center - bpm) <= 1);
+  const finderSteps = Math.max(145, Math.min(195, bpm));
   return {
     path: `/music/bpm/${bpm}`,
     metaTitle: `${bpm} BPM Running Songs: ${fmt(songs.length)} Songs for ${bpm} Steps a Minute`,
@@ -291,8 +298,10 @@ export async function getBpmPage(raw: string): Promise<MusicPageModel | null> {
     songs: songs.slice(0, GRID),
     steps: bpm,
     stride: {},
-    toolHref: finderLink({ steps: bpm }),
-    toolLabel: `Build a ${bpm} BPM playlist`,
+    // The Music Finder builds from 145 to 195 steps a minute; the BPM pages run
+    // wider, so the ones outside it link to the nearest stride and say so.
+    toolHref: finderLink({ steps: finderSteps }),
+    toolLabel: finderSteps === bpm ? `Build a ${bpm} BPM playlist` : `Build a ${finderSteps} BPM playlist, the nearest the Music Finder makes`,
     crumbs: [HUB, { name: `${bpm} BPM`, path: `/music/bpm/${bpm}` }],
     related: [
       {
@@ -313,12 +322,14 @@ export async function getPacePage(slug: string): Promise<MusicPageModel | null> 
   const minutes = Math.floor(pace.seconds / 60);
   const secs = String(pace.seconds % 60).padStart(2, "0");
   const title = pace.unit === "mile" ? `${minutes}:${secs} Mile` : `${minutes}:${secs}/km`;
+  // "an 8:00", "an 11:30".
+  const article = minutes === 8 || minutes === 11 ? "an" : "a";
   return {
     path: `/music/pace/${pace.slug}`,
-    metaTitle: `Running Songs for a ${title} Pace (${pace.low}-${pace.high} Steps a Minute)`,
-    metaDescription: `${fmt(songs.length)} songs for a ${pace.label} pace (${pace.otherLabel}), covering the ${pace.low} to ${pace.high} steps a minute runners typically take. Match them to your own stride.`,
+    metaTitle: `Running Songs for ${article} ${title} Pace (${pace.low}-${pace.high} Steps a Minute)`,
+    metaDescription: `${fmt(songs.length)} songs for ${article} ${pace.label} pace (${pace.otherLabel}), covering the ${pace.low} to ${pace.high} steps a minute runners typically take. Match them to your own stride.`,
     eyebrow: "Songs by pace",
-    h1: `Songs for a ${pace.label} pace`,
+    h1: `Songs for ${article} ${pace.label} pace`,
     lines: [
       `At ${pace.label} (${pace.otherLabel}) runners typically take between ${pace.low} and ${pace.high} steps a minute, around ${pace.center} in the middle; taller runners tend to sit lower, shorter runners higher. These ${fmt(songs.length)} songs cover that range.`,
       "Set your own steps a minute below and every song shows how close it lands to yours."
@@ -445,11 +456,11 @@ export async function getAnthemPage(): Promise<MusicPageModel | null> {
   return {
     path: ANTHEMS_PATH,
     metaTitle: `The Best Running Songs: ${fmt(songs.length)} Songs Runners Love, with BPM`,
-    metaDescription: `${fmt(songs.length)} of the best songs to run to, from Eye of the Tiger to this year's hits, each with its BPM and the stride it fits. Previews and a playlist builder.`,
+    metaDescription: `${fmt(songs.length)} of the best songs to run to, from Eye of the Tiger to recent chart hits, each with its BPM and the stride it fits. Previews and a playlist builder.`,
     eyebrow: "Running anthems",
     h1: "The best running songs",
     lines: [
-      `The ${fmt(songs.length)} best-known running songs, from the classics to this year's hits, most popular first. ${fmt(onBeat)} land on a running stride.`,
+      `Our list of ${fmt(songs.length)} well-known running songs, from the classics to recent chart hits, most popular first. ${fmt(onBeat)} land on a running stride.`,
       "The rest are marked off the beat: they won't lock to your steps, but they're still the songs that get you up a hill."
     ],
     songs: songs.slice(0, 400),

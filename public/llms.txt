@@ -24,11 +24,11 @@ Shoe specs, prices and gel nutrition come from the site's own database of curren
 
 - [Running songs by stride](https://runnertoolkit.com/music): songs by BPM, pace, workout, genre and artist
 - [Artist index](https://runnertoolkit.com/music/artists) groups running songs and tempos by artist
-- [Best running songs](https://runnertoolkit.com/music/best-running-songs): the running classics and the hits runners play most
+- [Best running songs](https://runnertoolkit.com/music/best-running-songs): our list of running classics and chart hits, most popular first
 
 ## Fuel
 
-- [Gels, chews, drink mixes and electrolytes](https://runnertoolkit.com/fuel): label numbers for every current product, with fuel plans by race and finish time at /fuel/plan/<race>/<finish>
+- [Gels, chews, drink mixes and electrolytes](https://runnertoolkit.com/fuel): label numbers for the products in our catalog, with fuel plans by race and finish time at /fuel/plan/<race>/<finish>; each product has its own page at /fuel/gels/<product>, sorted lists by trait and brand live at /fuel/best/<list>, and side-by-side comparisons at /fuel/compare/<product>-vs-<product>
 
 ## Pace charts
 

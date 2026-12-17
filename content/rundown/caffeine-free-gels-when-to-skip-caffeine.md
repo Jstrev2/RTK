@@ -1,13 +1,13 @@
 ---
 slug: caffeine-free-gels-when-to-skip-caffeine
 title: Caffeine-Free Gels: When to Skip Caffeine on a Run
-excerpt: Use caffeine-free gels on easy runs, evening runs and any day your stomach is touchy. Our table has 44 of 68 gels with no caffeine, from 12 g to 50 g of carbs.
+excerpt: Use caffeine-free gels on easy runs, evening runs and any day your stomach is touchy. Our table has 44 of 67 gels with no caffeine, from 12 g to 90 g of carbs.
 tags: fueling, nutrition
 author: Runner Toolkit
 published_at: 2026-12-02T23:06:46Z
 photo: bottle-handoff-marines
 ---
-**Short answer:** Use caffeine-free gels on easy runs, evening runs and days your stomach is touchy. 44 of the 68 gels in our table have no caffeine, with 12 to 50 grams of carbs.
+**Short answer:** Use caffeine-free gels on easy runs, evening runs and days your stomach is touchy. 44 of the 67 gels in our table have no caffeine, with 12 to 90 grams of carbs.
 
 ## Caffeine studies measured hard efforts
 

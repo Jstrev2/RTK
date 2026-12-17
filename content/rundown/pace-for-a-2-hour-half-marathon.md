@@ -46,4 +46,4 @@ If the numbers point to 2:05 instead, the pace is 9:32 a mile. A 2:10 half is 9:
 
 Two hours is long enough to need carbs. Our [half marathon gel guide](/rundown/how-many-gels-for-a-half-marathon) puts the plan at two or three gels, and the [2:00 half plan](/fuel/plan/half-marathon/2-00) lists them by mile.
 
-A trainer works for most runners at this pace. If you want something lighter, the [shoe selector](/tools/shoe-selector) lists options by weight and price.
+A trainer works for most runners at this pace. If you want something lighter, sort the [shoe catalog by weight](/shoes?sort=weight).

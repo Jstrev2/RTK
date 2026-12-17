@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Terms and Important Limitations",
   description:
-    "The terms that govern Runner Toolkit's free tools and paid features, including medical, affiliate, and product-information limitations.",
+    "The terms that govern Runner Toolkit's free tools, including medical, affiliate, and product-information limitations.",
   path: "/terms",
 });
 
@@ -13,7 +13,7 @@ export default function TermsPage() {
       <section className="tool-hero container">
         <span className="eyebrow">Terms and limitations</span>
         <h1>Useful tools with clear boundaries.</h1>
-        <p>Last updated July 21, 2026.</p>
+        <p>Last updated December 16, 2026.</p>
       </section>
       <section className="section container prose-block legal-copy">
         <h2>General information</h2>
@@ -24,9 +24,8 @@ export default function TermsPage() {
         <p>Prices, availability, nutrition values, specifications, and product details can change. Confirm material information with the manufacturer or retailer before relying on it.</p>
         <h2>Affiliate disclosure</h2>
         <p>Runner Toolkit may earn a commission from qualifying purchases through labeled commercial links. That relationship does not change the price paid or the recommendation methodology.</p>
-        <h2>Paid access</h2>
-        <p>Runner Toolkit is free. Every tool is open without an account. A free account is needed only to save items. You can delete your account at any time by writing to hello@runnertoolkit.com.</p>
-        <p>These terms require review by qualified counsel before commercial launch and are not a substitute for jurisdiction-specific legal terms.</p>
+        <h2>Free to use</h2>
+        <p>Runner Toolkit is free. Every tool is open without an account. A free account keeps what you save on any device you sign in on. You can delete your account at any time by writing to hello@runnertoolkit.com.</p>
       </section>
     </div>
   );

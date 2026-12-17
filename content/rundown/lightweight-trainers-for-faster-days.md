@@ -38,4 +38,4 @@ Several of the shoes above list thin outsole rubber or average durability in our
 - Heavier runners. Our data says the lightweight Aero Blaze 3 has a "midsole that compresses under heavier runners".
 - Anyone doing all their runs at easy pace. A [daily trainer](/rundown/what-is-a-daily-trainer) is the better single shoe.
 
-Sort by weight and price in the [Shoe Finder](/tools/shoe-selector), or use the [lightweight speed work list](/shoes/best/lightweight-speed-work-shoes).
+Sort [every shoe by weight](/shoes?sort=weight), or use the [lightweight speed work list](/shoes/best/lightweight-speed-work-shoes).

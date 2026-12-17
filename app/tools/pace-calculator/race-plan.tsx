@@ -101,7 +101,7 @@ export default function RacePlan({ unit, setUnit, gels, gelKey, setGelKey, plan,
               <div className={s.cues}>{cues.map(t => <span key={t} className="clock">{t}</span>)}</div>
               <p>Based on the Fuel Finder’s standard setting. Test your plan in training and check the flavor label for caffeine.</p>
             </>}
-            <Link className="text-link" href={fuelHref} onClick={() => trackEvent("race_plan_fuel")}>Use this pace in the Fuel Planner →</Link>
+            <Link className="text-link" href={fuelHref} onClick={() => trackEvent("race_plan_fuel")}>Use this pace in the Fuel Finder →</Link>
           </div>
         </div>
         <div className={s.extras}>

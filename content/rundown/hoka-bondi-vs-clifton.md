@@ -39,4 +39,4 @@ The [Clifton 10](/shoes/hoka-clifton-10) is $155 in our data, with the same 42 m
 - One shoe for everything easy, from short runs to long ones: Clifton 11.
 - A second shoe for recovery days and long, slow miles: Bondi 9.
 - Walking or standing all day: either.
-- Speed work: neither. The [shoe selector](/tools/shoe-selector) ranks lighter options against your pace.
+- Speed work: neither. Pick Fast workouts in the [Shoe Finder](/tools/shoe-selector) for lighter options.

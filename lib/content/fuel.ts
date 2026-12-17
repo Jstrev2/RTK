@@ -237,24 +237,26 @@ export type Collection = {
   filter: (p: FuelProduct) => boolean;
   sort: (a: FuelProduct, b: FuelProduct) => number;
   metric: "carbs" | "caffeine" | "sodium" | "calories" | "price";
+  /** How the list is sorted, in words, as the page states it. */
+  order: string;
 };
 
 const byKey = (a: FuelProduct, b: FuelProduct) => a.key.localeCompare(b.key);
 const isGel = (p: FuelProduct) => p.type === "gel";
 
 const TRAIT_COLLECTIONS: Collection[] = [
-  { slug: "caffeine-free-gels", title: "Caffeine-Free Energy Gels", h1: "Caffeine-free gels", filter: (p) => isGel(p) && p.caffeineMg === 0, sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs" },
-  { slug: "caffeinated-gels", title: "Caffeinated Energy Gels", h1: "Caffeinated gels", filter: (p) => isGel(p) && p.caffeineMg > 0, sort: (a, b) => a.caffeineMg - b.caffeineMg || byKey(a, b), metric: "caffeine" },
-  { slug: "high-caffeine-gels", title: "High-Caffeine Energy Gels (75mg+)", h1: "75mg+ caffeine gels", filter: (p) => isGel(p) && p.caffeineMg >= 75, sort: (a, b) => b.caffeineMg - a.caffeineMg || byKey(a, b), metric: "caffeine" },
-  { slug: "high-sodium-gels", title: "High-Sodium Energy Gels (100mg+)", h1: "100mg+ sodium gels", filter: (p) => isGel(p) && p.sodiumMg >= 100, sort: (a, b) => b.sodiumMg - a.sodiumMg || byKey(a, b), metric: "sodium" },
-  { slug: "high-carb-gels", title: "High-Carb Gels and Chews (40g+)", h1: "40g+ carbs a serving", filter: (p) => (p.type === "gel" || p.type === "chew") && p.carbs >= 40, sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs" },
-  { slug: "30g-carb-gels", title: "Energy Gels With 30g+ Carbs", h1: "30g+ carb gels", filter: (p) => isGel(p) && p.carbs >= 30, sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs" },
-  { slug: "low-calorie-gels", title: "Low-Calorie Energy Gels (90 kcal or less)", h1: "Gels at 90 calories or less", filter: (p) => isGel(p) && p.calories > 0 && p.calories <= 90, sort: (a, b) => a.calories - b.calories || byKey(a, b), metric: "calories" },
-  { slug: "cheapest-gels", title: "Cheapest Energy Gels per Serving", h1: "Cheapest gels per serving", filter: (p) => isGel(p) && p.priceUsd != null, sort: (a, b) => (a.priceUsd ?? 0) - (b.priceUsd ?? 0) || byKey(a, b), metric: "price" },
-  { slug: "energy-chews", title: "Energy Chews for Running", h1: "Energy chews", filter: (p) => p.type === "chew", sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs" },
-  { slug: "drink-mixes", title: "Carb Drink Mixes for Running", h1: "Carb drink mixes", filter: (p) => p.type === "drink", sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs" },
-  { slug: "energy-bars-and-waffles", title: "Energy Bars and Waffles for Running", h1: "Bars and waffles", filter: (p) => p.type === "bar", sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs" },
-  { slug: "electrolytes", title: "Electrolyte Capsules, Tabs and Mixes", h1: "Electrolytes", filter: (p) => p.type === "electrolyte", sort: (a, b) => b.sodiumMg - a.sodiumMg || byKey(a, b), metric: "sodium" }
+  { slug: "caffeine-free-gels", title: "Caffeine-Free Energy Gels", h1: "Caffeine-free gels", filter: (p) => isGel(p) && p.caffeineMg === 0, sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs", order: "most carbs first" },
+  { slug: "caffeinated-gels", title: "Caffeinated Energy Gels", h1: "Caffeinated gels", filter: (p) => isGel(p) && p.caffeineMg > 0, sort: (a, b) => a.caffeineMg - b.caffeineMg || byKey(a, b), metric: "caffeine", order: "least caffeine first" },
+  { slug: "high-caffeine-gels", title: "High-Caffeine Energy Gels (75mg+)", h1: "75mg+ caffeine gels", filter: (p) => isGel(p) && p.caffeineMg >= 75, sort: (a, b) => b.caffeineMg - a.caffeineMg || byKey(a, b), metric: "caffeine", order: "most caffeine first" },
+  { slug: "high-sodium-gels", title: "High-Sodium Energy Gels (100mg+)", h1: "100mg+ sodium gels", filter: (p) => isGel(p) && p.sodiumMg >= 100, sort: (a, b) => b.sodiumMg - a.sodiumMg || byKey(a, b), metric: "sodium", order: "most sodium first" },
+  { slug: "high-carb-gels", title: "High-Carb Gels and Chews (40g+)", h1: "40g+ carbs a serving", filter: (p) => (p.type === "gel" || p.type === "chew") && p.carbs >= 40, sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs", order: "most carbs first" },
+  { slug: "30g-carb-gels", title: "Energy Gels With 30g+ Carbs", h1: "30g+ carb gels", filter: (p) => isGel(p) && p.carbs >= 30, sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs", order: "most carbs first" },
+  { slug: "low-calorie-gels", title: "Low-Calorie Energy Gels (90 kcal or less)", h1: "Gels at 90 calories or less", filter: (p) => isGel(p) && p.calories > 0 && p.calories <= 90, sort: (a, b) => a.calories - b.calories || byKey(a, b), metric: "calories", order: "fewest calories first" },
+  { slug: "cheapest-gels", title: "Cheapest Energy Gels per Serving", h1: "Cheapest gels per serving", filter: (p) => isGel(p) && p.priceUsd != null, sort: (a, b) => (a.priceUsd ?? 0) - (b.priceUsd ?? 0) || byKey(a, b), metric: "price", order: "lowest price per serving first" },
+  { slug: "energy-chews", title: "Energy Chews for Running", h1: "Energy chews", filter: (p) => p.type === "chew", sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs", order: "most carbs first" },
+  { slug: "drink-mixes", title: "Carb Drink Mixes for Running", h1: "Carb drink mixes", filter: (p) => p.type === "drink", sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs", order: "most carbs first" },
+  { slug: "energy-bars-and-waffles", title: "Energy Bars and Waffles for Running", h1: "Bars and waffles", filter: (p) => p.type === "bar", sort: (a, b) => b.carbs - a.carbs || byKey(a, b), metric: "carbs", order: "most carbs first" },
+  { slug: "electrolytes", title: "Electrolyte Capsules, Tabs and Mixes", h1: "Electrolytes", filter: (p) => p.type === "electrolyte", sort: (a, b) => b.sodiumMg - a.sodiumMg || byKey(a, b), metric: "sodium", order: "most sodium first" }
 ];
 
 export const MIN_COLLECTION = 3;
@@ -270,7 +272,8 @@ export const collectionsFor = (products: FuelProduct[]): Collection[] => {
       h1: `Every ${brand} product`,
       filter: (p: FuelProduct) => slugify(p.brand) === slug,
       sort: (a: FuelProduct, b: FuelProduct) => TYPES.indexOf(a.type) - TYPES.indexOf(b.type) || a.caffeineMg - b.caffeineMg || b.carbs - a.carbs || byKey(a, b),
-      metric: "carbs" as const
+      metric: "carbs" as const,
+      order: "gels first, then chews, drink mixes, bars and electrolytes"
     }));
   return [...TRAIT_COLLECTIONS, ...brandCollections].filter(
     (collection) => products.filter(collection.filter).length >= MIN_COLLECTION

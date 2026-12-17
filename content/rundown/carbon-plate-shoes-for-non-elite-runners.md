@@ -40,4 +40,4 @@ Compare that with the $260 [Nike Vaporfly 4](/shoes/nike-vaporfly-4), which weig
 - Runners who would wear them every day. Save the plate for races and key workouts.
 - Anyone who hasn't run a few miles in them first. Our [guide to your first racing shoe](/rundown/how-to-choose-your-first-racing-shoe) covers the break-in runs.
 
-Filter by budget and distance on the [shoe selector](/tools/shoe-selector).
+Pick Race day and set a budget in the [Shoe Finder](/tools/shoe-selector).

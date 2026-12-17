@@ -37,4 +37,4 @@ If most of your miles are slow, or you are on your feet at work, that softness i
 
 ## Check fit before you decide
 
-Specs this close mean fit decides it. If you can try both, take the one that doesn't squeeze your toes, in the sock you run in. Buying online is fine with a return window, as the [online buying guide](/rundown/buy-running-shoes-online-without-a-fitting) explains. The [shoe selector](/tools/shoe-selector) ranks both against your pace and foot.
+Specs this close mean fit decides it. If you can try both, take the one that doesn't squeeze your toes, in the sock you run in. Buying online is fine with a return window, as the [online buying guide](/rundown/buy-running-shoes-online-without-a-fitting) explains. The [Shoe Finder](/tools/shoe-selector) suggests up to three shoes for your runs and your feet.

@@ -550,7 +550,10 @@ export async function addSpotifyTrack(db: Db, spotifyId: string, userId: string 
     ? db.from("music_songs").update({ ...record, item_key: undefined, source: undefined, added_by: undefined }).eq("id", existingId)
     : db.from("music_songs").insert(record);
   const { data, error } = await query.select(SONG_COLUMNS).single();
-  if (error || !data) return { error: "Saving the song failed: " + (error?.message ?? "unknown error") };
+  if (error || !data) {
+    console.error("music add: saving the song failed:", error?.message ?? "no row returned");
+    return { error: "That song couldn't be saved just now. Try again in a minute." };
+  }
   const row = data as unknown as SongRow;
   await remember(row);
   return { row, created: !existingId };
@@ -610,7 +613,10 @@ export async function addDeezerTrack(db: Db, deezerId: number, userId: string | 
       .select(SONG_COLUMNS)
       .single();
   }
-  if (result.error || !result.data) return { error: "Saving the song failed: " + (result.error?.message ?? "unknown error") };
+  if (result.error || !result.data) {
+    console.error("music add: saving the song failed:", result.error?.message ?? "no row returned");
+    return { error: "That song couldn't be saved just now. Try again in a minute." };
+  }
   const row = result.data as unknown as SongRow;
   await remember(row);
   return { row, created: !existing };

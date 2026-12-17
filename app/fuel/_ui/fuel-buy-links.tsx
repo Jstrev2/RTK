@@ -54,6 +54,9 @@ export default function FuelBuyLinks({ name, brand, label, brandUrl }: Props) {
           {link.label}
         </a>
       ))}
+      <p className="brand-sub" style={{ flexBasis: "100%", margin: 0 }}>
+        Runner Toolkit may earn a commission when you buy through these links.
+      </p>
     </div>
   );
 }

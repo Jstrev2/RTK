@@ -32,7 +32,7 @@ A song at 83 BPM matches 166 steps if you land on every second beat. The mood st
 - Skip songs with a big drop or build, which change effort without telling you.
 - Run the list on easy days only, so hard days keep their own songs.
 
-The [easy run playlist](/music/workout/easy-run) and the [Music Finder](/tools/music) filter by BPM and pace. The [pace calculator](/tools/pace-calculator) gives the easy pace to match.
+The [easy run playlist](/music/workout/easy-run) and the [Music Finder](/tools/music) filter by BPM and pace. Easy pace is one you can hold a conversation at. The [pace calculator](/tools/pace-calculator) turns it into splits.
 
 ## Running by heart rate makes BPM optional
 

@@ -61,8 +61,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: n
       ? `${raceName(race)} in ${time}: How Many Gels and When`
       : `${raceName(race)} in ${time}: Do You Need Gels?`,
-    description: n
-      ? `A ${time} ${race.label} takes ${n} gels, one every ${pick.plan.every || "few"} minutes, about ${pick.plan.carbsPerHour}g carbs an hour. See the timeline and the best products to carry.`
+    description: n === 1
+      ? pick.plan.need === "optional"
+        ? `A ${time} ${race.label} needs one gel at most, and it's optional. See when a gel starts to help.`
+        : `A ${time} ${race.label} takes 1 gel. See the timeline and what to carry.`
+      : n
+      ? `A ${time} ${race.label} takes ${n} gels, one every ${pick.plan.every} minutes, about ${pick.plan.carbsPerHour}g carbs an hour. See the timeline and the best products to carry.`
       : `A ${time} ${race.label} needs no fuel. Here's why, and when a gel starts to help.`,
     path: `/fuel/plan/${race.slug}/${finish}`
   });
@@ -177,10 +181,11 @@ export default async function PlanPage({ params }: Params) {
         <details className="fineprint">
           <summary>How this plan is worked out</summary>
           <p>
-            Target: {plan.target}g of carbs an hour for a {time} finish (ACSM and IOC guidance: none under an hour, 30 to 60g
-            an hour up to 2:30, up to 90g beyond for a trained gut, at most 45g at walk-run pace). First serving at about 20 minutes, then a steady rhythm,
-            nothing in the last 15 minutes. Miles assume an even {paceLabel(minutes, race.miles)} pace. Caffeine late, about
-            200mg in all. Label numbers come from each brand&apos;s page. Practise it on long runs first.
+            Target: {plan.target}g of carbs an hour for a {time} finish. The base numbers follow ACSM and IOC guidance: none
+            under an hour, 30 to 60g an hour up to 2:30, up to 90g beyond for a trained gut. Capping walk-run pace at 45g is
+            our own rule. The first serving comes no earlier than 20 minutes in, then a steady rhythm, with nothing in the
+            last 15 minutes. Miles assume an even {paceLabel(minutes, race.miles)} pace. The caffeine pick swaps the last
+            servings for a caffeinated one, up to about 200mg in all. Label numbers come from each brand&apos;s page. Practise it on long runs first.
           </p>
         </details>
       </section>

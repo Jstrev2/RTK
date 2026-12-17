@@ -125,7 +125,7 @@ export default function GuideBrowser({
       ) : (
         <div className="empty">
           <p style={{ margin: "0 0 12px" }}>
-            <strong>No guide matches that yet.</strong> New guides go up twice a day.
+            <strong>No guide matches that yet.</strong> Two new guides go up most days.
           </p>
           <button type="button" className="btn btn-sm" onClick={() => { setQuery(""); setTag(""); }}>
             Show all guides

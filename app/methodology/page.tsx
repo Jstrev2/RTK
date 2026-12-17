@@ -21,7 +21,7 @@ const methods = [
   {
     number: "03",
     title: "Fuel",
-    copy: "We turn distance, expected duration, conditions, a user-selected carbohydrate target, and product nutrition data into an adjustable schedule. The output shows ranges and assumptions so it can be practiced."
+    copy: "We turn your race distance, finish time and how your stomach handles carbs into a carb target per hour, then into a timed schedule with the product you pick. The tool lists every rule it used, so you can practice the plan and adjust it."
   },
   {
     number: "04",

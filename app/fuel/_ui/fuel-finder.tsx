@@ -401,7 +401,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
           <p>
             Under an hour you don&apos;t need fuel. From 60 to 75 minutes one serving is optional. Longer races get carbs at a
             steady rhythm: about 45g an hour up to two hours, 55g to 2:30 and 65g past that (20g less for a sensitive stomach,
-            25g more for a trained one, up to 100g; at most 45g at walk-run pace). The first serving comes at about 20 minutes or later and nothing in the last
+            25g more for a trained one, up to 90g; at most 45g at walk-run pace, which is our own rule). The first serving comes at about 20 minutes or later and nothing in the last
             15 minutes, since it won&apos;t reach your legs before the line. A late caffeine swap is optional. Individual sensitivity varies. Check all sources of caffeine, including pre-race drinks.
           </p>
           <p>

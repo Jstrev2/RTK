@@ -36,6 +36,6 @@ Tailwind Endurance Fuel costs $0.86 a scoop, and two scoops give 50 g of carbs a
 
 ## Long runs and hard races need more carbs
 
-Skip the low-calorie mixes for a marathon or a half. Use the [fueling planner](/tools/fueling) to set carbs per hour, then pick from the [high-carb drink mixes](/rundown/best-drink-mixes-by-carbs-per-serving).
+Skip the low-calorie mixes for a marathon or a half. Use the [Fuel Finder](/tools/fueling) to get your carbs per hour from your finish time, then pick from the [high-carb drink mixes](/rundown/best-drink-mixes-by-carbs-per-serving).
 
 The [drink mix page](/fuel/best/drink-mixes) lists all 39 mixes.

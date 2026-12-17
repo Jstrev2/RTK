@@ -108,7 +108,8 @@ export default async function MusicHubPage() {
 
       <section className={styles.section} aria-labelledby="popular">
         <div className="section-head">
-          <h2 id="popular">Most played</h2>
+          <h2 id="popular">Popular running songs</h2>
+          <span className="eyebrow">Ranked by chart streams, not plays here</span>
           {index.anthems.count >= 8 ? (
             <Link className="text-link" href={ANTHEMS_PATH}>
               All {fmt(index.anthems.count)} running anthems

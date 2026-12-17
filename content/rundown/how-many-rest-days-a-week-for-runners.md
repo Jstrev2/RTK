@@ -45,4 +45,4 @@ Sharp or lasting pain is different from tired legs. See a doctor or physical the
 
 Runners following a coach's plan should follow the plan. Runners building from zero should start with a run-walk schedule, 3 days a week, and add a fourth day only after 4 weeks.
 
-Use the [pace calculator](/tools/pace-calculator) to set easy-day pace from a recent race, then keep rest days boring.
+Keep easy days at a pace you can talk at, check race goals in the [pace calculator](/tools/pace-calculator), then keep rest days boring.

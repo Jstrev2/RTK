@@ -38,4 +38,4 @@ After fit, choose on ride. The Ghost 18 is the firmest of the four. The Novablas
 - Runners who want maximum softness: the max-cushion models in our [guide](/rundown/max-cushion-running-shoes-who-they-help) have 43 mm or more of stack.
 - Runners who need guide rails: see [stability vs neutral](/rundown/stability-shoes-vs-neutral-do-you-need-support).
 
-Use the [shoe selector](/tools/shoe-selector) to filter by your foot and pace.
+Use the [Shoe Finder](/tools/shoe-selector) to narrow the list by your feet and the feel you want.

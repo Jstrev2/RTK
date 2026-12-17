@@ -56,7 +56,7 @@ export default function SiteFooter() {
         ))}
       </div>
       <div className="container rt-footer-bottom">
-        <span>© 2026 Runner Toolkit</span>
+        <span>© {new Date().getFullYear()} Runner Toolkit</span>
         <span>
           <Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link>
         </span>

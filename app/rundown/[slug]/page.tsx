@@ -159,7 +159,7 @@ function renderBody(body: string) {
 const TOOL_CTA = [
   { tags: ["music"], href: "/tools/music", label: "Build my playlist", kicker: "Music Finder", title: "Get a playlist at your cadence", copy: "Songs at your BPM for the run and length you pick, each a tap from Spotify." },
   { tags: ["fueling", "nutrition"], href: "/tools/fueling", label: "Plan my fuel", kicker: "Fuel Finder", title: "Turn this into your fuel plan", copy: "How much to take and when, for your distance and finish time, with a packing list." },
-  { tags: ["shoes", "gear", "beginners"], href: "/tools/shoe-selector", label: "Find my shoes", kicker: "Shoe Finder", title: "Find the shoes that fit your running", copy: "Four questions narrow hundreds of current road shoes to three, each with a reason." },
+  { tags: ["shoes", "gear", "beginners"], href: "/tools/shoe-selector", label: "Find my shoes", kicker: "Shoe Finder", title: "Find the shoes that fit your running", copy: "Three questions and an optional budget narrow hundreds of current road shoes to up to three, each with a reason." },
   { tags: ["race-day", "training"], href: "/tools/fueling", label: "Plan my race fuel", kicker: "Fuel Finder", title: "Plan race day", copy: "Work out your race fuel before the start line, then rehearse it on your long runs." }
 ];
 

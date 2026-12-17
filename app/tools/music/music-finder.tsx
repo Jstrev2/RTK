@@ -783,7 +783,7 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
             </div>
             <p className={styles.hint}>
               {inputs.offBeat
-                ? "Up to a third of the main set can be popular songs that don't lock to your steps (most pop sits around 120 BPM). They still lift the effort."
+                ? "About a third of the main set, and at least one finishing song, can be chart songs that don't lock to your steps. They're marked Off-beat lift."
                 : "Every song lands on your steps, on the beat or every other step."}
             </p>
           </div>
@@ -923,18 +923,18 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
                   <h3>Take it with you</h3>
                   <p className={styles.exportHint}>
                     {directTracks.length} of {allTracks.length} {allTracks.length === 1 ? "song has" : "songs have"} direct Spotify links.{" "}
-                    {directTracks.length < allTracks.length && "Spotify will search for the others. "}
-                    Private playlist export depends on Spotify account access. You can always copy the full list.
+                    Copy them and paste into a new playlist in the Spotify desktop app, or copy the full song list.
+                    Saving straight to Spotify is still in testing and only works for a few accounts so far.
                   </p>
                   <div className={styles.actions} style={{ marginBottom: 0 }}>
-                    <button type="button" className="btn btn-volt" onClick={saveToSpotify} disabled={exporting || !allTracks.length || !spotifyClientId}>
-                      {exporting ? "Opening Spotify…" : "Save to Spotify"}
-                    </button>
-                    <button type="button" className="btn btn-ghost" style={{ color: "#fff", borderColor: "#fff" }} onClick={() => copy("links")} disabled={!directTracks.length}>
+                    <button type="button" className="btn btn-volt" onClick={() => copy("links")} disabled={!directTracks.length}>
                       Copy Spotify links
                     </button>
                     <button type="button" className="btn btn-ghost" style={{ color: "#fff", borderColor: "#fff" }} onClick={() => copy("list")} disabled={!allTracks.length}>
                       Copy song list
+                    </button>
+                    <button type="button" className="btn btn-ghost" style={{ color: "#fff", borderColor: "#fff" }} onClick={saveToSpotify} disabled={exporting || !allTracks.length || !spotifyClientId}>
+                      {exporting ? "Opening Spotify…" : "Save to Spotify (in testing)"}
                     </button>
                   </div>
                   {exportMessage && <p role="status" className={styles.exportHint} style={{ marginTop: 12 }}>{exportMessage}</p>}

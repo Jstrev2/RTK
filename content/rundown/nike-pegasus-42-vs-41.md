@@ -34,4 +34,4 @@ If you wear a 41 now, there is no reason to switch before it wears out. Our guid
 - Runners who want a very light ride: 9.8 oz is middle of the pack.
 - Runners who want speed work shoes: the Pegasus is a trainer, not a tempo shoe.
 
-For everyone else, it is a durable, moderate-cushion trainer that fits most feet. Use the [shoe selector](/tools/shoe-selector) to check it against your own foot and pace.
+For everyone else, it is a durable, moderate-cushion trainer that fits most feet. Use the [Shoe Finder](/tools/shoe-selector) to check it against your feet and the runs you do.

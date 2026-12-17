@@ -42,4 +42,4 @@ Runners coming from 10 or 12 mm shoes can step down in two stages. The [Altra Ex
 - Anyone training for a race inside 8 weeks. Change shoes after the race, not before.
 - Runners who want one shoe for racing. The zero-drop [Altra Vanish Pulse](/shoes/altra-vanish-pulse) is 6.9 oz with a 22 mm stack, and our data limits it to shorter efforts.
 
-The [Shoe Finder](/tools/shoe-selector) filters by drop, cushion and toe box together.
+The [Shoe Finder](/tools/shoe-selector) filters by cushion and toe room, and lists the drop of each shoe it suggests.

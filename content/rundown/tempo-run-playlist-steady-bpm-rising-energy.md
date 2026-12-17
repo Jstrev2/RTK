@@ -13,7 +13,7 @@ photo: brass-band-runners
 
 Cadence rises with speed. Count your steps for 30 seconds during the middle of a tempo effort and double it. Many runners land in the 170s, but your own count beats any average. [How to find your running cadence](/rundown/how-to-find-your-running-cadence) walks through the count.
 
-The [pace calculator](/tools/pace-calculator) gives the tempo pace to count against. The [Music Finder](/tools/music) turns the cadence into a song list.
+The [pace calculator](/tools/pace-calculator) turns your tempo pace into splits to count against. The [Music Finder](/tools/music) turns the cadence into a song list.
 
 ## Keep every song inside one 5 BPM band
 

@@ -906,7 +906,7 @@
     "price_usd": 1.66,
     "product_url": "https://www.hammernutrition.com/products/perpetuem-solids",
     "image_source": "https://cdn.shopify.com/s/files/1/0617/9192/8555/files/PERPS_25.jpg?v=1746709757",
-    "notes": "Contains 3 g protein; Caffe Latte (30 mg caffeine) is out of stock.",
+    "notes": "Contains 3 g protein; the Caffe Latte flavor has 30 mg caffeine.",
     "release_note": null,
     "nutrition_source": "brand page nutrition facts"
   },
@@ -3450,7 +3450,7 @@
     "price_usd": 2.5,
     "product_url": "https://ucan.co/products/energy-tub",
     "image_source": "https://cdn.shopify.com/s/files/1/0745/3445/3549/files/energy-tropical-orange-gusset-front.png?v=1744297184",
-    "notes": "Slow-release carb with only 21 g per scoop; most runners use two scoops per bottle.",
+    "notes": "Slow-release carb with only 21 g per scoop; two scoops in a bottle gives 42 g.",
     "release_note": null,
     "nutrition_source": "ucan.co Lemon Energy Drink Mix page nutrition table; price $69.95 / 28 servings"
   },
