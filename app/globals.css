@@ -1676,8 +1676,7 @@ details[open] summary {
 }
 
 .launch-section,
-.guides-section,
-.newsletter-section {
+.guides-section {
   padding: 84px 0;
 }
 
@@ -2028,33 +2027,6 @@ details[open] summary {
   text-transform: uppercase;
 }
 
-.newsletter-section {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 70px;
-  align-items: center;
-  border-top: 2px solid var(--ink);
-}
-
-.newsletter-card {
-  padding: 28px;
-  border: 2px solid var(--ink);
-  border-radius: 18px;
-  background: var(--sand);
-  box-shadow: 7px 7px 0 var(--ink);
-}
-
-.newsletter-card p {
-  margin: 0;
-  color: rgba(22, 24, 20, 0.72);
-}
-
-.newsletter-form {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 10px;
-}
-
 /* Product identities */
 
 .tool-page-shoes .tool-hero::before { background: var(--sky); }
@@ -2118,8 +2090,7 @@ details[open] summary {
 @media (max-width: 940px) {
   .home-hero,
   .results-layout,
-  .adaptive-section,
-  .newsletter-section {
+  .adaptive-section {
     grid-template-columns: 1fr;
   }
 
@@ -2154,7 +2125,6 @@ details[open] summary {
 
   .launch-section,
   .guides-section,
-  .newsletter-section,
   .adaptive-section,
   .results-section {
     padding-top: 64px;
@@ -2194,10 +2164,6 @@ details[open] summary {
     text-align: left;
     transform: rotate(90deg);
     transform-origin: left center;
-  }
-
-  .newsletter-form {
-    grid-template-columns: 1fr;
   }
 }
 

@@ -132,7 +132,7 @@ export default async function BestShoesHub() {
           </div>
           <details className={styles.method}>
             <summary>How we rank {shoes.length} road shoes</summary>
-            <p>We show the highest-ranked shoe in each category that hasn’t already appeared above. Each list filters by its criteria and keeps the newest version of each model. We score popularity out of 100, add up to five points for recent releases and award points for matching the category. Each ranking explains its criteria. Retailers can’t buy placement.</p>
+            <p>We show the highest-ranked shoe in each category that hasn’t already appeared above. Each list filters by its criteria and keeps the newest version of each model. We give each shoe a popularity score out of 100, add up to five points for recent releases and award points for matching the category. The popularity score is our own estimate, not sales data. <Link className="text-link" href="/methodology#popularity">How we set it</Link>. Each ranking explains its criteria. Retailers can’t buy placement.</p>
           </details>
         </section>
       )}

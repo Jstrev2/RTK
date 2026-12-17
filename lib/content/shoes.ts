@@ -2,7 +2,7 @@ import { cache } from "react";
 import type { MetadataRoute } from "next";
 import { shoes as fallbackShoes } from "@/lib/data";
 import type { Shoe } from "@/lib/data";
-import { displayName, mapDbShoe, modelFamily, type DbShoe } from "@/lib/shoe-utils";
+import { displayName, mapDbShoe, modelFamily, versionFamily, type DbShoe } from "@/lib/shoe-utils";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { memo } from "@/lib/memo";
 import { SITE_URL } from "@/lib/seo";
@@ -914,13 +914,13 @@ export const collectionIntro = (collection: Collection): string[] => {
     const shared = collection.ranked.filter((r) => r.popularity === t.popularity).length > 1;
     lead += shared
       ? ` It shares the list's top popularity score (${t.popularity} out of 100)`
-      : ` It's the most popular shoe on the list (${t.popularity} out of 100)`;
+      : ` It has the highest popularity score on the list (${t.popularity} out of 100)`;
     if (!second) lead += ".";
     else if (top.score === second.score) lead += `, and ${the(second)} ties it on points, so the tiebreak decides.`;
     else lead += `, and ${the(second)} sits ${round1(top.score - second.score)} points behind.`;
   } else {
     const edge = top.recency > mostPopular.recency ? "is newer" : "fits the criteria more squarely";
-    lead += ` ${The(mostPopular)} is more popular (${mostPopular.popularity} to ${t.popularity}), but ${the(top)} ${edge}.`;
+    lead += ` ${The(mostPopular)} has a higher popularity score (${mostPopular.popularity} to ${t.popularity}), but ${the(top)} ${edge}.`;
   }
   if (t.pros.length) lead += ` Its best trait: ${lowerFirst(t.pros[0])}.`;
   paragraphs.push(lead);
@@ -961,11 +961,11 @@ export const collectionIntro = (collection: Collection): string[] => {
 
 export const rankingRule = (collection: Collection) => {
   let rule =
-    "How we rank: each shoe starts with our 0 to 100 popularity score, gets 5 points if it came out in the last 12 months (2 if in the last 24)";
+    "How we rank: each shoe starts with our 0 to 100 popularity score (our own estimate, not sales data), gets 5 points if it came out in the last 12 months (2 if in the last 24)";
   rule += collection.fitNotes.length
     ? `, plus fit points for these criteria: ${collection.fitNotes.join("; ")}.`
     : ".";
-  rule += " Ties go to the more popular shoe. We don't take payment for placement.";
+  rule += " Ties go to the higher popularity score. We don't take payment for placement.";
   return rule;
 };
 
@@ -1003,7 +1003,7 @@ export const collectionFaq = (collection: Collection): FaqItem[] => {
               : ` at the same price`
           }.`
         : ""
-    } The ranking leans on popularity and recency, so check the specs against how you run.`
+    } The ranking leans on our own popularity estimate and how new the shoe is, so check the specs against how you run.`
   });
 
   if (st.minPrice !== st.maxPrice) {
@@ -1088,13 +1088,46 @@ export type ComparisonIndex = {
 };
 
 /** How different two shoes are, in rough "steps". Price and specs weigh in. */
-export const specDistance = (a: ContentShoe, b: ContentShoe) =>
+export const specDistance = (a: Shoe, b: Shoe) =>
   Math.abs(a.price - b.price) / 40 +
   Math.abs(cushionLevel(a) - cushionLevel(b)) +
   Math.abs(supportLevel(a) - supportLevel(b)) +
   Math.abs(a.stack - b.stack) / 6 +
   Math.abs(a.drop - b.drop) / 4 +
   (a.weightMens && b.weightMens ? Math.abs(a.weightMens - b.weightMens) / 1.2 : 1);
+
+/**
+ * The shoes nearest to this one, for the "Similar shoes" row on its page:
+ * made for one of the same runs, the same kind of support where there is one,
+ * then closest on price and specs. Current versions only, one per model line,
+ * and never another version of the shoe itself.
+ */
+export const similarShoes = (shoes: ContentShoe[], shoe: Shoe, limit = 4): ContentShoe[] => {
+  const line = (s: Shoe) => `${s.brand.toLowerCase()}|${versionFamily(s.name)}`;
+  const newest = new Map<string, number>();
+  for (const s of shoes) newest.set(line(s), Math.max(newest.get(line(s)) ?? 0, s.releasedAt));
+  const own = line(shoe);
+  const supported = (s: Shoe) => supportLevel(s) >= 2;
+  const gap = (s: ContentShoe) =>
+    specDistance(shoe, s) +
+    (s.usageTypes[0] === shoe.usageTypes[0] ? 0 : 1) +
+    // A stability shoe and a neutral one are not alternatives to each other.
+    (supported(s) === supported(shoe) ? 0 : 3) -
+    // Between near matches, the one more readers will have heard of.
+    s.popularity / 40;
+  return shoes
+    .filter(
+      (s) =>
+        s.id !== shoe.id &&
+        line(s) !== own &&
+        s.releasedAt >= (newest.get(line(s)) ?? 0) &&
+        s.usageTypes.some((use) => shoe.usageTypes.includes(use))
+    )
+    .map((s) => ({ s, gap: gap(s) }))
+    .sort((x, y) => x.gap - y.gap || x.s.id.localeCompare(y.s.id))
+    .slice(0, limit)
+    .map(({ s }) => s);
+};
 
 export const pairSlug = (x: string, y: string) => (x < y ? `${x}-vs-${y}` : `${y}-vs-${x}`);
 
@@ -1256,7 +1289,8 @@ export const resolvePair = async (raw: string): Promise<PairLookup> => {
   return { kind: "missing" };
 };
 
-export type Verdict = { dimension: string; edge: string | null; text: string };
+/** `even` is what the table shows when neither shoe has the edge and "Tie" would be wrong. */
+export type Verdict = { dimension: string; edge: string | null; text: string; even?: string };
 
 const diffOz = (x: number, y: number) => round1(Math.abs(x - y));
 
@@ -1379,16 +1413,21 @@ export const comparisonVerdicts = (a: ContentShoe, b: ContentShoe): Verdict[] =>
     out.push({
       dimension: "Best for",
       edge: onlyA.length && !onlyB.length ? A : onlyB.length && !onlyA.length ? B : null,
+      even: onlyA.length && onlyB.length ? "Different runs" : undefined,
       text: useParts.join(" ")
     });
   }
 
   if (a.releasedAt && b.releasedAt && a.releasedAt !== b.releasedAt) {
     const [newer, older] = a.releasedAt > b.releasedAt ? [a, b] : [b, a];
+    // Same month and year reads as a tie on the page; different months do not.
     out.push({
-      dimension: "Release",
-      edge: null,
-      text: `The ${shoeName(newer)} is newer (${monthYear(newer)} against ${monthYear(older)}).`
+      dimension: "Newer",
+      edge: monthYear(newer) === monthYear(older) ? null : shoeName(newer),
+      text:
+        monthYear(newer) === monthYear(older)
+          ? `Both came out in ${monthYear(newer)}.`
+          : `The ${shoeName(newer)} is newer (${monthYear(newer)} against ${monthYear(older)}).`
     });
   }
 

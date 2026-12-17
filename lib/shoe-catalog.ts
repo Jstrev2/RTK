@@ -1,4 +1,5 @@
 import { shoeSource } from "./shoe-sources";
+import { versionFamily } from "./shoe-utils";
 import { unstable_cache } from "next/cache";
 import { getSupabaseAdmin } from "./supabase-admin";
 import type { Shoe } from "./data";
@@ -69,8 +70,7 @@ export const toShoeCard = (row: Row): ShoeCard => ({
   superseded: false
 });
 
-const familyOf = (shoe: { brand: string; name: string }) =>
-  `${shoe.brand.toLowerCase()}|${shoe.name.toLowerCase().replace(/\s+(v?\d+(\.\d+)?)$/i, "").trim()}`;
+const familyOf = (shoe: { brand: string; name: string }) => `${shoe.brand.toLowerCase()}|${versionFamily(shoe.name)}`;
 
 /** Marks every shoe that has a newer version of the same model in the list. */
 export function markSuperseded(cards: ShoeCard[]): ShoeCard[] {

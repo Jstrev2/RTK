@@ -117,7 +117,7 @@ export default async function CollectionPage({ params }: Props) {
           </nav>
           <h1>{title}</h1>
           <p className="page-hero-sub">
-            {listHeading(collection)}. Ranked by popularity, freshness and fit.
+            {listHeading(collection)}. Ranked by our popularity score, freshness and fit.
           </p>
           <div className="bib-stats">
             <span className="split">
@@ -278,6 +278,9 @@ export default async function CollectionPage({ params }: Props) {
           {intro.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
+          <p>
+            <Link className="text-link" href="/methodology#popularity">Where the popularity score comes from</Link>
+          </p>
         </details>
         <details className="fineprint">
           <summary>Questions, answered from our data</summary>

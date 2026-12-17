@@ -9,10 +9,12 @@ function LoginInner() {
   const { user } = useAuth();
   const router = useRouter();
   const params = useSearchParams();
-  const next = params.get("redirect") ?? "/account";
+  // Only a path on this site: "//host" and "/\host" would leave it.
+  const asked = params.get("redirect") ?? "";
+  const next = /^\/(?![/\\])/.test(asked) ? asked : "/account";
 
   useEffect(() => {
-    if (user) router.push(next.startsWith("/") ? next : "/account");
+    if (user) router.push(next);
   }, [user, next, router]);
 
   return (

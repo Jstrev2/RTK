@@ -137,12 +137,41 @@ export const prettyLabel = (value: string) => {
     .join(" ");
 };
 
-/** Family key for grouping shoe versions: "Hoka Bondi 9" and "Hoka Bondi 10" share one. */
+/**
+ * Family key for grouping shoe versions: "Hoka Bondi 9" and "Hoka Bondi 10" share one.
+ * The best-of lists and comparison pages are built on this key, so changing
+ * what it groups adds and removes their URLs. Use versionFamily for anything else.
+ */
 export const modelFamily = (name: string) =>
   name
     .toLowerCase()
     .replace(/\s+(v?\d+(\.\d+)?)$/i, "")
     .trim();
+
+// Generations whose names don't follow "Model N": the line each belongs to.
+const LINE_ALIASES: Record<string, string> = {
+  "asics metaspeed sky paris": "asics metaspeed sky",
+  "asics metaspeed sky tokyo": "asics metaspeed sky",
+  "asics metaspeed edge paris": "asics metaspeed edge",
+  "asics metaspeed edge tokyo": "asics metaspeed edge",
+  "brooks hyperion elite pb": "brooks hyperion elite"
+};
+
+/**
+ * A shoe's model line for telling an older version from its replacement, in
+ * the Shoe Finder and the catalog order. Like modelFamily, and it also sees
+ * through a suffix after the version ("Glycerin 22 GTS" and "Glycerin 23 GTS",
+ * "Cloudmonster Hyper" and "Cloudmonster 3 Hyper") and the lines that are
+ * named, not numbered. Only the last number goes: "Fresh Foam X 860 v15"
+ * keeps its 860.
+ */
+export const versionFamily = (name: string) => {
+  const line = name
+    .toLowerCase()
+    .replace(/\s+(v?\d+(\.\d+)?)((\s+[a-z]+){0,2})$/i, "$3")
+    .trim();
+  return LINE_ALIASES[line] ?? line;
+};
 
 const matchRatio = (selected: string[], available: string[]) => {
   if (!selected.length) {

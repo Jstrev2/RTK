@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { shoeSource } from "@/lib/shoe-sources";
 import BuyLinks from "@/components/buy-links";
+import FinderNudge from "@/components/finder-nudge";
 import JsonLd from "@/components/json-ld";
 import ShoeBib from "@/components/shoe-bib";
 import { shoeToCard, shortParagraphs } from "@/lib/shoe-catalog";
@@ -231,7 +232,7 @@ export default async function ComparisonPage({ params }: Props) {
                 {verdicts.map((v) => (
                   <tr key={v.dimension}>
                     <th scope="row">{v.dimension}</th>
-                    <td className={v.edge ? "win" : undefined}>{v.edge ?? "Tie"}</td>
+                    <td className={v.edge ? "win" : undefined}>{v.edge ?? v.even ?? "Tie"}</td>
                   </tr>
                 ))}
               </tbody>
@@ -265,6 +266,8 @@ export default async function ComparisonPage({ params }: Props) {
           ))}
         </div>
       </section>
+
+      <FinderNudge heading="Neither one quite right?" run={a.usageTypes.find((use) => b.usageTypes.includes(use)) ?? a.usageTypes[0]} />
 
       {a.brand === "Brooks" && b.brand === "Brooks" && <BrooksComparisons current={slug} />}
 

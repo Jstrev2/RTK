@@ -4,10 +4,11 @@ import { notFound } from "next/navigation";
 import { cache } from "react";
 import { shoes } from "@/lib/data";
 import type { Shoe } from "@/lib/data";
-import { mapDbShoe, displayName, prettyLabel, modelFamily, type DbShoe } from "@/lib/shoe-utils";
+import { mapDbShoe, displayName, prettyLabel, type DbShoe } from "@/lib/shoe-utils";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { shoeSource } from "@/lib/shoe-sources";
 import BuyLinks from "@/components/buy-links";
+import FinderNudge from "@/components/finder-nudge";
 import JsonLd from "@/components/json-ld";
 import SaveButton from "@/components/save-button";
 import BrooksComparisons from "@/components/brooks-comparisons";
@@ -15,7 +16,7 @@ import ShoeBib from "@/components/shoe-bib";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
 import "@/components/shoes.css";
 import { SITE_URL } from "@/lib/seo";
-import { getComparisonsForShoe, getCollectionIndex } from "@/lib/content/shoes";
+import { getComparisonsForShoe, getCollectionIndex, loadContentShoes, similarShoes } from "@/lib/content/shoes";
 
 export const revalidate = 86400;
 
@@ -58,59 +59,6 @@ const loadShoe = cache(async (id: string): Promise<Shoe | undefined> => {
   return shoes.find((item) => item.id === id);
 });
 
-async function loadAlternatives(shoe: Shoe): Promise<Shoe[]> {
-  const supabase = getSupabaseAdmin();
-  let pool: Shoe[] = [];
-
-  if (supabase) {
-    const { data } = await supabase
-      .from("shoe_models")
-      .select("*")
-      .eq("is_active", true)
-      .neq("item_key", shoe.id)
-      .overlaps("usage_types", shoe.usageTypes.length ? shoe.usageTypes : ["daily_trainer"])
-      .order("popularity", { ascending: false })
-      .limit(24);
-    if (data?.length) {
-      pool = (data as DbShoe[]).map(mapDbShoe);
-    }
-    // With a reachable DB, never fall back to the bundled list, because bundled
-    // shoes that were since deactivated would render as 404ing links.
-  } else {
-    pool = shoes.filter(
-      (item) =>
-        item.id !== shoe.id &&
-        item.usageTypes.some((u) => shoe.usageTypes.includes(u))
-    );
-  }
-
-  // Prefer same cushion class and a similar price band, then popularity.
-  // Keep one version per model family (not Bondi 9 AND Bondi 10), and never
-  // another version of the shoe being viewed.
-  const ranked = pool
-    .filter((item) => modelFamily(item.name) !== modelFamily(shoe.name))
-    .map((item) => {
-      let affinity = item.popularity / 100;
-      if (item.cushion === shoe.cushion) affinity += 1;
-      if (item.stability === shoe.stability) affinity += 0.75;
-      if (shoe.price && item.price && Math.abs(item.price - shoe.price) <= 40)
-        affinity += 0.5;
-      return { item, affinity };
-    })
-    .sort((a, b) => b.affinity - a.affinity);
-
-  const seen = new Set<string>();
-  const picks: Shoe[] = [];
-  for (const { item } of ranked) {
-    const family = modelFamily(item.name);
-    if (seen.has(family)) continue;
-    seen.add(family);
-    picks.push(item);
-    if (picks.length === 4) break;
-  }
-  return picks;
-}
-
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const shoe = await loadShoe(id);
@@ -151,7 +99,8 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
   }
 
   const [alternatives, comparisons, brandList] = await Promise.all([
-    loadAlternatives(shoe),
+    // Like the comparison links, this row is extra: a failed read leaves it out.
+    loadContentShoes().then((all) => similarShoes(all, shoe)).catch(() => []),
     // Comparison links are extra: a failed catalog read must not break the page.
     getComparisonsForShoe(shoe.id).catch(() => []),
     getCollectionIndex().then((index) =>
@@ -371,6 +320,8 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           )}
         </section>
       ) : null}
+
+      <FinderNudge heading="Not sure this is the one?" run={shoe.usageTypes[0]} />
 
       {shoe.productUrl ? (
         <section className="container shoe-section">

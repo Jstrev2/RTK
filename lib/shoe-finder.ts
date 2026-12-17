@@ -1,5 +1,6 @@
 import { rankPopularity, type ShoeCard } from "./shoe-catalog";
 import { applyFilters, EMPTY_FILTERS, toQuery, type GridFilters } from "./shoe-filters";
+import { versionFamily } from "./shoe-utils";
 
 /**
  * The Shoe Finder's three taps (and an optional budget) turned into a pool of
@@ -58,7 +59,7 @@ export function finderFilters(answers: FinderAnswers): GridFilters {
 }
 
 /** "Ghost 18" and "Ghost 17" are one family; only the best of them is picked. */
-const family = (name: string) => name.toLowerCase().replace(/\s+(v?\d+(\.\d+)?)$/i, "").trim();
+const family = versionFamily;
 
 function score(shoe: ShoeCard, answers: FinderAnswers) {
   let total = rankPopularity(shoe) * 0.6;
@@ -69,6 +70,9 @@ function score(shoe: ShoeCard, answers: FinderAnswers) {
   }
   if (answers.feel === "soft" && shoe.stack) total += Math.min(10, Math.max(0, shoe.stack - 34));
   if ((answers.feet === "none" || !answers.feet) && shoe.support === "neutral") total += 6;
+  // Asked for support, a true stability shoe goes ahead of a neutral shoe
+  // that is only steadier than most, however popular that one is.
+  if (answers.feet === "support" && (shoe.support === "moderate" || shoe.support === "motion_control")) total += 14;
   // Newer versions edge out older ones at equal popularity.
   if (shoe.released) total += Math.min(6, Math.max(0, Number(shoe.released.slice(0, 4)) - 2022) * 1.5);
   return total;
@@ -115,7 +119,7 @@ function topPicks(pool: ShoeCard[], answers: FinderAnswers): FinderPick[] {
     } else if (i > 0 && shoe === tallest && shoe.stack) {
       reason = `The most cushion here, a ${shoe.stack} mm heel stack.`;
     } else if (i > 0 && shoe.drop !== null && top[0].drop !== null && shoe.drop !== top[0].drop) {
-      reason = `A ${shoe.drop} mm drop, ${shoe.drop < top[0].drop ? "lower" : "higher"} than the top pick if your calves prefer it.`;
+      reason = `${[8, 11, 18].includes(shoe.drop) ? "An" : "A"} ${shoe.drop} mm drop, ${shoe.drop < top[0].drop ? "lower" : "higher"} than the top pick if your calves prefer it.`;
     }
     if (shoe.id === "brooks-launch-gts-10") {
       const use = answers.run === "long_run" ? "long runs if you like a firm ride" : answers.run === "race_day" ? "short road races" : RUN_PHRASE[answers.run];
@@ -131,6 +135,12 @@ function topPicks(pool: ShoeCard[], answers: FinderAnswers): FinderPick[] {
         ? "Choose Wide for extra room. Best for steady miles if you like a firmer ride. Older model with limited sizes."
         : `Choose the Wide version for extra room. ${reason}`;
     }
+    // Asked for support, every pick says how much it has, not only the first.
+    if (answers.feet === "support" && !/support/i.test(reason)) {
+      reason = `${shoe.support === "mild" ? "Light support" : "Real support"}. ${reason}`;
+    }
+    // A replaced version can still be the right shoe, but stock runs down.
+    if (shoe.superseded && !/older model/i.test(reason)) reason = `${reason} A newer version is out, so sizes may be limited.`;
     return { shoe, reason, badge };
   });
 }

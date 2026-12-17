@@ -46,8 +46,10 @@ export default async function ShoeFinderPage({
         <details className="fineprint">
           <summary>How this works</summary>
           <p>
-            Your answers filter the shoe database by run type, cushion, support, toe box and price. The rest are ranked by
-            how popular they are with runners, with newer versions first, and we show one version per model.
+            Your answers filter the shoe database by run type, cushion, support, toe box and price. The rest are ranked by{" "}
+            <Link className="text-link" href="/methodology#popularity">our popularity score</Link>, an estimate and not sales
+            data, with newer versions first. We show one version per model. If you ask for support, true stability shoes
+            come before neutral shoes that are only steadier than most.
           </p>
           <p>
             More room includes roomy toe boxes and models with a separate Wide version. When the result says Wide,
