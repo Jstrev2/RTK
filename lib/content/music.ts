@@ -17,6 +17,9 @@ import anthemList from "@/data/music-anthems.json";
 export const MIN_SONGS = 8;
 /** Songs sent to a page's grid (it shows 24, then "Show all", and filters all of them). */
 const GRID = 150;
+/** Said under the intro when a page has more songs than its grid shows. */
+const gridNote = (count: number) =>
+  count > GRID ? ` The ${GRID} most popular are below; the Music Finder draws on all ${fmt(count)}.` : "";
 
 export type MusicPageModel = {
   path: string;
@@ -292,8 +295,8 @@ export async function getBpmPage(raw: string): Promise<MusicPageModel | null> {
     lines: [
       `${fmt(songs.length)} songs whose beat lands on ${bpm} steps a minute${half ? `, ${fmt(half)} of them half-time songs near ${Math.round(bpm / 2)} BPM (a beat every two steps)` : ""}.`,
       pace
-        ? `Plenty of ${pace.label} runners land near ${bpm}, but strides differ: check your own steps a minute below.`
-        : "Not sure of your stride? Check your watch's cadence or tap it out below."
+        ? `Plenty of ${pace.label} runners land near ${bpm}, but strides differ: check your own steps a minute below.${gridNote(songs.length)}`
+        : `Not sure of your stride? Check your watch's cadence or tap it out below.${gridNote(songs.length)}`
     ],
     songs: songs.slice(0, GRID),
     steps: bpm,
@@ -331,8 +334,8 @@ export async function getPacePage(slug: string): Promise<MusicPageModel | null> 
     eyebrow: "Songs by pace",
     h1: `Songs for ${article} ${pace.label} pace`,
     lines: [
-      `At ${pace.label} (${pace.otherLabel}) runners typically take between ${pace.low} and ${pace.high} steps a minute, around ${pace.center} in the middle; taller runners tend to sit lower, shorter runners higher. These ${fmt(songs.length)} songs cover that range.`,
-      "Set your own steps a minute below and every song shows how close it lands to yours."
+      `At ${pace.label} (${pace.otherLabel}) we estimate about ${pace.center} steps a minute. Strides vary, so these ${fmt(songs.length)} songs run from ${pace.low} to ${pace.high}: taller runners tend to sit lower, shorter runners higher.`,
+      `Set your own steps a minute below and every song shows how close it lands to yours.${gridNote(songs.length)}`
     ],
     songs: songs.slice(0, GRID),
     steps: pace.center,
@@ -383,8 +386,8 @@ export async function getGenrePage(slug: string): Promise<MusicPageModel | null>
     eyebrow: "Songs by genre",
     h1: `${label} running songs`,
     lines: [
-      `${fmt(songs.length)} ${label.toLowerCase()} songs for running. ${fmt(steps.length)} land on a running stride${mid ? ` (the middle of the pack on ${mid} steps a minute)` : ""}${offBeat ? `; the other ${fmt(offBeat)} are popular songs off the beat, there for the lift` : ""}.`,
-      "Filter by stride below, or let the Music Finder pick the ones that fit your run."
+      `${fmt(songs.length)} ${label.toLowerCase()} songs for running. ${steps.length * 2 > songs.length ? "Most" : fmt(steps.length)} land on a running stride${mid ? `, typically around ${mid} steps a minute` : ""}${offBeat ? `. The other ${fmt(offBeat)} are popular songs off the beat, there for the lift` : ""}.`,
+      `Filter by stride below, or let the Music Finder pick the ones that fit your run.${gridNote(songs.length)}`
     ],
     songs: songs.slice(0, GRID),
     steps: null,
@@ -408,7 +411,7 @@ export async function getArtistPage(slug: string): Promise<MusicPageModel | null
   for (const song of songs.slice(0, GRID)) {
     const fit = stepsFor(song.b);
     if (!fit || examples.has(fit.steps) || !bpmPages.has(fit.steps)) continue;
-    examples.set(fit.steps, `${song.t} · ${song.b} BPM${fit.half ? " × 2" : ""} → ${fit.steps} steps/min`);
+    examples.set(fit.steps, `${fit.steps} steps a minute (like ${song.t})`);
     if (examples.size === 3) break;
   }
   return {
@@ -419,9 +422,9 @@ export async function getArtistPage(slug: string): Promise<MusicPageModel | null
     h1: `${group.name} for running`,
     lines: [
       `${fmt(songs.length)} ${group.name} songs in our library, ${fmt(fits.length)} of them on a running stride.`,
-      examples.size
+      (examples.size
         ? "Play a preview to try the beat. If a track has half your cadence, take two steps per beat. Use the tempo links below the songs to find other artists at the same stride."
-        : "Play a preview to hear the tempo. You can add any of these songs to a playlist even if the beat falls outside your usual cadence."
+        : "Play a preview to hear the tempo. You can add any of these songs to a playlist even if the beat falls outside your usual cadence.") + gridNote(songs.length)
     ],
     songs: songs.slice(0, GRID),
     steps: null,

@@ -50,7 +50,6 @@ const PlayIcon = () => <Svg fill d="M8 5.5v13l11-6.5z" />;
 const PauseIcon = () => <Svg fill d="M7 5h4v14H7zM13 5h4v14h-4z" />;
 const SwapIcon = () => <Svg d="M7 7h11l-3-3M17 17H6l3 3" />;
 const CloseIcon = () => <Svg d="M6 6l12 12M18 6L6 18" />;
-const OpenIcon = () => <Svg d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />;
 const SearchIcon = () => <Svg d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4" />;
 
 /* ---------- State ---------- */
@@ -575,8 +574,8 @@ export default function MusicFinder({ spotifyClientId }: { spotifyClientId: stri
           <button type="button" className={styles.icon} onClick={() => { setSwap(isSwap ? null : { phase: phaseIndex, index }); setSwapQuery(""); }} aria-label={`Swap ${song.t}`} title="Swap">
             <SwapIcon />
           </button>
-          <a className={styles.icon} href={spotifyLink(song)} target="_blank" rel="noreferrer" aria-label={`Open ${song.t} in Spotify`} title="Open in Spotify">
-            <OpenIcon />
+          <a className={`${styles.icon} ${styles.iconText}`} href={spotifyLink(song)} target="_blank" rel="noreferrer" aria-label={`Open ${song.t} in Spotify`} title="Open in Spotify">
+            Spotify
           </a>
           <button type="button" className={styles.icon} onClick={() => removeTrack(phaseIndex, index)} aria-label={`Remove ${song.t}`} title="Remove">
             <CloseIcon />
