@@ -13,12 +13,15 @@ export async function commonsGet(params) {
   const url = `${API}?${new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params })}`;
   for (let attempt = 0; attempt < 4; attempt += 1) {
     const res = await fetch(url, { headers: { "User-Agent": UA } });
-    if (res.ok) return res.json();
-    if (res.status === 429 || res.status >= 500) {
-      await new Promise((r) => setTimeout(r, 5000 * (attempt + 1)));
-      continue;
+    if (res.ok) {
+      const data = await res.json();
+      // A throttled request can come back 200 with an error body and no results.
+      if (!data.error) return data;
+      if (attempt === 3) throw new Error(`Commons API ${data.error.code ?? "error"} for ${url}`);
+    } else if (!(res.status === 429 || res.status >= 500)) {
+      throw new Error(`Commons API ${res.status} for ${url}`);
     }
-    throw new Error(`Commons API ${res.status} for ${url}`);
+    await new Promise((r) => setTimeout(r, 5000 * (attempt + 1)));
   }
   throw new Error(`Commons API kept failing for ${url}`);
 }
