@@ -1,0 +1,39 @@
+{
+ "started": "2026-12-17T23:43:33.537Z",
+ "finished": "2026-12-18T00:25:33.643Z",
+ "note": "Shoes read on Dec 18, fuel on Dec 17 (seeded by hand until the scheduled Action runs).",
+ "sources": [
+  {
+   "source": "runnersplus.com products.json",
+   "ok": true,
+   "products": 1248,
+   "road_and_racing_shoes": 373
+  },
+  {
+   "source": "holabirdsports.com sitemap",
+   "ok": true,
+   "sitemaps": 6,
+   "products": 5032,
+   "shoe_models": 338
+  },
+  {
+   "source": "holabirdsports.com product details",
+   "ok": true,
+   "requested": 90,
+   "fetched": 90,
+   "spec_pages": 21
+  },
+  {
+   "source": "fuel brand stores",
+   "ok": true,
+   "hosts": 27,
+   "shopify": 18
+  },
+  {
+   "source": "fuel product pages",
+   "ok": true,
+   "checked": 168,
+   "not_ok": 4
+  }
+ ]
+}
