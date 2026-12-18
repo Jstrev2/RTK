@@ -1427,5 +1427,47 @@
       "training"
     ],
     "added": "2026-12-08"
+  },
+  {
+    "file": "/photos/marine-water-cups-autumn.webp",
+    "title": "US Navy 041031-N-6967M-035 U.S. Marines hand out water and sports drinks during the 29th annual Marine Corps Marathon held in Washington, D.C.jpg",
+    "author": "U.S. Navy photo by Photographer's Mate 1st Class Shane T. McCoy",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:US_Navy_041031-N-6967M-035_U.S._Marines_hand_out_water_and_sports_drinks_during_the_29th_annual_Marine_Corps_Marathon_held_in_Washington,_D.C.jpg",
+    "alt": "A volunteer hands cups of water to runners on a leaf-strewn autumn marathon course.",
+    "topics": [
+      "fueling",
+      "race-day"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "file": "/photos/marathon-pack-tokyo.webp",
+    "title": "US Navy 090322-N-2013O-214 Chief Petty Officer Mike Raney, from Rancho Cucamonga, Calif., competes in the 2009 Tokyo Marathon.jpg",
+    "author": "U.S. Navy photo by Mass Communication Specialist Seaman Charles Oki",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:US_Navy_090322-N-2013O-214_Chief_Petty_Officer_Mike_Raney,_from_Rancho_Cucamonga,_Calif.,_competes_in_the_2009_Tokyo_Marathon.jpg",
+    "alt": "Four marathon runners in singlets and bibs run side by side along a tree-lined road.",
+    "topics": [
+      "race-day",
+      "shoes"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "file": "/photos/parkrun-start-huddle.webp",
+    "title": "Parkrun Perm 09.jpg",
+    "author": "Erokhin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parkrun_Perm_09.jpg",
+    "alt": "A mixed group of runners in jackets gathers on a paved path before a parkrun start.",
+    "topics": [
+      "beginners",
+      "race-day"
+    ],
+    "added": "2026-12-18"
   }
 ]
