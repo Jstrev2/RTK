@@ -78,7 +78,7 @@ export async function GET(request: Request) {
       // then let search engines know.
       for (const key of touched) revalidatePath(`/shoes/${key}`);
       revalidateTag("shoes");
-      revalidatePath("/shoes");
+      revalidatePath("/shoes", "page"); // not every /shoes/* page: see VERCEL_COSTS.md
       revalidatePath("/sitemap.xml");
       indexNow = await submitToIndexNow([
         `${SITE_URL}/shoes`,
@@ -103,7 +103,7 @@ export async function GET(request: Request) {
     ];
     if (!dryRun && fuelTouched.length) {
       for (const key of new Set(fuelTouched)) revalidatePath(`/fuel/gels/${key}`);
-      revalidatePath("/fuel");
+      revalidatePath("/fuel", "page");
       revalidatePath("/tools/fueling");
       revalidatePath("/fuel/plan/[race]/[finish]", "page");
       revalidatePath("/fuel/best/[slug]", "page");

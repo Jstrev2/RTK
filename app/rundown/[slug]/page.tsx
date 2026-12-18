@@ -11,7 +11,9 @@ import { GUIDE_TOPICS, getGuides, photoChoices, readingMinutes, splitShortAnswer
 import { guidePhoto } from "@/lib/photos";
 import { GuideCards } from "../guide-browser";
 
-export const revalidate = 3600;
+// A day: the guide sync refreshes a guide the moment it changes
+// (lib/guide-publish.ts), so a short window only re-rendered unchanged pages.
+export const revalidate = 86400;
 
 // Paths render on demand and are then cached for the revalidate window.
 export async function generateStaticParams(): Promise<{ slug: string }[]> {

@@ -6,7 +6,7 @@ import { PHOTOS } from "@/lib/photos";
 import RaceReports from "./race-reports";
 import GuideBrowser from "./guide-browser";
 
-export const revalidate = 1800;
+export const revalidate = 86400; // the guide sync refreshes it on publish
 
 export const metadata = pageMetadata({
   title: "Runner Guides: Shoes, Fuel, Music and Race Day",

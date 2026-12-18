@@ -14,10 +14,13 @@ export async function runGuideSync(): Promise<[Record<string, unknown>, { status
   const touched = [...guides.added, ...guides.updated];
   const refreshed = [...touched, ...(guides.rephotographed ?? [])];
   if (guides.ok && refreshed.length) {
+    // On Vercel a bare revalidatePath(p) purges every cached page whose path
+    // starts with p: "/" emptied the whole site's cache on each publish
+    // (VERCEL_COSTS.md). The "page" form refreshes only that one page.
     for (const slug of refreshed) revalidatePath(`/rundown/${slug}`);
-    revalidatePath("/rundown");
+    revalidatePath("/rundown", "page");
     revalidatePath("/rundown/tag/[tag]", "page");
-    revalidatePath("/");
+    revalidatePath("/", "page");
   }
   if (guides.ok && touched.length) {
     revalidatePath("/sitemap.xml");

@@ -42,7 +42,9 @@ export async function GET(request: Request) {
     // New songs show today rather than when the cached library next expires (lib/music/library.ts).
     revalidateTag(LIBRARY_TAG);
     revalidatePath("/api/music/library");
-    revalidatePath("/music");
+    // "page" = the hub only. A bare "/music" purged all ~900 artist, BPM and
+    // pace pages every day (VERCEL_COSTS.md); they refresh on their daily window.
+    revalidatePath("/music", "page");
   }
   return NextResponse.json({ ok: true, music });
 }

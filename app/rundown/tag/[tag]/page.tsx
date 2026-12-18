@@ -7,7 +7,7 @@ import { photoForGuide } from "@/lib/photos";
 import RaceReports from "../../race-reports";
 import GuideBrowser from "../../guide-browser";
 
-export const revalidate = 1800;
+export const revalidate = 86400; // the guide sync refreshes it on publish
 
 export async function generateStaticParams() {
   return [];

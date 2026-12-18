@@ -9,7 +9,7 @@ import { scoreFromRank } from "./reach";
 /*
  * The playable library: every song with a trusted BPM and a cover. Read once
  * per request on the server (pages) and served compact to the Music Finder
- * through /api/music/library (cached at the edge for an hour).
+ * through /api/music/library (cached at the edge for six hours).
  */
 
 type Row = {
