@@ -3049,26 +3049,6 @@
     "nutrition_source": "brand page nutrition table; sodium = salt x 400; price $39.99 / 12 at The Feed (US), Dec 2026"
   },
   {
-    "item_key": "styrkr-mix90-caffeine",
-    "brand": "Styrkr",
-    "name": "MIX90 Caffeine Dual-Carb Energy Drink Mix",
-    "product_type": "drink",
-    "serving_size": "1 serving (95 g)",
-    "carbs_g": 90,
-    "caffeine_mg": 150,
-    "sodium_mg": 80,
-    "calories": 372,
-    "flavors": [
-      "Unflavoured"
-    ],
-    "price_usd": null,
-    "product_url": "https://styrkr.com/products/mix90-caffeine-dual-carb-drink",
-    "image_source": "https://styrkr.com/cdn/shop/files/MIX90_CAFF_BOX_2a3c9bdd-cdad-4b57-83a8-19bb2862418e_1200x1200.jpg?v=1760544476",
-    "notes": "Sold in the US through The Feed; Styrkr's own page shows no US price. Sodium is converted from label salt (0.2 g).",
-    "release_note": null,
-    "nutrition_source": "brand page nutrition table and 150 mg caffeine claim; sodium = salt x 400"
-  },
-  {
     "item_key": "styrkr-slt-plus",
     "brand": "Styrkr",
     "name": "SLT+ Electrolyte Powder",
