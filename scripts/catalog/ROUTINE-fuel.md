@@ -17,9 +17,9 @@ buy from the brands runners actually use. Every number on the site's fuel pages
 and the Fuel Finder comes from this file, so a wrong number puts a wrong plan in
 front of a runner. Accuracy beats volume. Never guess a number.
 
-Your sandbox cannot reach runnertoolkit.com, brand stores or retailers: web
-fetch to them fails, so don't try. Use git for the branch and `gh api` for the
-pull request (the GitHub MCP tools are gone):
+Your sandbox cannot reach runnertoolkit.com, brand stores or retailers:
+WebFetch to any outside host fails, so never call it. Use git for the branch
+and `gh api` for the pull request (the GitHub MCP tools are gone):
 
 ```
 # open pull requests
@@ -148,4 +148,7 @@ Merging is the publish: the daily cron syncs it within 24 hours and stores the
 photos of new products. If the merge fails because main moved, update the
 branch from main, rerun the check, and merge again.
 
-Report: what changed, what you could not verify, and the PR link.
+Report: what changed, what you could not verify, and the PR link. Decide
+every change yourself by these rules; nobody else will. Don't send a
+notification and don't ask anyone to change settings or make a call: the
+report is the record.

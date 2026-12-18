@@ -43,7 +43,8 @@ rules and merge it, or close it with a comment saying why, then continue.
 
 ## 2. Look at this month's candidates
 
-Your sandbox cannot reach Wikimedia Commons. On the 1st, a GitHub Action
+Your sandbox cannot reach Wikimedia Commons: WebFetch to any outside host
+fails, so never call it. On the 1st, a GitHub Action
 (`.github/workflows/photo-candidates.yml`) searches Commons and pushes the
 candidates to the `photo-candidates` branch of this repo:
 
@@ -123,4 +124,6 @@ author, license and Commons link) and squash-merge it. Do not wait for a
 review; the check is the gate.
 
 End with a short summary: each photo added (key and topics), the pull request
-number, whether it merged, and anything that failed.
+number, whether it merged, and anything that failed. Make every choice
+yourself; nobody else will. Don't send a notification and don't ask anyone to
+change settings or make a call: the summary is the record.
