@@ -2358,6 +2358,244 @@
       "title": "New Balance Men's Fresh Foam 680 v8 Running Shoes",
       "page": "https://www.academy.com/p/new-balance-mens-fresh-foam-680-v8-shoes",
       "bytes": 36330
+    },
+    "adidas-adistar-4": {
+      "name": "Adidas Adistar 4",
+      "source": "shopify",
+      "title": "Men's adidas Adistar 4",
+      "page": "https://www.runnersplus.com/products/mens-adidas-adistar-4",
+      "bytes": 24740
+    },
+    "adidas-adizero-evo-sl-2": {
+      "name": "Adidas Adizero Evo SL 2",
+      "source": "shopify",
+      "title": "Women's Adizero EVO SL 2 Running Shoe - Solar Turbo/Footwear White/Lucid Ray Blue - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-adizero-evo-sl-2-b-solar-turbo-footwear-white-lucid-ray-blue",
+      "bytes": 37628
+    },
+    "adidas-adizero-evo-sl-exo": {
+      "name": "Adidas Adizero Evo SL Exo",
+      "source": "shopify",
+      "title": "Women's Adizero EVO SL EXO Running Shoe - Glory Grey/Silver Metallic/Dash Grey - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-adizero-evo-sl-exo-b-glory-grey-silver-metallic-dash-grey",
+      "bytes": 24752
+    },
+    "altra-experience-flow-st": {
+      "name": "Altra Experience Flow ST",
+      "source": "shopify",
+      "title": "Women's Experience Flow ST - Black/White - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-experience-flow-st-b-black-white",
+      "bytes": 24702
+    },
+    "altra-fwd-via-2": {
+      "name": "Altra FWD VIA 2",
+      "source": "shopify",
+      "title": "Men's Altra FWD Via 2",
+      "page": "https://www.runnersplus.com/products/mens-altra-fwd-via-2",
+      "bytes": 29824
+    },
+    "altra-torin-st": {
+      "name": "Altra Torin ST",
+      "source": "shopify",
+      "title": "Women's Torin ST - Black/White/White - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-torin-st-b-black-white-white",
+      "bytes": 22770
+    },
+    "altra-vanish-tempo-2": {
+      "name": "Altra Vanish Tempo 2",
+      "source": "shopify",
+      "title": "Men's Altra Vanish Tempo 2",
+      "page": "https://www.pacersrunning.com/products/mens-altra-vanish-tempo-2-white-fiery-coral",
+      "bytes": 30692
+    },
+    "asics-bloomstride": {
+      "name": "ASICS Bloomstride",
+      "source": "shopify",
+      "title": "Women's Bloomstride - Oatmeal/Greige - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-bloomstride-b-oatmeal-greige",
+      "bytes": 24856
+    },
+    "asics-dynablast-6": {
+      "name": "ASICS Dynablast 6",
+      "source": "zappos",
+      "title": "ASICS Dynablast 6",
+      "page": "https://www.zappos.com/p/asics-dynablast-6-overcast-amazonite/product/10083165/color/1152199",
+      "bytes": 71130
+    },
+    "asics-gel-pulse-17": {
+      "name": "ASICS Gel-Pulse 17",
+      "source": "zappos",
+      "title": "ASICS Gel-Pulse 17",
+      "page": "https://www.zappos.com/p/asics-gel-pulse-17-black-gravel/product/10056649/color/99320",
+      "bytes": 61576
+    },
+    "asics-gt-4000-5": {
+      "name": "ASICS GT-4000 5",
+      "source": "shopify",
+      "title": "Men's ASICS GT-4000 5",
+      "page": "https://www.runnersplus.com/products/mens-asics-gt-4000-5",
+      "bytes": 48344
+    },
+    "brooks-addiction-gts-15": {
+      "name": "Brooks Addiction GTS 15",
+      "source": "shopify",
+      "title": "Women's Brooks Addiction GTS 15",
+      "page": "https://www.runnersplus.com/products/womens-brooks-addiction-gts-15",
+      "bytes": 36430
+    },
+    "brooks-revel-max-2": {
+      "name": "Brooks Revel Max 2",
+      "source": "shopify",
+      "title": "Brooks Revel Max 2 Men's White/Ebony/Marlin",
+      "page": "https://www.holabirdsports.com/products/brooks-revel-max-2-mens-white-ebony-marlin",
+      "bytes": 32792
+    },
+    "diadora-gara-carbon-3": {
+      "name": "Diadora Gara Carbon 3",
+      "source": "shopify",
+      "title": "Gara Carbon 3 Running Shoe - K Denim/Slphr Sprg/Sclt Ibis - Regular (D)",
+      "page": "https://www.gazellesports.com/products/gara-carbon-3-d-k-denim-slphr-sprg-sclt-ibis",
+      "bytes": 37250
+    },
+    "mizuno-hyperwarp-elite-2": {
+      "name": "Mizuno Hyperwarp Elite 2",
+      "source": "shopify",
+      "title": "Mizuno Hyperwarp Elite 2 Unisex Rinsing Rivulet/Black",
+      "page": "https://www.holabirdsports.com/products/mizuno-hyperwarp-elite-2-unisex-rinsing-rivulet-black",
+      "bytes": 38746
+    },
+    "mizuno-hyperwarp-pacer": {
+      "name": "Mizuno Hyperwarp Pacer",
+      "source": "shopify",
+      "title": "Mizuno Hyperwarp Pacer Unisex Rinsing Rivulet/White",
+      "page": "https://www.holabirdsports.com/products/mizuno-hyperwarp-pacer-unisex-rinsing-rivulet-white",
+      "bytes": 48402
+    },
+    "mizuno-hyperwarp-racer": {
+      "name": "Mizuno Hyperwarp Racer",
+      "source": "shopify",
+      "title": "Mizuno Hyperwarp Racer Men's Rinsing Rivulet/Black",
+      "page": "https://www.holabirdsports.com/products/mizuno-hyperwarp-racer-mens-rinsing-rivulet-black",
+      "bytes": 36236
+    },
+    "mizuno-wave-inspire-23": {
+      "name": "Mizuno Wave Inspire 23",
+      "source": "shopify",
+      "title": "Mizuno Wave Inspire 23 Men's Black/White",
+      "page": "https://www.holabirdsports.com/products/mizuno-wave-inspire-23-mens-black-white",
+      "bytes": 30306
+    },
+    "mizuno-wave-prophecy-16": {
+      "name": "Mizuno Wave Prophecy 16",
+      "source": "shopify",
+      "title": "Mizuno Wave Prophecy 16 Men's Black/Scuba Blue",
+      "page": "https://www.holabirdsports.com/products/mizuno-wave-prophecy-16-mens-black-scuba-blue",
+      "bytes": 43620
+    },
+    "on-cloudstratus-3": {
+      "name": "On Cloudstratus 3",
+      "source": "shopify",
+      "title": "Men's On Cloudstratus 3",
+      "page": "https://www.runnersplus.com/products/womens-on-cloudstratus-3-copy",
+      "bytes": 45018
+    },
+    "puma-fast-rb-nitro-elite-2": {
+      "name": "Puma Fast-RB Nitro Elite 2",
+      "source": "brand",
+      "title": "FAST-RB NITRO™ Elite 2 Women's Running Shoes | PUMA Black-Lime Squeeze | PUMA",
+      "page": "https://us.puma.com/us/en/pd/fast-rb-nitro-elite-2-womens-running-shoes/314985?search=true&amp;swatch=04",
+      "bytes": 41340
+    },
+    "saucony-omni-st-23": {
+      "name": "Saucony Omni ST 23",
+      "source": "shopify",
+      "title": "Women's Omni 23 ST Running Shoe - Black/Silver - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-omni-23-st-b-black-silver",
+      "bytes": 51432
+    },
+    "topo-athletic-aura-2": {
+      "name": "Topo Athletic Aura 2",
+      "source": "shopify",
+      "title": "Women's Aura 2 Running Shoe - Purple/White - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-aura-2-b-purple-white",
+      "bytes": 29816
+    },
+    "topo-athletic-fli-lyte-6": {
+      "name": "Topo Athletic Fli-Lyte 6",
+      "source": "zappos",
+      "title": "Topo Athletic Fli-Lyte 6",
+      "page": "https://www.zappos.com/p/topo-athletic-fli-lyte-6-charcoal-black/product/10012849/color/2971",
+      "bytes": 44502
+    },
+    "topo-athletic-magnifly-6": {
+      "name": "Topo Athletic Magnifly 6",
+      "source": "zappos",
+      "title": "Topo Athletic Magnifly 6",
+      "page": "https://www.zappos.com/p/topo-athletic-magnifly-6-black-charcoal/product/10034443/color/133",
+      "bytes": 41342
+    },
+    "topo-athletic-st-6": {
+      "name": "Topo Athletic ST-6",
+      "source": "zappos",
+      "title": "Topo Athletic St-6",
+      "page": "https://www.zappos.com/p/topo-athletic-st-6-black-charcoal/product/10034454/color/133",
+      "bytes": 43932
+    },
+    "topo-athletic-ultrafly-6": {
+      "name": "Topo Athletic Ultrafly 6",
+      "source": "shopify",
+      "title": "Women's Ultrafly 6 Running Shoe - Blue/White - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-ultrafly-6-b-blue-white",
+      "bytes": 34710
+    },
+    "adidas-response-2": {
+      "name": "Adidas Response 2",
+      "source": "zappos",
+      "title": "adidas Response 2 Running Shoes",
+      "page": "https://www.zappos.com/p/adidas-response-2-running-shoes-black-white-matte-silver/product/10023334/color/254011",
+      "bytes": 33376
+    },
+    "brooks-anthem-8": {
+      "name": "Brooks Anthem 8",
+      "source": "zappos",
+      "title": "Brooks Anthem 8",
+      "page": "https://www.zappos.com/p/brooks-anthem-8-white-black-tan/product/10022311/color/113597",
+      "bytes": 45210
+    },
+    "nike-flex-experience-run-12": {
+      "name": "Nike Flex Experience Run 12",
+      "source": "brand",
+      "title": "Nike Flex Experience Run 12 Men's Road Running Shoes",
+      "page": "https://www.nike.com/t/flex-experience-run-12-mens-road-running-shoes-lqThC9/DV0740-003",
+      "bytes": 13490
+    },
+    "nike-quest-7": {
+      "name": "Nike Quest 7",
+      "source": "brand",
+      "title": "Nike Quest 7 Women's Road Running Shoes",
+      "page": "https://www.nike.com/t/quest-7-womens-road-running-shoes-XTKnN7sb/IM9291-100",
+      "bytes": 14602
+    },
+    "nike-run-defy": {
+      "name": "Nike Run Defy",
+      "source": "brand",
+      "title": "Nike Run Defy Women's Road Running Shoes",
+      "page": "https://www.nike.com/t/run-defy-womens-road-running-shoes-rdVJVc/HM9593-101",
+      "bytes": 15600
+    },
+    "nike-run-swift-3": {
+      "name": "Nike Run Swift 3",
+      "source": "zappos",
+      "title": "Nike Run Swift 3",
+      "page": "https://www.zappos.com/p/nike-run-swift-3-black-white-dark-smoke-grey/product/10020703/color/834053",
+      "bytes": 47496
+    },
+    "on-cloudspark": {
+      "name": "On Cloudspark",
+      "source": "shopify",
+      "title": "Women's On Cloudspark",
+      "page": "https://www.runnersplus.com/products/womens-on-cloudspark",
+      "bytes": 15852
     }
   },
   "missing": {
@@ -2382,6 +2620,61 @@
         "6pm"
       ],
       "at": "2026-12-07T21:31:37.056Z"
+    },
+    "asics-s4-yogiri": {
+      "name": "ASICS S4+ Yogiri",
+      "tried": [
+        "shopify",
+        "sitemaps",
+        "zappos",
+        "brand",
+        "6pm"
+      ],
+      "at": "2026-12-18T18:17:43.102Z"
+    },
+    "asics-yogiri-speed": {
+      "name": "ASICS Yogiri Speed",
+      "tried": [
+        "shopify",
+        "sitemaps",
+        "zappos",
+        "brand",
+        "6pm"
+      ],
+      "at": "2026-12-18T18:17:56.649Z"
+    },
+    "skechers-aero-elite": {
+      "name": "Skechers Aero Elite",
+      "tried": [
+        "shopify",
+        "sitemaps",
+        "zappos",
+        "brand",
+        "6pm"
+      ],
+      "at": "2026-12-18T18:19:57.091Z"
+    },
+    "tracksmith-eliot-racer": {
+      "name": "Tracksmith Eliot Racer",
+      "tried": [
+        "shopify",
+        "sitemaps",
+        "zappos",
+        "brand",
+        "6pm"
+      ],
+      "at": "2026-12-18T18:21:03.085Z"
+    },
+    "adidas-zenboost": {
+      "name": "Adidas Zenboost",
+      "tried": [
+        "shopify",
+        "sitemaps",
+        "zappos",
+        "brand",
+        "6pm"
+      ],
+      "at": "2026-12-18T18:33:33.747Z"
     }
   },
   "summary": {

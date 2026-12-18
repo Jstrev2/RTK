@@ -782,6 +782,50 @@
     "product_url": null
   },
   {
+    "item_key": "adidas-galaxy-8",
+    "name": "Adidas Galaxy 8",
+    "brand": "Adidas",
+    "price": 65,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "narrow",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 37,
+    "drop": 5,
+    "weight_mens": 11.5,
+    "weight_womens": 9.7,
+    "description": "The eighth Galaxy is adidas's entry-level running shoe, with a Cloudfoam midsole, a 37 mm heel and a 5 mm drop. RunRepeat found more shock absorption than before and a breathable upper, but an 11.5 oz build and a tight toe box. It suits walking, gym use and short easy runs.",
+    "pros": [
+      "Low price",
+      "More shock absorption than earlier Galaxy models",
+      "Breathable upper"
+    ],
+    "cons": [
+      "Heavy at 11.5 oz",
+      "Tight toe box",
+      "Upper wears quickly"
+    ],
+    "popularity": 10,
+    "release_year": 2026,
+    "release_date": "2026-08-01",
+    "product_url": null
+  },
+  {
     "item_key": "adidas-hyperboost-edge",
     "name": "Adidas Hyperboost Edge",
     "brand": "Adidas",
@@ -868,6 +912,48 @@
     "popularity": 1,
     "release_year": 2026,
     "release_date": "2026-10-13",
+    "product_url": null
+  },
+  {
+    "item_key": "adidas-response-2",
+    "name": "Adidas Response 2",
+    "brand": "Adidas",
+    "price": 75,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 32,
+    "drop": 8,
+    "weight_mens": 10.6,
+    "weight_womens": 9,
+    "description": "An entry-level adidas running shoe with a Cloudfoam+ EVA midsole, a mesh upper and an OrthoLite sockliner. adidas lists a 32 mm heel and an 8 mm drop, and RunRepeat found the cushioning solid but the shoe heavy and stiff. It suits beginners and easy miles on a budget.",
+    "pros": [
+      "Solid cushioning for $75",
+      "Roomy, comfortable fit"
+    ],
+    "cons": [
+      "Heavy at 10.6 oz",
+      "Stiff, not very flexible"
+    ],
+    "popularity": 12,
+    "release_year": 2026,
+    "release_date": "2026-04-01",
     "product_url": null
   },
   {
@@ -1352,6 +1438,50 @@
     "popularity": 34,
     "release_year": 2024,
     "release_date": "2024-08-01",
+    "product_url": null
+  },
+  {
+    "item_key": "adidas-zenboost",
+    "name": "Adidas Zenboost",
+    "brand": "Adidas",
+    "price": 100,
+    "usage_types": [
+      "daily_trainer",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 31,
+    "drop": 6,
+    "weight_mens": 7.4,
+    "weight_womens": 6.3,
+    "description": "A $100 lightweight trainer that RunRepeat weighed lighter than the Adizero Evo SL, with a 31 mm heel and a 6 mm drop. Its foam returned a lot of energy in their lab, and testers used it for easy days, intervals and short races. RTINGS found the cushioning short for runs past 10K, so it suits lighter runners doing everyday and faster miles.",
+    "pros": [
+      "Light at 7.4 oz",
+      "High energy return for $100",
+      "Handles easy runs and faster sessions"
+    ],
+    "cons": [
+      "Narrow heel feels less stable",
+      "Thin cushioning for long runs",
+      "Poor breathability"
+    ],
+    "popularity": 20,
+    "release_year": 2026,
+    "release_date": "2026-06-01",
     "product_url": null
   },
   {
@@ -2663,6 +2793,49 @@
     "popularity": 61,
     "release_year": 2026,
     "release_date": "2026-06-01",
+    "product_url": null
+  },
+  {
+    "item_key": "asics-gel-kinsei-max",
+    "name": "ASICS GEL-Kinsei Max",
+    "brand": "ASICS",
+    "price": 180,
+    "usage_types": [
+      "recovery_runs",
+      "daily_trainer"
+    ],
+    "foot_strike": [
+      "heel"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "narrow",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "heavyweight",
+    "stack": 38,
+    "drop": 8,
+    "weight_mens": 11.7,
+    "weight_womens": 10.1,
+    "description": "The GEL-Kinsei Max is ASICS' heavy, plush neutral trainer, with an FF BLAST PLUS top layer over Hybrid GEL and a TPU plate in the midsole. It weighs 11.7 oz in a men's 9 and has an 8 mm drop, so it rides best at easy paces. It suits heel strikers who want a soft, stable shoe for slow miles and long days on their feet.",
+    "pros": [
+      "Plush, smooth heel landings",
+      "Stable for a neutral shoe",
+      "Comfortable padded upper"
+    ],
+    "cons": [
+      "11.7 oz is heavy for running",
+      "Runs small with a tight toe box",
+      "Outsole wears quickly"
+    ],
+    "popularity": 0,
+    "release_year": 2023,
+    "release_date": "2023-10-01",
     "product_url": null
   },
   {
@@ -4323,6 +4496,49 @@
     "product_url": null
   },
   {
+    "item_key": "asics-versablast-4",
+    "name": "ASICS Versablast 4",
+    "brand": "ASICS",
+    "price": 80,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "narrow",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 36,
+    "drop": 10,
+    "weight_mens": 9.2,
+    "weight_womens": 8.2,
+    "description": "The Versablast 4 is ASICS' $80 entry-level road shoe, with an AMPLIFOAM PLUS midsole at a 36 mm heel and a 10 mm drop. It is stable and cushioned enough for longer easy runs at this price. Runners with wide feet should try it on first, since the fit runs narrow.",
+    "pros": [
+      "Low $80 price",
+      "Stable, cushioned ride for easy miles"
+    ],
+    "cons": [
+      "Narrow fit",
+      "Upper durability is only fair",
+      "Warm upper in summer"
+    ],
+    "popularity": 49,
+    "release_year": 2024,
+    "release_date": "2024-12-01",
+    "product_url": null
+  },
+  {
     "item_key": "asics-yogiri-speed",
     "name": "ASICS Yogiri Speed",
     "brand": "ASICS",
@@ -4537,6 +4753,48 @@
     "popularity": 76,
     "release_year": 2026,
     "release_date": "2026-11-01",
+    "product_url": null
+  },
+  {
+    "item_key": "brooks-anthem-8",
+    "name": "Brooks Anthem 8",
+    "brand": "Brooks",
+    "price": 90,
+    "usage_types": [
+      "daily_trainer"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 35,
+    "drop": 10,
+    "weight_mens": 9.5,
+    "weight_womens": 8.6,
+    "description": "The Anthem 8 is Brooks's lowest-priced road shoe, a $90 neutral trainer with a 10 mm drop. It sits taller and has more cushion than the Anthem 7, and lab testers found it steadier underfoot. It suits new runners and short easy runs, plus walking and gym days.",
+    "pros": [
+      "$90 list price",
+      "Steady, stable platform",
+      "Generous outsole rubber"
+    ],
+    "cons": [
+      "Firm and flat over long runs",
+      "Heavier than the Anthem 7"
+    ],
+    "popularity": 45,
+    "release_year": 2026,
+    "release_date": "2026-03-31",
     "product_url": null
   },
   {
@@ -6072,6 +6330,49 @@
     "popularity": 15,
     "release_year": 2026,
     "release_date": "2026-12-01",
+    "product_url": null
+  },
+  {
+    "item_key": "brooks-trace-4",
+    "name": "Brooks Trace 4",
+    "brand": "Brooks",
+    "price": 100,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 34,
+    "drop": 12,
+    "weight_mens": 9.3,
+    "weight_womens": 8.1,
+    "description": "The Trace 4 is Brooks's $100 neutral trainer for new runners and everyday miles. It pairs a DNA Loft v2 midsole with a 12 mm drop and a segmented heel crash pad. It suits easy runs, walking and gym days, but the thin forefoot runs out of cushion on long runs.",
+    "pros": [
+      "$100 list price",
+      "Stable, secure ride",
+      "Fits true to size with room in the forefoot"
+    ],
+    "cons": [
+      "Flat ride with little rebound",
+      "Thin forefoot for long runs"
+    ],
+    "popularity": 22,
+    "release_year": 2025,
+    "release_date": "2025-03-01",
     "product_url": null
   },
   {
@@ -8309,6 +8610,48 @@
     "product_url": null
   },
   {
+    "item_key": "mizuno-wave-creation-25-ssw",
+    "name": "Mizuno Wave Creation 25 SSW",
+    "brand": "Mizuno",
+    "price": 170,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "heavyweight",
+    "stack": 42,
+    "drop": 15,
+    "weight_mens": 12.2,
+    "weight_womens": 10.1,
+    "description": "The Wave Creation 25 SSW pairs Mizuno's Infinity Wave plate in the heel with an ENERZY foam midsole and a stretch woven upper. It has a 42 mm heel, a 15 mm drop and weighs 12.2 oz in a men's 9. It suits heel strikers and heavier runners who want a stable, cushioned heel for steady miles.",
+    "pros": [
+      "Infinity Wave heel for cushioning and stability",
+      "Durable X10 rubber outsole"
+    ],
+    "cons": [
+      "12.2 oz is heavy",
+      "15 mm drop suits heel strikers only",
+      "$170 for an older design"
+    ],
+    "popularity": 14,
+    "release_year": 2024,
+    "release_date": "2024-02-21",
+    "product_url": null
+  },
+  {
     "item_key": "mizuno-wave-horizon-9",
     "name": "Mizuno Wave Horizon 9",
     "brand": "Mizuno",
@@ -9434,6 +9777,50 @@
     "product_url": null
   },
   {
+    "item_key": "new-balance-fresh-foam-arishi-v4",
+    "name": "New Balance Fresh Foam Arishi v4",
+    "brand": "New Balance",
+    "price": 75,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "narrow",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 28,
+    "drop": 6,
+    "weight_mens": 9.5,
+    "weight_womens": 6.8,
+    "description": "The Arishi v4 is New Balance's cheapest Fresh Foam road shoe, a soft and flexible trainer for short easy runs, walking and gym days. Its heel stack is about 28 mm, low for a modern trainer, and the forefoot can bottom out. Runners building real weekly mileage should step up to the 680 v9 or 880 v15.",
+    "pros": [
+      "Low $75 price",
+      "Soft and flexible",
+      "Light for a budget shoe"
+    ],
+    "cons": [
+      "Thin forefoot cushioning",
+      "Little arch support",
+      "Not for wide feet"
+    ],
+    "popularity": 66,
+    "release_year": 2022,
+    "release_date": "2022-10-01",
+    "product_url": null
+  },
+  {
     "item_key": "new-balance-fresh-foam-x-1080-v14",
     "name": "New Balance Fresh Foam X 1080 v14",
     "brand": "New Balance",
@@ -9742,6 +10129,49 @@
     "popularity": 4,
     "release_year": 2024,
     "release_date": "2024-08-01",
+    "product_url": null
+  },
+  {
+    "item_key": "new-balance-fresh-foam-x-kaiha-road-v2",
+    "name": "New Balance Fresh Foam X Kaiha Road v2",
+    "brand": "New Balance",
+    "price": 105,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 32,
+    "drop": 4,
+    "weight_mens": 10.7,
+    "weight_womens": 8.5,
+    "description": "The Kaiha Road v2 is a $105 Fresh Foam X daily trainer with a no-sew upper, a 32 mm heel and a low 4 mm drop. It is priced between the Fresh Foam 680 v9 and the 880 v15. It suits newer runners who want a cushioned everyday shoe with a lower drop than most budget trainers.",
+    "pros": [
+      "Fresh Foam X at a $105 price",
+      "Low 4 mm drop",
+      "Simple no-sew upper"
+    ],
+    "cons": [
+      "Heavy for its stack at 10.7 oz",
+      "Fit runs a little narrow"
+    ],
+    "popularity": 43,
+    "release_year": 2024,
+    "release_date": "2024-06-01",
     "product_url": null
   },
   {
@@ -10445,6 +10875,49 @@
     "product_url": null
   },
   {
+    "item_key": "nike-flex-experience-run-12",
+    "name": "Nike Flex Experience Run 12",
+    "brand": "Nike",
+    "price": 75,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "minimal",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 26,
+    "drop": 6,
+    "weight_mens": 8.5,
+    "weight_womens": 7.2,
+    "description": "A low, flexible budget shoe with grooves cut across the sole so it bends with the foot. RunRepeat measured a 26 mm heel and a 6 mm drop, among the lowest in Nike's road range. It suits short runs, walking and gym use more than regular training mileage.",
+    "pros": [
+      "Flexible, close-to-the-ground feel",
+      "Light for a budget shoe",
+      "Low price at $75"
+    ],
+    "cons": [
+      "Thin cushioning for longer runs",
+      "Last updated in 2023"
+    ],
+    "popularity": 10,
+    "release_year": 2023,
+    "release_date": "2023-12-01",
+    "product_url": null
+  },
+  {
     "item_key": "nike-interact-run",
     "name": "Nike Interact Run",
     "brand": "Nike",
@@ -10797,6 +11270,49 @@
     "product_url": null
   },
   {
+    "item_key": "nike-quest-7",
+    "name": "Nike Quest 7",
+    "brand": "Nike",
+    "price": 85,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 29,
+    "drop": 10,
+    "weight_mens": 9.9,
+    "weight_womens": 7.9,
+    "description": "The seventh Quest is Nike's $85 budget road shoe, now on Cushlon 3.0 foam with more room in the forefoot than the Quest 6. RunRepeat measured a 29 mm heel, low for a modern trainer. It suits new runners, walk-run plans and short easy runs.",
+    "pros": [
+      "Low price at $85",
+      "Roomier forefoot than the Quest 6",
+      "Reflective details for low light"
+    ],
+    "cons": [
+      "Low stack for long runs",
+      "Basic rubber outsole"
+    ],
+    "popularity": 30,
+    "release_year": 2026,
+    "release_date": "2026-01-01",
+    "product_url": null
+  },
+  {
     "item_key": "nike-revolution-7",
     "name": "Nike Revolution 7",
     "brand": "Nike",
@@ -10880,6 +11396,92 @@
     "popularity": 34,
     "release_year": 2025,
     "release_date": "2025-05-01",
+    "product_url": null
+  },
+  {
+    "item_key": "nike-run-defy",
+    "name": "Nike Run Defy",
+    "brand": "Nike",
+    "price": 65,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "minimal",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 33,
+    "drop": 10,
+    "weight_mens": 9.9,
+    "weight_womens": 8.2,
+    "description": "Nike's $65 entry-level road shoe, with a foam midsole, a mesh upper and a waffle-pattern rubber outsole. RTINGS measured a 33 mm heel and a 10 mm drop and found it firm and stable but lifeless underfoot. It suits walking, gym classes and short casual runs.",
+    "pros": [
+      "Low price at $65",
+      "Lighter than the Downshifter 14 in RTINGS' test",
+      "Firm, stable platform"
+    ],
+    "cons": [
+      "Harsh over longer distances",
+      "Reviewers say it runs small"
+    ],
+    "popularity": 15,
+    "release_year": 2025,
+    "release_date": "2025-04-01",
+    "product_url": null
+  },
+  {
+    "item_key": "nike-run-swift-3",
+    "name": "Nike Run Swift 3",
+    "brand": "Nike",
+    "price": 85,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 33,
+    "drop": 10,
+    "weight_mens": 10.8,
+    "weight_womens": 8.5,
+    "description": "An $85 entry-level Nike trainer with a taller foam midsole than the Run Swift 2 and a rubber outsole. RTINGS measured a 33 mm heel and a 10 mm drop and found the platform stable but the ride firm, with little rebound on longer or faster runs. It suits short easy runs, gym sessions and everyday wear.",
+    "pros": [
+      "Low price at $85",
+      "Stable, secure platform",
+      "Works for runs, walks and the gym"
+    ],
+    "cons": [
+      "Heavy at 10.8 oz (men's US 10)",
+      "Firm foam with little protection on long runs"
+    ],
+    "popularity": 40,
+    "release_year": 2023,
+    "release_date": "2023-02-01",
     "product_url": null
   },
   {
@@ -12020,6 +12622,50 @@
     "popularity": 15,
     "release_year": 2026,
     "release_date": "2026-08-21",
+    "product_url": null
+  },
+  {
+    "item_key": "on-cloudspark",
+    "name": "On Cloudspark",
+    "brand": "On",
+    "price": 160,
+    "usage_types": [
+      "daily_trainer",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "narrow",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 35,
+    "drop": 8,
+    "weight_mens": null,
+    "weight_womens": 8,
+    "description": "On's road shoe for tempo runs and shorter fast efforts, with a nylon Speedboard in the midsole and a rockered sole that speeds up the toe-off. On lists an 8 mm drop, and RunRepeat measured a 35 mm heel. It runs narrow and short, so try a half size up.",
+    "pros": [
+      "Snappy toe-off from the nylon Speedboard",
+      "Stable platform",
+      "Breathable upper"
+    ],
+    "cons": [
+      "Runs narrow and short",
+      "Thin outsole rubber",
+      "Best kept to runs under an hour"
+    ],
+    "popularity": 5,
+    "release_year": 2024,
+    "release_date": "2024-02-01",
     "product_url": null
   },
   {
@@ -13729,6 +14375,49 @@
     "popularity": 0,
     "release_year": 2024,
     "release_date": "2024-11-01",
+    "product_url": null
+  },
+  {
+    "item_key": "saucony-cohesion-19",
+    "name": "Saucony Cohesion 19",
+    "brand": "Saucony",
+    "price": 80,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 35,
+    "drop": 10,
+    "weight_mens": 8.6,
+    "weight_womens": 7.7,
+    "description": "The Cohesion 19 is Saucony's $80 neutral trainer for new runners and easy miles. This version moves to a reformulated VersaRun foam that Saucony says adds cushion and rebound, on a 10 mm drop. Lab testers found it stable with a smooth heel rocker, but flat over longer runs.",
+    "pros": [
+      "$80 list price",
+      "Stable platform with a smooth heel rocker",
+      "Breathable upper"
+    ],
+    "cons": [
+      "Little energy return",
+      "Thin forefoot cushioning for long runs"
+    ],
+    "popularity": 25,
+    "release_year": 2026,
+    "release_date": "2026-06-01",
     "product_url": null
   },
   {

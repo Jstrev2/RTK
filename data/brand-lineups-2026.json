@@ -1,0 +1,973 @@
+{
+  "checked": "2026-12-18",
+  "note": "Each brand's current US road running lineup (trainers, max cushion, stability, uptempo, racers, budget road shoes; no trail, spikes, walking, lifestyle, waterproof, wide or colorway editions). One entry per model line: the newest version a US retailer sells today. npm run check:tools fails if any item_key is not an active shoe. Update when a brand releases a new version (the weekly shoe routine adds the row; add its key here).",
+  "not_listed": [
+    {
+      "name": "ASICS GEL-Contend 10",
+      "why": "Sold in the US, but ASICS publishes no stack height or release date; add once a retailer spec table has them."
+    },
+    {
+      "name": "ASICS Jolt 5",
+      "why": "Sold at asics.com only, with no stack, women's weight or release date published."
+    }
+  ],
+  "brands": {
+    "Nike": [
+      {
+        "model": "Pegasus",
+        "current": "Nike Pegasus 42",
+        "item_key": "nike-pegasus-42"
+      },
+      {
+        "model": "Pegasus Plus",
+        "current": "Nike Pegasus Plus 2",
+        "item_key": "nike-pegasus-plus-2"
+      },
+      {
+        "model": "Pegasus Premium",
+        "current": "Nike Pegasus Premium",
+        "item_key": "nike-pegasus-premium"
+      },
+      {
+        "model": "Vomero",
+        "current": "Nike Vomero 18",
+        "item_key": "nike-vomero-18"
+      },
+      {
+        "model": "Vomero Plus",
+        "current": "Nike Vomero Plus",
+        "item_key": "nike-vomero-plus"
+      },
+      {
+        "model": "Vomero Premium",
+        "current": "Nike Vomero Premium",
+        "item_key": "nike-vomero-premium"
+      },
+      {
+        "model": "Structure",
+        "current": "Nike Structure 26",
+        "item_key": "nike-structure-26"
+      },
+      {
+        "model": "Structure Plus",
+        "current": "Nike Structure Plus",
+        "item_key": "nike-structure-plus"
+      },
+      {
+        "model": "Winflo",
+        "current": "Nike Winflo 12",
+        "item_key": "nike-winflo-12"
+      },
+      {
+        "model": "Zoom Fly",
+        "current": "Nike Zoom Fly 6",
+        "item_key": "nike-zoom-fly-6"
+      },
+      {
+        "model": "Streakfly",
+        "current": "Nike Streakfly 2",
+        "item_key": "nike-streakfly-2"
+      },
+      {
+        "model": "Vaporfly",
+        "current": "Nike Vaporfly 4",
+        "item_key": "nike-vaporfly-4"
+      },
+      {
+        "model": "Alphafly",
+        "current": "Nike Alphafly 4",
+        "item_key": "nike-alphafly-4"
+      },
+      {
+        "model": "Revolution",
+        "current": "Nike Revolution 8",
+        "item_key": "nike-revolution-8"
+      },
+      {
+        "model": "Downshifter",
+        "current": "Nike Downshifter 14",
+        "item_key": "nike-downshifter-14"
+      },
+      {
+        "model": "Journey Run",
+        "current": "Nike Journey Run",
+        "item_key": "nike-journey-run"
+      },
+      {
+        "model": "Interact Run",
+        "current": "Nike Interact Run",
+        "item_key": "nike-interact-run"
+      },
+      {
+        "model": "Quest",
+        "current": "Nike Quest 7",
+        "item_key": "nike-quest-7"
+      },
+      {
+        "model": "Run Swift",
+        "current": "Nike Run Swift 3",
+        "item_key": "nike-run-swift-3"
+      },
+      {
+        "model": "Run Defy",
+        "current": "Nike Run Defy",
+        "item_key": "nike-run-defy"
+      },
+      {
+        "model": "Flex Experience Run",
+        "current": "Nike Flex Experience Run 12",
+        "item_key": "nike-flex-experience-run-12"
+      }
+    ],
+    "Brooks": [
+      {
+        "model": "Ghost",
+        "current": "Brooks Ghost 18",
+        "item_key": "brooks-ghost-18"
+      },
+      {
+        "model": "Ghost Max",
+        "current": "Brooks Ghost Max 4",
+        "item_key": "brooks-ghost-max-4"
+      },
+      {
+        "model": "Ghost AMP",
+        "current": "Brooks Ghost AMP",
+        "item_key": "brooks-ghost-amp"
+      },
+      {
+        "model": "Glycerin",
+        "current": "Brooks Glycerin 23",
+        "item_key": "brooks-glycerin-23"
+      },
+      {
+        "model": "Glycerin GTS",
+        "current": "Brooks Glycerin GTS 23",
+        "item_key": "brooks-glycerin-23-gts"
+      },
+      {
+        "model": "Glycerin Max",
+        "current": "Brooks Glycerin Max 3",
+        "item_key": "brooks-glycerin-max-3"
+      },
+      {
+        "model": "Glycerin Flex",
+        "current": "Brooks Glycerin Flex",
+        "item_key": "brooks-glycerin-flex"
+      },
+      {
+        "model": "Adrenaline GTS",
+        "current": "Brooks Adrenaline GTS 26",
+        "item_key": "brooks-adrenaline-gts-26"
+      },
+      {
+        "model": "Ariel GTS (women's)",
+        "current": "Brooks Ariel GTS 26",
+        "item_key": "brooks-ariel-gts-26"
+      },
+      {
+        "model": "Beast GTS (men's)",
+        "current": "Brooks Beast GTS 26",
+        "item_key": "brooks-beast-gts-26"
+      },
+      {
+        "model": "Addiction GTS",
+        "current": "Brooks Addiction GTS 15",
+        "item_key": "brooks-addiction-gts-15"
+      },
+      {
+        "model": "Launch",
+        "current": "Brooks Launch 12",
+        "item_key": "brooks-launch-12"
+      },
+      {
+        "model": "Revel",
+        "current": "Brooks Revel 9",
+        "item_key": "brooks-revel-9"
+      },
+      {
+        "model": "Revel Max",
+        "current": "Brooks Revel Max 2",
+        "item_key": "brooks-revel-max-2"
+      },
+      {
+        "model": "Hyperion",
+        "current": "Brooks Hyperion 3",
+        "item_key": "brooks-hyperion-3"
+      },
+      {
+        "model": "Hyperion Max",
+        "current": "Brooks Hyperion Max 4",
+        "item_key": "brooks-hyperion-max-4"
+      },
+      {
+        "model": "Hyperion Elite",
+        "current": "Brooks Hyperion Elite 6",
+        "item_key": "brooks-hyperion-elite-6"
+      },
+      {
+        "model": "Trace (budget)",
+        "current": "Brooks Trace 4",
+        "item_key": "brooks-trace-4"
+      },
+      {
+        "model": "Anthem (budget)",
+        "current": "Brooks Anthem 8",
+        "item_key": "brooks-anthem-8"
+      }
+    ],
+    "Hoka": [
+      {
+        "model": "Clifton",
+        "current": "Hoka Clifton 11",
+        "item_key": "hoka-clifton-11"
+      },
+      {
+        "model": "Clifton Pro",
+        "current": "Hoka Clifton Pro",
+        "item_key": "hoka-clifton-pro"
+      },
+      {
+        "model": "Bondi",
+        "current": "Hoka Bondi 9",
+        "item_key": "hoka-bondi-9"
+      },
+      {
+        "model": "Arahi",
+        "current": "Hoka Arahi 9",
+        "item_key": "hoka-arahi-9"
+      },
+      {
+        "model": "Gaviota",
+        "current": "Hoka Gaviota 6",
+        "item_key": "hoka-gaviota-6"
+      },
+      {
+        "model": "Mach",
+        "current": "Hoka Mach 7",
+        "item_key": "hoka-mach-7"
+      },
+      {
+        "model": "Mach X",
+        "current": "Hoka Mach X 3",
+        "item_key": "hoka-mach-x-3"
+      },
+      {
+        "model": "Rincon",
+        "current": "Hoka Rincon 5",
+        "item_key": "hoka-rincon-5"
+      },
+      {
+        "model": "Skyflow",
+        "current": "Hoka Skyflow",
+        "item_key": "hoka-skyflow"
+      },
+      {
+        "model": "Skyward X",
+        "current": "Hoka Skyward X 2",
+        "item_key": "hoka-skyward-x-2"
+      },
+      {
+        "model": "Kawana",
+        "current": "Hoka Kawana 3",
+        "item_key": "hoka-kawana-3"
+      },
+      {
+        "model": "Rocket X",
+        "current": "Hoka Rocket X 3",
+        "item_key": "hoka-rocket-x-3"
+      },
+      {
+        "model": "Cielo X1",
+        "current": "Hoka Cielo X1 3.0",
+        "item_key": "hoka-cielo-x1-3-0"
+      }
+    ],
+    "ASICS": [
+      {
+        "model": "Novablast",
+        "current": "ASICS Novablast 6",
+        "item_key": "asics-novablast-6"
+      },
+      {
+        "model": "Gel-Nimbus",
+        "current": "ASICS Gel-Nimbus 29",
+        "item_key": "asics-gel-nimbus-29"
+      },
+      {
+        "model": "Gel-Cumulus",
+        "current": "ASICS Gel-Cumulus 28",
+        "item_key": "asics-gel-cumulus-28"
+      },
+      {
+        "model": "Gel-Kayano",
+        "current": "ASICS Gel-Kayano 33",
+        "item_key": "asics-gel-kayano-33"
+      },
+      {
+        "model": "GT-2000",
+        "current": "ASICS GT-2000 15",
+        "item_key": "asics-gt-2000-15"
+      },
+      {
+        "model": "GT-1000",
+        "current": "ASICS GT-1000 15",
+        "item_key": "asics-gt-1000-15"
+      },
+      {
+        "model": "GT-4000",
+        "current": "ASICS GT-4000 5",
+        "item_key": "asics-gt-4000-5"
+      },
+      {
+        "model": "Superblast",
+        "current": "ASICS Superblast 3",
+        "item_key": "asics-superblast-3"
+      },
+      {
+        "model": "Megablast",
+        "current": "ASICS Megablast",
+        "item_key": "asics-megablast"
+      },
+      {
+        "model": "Sonicblast",
+        "current": "ASICS Sonicblast 2",
+        "item_key": "asics-sonicblast-2"
+      },
+      {
+        "model": "Magic Speed",
+        "current": "ASICS Magic Speed 5",
+        "item_key": "asics-magic-speed-5"
+      },
+      {
+        "model": "Metaspeed Sky",
+        "current": "ASICS Metaspeed Sky Tokyo",
+        "item_key": "asics-metaspeed-sky-tokyo"
+      },
+      {
+        "model": "Metaspeed Edge",
+        "current": "ASICS Metaspeed Edge Tokyo",
+        "item_key": "asics-metaspeed-edge-tokyo"
+      },
+      {
+        "model": "Metaspeed Ray",
+        "current": "ASICS Metaspeed Ray",
+        "item_key": "asics-metaspeed-ray"
+      },
+      {
+        "model": "Gel-Slowcush",
+        "current": "ASICS GEL-Slowcush",
+        "item_key": "asics-gel-slowcush"
+      },
+      {
+        "model": "GlideRide Max",
+        "current": "ASICS GlideRide Max 2",
+        "item_key": "asics-glideride-max-2"
+      },
+      {
+        "model": "Dynablast",
+        "current": "ASICS Dynablast 6",
+        "item_key": "asics-dynablast-6"
+      },
+      {
+        "model": "S4+ Yogiri",
+        "current": "ASICS S4+ Yogiri",
+        "item_key": "asics-s4-yogiri"
+      },
+      {
+        "model": "Yogiri Speed",
+        "current": "ASICS Yogiri Speed",
+        "item_key": "asics-yogiri-speed"
+      },
+      {
+        "model": "Bloomstride (women's)",
+        "current": "ASICS Bloomstride",
+        "item_key": "asics-bloomstride"
+      },
+      {
+        "model": "Hyper Speed",
+        "current": "ASICS Hyper Speed 6",
+        "item_key": "asics-hyper-speed-6"
+      },
+      {
+        "model": "Gel-Pulse",
+        "current": "ASICS Gel-Pulse 17",
+        "item_key": "asics-gel-pulse-17"
+      },
+      {
+        "model": "Gel-Excite",
+        "current": "ASICS Gel-Excite 11",
+        "item_key": "asics-gel-excite-11"
+      },
+      {
+        "model": "Noosa Tri",
+        "current": "ASICS Noosa Tri 16",
+        "item_key": "asics-noosa-tri-16"
+      },
+      {
+        "model": "Gel-Kinsei Max",
+        "current": "ASICS GEL-Kinsei Max",
+        "item_key": "asics-gel-kinsei-max"
+      },
+      {
+        "model": "Versablast",
+        "current": "ASICS Versablast 4",
+        "item_key": "asics-versablast-4"
+      }
+    ],
+    "Saucony": [
+      {
+        "model": "Ride",
+        "current": "Saucony Ride 19",
+        "item_key": "saucony-ride-19"
+      },
+      {
+        "model": "Triumph",
+        "current": "Saucony Triumph 24",
+        "item_key": "saucony-triumph-24"
+      },
+      {
+        "model": "Guide",
+        "current": "Saucony Guide 19",
+        "item_key": "saucony-guide-19"
+      },
+      {
+        "model": "Hurricane",
+        "current": "Saucony Hurricane 26",
+        "item_key": "saucony-hurricane-26"
+      },
+      {
+        "model": "Echelon",
+        "current": "Saucony Echelon 11",
+        "item_key": "saucony-echelon-11"
+      },
+      {
+        "model": "Omni ST",
+        "current": "Saucony Omni ST 23",
+        "item_key": "saucony-omni-st-23"
+      },
+      {
+        "model": "Kinvara",
+        "current": "Saucony Kinvara 16",
+        "item_key": "saucony-kinvara-16"
+      },
+      {
+        "model": "Endorphin Azura",
+        "current": "Saucony Endorphin Azura",
+        "item_key": "saucony-endorphin-azura"
+      },
+      {
+        "model": "Endorphin Speed",
+        "current": "Saucony Endorphin Speed 6",
+        "item_key": "saucony-endorphin-speed-6"
+      },
+      {
+        "model": "Endorphin Pro",
+        "current": "Saucony Endorphin Pro 5",
+        "item_key": "saucony-endorphin-pro-5"
+      },
+      {
+        "model": "Endorphin Elite",
+        "current": "Saucony Endorphin Elite 3",
+        "item_key": "saucony-endorphin-elite-3"
+      },
+      {
+        "model": "Paramount Max",
+        "current": "Saucony Paramount Max",
+        "item_key": "saucony-paramount-max"
+      },
+      {
+        "model": "Procyon Max",
+        "current": "Saucony Procyon Max",
+        "item_key": "saucony-procyon-max"
+      },
+      {
+        "model": "Cohesion (budget)",
+        "current": "Saucony Cohesion 19",
+        "item_key": "saucony-cohesion-19"
+      }
+    ],
+    "New Balance": [
+      {
+        "model": "Fresh Foam X 1080",
+        "current": "New Balance Fresh Foam X 1080 v15",
+        "item_key": "new-balance-fresh-foam-x-1080-v15"
+      },
+      {
+        "model": "Fresh Foam X More",
+        "current": "New Balance Fresh Foam X More v6",
+        "item_key": "new-balance-fresh-foam-x-more-v6"
+      },
+      {
+        "model": "Fresh Foam X 880",
+        "current": "New Balance Fresh Foam X 880 v15",
+        "item_key": "new-balance-fresh-foam-x-880-v15"
+      },
+      {
+        "model": "Fresh Foam X 860",
+        "current": "New Balance Fresh Foam X 860 v15",
+        "item_key": "new-balance-fresh-foam-x-860-v15"
+      },
+      {
+        "model": "Fresh Foam X Vongo",
+        "current": "New Balance Fresh Foam X Vongo v6",
+        "item_key": "new-balance-fresh-foam-x-vongo-v6"
+      },
+      {
+        "model": "Fresh Foam X Balos",
+        "current": "New Balance Fresh Foam X Balos",
+        "item_key": "new-balance-fresh-foam-x-balos"
+      },
+      {
+        "model": "FuelCell Rebel",
+        "current": "New Balance FuelCell Rebel v5",
+        "item_key": "new-balance-fuelcell-rebel-v5"
+      },
+      {
+        "model": "FuelCell Propel",
+        "current": "New Balance FuelCell Propel v5",
+        "item_key": "new-balance-fuelcell-propel-v5"
+      },
+      {
+        "model": "FuelCell SuperComp Elite",
+        "current": "New Balance SC Elite 6 (SuperComp Elite v6)",
+        "item_key": "new-balance-sc-elite-6"
+      },
+      {
+        "model": "FuelCell SuperComp Rebel",
+        "current": "New Balance SC Rebel v1 (SuperComp Rebel)",
+        "item_key": "new-balance-sc-rebel-v1"
+      },
+      {
+        "model": "FuelCell SuperComp Trainer",
+        "current": "New Balance SC Trainer v3",
+        "item_key": "new-balance-sc-trainer-v3"
+      },
+      {
+        "model": "FuelCell SuperComp Pacer",
+        "current": "New Balance SC Pacer v2",
+        "item_key": "new-balance-sc-pacer-v2"
+      },
+      {
+        "model": "Ellipse",
+        "current": "New Balance Ellipse",
+        "item_key": "new-balance-ellipse"
+      },
+      {
+        "model": "Fresh Foam 680",
+        "current": "New Balance Fresh Foam 680 v9",
+        "item_key": "new-balance-fresh-foam-680-v9"
+      },
+      {
+        "model": "Fresh Foam Arishi",
+        "current": "New Balance Fresh Foam Arishi v4",
+        "item_key": "new-balance-fresh-foam-arishi-v4"
+      },
+      {
+        "model": "Fresh Foam X Kaiha Road",
+        "current": "New Balance Fresh Foam X Kaiha Road v2",
+        "item_key": "new-balance-fresh-foam-x-kaiha-road-v2"
+      }
+    ],
+    "Adidas": [
+      {
+        "model": "Adizero Adios Pro",
+        "current": "Adidas Adizero Adios Pro 5",
+        "item_key": "adidas-adizero-adios-pro-5"
+      },
+      {
+        "model": "Adizero Adios Pro Evo",
+        "current": "Adidas Adizero Adios Pro Evo 3",
+        "item_key": "adidas-adizero-adios-pro-evo-3"
+      },
+      {
+        "model": "Adizero Evo SL",
+        "current": "Adidas Adizero Evo SL 2",
+        "item_key": "adidas-adizero-evo-sl-2"
+      },
+      {
+        "model": "Adizero Evo SL Woven",
+        "current": "Adidas Adizero Evo SL Woven",
+        "item_key": "adidas-adizero-evo-sl-woven"
+      },
+      {
+        "model": "Adizero Evo SL Exo",
+        "current": "Adidas Adizero Evo SL Exo",
+        "item_key": "adidas-adizero-evo-sl-exo"
+      },
+      {
+        "model": "Adizero Boston",
+        "current": "Adidas Adizero Boston 13",
+        "item_key": "adidas-adizero-boston-13"
+      },
+      {
+        "model": "Adizero Adios",
+        "current": "Adidas Adizero Adios 9",
+        "item_key": "adidas-adizero-adios-9"
+      },
+      {
+        "model": "Adizero Takumi Sen",
+        "current": "Adidas Adizero Takumi Sen 11",
+        "item_key": "adidas-adizero-takumi-sen-11"
+      },
+      {
+        "model": "Adizero Prime X Strung",
+        "current": "Adidas Adizero Prime X 3 Strung",
+        "item_key": "adidas-adizero-prime-x-3-strung"
+      },
+      {
+        "model": "Adizero Prime X Evo",
+        "current": "Adidas Adizero Prime X Evo",
+        "item_key": "adidas-adizero-prime-x-evo"
+      },
+      {
+        "model": "Adizero SL",
+        "current": "Adidas Adizero SL2",
+        "item_key": "adidas-adizero-sl2"
+      },
+      {
+        "model": "Hyperboost Edge",
+        "current": "Adidas Hyperboost Edge",
+        "item_key": "adidas-hyperboost-edge"
+      },
+      {
+        "model": "Hyperboost Run",
+        "current": "Adidas Hyperboost Run",
+        "item_key": "adidas-hyperboost-run"
+      },
+      {
+        "model": "Supernova Rise",
+        "current": "Adidas Supernova Rise 3",
+        "item_key": "adidas-supernova-rise-3"
+      },
+      {
+        "model": "Supernova Prima",
+        "current": "Adidas Supernova Prima 2",
+        "item_key": "adidas-supernova-prima-2"
+      },
+      {
+        "model": "Supernova Solution",
+        "current": "Adidas Supernova Solution 3",
+        "item_key": "adidas-supernova-solution-3"
+      },
+      {
+        "model": "Supernova Stride",
+        "current": "Adidas Supernova Stride",
+        "item_key": "adidas-supernova-stride"
+      },
+      {
+        "model": "Adistar",
+        "current": "Adidas Adistar 4",
+        "item_key": "adidas-adistar-4"
+      },
+      {
+        "model": "Ultraboost",
+        "current": "Adidas Ultraboost 5",
+        "item_key": "adidas-ultraboost-5"
+      },
+      {
+        "model": "Ultraboost 5X",
+        "current": "Adidas Ultraboost 5X",
+        "item_key": "adidas-ultraboost-5x"
+      },
+      {
+        "model": "Duramo Speed",
+        "current": "Adidas Duramo Speed 2",
+        "item_key": "adidas-duramo-speed-2"
+      },
+      {
+        "model": "Zenboost",
+        "current": "Adidas Zenboost",
+        "item_key": "adidas-zenboost"
+      },
+      {
+        "model": "Response",
+        "current": "Adidas Response 2",
+        "item_key": "adidas-response-2"
+      },
+      {
+        "model": "Galaxy",
+        "current": "Adidas Galaxy 8",
+        "item_key": "adidas-galaxy-8"
+      }
+    ],
+    "On": [
+      {
+        "model": "Cloudmonster",
+        "current": "On Cloudmonster 3",
+        "item_key": "on-cloudmonster-3"
+      },
+      {
+        "model": "Cloudmonster Hyper",
+        "current": "On Cloudmonster 3 Hyper",
+        "item_key": "on-cloudmonster-3-hyper"
+      },
+      {
+        "model": "Cloudmonster Hyper LightSpray",
+        "current": "On Cloudmonster 3 Hyper LightSpray",
+        "item_key": "on-cloudmonster-3-hyper-lightspray"
+      },
+      {
+        "model": "Cloudsurfer",
+        "current": "On Cloudsurfer 3",
+        "item_key": "on-cloudsurfer-3"
+      },
+      {
+        "model": "Cloudsurfer Max",
+        "current": "On Cloudsurfer Max",
+        "item_key": "on-cloudsurfer-max"
+      },
+      {
+        "model": "Cloudsurfer Next",
+        "current": "On Cloudsurfer Next",
+        "item_key": "on-cloudsurfer-next"
+      },
+      {
+        "model": "Cloudrunner",
+        "current": "On Cloudrunner 3",
+        "item_key": "on-cloudrunner-3"
+      },
+      {
+        "model": "Cloudrunner Max",
+        "current": "On Cloudrunner 3 Max",
+        "item_key": "on-cloudrunner-3-max"
+      },
+      {
+        "model": "Cloudflow",
+        "current": "On Cloudflow 5",
+        "item_key": "on-cloudflow-5"
+      },
+      {
+        "model": "Cloudswift",
+        "current": "On Cloudswift 4",
+        "item_key": "on-cloudswift-4"
+      },
+      {
+        "model": "Cloudstratus",
+        "current": "On Cloudstratus 3",
+        "item_key": "on-cloudstratus-3"
+      },
+      {
+        "model": "Cloudeclipse",
+        "current": "On Cloudeclipse",
+        "item_key": "on-cloudeclipse"
+      },
+      {
+        "model": "Cloudboom Strike",
+        "current": "On Cloudboom Strike 2",
+        "item_key": "on-cloudboom-strike-2"
+      },
+      {
+        "model": "Cloudboom Strike LightSpray",
+        "current": "On Cloudboom Strike 2 LightSpray",
+        "item_key": "on-cloudboom-strike-2-lightspray"
+      },
+      {
+        "model": "Cloudboom Max",
+        "current": "On Cloudboom Max",
+        "item_key": "on-cloudboom-max"
+      },
+      {
+        "model": "Cloudboom Volt",
+        "current": "On Cloudboom Volt",
+        "item_key": "on-cloudboom-volt"
+      },
+      {
+        "model": "Cloudspark",
+        "current": "On Cloudspark",
+        "item_key": "on-cloudspark"
+      }
+    ],
+    "Puma": [
+      {
+        "model": "Deviate Nitro",
+        "current": "Puma Deviate Nitro 4",
+        "item_key": "puma-deviate-nitro-4"
+      },
+      {
+        "model": "Deviate Nitro Elite",
+        "current": "Puma Deviate Nitro Elite 4",
+        "item_key": "puma-deviate-nitro-elite-4"
+      },
+      {
+        "model": "Deviate Pure Nitro",
+        "current": "Puma Deviate Pure Nitro",
+        "item_key": "puma-deviate-pure-nitro"
+      },
+      {
+        "model": "Fast-R Nitro Elite",
+        "current": "Puma Fast-R Nitro Elite 3",
+        "item_key": "puma-fast-r-nitro-elite-3"
+      },
+      {
+        "model": "Fast-FWD Nitro Elite",
+        "current": "Puma Fast-FWD Nitro Elite 2",
+        "item_key": "puma-fast-fwd-nitro-elite-2"
+      },
+      {
+        "model": "Fast-RB Nitro Elite",
+        "current": "Puma Fast-RB Nitro Elite 2",
+        "item_key": "puma-fast-rb-nitro-elite-2"
+      },
+      {
+        "model": "MagMax Nitro",
+        "current": "Puma MagMax Nitro 2",
+        "item_key": "puma-magmax-nitro-2"
+      },
+      {
+        "model": "Magnify Nitro",
+        "current": "Puma Magnify Nitro 3",
+        "item_key": "puma-magnify-nitro-3"
+      },
+      {
+        "model": "Velocity Nitro",
+        "current": "Puma Velocity Nitro 5",
+        "item_key": "puma-velocity-nitro-5"
+      },
+      {
+        "model": "ForeverRun Nitro",
+        "current": "Puma ForeverRun Nitro 3",
+        "item_key": "puma-foreverrun-nitro-3"
+      }
+    ],
+    "Altra": [
+      {
+        "model": "Torin",
+        "current": "Altra Torin 9",
+        "item_key": "altra-torin-9"
+      },
+      {
+        "model": "Torin ST",
+        "current": "Altra Torin ST",
+        "item_key": "altra-torin-st"
+      },
+      {
+        "model": "Escalante",
+        "current": "Altra Escalante 5",
+        "item_key": "altra-escalante-5"
+      },
+      {
+        "model": "Experience Flow",
+        "current": "Altra Experience Flow 3",
+        "item_key": "altra-experience-flow-3"
+      },
+      {
+        "model": "Experience Flow ST",
+        "current": "Altra Experience Flow ST",
+        "item_key": "altra-experience-flow-st"
+      },
+      {
+        "model": "Experience Form",
+        "current": "Altra Experience Form",
+        "item_key": "altra-experience-form"
+      },
+      {
+        "model": "FWD Via",
+        "current": "Altra FWD VIA 2",
+        "item_key": "altra-fwd-via-2"
+      },
+      {
+        "model": "Paradigm",
+        "current": "Altra Paradigm 8",
+        "item_key": "altra-paradigm-8"
+      },
+      {
+        "model": "Vanish Carbon",
+        "current": "Altra Vanish Carbon 3",
+        "item_key": "altra-vanish-carbon-3"
+      },
+      {
+        "model": "Vanish Tempo",
+        "current": "Altra Vanish Tempo 2",
+        "item_key": "altra-vanish-tempo-2"
+      },
+      {
+        "model": "Vanish Pulse",
+        "current": "Altra Vanish Pulse",
+        "item_key": "altra-vanish-pulse"
+      }
+    ],
+    "Mizuno": [
+      {
+        "model": "Wave Rider",
+        "current": "Mizuno Wave Rider 30",
+        "item_key": "mizuno-wave-rider-30"
+      },
+      {
+        "model": "Wave Inspire",
+        "current": "Mizuno Wave Inspire 23",
+        "item_key": "mizuno-wave-inspire-23"
+      },
+      {
+        "model": "Wave Sky",
+        "current": "Mizuno Wave Sky 9",
+        "item_key": "mizuno-wave-sky-9"
+      },
+      {
+        "model": "Sky Prime",
+        "current": "Mizuno Sky Prime",
+        "item_key": "mizuno-wave-sky-prime"
+      },
+      {
+        "model": "Wave Horizon",
+        "current": "Mizuno Wave Horizon 9",
+        "item_key": "mizuno-wave-horizon-9"
+      },
+      {
+        "model": "Neo Vista",
+        "current": "Mizuno Neo Vista 3",
+        "item_key": "mizuno-neo-vista-3"
+      },
+      {
+        "model": "Neo Zen",
+        "current": "Mizuno Neo Zen 2",
+        "item_key": "mizuno-neo-zen-2"
+      },
+      {
+        "model": "Wave Rebellion Flash",
+        "current": "Mizuno Wave Rebellion Flash 3",
+        "item_key": "mizuno-wave-rebellion-flash-3"
+      },
+      {
+        "model": "Wave Rebellion Pro",
+        "current": "Mizuno Wave Rebellion Pro 3",
+        "item_key": "mizuno-wave-rebellion-pro-3"
+      },
+      {
+        "model": "Hyperwarp Elite",
+        "current": "Mizuno Hyperwarp Elite 2",
+        "item_key": "mizuno-hyperwarp-elite-2"
+      },
+      {
+        "model": "Hyperwarp Pure",
+        "current": "Mizuno Hyperwarp Pure 2",
+        "item_key": "mizuno-hyperwarp-pure-2"
+      },
+      {
+        "model": "Hyperwarp Pro",
+        "current": "Mizuno Hyperwarp Pro",
+        "item_key": "mizuno-hyperwarp-pro"
+      },
+      {
+        "model": "Hyperwarp Pacer",
+        "current": "Mizuno Hyperwarp Pacer",
+        "item_key": "mizuno-hyperwarp-pacer"
+      },
+      {
+        "model": "Hyperwarp Racer",
+        "current": "Mizuno Hyperwarp Racer",
+        "item_key": "mizuno-hyperwarp-racer"
+      },
+      {
+        "model": "Wave Prophecy",
+        "current": "Mizuno Wave Prophecy 16",
+        "item_key": "mizuno-wave-prophecy-16"
+      },
+      {
+        "model": "Wave Creation",
+        "current": "Mizuno Wave Creation 25 SSW",
+        "item_key": "mizuno-wave-creation-25-ssw"
+      }
+    ]
+  }
+}
