@@ -76,7 +76,7 @@ export async function GET(request: Request) {
     if (!dryRun && catalog.ok && catalog.reranked.length) {
       revalidateTag("shoes");
       revalidatePath("/shoes", "page");
-      revalidatePath("/");
+      revalidatePath("/", "page"); // "page": a bare "/" would purge every page
     }
     const touched = [...new Set([...synced, ...pictured])];
     let indexNow: Awaited<ReturnType<typeof submitToIndexNow>> | null = null;
