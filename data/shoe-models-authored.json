@@ -1,5 +1,48 @@
 [
   {
+    "item_key": "adidas-adistar-4",
+    "name": "Adidas Adistar 4",
+    "brand": "Adidas",
+    "price": 140,
+    "usage_types": [
+      "daily_trainer",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "mild",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 40,
+    "drop": 5,
+    "weight_mens": 9.4,
+    "weight_womens": null,
+    "description": "A cushioned daily trainer with a 40 mm heel and a 5 mm drop for men, 6 mm for women. Running Shoes Guru lists 9.4 oz. It costs $140 and suits runners who want a stable, durable shoe for easy miles.",
+    "pros": [
+      "Durable build",
+      "Stable for its cushion"
+    ],
+    "cons": [
+      "Poor breathability",
+      "Stiff for a daily trainer"
+    ],
+    "popularity": 55,
+    "release_year": 2025,
+    "release_date": "2025-05-01",
+    "product_url": null
+  },
+  {
     "item_key": "adidas-adizero-adios-9",
     "name": "Adidas Adizero Adios 9",
     "brand": "Adidas",
@@ -344,6 +387,50 @@
     "popularity": 84,
     "release_year": 2026,
     "release_date": "2026-12-01",
+    "product_url": null
+  },
+  {
+    "item_key": "adidas-adizero-evo-sl-exo",
+    "name": "Adidas Adizero Evo SL Exo",
+    "brand": "Adidas",
+    "price": 150,
+    "usage_types": [
+      "daily_trainer",
+      "speed_work",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 39,
+    "drop": 7,
+    "weight_mens": 7.8,
+    "weight_womens": 6.7,
+    "description": "The Evo SL Exo is the Evo SL with synthetic overlays on the upper for more lockdown. Holabird lists a 7 mm drop and a 7.8 oz men's weight. The price stays at $150. It suits runners who found the original Evo SL upper too loose.",
+    "pros": [
+      "Better lockdown than the original Evo SL",
+      "Light for a 39 mm trainer"
+    ],
+    "cons": [
+      "Firmer, less cushioned feel than softer trainers",
+      "Stack is carried over from the Evo SL"
+    ],
+    "popularity": 74,
+    "release_year": 2026,
+    "release_date": "2026-04-01",
     "product_url": null
   },
   {
@@ -2146,6 +2233,49 @@
     "product_url": null
   },
   {
+    "item_key": "asics-bloomstride",
+    "name": "ASICS Bloomstride",
+    "brand": "ASICS",
+    "price": 150,
+    "usage_types": [
+      "daily_trainer",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 37,
+    "drop": 6,
+    "weight_mens": null,
+    "weight_womens": 7.4,
+    "description": "A women's-only neutral trainer built on a women's last, with FF LUXE foam and a recycled polyester upper. It weighs 7.4 oz with a 6 mm drop. It suits women who want a light shoe for daily runs and tempo work.",
+    "pros": [
+      "Women-specific last",
+      "Light at 7.4 oz"
+    ],
+    "cons": [
+      "Sold in women's sizes only",
+      "Stack height is a retailer figure, not ASICS's"
+    ],
+    "popularity": 62,
+    "release_year": 2026,
+    "release_date": "2026-09-01",
+    "product_url": null
+  },
+  {
     "item_key": "asics-dynablast-5",
     "name": "ASICS Dynablast 5",
     "brand": "ASICS",
@@ -3184,6 +3314,48 @@
     "popularity": 62,
     "release_year": 2025,
     "release_date": "2025-07-01",
+    "product_url": null
+  },
+  {
+    "item_key": "asics-gt-4000-5",
+    "name": "ASICS GT-4000 5",
+    "brand": "ASICS",
+    "price": 150,
+    "usage_types": [
+      "daily_trainer",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "motion_control",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "heavyweight",
+    "stack": 39,
+    "drop": 8,
+    "weight_mens": 9.8,
+    "weight_womens": 8.6,
+    "description": "The fifth GT-4000 stays ASICS's most supportive trainer, with an 8 mm drop and a men's weight of 9.8 oz. It is lighter than the 4 and costs $10 more. It suits overpronators who want firm medial support for daily miles.",
+    "pros": [
+      "Firm, dependable medial support",
+      "Lighter than the GT-4000 4"
+    ],
+    "cons": [
+      "Heavy for faster days",
+      "Overkill for neutral runners"
+    ],
+    "popularity": 64,
+    "release_year": 2026,
+    "release_date": "2026-11-14",
     "product_url": null
   },
   {
@@ -5860,6 +6032,49 @@
     "product_url": null
   },
   {
+    "item_key": "brooks-revel-max-2",
+    "name": "Brooks Revel Max 2",
+    "brand": "Brooks",
+    "price": 120,
+    "usage_types": [
+      "daily_trainer",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 36,
+    "drop": 6,
+    "weight_mens": 10.5,
+    "weight_womens": 9.5,
+    "description": "The Revel Max 2 is a budget max-cushion trainer with a 36 mm heel and a 6 mm drop. Holabird lists 10.5 oz for men and 9.5 oz for women at $120. It suits runners who want a soft shoe for easy days at a low price.",
+    "pros": [
+      "Low price for a max-cushion shoe",
+      "Soft ride for easy miles"
+    ],
+    "cons": [
+      "10.5 oz in men's sizes",
+      "Retailers list it for preorder, so stock may be limited"
+    ],
+    "popularity": 54,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
+    "product_url": null
+  },
+  {
     "item_key": "craft-atmosfar-1",
     "name": "Craft Atmosfar 1",
     "brand": "Craft",
@@ -7617,6 +7832,90 @@
     "product_url": null
   },
   {
+    "item_key": "mizuno-hyperwarp-elite-2",
+    "name": "Mizuno Hyperwarp Elite 2",
+    "brand": "Mizuno",
+    "price": 275,
+    "usage_types": [
+      "race_day"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "all",
+    "stack": 39,
+    "drop": 3,
+    "weight_mens": 5.6,
+    "weight_womens": 4.8,
+    "description": "The second Hyperwarp Elite is a carbon-plated marathon racer with a 39 mm heel and a 3 mm drop. It weighs 5.6 oz in men's size 9 and keeps the $275 price. It suits runners racing the half marathon and marathon.",
+    "pros": [
+      "5.6 oz for a 39 mm racer",
+      "Plated, bouncy ride"
+    ],
+    "cons": [
+      "$275 price",
+      "Unisex sizing complicates fit for some women"
+    ],
+    "popularity": 72,
+    "release_year": 2026,
+    "release_date": "2026-11-01",
+    "product_url": null
+  },
+  {
+    "item_key": "mizuno-hyperwarp-pacer",
+    "name": "Mizuno Hyperwarp Pacer",
+    "brand": "Mizuno",
+    "price": 160,
+    "usage_types": [
+      "speed_work",
+      "daily_trainer"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 35.5,
+    "drop": 3,
+    "weight_mens": 7.1,
+    "weight_womens": 6,
+    "description": "A lower-priced Hyperwarp for training days and workouts, with a 35.5 mm heel, a 3 mm drop and a men's weight of 7.1 oz. It costs $160, well under the racers in the line. It suits runners who want a light, quick shoe for tempo sessions.",
+    "pros": [
+      "Light at 7.1 oz",
+      "Far cheaper than the Hyperwarp racers"
+    ],
+    "cons": [
+      "Low 3 mm drop is not for everyone",
+      "Women's weight is estimated from the unisex ratio of the line"
+    ],
+    "popularity": 58,
+    "release_year": 2026,
+    "release_date": "2026-11-01",
+    "product_url": null
+  },
+  {
     "item_key": "mizuno-hyperwarp-pro",
     "name": "Mizuno Hyperwarp Pro",
     "brand": "Mizuno",
@@ -7700,6 +7999,89 @@
     "popularity": 58,
     "release_year": 2026,
     "release_date": "2026-01-01",
+    "product_url": null
+  },
+  {
+    "item_key": "mizuno-hyperwarp-pure-2",
+    "name": "Mizuno Hyperwarp Pure 2",
+    "brand": "Mizuno",
+    "price": 300,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "high"
+    ],
+    "toe_box": "narrow",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 38,
+    "drop": 3,
+    "weight_mens": 4.8,
+    "weight_womens": 4.1,
+    "description": "The second Hyperwarp Pure is a pure-PEBA carbon racer at 4.8 oz with a 38 mm heel and a 3 mm drop. The stack is 5 mm taller than the first Pure. It suits fast, efficient runners racing 5K to the half marathon.",
+    "pros": [
+      "4.8 oz, among the lightest plated racers",
+      "Taller stack than the Pure"
+    ],
+    "cons": [
+      "$300 price",
+      "Little protection beyond the half marathon"
+    ],
+    "popularity": 60,
+    "release_year": 2026,
+    "release_date": "2026-11-01",
+    "product_url": null
+  },
+  {
+    "item_key": "mizuno-hyperwarp-racer",
+    "name": "Mizuno Hyperwarp Racer",
+    "brand": "Mizuno",
+    "price": 200,
+    "usage_types": [
+      "race_day",
+      "speed_work"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 37,
+    "drop": 3,
+    "weight_mens": 7.2,
+    "weight_womens": 6.1,
+    "description": "A $200 plated racer in the Hyperwarp line with a 37 mm heel and a 3 mm drop. It weighs 7.2 oz in men's size 9. It suits runners who want a race shoe below the $275 Elite 2.",
+    "pros": [
+      "Cheaper than the Elite 2 and Pure 2",
+      "Plated and light at 7.2 oz"
+    ],
+    "cons": [
+      "Heavier than the other Hyperwarp racers",
+      "Women's weight is estimated from the unisex ratio of the line"
+    ],
+    "popularity": 56,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
     "product_url": null
   },
   {
@@ -8138,6 +8520,48 @@
       "More structure than neutral runners need"
     ],
     "popularity": 75,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
+    "product_url": null
+  },
+  {
+    "item_key": "mizuno-wave-prophecy-16",
+    "name": "Mizuno Wave Prophecy 16",
+    "brand": "Mizuno",
+    "price": 250,
+    "usage_types": [
+      "daily_trainer",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "motion_control",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "heavyweight",
+    "stack": 42,
+    "drop": 12,
+    "weight_mens": 13.2,
+    "weight_womens": 11.3,
+    "description": "The Prophecy 16 is Mizuno's most structured shoe, with a 42 mm heel, a 12 mm drop and the Infinity Wave plate. It weighs 13.2 oz in men's size 9 and costs $250. It suits heavier runners and overpronators who want stability above all.",
+    "pros": [
+      "Very stable platform",
+      "Deep heel cushioning"
+    ],
+    "cons": [
+      "13.2 oz is heavy",
+      "$250 price"
+    ],
+    "popularity": 40,
     "release_year": 2026,
     "release_date": "2026-12-01",
     "product_url": null
@@ -9587,6 +10011,48 @@
     "popularity": 88,
     "release_year": 2025,
     "release_date": "2025-06-01",
+    "product_url": null
+  },
+  {
+    "item_key": "new-balance-fuelcell-supercomp-rebel",
+    "name": "New Balance FuelCell SuperComp Rebel",
+    "brand": "New Balance",
+    "price": 190,
+    "usage_types": [
+      "speed_work",
+      "race_day"
+    ],
+    "foot_strike": [
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "average",
+      "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": 40,
+    "drop": 4,
+    "weight_mens": 7.8,
+    "weight_womens": 6.2,
+    "description": "A plated version of the Rebel with a 40 mm heel, a 4 mm drop and a men's weight of 7.8 oz. It sits between the Rebel v5 trainer and a full racer. It suits runners who want a plate for tempo runs and shorter races.",
+    "pros": [
+      "Plated and light",
+      "Softer foam than the Rebel v5"
+    ],
+    "cons": [
+      "Soft foam gives limited stability",
+      "Not a do-everything daily trainer"
+    ],
+    "popularity": 66,
+    "release_year": 2026,
+    "release_date": "2026-07-21",
     "product_url": null
   },
   {
@@ -11596,6 +12062,50 @@
     "popularity": 56,
     "release_year": 2026,
     "release_date": "2026-08-21",
+    "product_url": null
+  },
+  {
+    "item_key": "on-cloudstratus-3",
+    "name": "On Cloudstratus 3",
+    "brand": "On",
+    "price": 180,
+    "usage_types": [
+      "daily_trainer",
+      "long_run",
+      "recovery_runs"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "heavyweight",
+    "stack": 32,
+    "drop": 6,
+    "weight_mens": 10.5,
+    "weight_womens": 8.9,
+    "description": "A plush On trainer with a double CloudTec midsole, a 6 mm drop and a men's weight of 10.5 oz. It costs $180 at list. It suits runners who want a cushioned shoe for easy miles.",
+    "pros": [
+      "Plush, protective ride",
+      "Durable outsole"
+    ],
+    "cons": [
+      "Heavy at 10.5 oz",
+      "Retailers often discount it well below $180"
+    ],
+    "popularity": 60,
+    "release_year": 2023,
+    "release_date": "2023-09-01",
     "product_url": null
   },
   {
