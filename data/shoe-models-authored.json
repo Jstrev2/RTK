@@ -10014,48 +10014,6 @@
     "product_url": null
   },
   {
-    "item_key": "new-balance-fuelcell-supercomp-rebel",
-    "name": "New Balance FuelCell SuperComp Rebel",
-    "brand": "New Balance",
-    "price": 190,
-    "usage_types": [
-      "speed_work",
-      "race_day"
-    ],
-    "foot_strike": [
-      "midfoot",
-      "forefoot"
-    ],
-    "cadence": [
-      "average",
-      "high"
-    ],
-    "toe_box": "standard",
-    "cushion": "moderate",
-    "stability": "neutral",
-    "surfaces": [
-      "road"
-    ],
-    "weight_range": "lightweight",
-    "stack": 40,
-    "drop": 4,
-    "weight_mens": 7.8,
-    "weight_womens": 6.2,
-    "description": "A plated version of the Rebel with a 40 mm heel, a 4 mm drop and a men's weight of 7.8 oz. It sits between the Rebel v5 trainer and a full racer. It suits runners who want a plate for tempo runs and shorter races.",
-    "pros": [
-      "Plated and light",
-      "Softer foam than the Rebel v5"
-    ],
-    "cons": [
-      "Soft foam gives limited stability",
-      "Not a do-everything daily trainer"
-    ],
-    "popularity": 66,
-    "release_year": 2026,
-    "release_date": "2026-07-21",
-    "product_url": null
-  },
-  {
     "item_key": "new-balance-sc-elite-6",
     "name": "New Balance SC Elite 6",
     "brand": "New Balance",

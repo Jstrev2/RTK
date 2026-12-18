@@ -918,7 +918,7 @@ export const collectionIntro = (collection: Collection): string[] => {
   paragraphs.push(set);
 
   const mostPopular = by(collection.ranked, (r) => r.popularity, -1);
-  let lead = `${The(top)} ranks first: ${money(t.price)}, ${oz(t.weightMens)}, a ${mm(t.stack)} heel stack and ${mm(t.drop)} of drop.`;
+  let lead = `${The(top)} ranks first: ${money(t.price)}, ${t.weightMens ? `${oz(t.weightMens)}, ` : ""}a ${mm(t.stack)} heel stack and ${mm(t.drop)} of drop.`;
   if (mostPopular.shoe.id === t.id) {
     const shared = collection.ranked.filter((r) => r.popularity === t.popularity).length > 1;
     lead += shared
@@ -1002,7 +1002,7 @@ export const collectionFaq = (collection: Collection): FaqItem[] => {
 
   faq.push({
     q: `What are the best ${phrase}?`,
-    a: `${The(top)} ranks first of the ${st.count} we track, at ${money(top.shoe.price)} and ${oz(top.shoe.weightMens)}.${
+    a: `${The(top)} ranks first of the ${st.count} we track, at ${money(top.shoe.price)}${top.shoe.weightMens ? ` and ${oz(top.shoe.weightMens)}` : ""}.${
       second
         ? ` ${The(second)} is second${
             second.shoe.price < top.shoe.price
@@ -1516,10 +1516,13 @@ export const comparisonLead = (a: ContentShoe, b: ContentShoe) => {
     upgrade = `The ${shoeName(newer)} replaced the ${shoeName(older)} in ${monthYear(newer)}. `;
   }
   const stackGap = Math.abs(a.stack - b.stack);
-  const weightGap = diffOz(a.weightMens, b.weightMens);
-  const twins = `same support, ${stackGap ? `heel stacks within ${mm(stackGap)}` : "the same heel stack"} and ${
-    weightGap >= 0.1 ? `weights within ${oz(weightGap)}` : "the same weight"
-  }`;
+  const stackText = stackGap ? `heel stacks within ${mm(stackGap)}` : "the same heel stack";
+  // A shoe sold in one gender only has no weight for the other: leave weight out.
+  const weightGap = a.weightMens && b.weightMens ? diffOz(a.weightMens, b.weightMens) : null;
+  const twins =
+    weightGap === null
+      ? `same support and ${stackText}`
+      : `same support, ${stackText} and ${weightGap >= 0.1 ? `weights within ${oz(weightGap)}` : "the same weight"}`;
 
   if (!top.length) {
     return `${upgrade}On paper these two are nearly twins: ${twins}. Fit and feel decide this one.`;

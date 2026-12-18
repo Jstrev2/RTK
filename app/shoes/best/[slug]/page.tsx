@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const year = new Date().getFullYear();
   return pageMetadata({
     title: `Best ${collection.title} (${year})`,
-    description: `${st.count} ${collection.phrase} ranked from our shoe data. Top pick: the ${shoeName(top)} at ${money(top.price)} and ${oz(top.weightMens)}. Prices run ${money(st.minPrice)} to ${money(st.maxPrice)}.`,
+    description: `${st.count} ${collection.phrase} ranked from our shoe data. Top pick: the ${shoeName(top)} at ${money(top.price)}${top.weightMens ? ` and ${oz(top.weightMens)}` : ""}. Prices run ${money(st.minPrice)} to ${money(st.maxPrice)}.`,
     path: `/shoes/best/${collection.slug}`
   });
 }
