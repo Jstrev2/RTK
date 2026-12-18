@@ -34,7 +34,11 @@
 
 .shoe-index-hero h1 .hi,
 .shoe-finder-hero h1 .hi {
-  padding: 0 0.12em;
+  /* inline-block keeps the highlight to the line's own height; as a plain
+     inline span, the mono font's taller box ran up into the line above. */
+  display: inline-block;
+  line-height: 0.92;
+  padding: 0.03em 0.12em 0;
   background: var(--volt);
   font-family: var(--font-mono);
   font-stretch: 100%;

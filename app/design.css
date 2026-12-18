@@ -112,6 +112,12 @@ a.text-link,
   color: var(--muted);
 }
 
+/* The display face's tall caps reach above an h1's tight line box, so a
+   label sitting right on top of the title needs a little air. */
+.eyebrow + h1 {
+  margin-top: 12px;
+}
+
 /* ---------- Buttons ---------- */
 
 .btn {
