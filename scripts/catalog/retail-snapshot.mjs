@@ -102,7 +102,8 @@ const GENDER = /\b(men'?s|women'?s|unisex|mens|womens)\b/i;
 // Two names match when they have the same words, ignoring brand spellings,
 // gender, width, word order and the foam names brands add or drop
 // ("GEL-Cumulus 28" = "Cumulus 28", "Fresh Foam X 1080 v15" = "1080v15",
-// "FuelCell SuperComp Elite v6" = "SC Elite 6", "Sky Prime" = "Wave Sky Prime").
+// "FuelCell SuperComp Elite v6" = "SC Elite 6", "Sky Prime" = "Wave Sky Prime",
+// "EVO SL Exo" = "Adizero Evo SL Exo").
 const normalize = (s) =>
   decode(String(s))
     .toLowerCase()
@@ -111,7 +112,7 @@ const normalize = (s) =>
     .replace(/\btopo athletic\b/g, "topo")
     .replace(/\b(men'?s|women'?s|unisex|mens|womens)\b/g, " ")
     .replace(/\b(wide|extra wide|x-wide|narrow|2e|4e|d width|b width)\b|\((d|2e|4e|b|ee|eeee)\)/g, " ")
-    .replace(/\bfresh foam x\b|\bfresh foam\b|\bfuelcell\b|\bgel-|\bgel\b/g, " ")
+    .replace(/\bfresh foam x\b|\bfresh foam\b|\bfuelcell\b|\bgel-|\bgel\b|\badizero\b/g, " ")
     .replace(/\bsupercomp\b/g, "sc")
     .replace(/\bwave\b/g, " ")
     .replace(/(\d)(v\d+)\b/g, "$1 $2")
