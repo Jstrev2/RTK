@@ -44,7 +44,8 @@
     "catalog:shoes:images": "node scripts/catalog/backfill-shoe-images.mjs",
     "catalog:shoes:sync": "node scripts/catalog/sync-local.mjs",
     "music:backfill": "node scripts/music/run.mjs backfill",
-    "music:validate-tempo": "node scripts/music/run.mjs validate-tempo"
+    "music:validate-tempo": "node scripts/music/run.mjs validate-tempo",
+    "check:tools": "node scripts/check-tools.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.90.1",
@@ -63,6 +64,7 @@
     "@types/react-dom": "18.3.0",
     "eslint": "8.57.0",
     "eslint-config-next": "14.2.35",
+    "playwright-core": "^1.66.1",
     "typescript": "5.5.4",
     "wrangler": "^4.59.2"
   },

@@ -1,19 +1,31 @@
 // Usage: node scripts/check-discovery.mjs http://127.0.0.1:PORT
-// Run against an isolated production build with a local catalog snapshot.
-// Renders every sitemap URL. Never point the server at the production DB.
+//    or: node scripts/check-discovery.mjs https://runnertoolkit.com (read-only, part of npm run check:tools)
+// Locally, run against an isolated production build with a local catalog
+// snapshot: never point a local server at the production DB.
+// Renders every sitemap URL.
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import "./load-env.mjs";
 import { createRequire } from "node:module";
 
 const { parse } = createRequire(import.meta.url)("next/dist/compiled/node-html-parser");
 const origin = process.argv[2] ?? "";
-assert.match(origin, /^http:\/\/127\.0\.0\.1:\d+$/, "Pass an isolated loopback preview");
 const domain = "https://runnertoolkit.com";
+const live = origin === domain;
+// Production: x-rtk-check lets the check past Vercel Bot Protection (see scripts/check-live.mjs).
+const checkHeaders = { "user-agent": "RunnerToolkitCheck/1.0 (+https://runnertoolkit.com)", ...(live && process.env.RTK_CHECK_KEY ? { "x-rtk-check": process.env.RTK_CHECK_KEY } : {}) };
+assert.ok(live || /^http:\/\/127\.0\.0\.1:\d+$/.test(origin), "Pass an isolated loopback preview or " + domain);
 
-async function get(path) {
+async function get(path, attempt = 0) {
   const url = new URL(path, origin);
   assert.equal(url.origin, origin);
-  const res = await fetch(url, { redirect: "manual", signal: AbortSignal.timeout(60000) });
+  const res = await fetch(url, { redirect: "manual", signal: AbortSignal.timeout(60000), headers: checkHeaders })
+    .catch(error => ({ status: error.name, text: async () => "" }));
+  // Production: one retry for a network blip or a 5xx while a page regenerates.
+  if (live && attempt < 2 && (typeof res.status !== "number" || res.status >= 500)) {
+    await new Promise(r => setTimeout(r, 3000));
+    return get(path, attempt + 1);
+  }
   assert.equal(res.status, 200, path + " returned " + res.status);
   return res.text();
 }
@@ -37,7 +49,15 @@ const todo = [...paths];
 async function worker() {
   while (todo.length) {
     const path = todo.pop();
-    const doc = parse(await get(path));
+    let doc;
+    try {
+      doc = parse(await get(path));
+    } catch (error) {
+      if (/ 429$/.test(error.message)) throw error;
+      errors.push("HTTP " + error.message);
+      links.set(path, new Set());
+      continue;
+    }
     const canonical = doc.querySelector('link[rel="canonical"]')?.getAttribute("href");
     if (canonical !== domain + path && !(path === "/" && canonical === domain)) errors.push("Canonical " + path);
     if (doc.querySelectorAll("h1").length !== 1) errors.push("Heading " + path);
@@ -65,8 +85,8 @@ async function worker() {
   }
 }
 
-await Promise.all([worker(), worker()]);
-for (const path of unlisted) await get(path);
+await Promise.all(Array.from({ length: live ? 6 : 2 }, worker));
+for (const path of unlisted) await get(path).catch(error => errors.push("Linked page HTTP " + error.message));
 const depth = new Map([["/", 0]]);
 for (const [path, level] of depth) {
   for (const dest of links.get(path)) if (!depth.has(dest)) depth.set(dest, level + 1);
@@ -75,5 +95,8 @@ for (const path of paths) {
   if (!depth.has(path) || depth.get(path) > 3) errors.push("Beyond three clicks " + path);
   if (inbound.get(path) < 2) errors.push("Fewer than two links " + path);
 }
-console.log({ pages: paths.length, links: [...inbound.values()].reduce((s, n) => s + n, 0), issues: errors.length });
+const http = errors.filter(e => e.includes("HTTP "));
+console.log({ pages: paths.length, linkedOutsideSitemap: unlisted.size, httpErrors: http.length, links: [...inbound.values()].reduce((s, n) => s + n, 0), issues: errors.length });
+if (!http.length) console.log("  ✓ all " + paths.length + " sitemap URLs and " + unlisted.size + " linked pages returned 200");
+for (const e of errors.slice(0, 60)) console.log("  ✗ " + e);
 assert.deepEqual(errors.slice(0, 15), [], "Review discovery regressions");
