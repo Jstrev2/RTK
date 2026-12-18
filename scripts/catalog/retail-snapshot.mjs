@@ -128,6 +128,13 @@ async function loadCatalog() {
     byNorm.set(normalize(r.name), r.item_key);
     byNorm.set(normalize(r.name.replace(/^\S+\s/, "")), r.item_key); // without the brand word
   }
+  // Stores sell a first version without its number ("SC Rebel" is our "SC Rebel v1").
+  for (const r of rows.filter((row) => /\sv1$/i.test(row.name))) {
+    const name = r.name.replace(/\s+v1$/i, "");
+    for (const key of [normalize(name), normalize(name.replace(/^\S+\s/, ""))]) {
+      if (!byNorm.has(key)) byNorm.set(key, r.item_key);
+    }
+  }
   const brands = [...new Set(rows.map((r) => r.brand))];
   return { rows, byNorm, brands };
 }
@@ -168,6 +175,7 @@ async function runnersPlus(catalog) {
       url: `https://www.runnersplus.com/products/${p.handle}`,
       price: priceRange(p.variants),
       first_listed: (p.published_at || p.created_at || "").slice(0, 10) || null,
+      available: p.variants.some((v) => v.available === true),
       specs: specLines(p.body_html, SHOE_SPEC),
       catalog_key: matchCatalog(catalog, p.vendor, model)
     };
@@ -178,7 +186,7 @@ async function runnersPlus(catalog) {
 // (one URL per colorway) in the order Shopify created them, so position is a
 // rough age. Product pages (/products/<handle>.js) are fetched only for the
 // newest models the catalog lacks, slowly.
-async function holabird(catalog, alreadySeen) {
+async function holabird(catalog) {
   const index = await get("https://www.holabirdsports.com/sitemap.xml");
   if (!index.ok) {
     status.push({ source: "holabirdsports.com sitemap", ok: false, status: index.status, error: index.error });
@@ -210,9 +218,9 @@ async function holabird(catalog, alreadySeen) {
     const model = e.title.slice(brand.length, g.index).trim();
     if (!model || NOT_ROAD.test(model) || APPAREL.test(model)) return;
     const key = normalize(`${brand} ${model}`);
-    const group = groups.get(key) ?? { site: "holabirdsports.com", brand, model, genders: new Set(), urls: [], newest_position: 0 };
-    group.genders.add(g[1].replace(/'?s$/i, "").replace(/^mens$/i, "Men").replace(/^womens$/i, "Women"));
-    if (group.urls.length < 3) group.urls.push(e.url);
+    const group = groups.get(key) ?? { site: "holabirdsports.com", brand, model, byGender: {}, newest_position: 0 };
+    const gender = /^w/i.test(g[1]) ? "Women" : /^u/i.test(g[1]) ? "Unisex" : "Men";
+    group.byGender[gender] ??= e.url; // one colorway per gender is enough
     group.newest_position = Math.max(group.newest_position, i / Math.max(1, entries.length - 1));
     groups.set(key, group);
   });
@@ -222,23 +230,28 @@ async function holabird(catalog, alreadySeen) {
     site: g.site,
     brand: g.brand,
     model: g.model,
-    genders: [...g.genders],
-    urls: g.urls,
+    urls: g.byGender,
     newest_position: Number(g.newest_position.toFixed(3)),
     catalog_key: matchCatalog(catalog, g.brand, g.model)
   }));
 
-  // Details for the newest models we lack and Runner's Plus doesn't cover.
+  // Details for the newest models we lack: the product feed says whether
+  // Holabird files it under road running shoes; the page itself carries the
+  // spec table (heel and forefoot height, offset, weight), read per gender.
   const wanted = models
-    .filter((m) => !m.catalog_key && !alreadySeen.has(normalize(`${m.brand} ${m.model}`)))
+    .filter((m) => !m.catalog_key)
     .sort((a, b) => b.newest_position - a.newest_position)
     .slice(0, 90);
   let fetched = 0;
+  let pages = 0;
+  let limited = false;
   for (const m of wanted) {
+    if (limited) break;
+    const first = Object.values(m.urls)[0];
     await sleep(3000);
-    const res = await get(`${m.urls[0]}.js`, { json: true, tries: 2, wait: 45000 });
+    const res = await get(`${first}.js`, { json: true, tries: 2, wait: 45000 });
     if (!res.ok) {
-      status.push({ source: "holabirdsports.com product", url: m.urls[0], ok: false, status: res.status });
+      status.push({ source: "holabirdsports.com product", url: first, ok: false, status: res.status });
       if (res.status === 429) break; // still limited after a pause: stop asking
       continue;
     }
@@ -247,19 +260,45 @@ async function holabird(catalog, alreadySeen) {
     m.tags = (p.tags ?? []).filter((t) => /^(COLLECTION-Type|Shoe Type)/i.test(t));
     m.road = m.tags.some((t) => /COLLECTION-Type-Road Running Shoes/i.test(t));
     m.price = typeof p.price === "number" ? p.price / 100 : null;
-    m.first_listed = (p.published_at || p.created_at || "").slice(0, 10) || null;
-    m.specs = specLines(p.description, SHOE_SPEC);
+    m.available = p.available === true; // some size can be ordered now
+    // No first-listed date: Holabird republishes products daily, so theirs is always today.
     fetched++;
+    if (!m.road) continue;
+    m.specs = {};
+    for (const [gender, url] of Object.entries(m.urls)) {
+      await sleep(3000);
+      const page = await get(url, { tries: 2, wait: 45000 });
+      if (!page.ok) {
+        status.push({ source: "holabirdsports.com page", url, ok: false, status: page.status });
+        if (page.status === 429) limited = true;
+        break;
+      }
+      m.specs[gender] = holabirdSpecs(page.body);
+      pages++;
+    }
   }
-  status.push({ source: "holabirdsports.com product details", ok: true, requested: wanted.length, fetched });
+  status.push({ source: "holabirdsports.com product details", ok: true, requested: wanted.length, fetched, spec_pages: pages });
   return models;
+}
+
+// Holabird's spec table: a label line, then its value ("Offset" / "5mm").
+function holabirdSpecs(html) {
+  const lines = textLines(html);
+  const out = {};
+  for (let i = 0; i < lines.length - 1; i++) {
+    const label = lines[i];
+    const value = lines[i + 1];
+    if (/^(forefoot height|heel height|offset|drop|weight|stack height)$/i.test(label) && value.length <= 30 && /\d/.test(value)) {
+      out[label.toLowerCase()] ??= value;
+    }
+  }
+  return out;
 }
 
 async function shoes() {
   const catalog = await loadCatalog();
   const rp = await runnersPlus(catalog);
-  const seen = new Set(rp.map((s) => normalize(`${s.brand} ${s.model}`)));
-  const hb = await holabird(catalog, seen);
+  const hb = await holabird(catalog);
   const notInCatalog = [
     ...new Map(
       [...rp, ...hb.filter((m) => m.road)]
@@ -269,7 +308,7 @@ async function shoes() {
   ].sort();
   return {
     note:
-      "Road and racing shoes sold today by Runner's Plus (full product data) and Holabird Sports (sitemap titles; details for the newest models we lack; road: true when Holabird files it under road running shoes). not_in_catalog holds Runner's Plus road and racing shoes and Holabird road shoes that no catalog row matches. catalog_key is a name match against data/shoe-models-authored.json and can miss renamed models; check by hand before adding. specs are lines copied from the retailer page; weights there are usually men's US 9 / women's US 7 unless the line says otherwise. first_listed is the date the retailer published the product.",
+      "Road and racing shoes sold today by Runner's Plus (full product data) and Holabird Sports (sitemap titles; details for the newest models we lack; road: true when Holabird files it under road running shoes, and then specs per gender from the product page's spec table: heel height and forefoot height are the stack in mm, offset is the drop, weight is for that gender's sample size). not_in_catalog holds Runner's Plus road and racing shoes and Holabird road shoes that no catalog row matches. catalog_key is a name match against data/shoe-models-authored.json and can miss renamed models; check by hand before adding. specs are lines copied from the retailer page; weights there are usually men's US 9 / women's US 7 unless the line says otherwise. first_listed is the date the retailer published the product; available: true means some size can be ordered now.",
     not_in_catalog: notInCatalog,
     // Holabird models we lack whose page wasn't read this week, newest first: titles only.
     holabird_unchecked: hb.filter((m) => !m.catalog_key && m.road === undefined).sort((a, b) => b.newest_position - a.newest_position).map((m) => `${m.brand} ${m.model}`),

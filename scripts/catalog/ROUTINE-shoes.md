@@ -61,19 +61,41 @@ git show origin/retail-snapshot:shoes.json > /tmp/retail-shoes.json
   the date it was first listed, and spec lines (drop, weight) from its page.
   Each entry is one gender: take `weight_mens` from the Men's entry and
   `weight_womens` from the Women's.
-- `holabird`: shoe models from Holabird's sitemaps, with links. For the newest
-  ones we lack it adds price, first-listed date and `road: true` when Holabird
-  files the shoe under road running shoes. `holabird_unchecked` lists models
-  whose page wasn't read; name any that look like new road shoes in your
-  report.
-- Web search works (it runs outside the sandbox). Use it for release dates and
-  for stack heights the retailers don't list, and cite the page it returns.
+- `holabird`: shoe models from Holabird's sitemaps, with one link per gender.
+  For the newest ones we lack it adds price, `available` and `road: true`
+  when Holabird files the shoe under road running shoes, and for those road
+  shoes `specs` per gender from the product page's spec table: `heel height`
+  is the stack, `offset` is the drop, `weight` is that gender's weight (the
+  sample size is in brackets when it isn't men's 9 / women's 7).
+  `holabird_unchecked` lists models whose page wasn't read; name any that
+  look like new road shoes in your report.
+- Web search works (it runs outside the sandbox) and is your only window to
+  the web: WebFetch to any outside host fails, so never call it. Use search
+  for release dates and for numbers the snapshot lacks, and cite the page a
+  result came from.
 
 If status.json is more than 8 days old or a source failed, say so in your
 report and work with what is there.
 
-A shoe qualifies only when a retailer sells it now (in stock or shipping
-within two weeks). Rumors, leaks and "coming this spring" posts do not count.
+A shoe qualifies when the snapshot shows it `available: true` at Runner's
+Plus or Holabird: a retailer selling it today is the proof. A review or
+another store quoting a later date doesn't override that. Rumors, leaks and
+"coming this spring" posts never count.
+
+Decide every candidate yourself; nobody else will. Fill gaps by these rules
+and record which rule you used in the evidence file:
+
+- Numbers: the snapshot's retailer figures first. Where the two retailers
+  or a search result disagree, use the retailer spec table. A weight quoted
+  for another sample size is used as given.
+- Unisex shoes (often racers): men's weight from the size 9 figure; women's
+  weight the way the same brand's earlier unisex rows in the file do it.
+- `release_date`: the US date from the brand or a dated review if search
+  finds one; else the first of the month the first review or listing
+  appeared; else the Runner's Plus `first_listed` date; else the first of
+  the current month.
+- Stack or weight still missing after search: carry the previous version's
+  value (as below). A brand-new model with no number anywhere waits a week.
 
 ## 2. Write each new row
 
@@ -132,4 +154,6 @@ it was first listed, and which numbers were carried over.
 7. If nothing is missing, open no PR and say so in your final message.
 
 Finish with a short report: shoes added (name, release date, evidence),
-shoes you saw but left out and why, and the PR link.
+shoes you saw but left out and why, and the PR link. Don't send a
+notification and don't ask anyone to change settings or make a call: the
+report is the record.
