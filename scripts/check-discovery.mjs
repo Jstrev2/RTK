@@ -1,5 +1,5 @@
 // Usage: node scripts/check-discovery.mjs http://127.0.0.1:PORT
-//    or: node scripts/check-discovery.mjs https://runnertoolkit.com (read-only, part of npm run check:tools)
+//    or: node scripts/check-discovery.mjs https://runnertoolkit.com (read-only; npm run check:tools -- --with=sitemap. By hand only: it requests every URL)
 // Locally, run against an isolated production build with a local catalog
 // snapshot: never point a local server at the production DB.
 // Renders every sitemap URL.

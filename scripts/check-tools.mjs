@@ -2,14 +2,19 @@
 // site. Runs the offline logic checks, then production checks. Exit 1 on any
 // failure. The daily GitHub Action (.github/workflows/check-tools.yml) opens
 // an issue with the report when this fails.
-//   npm run check:tools                 everything against https://runnertoolkit.com
-//   npm run check:tools -- --skip=sitemap   leave out a step (logic, catalog, ui, sitemap)
+//   npm run check:tools                   logic, catalog and tool checks against https://runnertoolkit.com
+//   npm run check:tools -- --skip=ui      leave out a step (logic, catalog, ui)
+//   npm run check:tools -- --with=sitemap also load every sitemap URL. Thousands of requests: run it
+//                                         by hand, never on a schedule. It renders every uncached page
+//                                         (ISR writes, function CPU) and set off Vercel's "CDN Requests
+//                                         increased" alert on Dec 18 2026.
 // Production needs RTK_CHECK_KEY (see scripts/check-live.mjs).
 import { spawn } from "node:child_process";
 import { writeFileSync } from "node:fs";
 
 const origin = "https://runnertoolkit.com";
 const skip = new Set((process.argv.find((a) => a.startsWith("--skip=")) ?? "").slice(7).split(",").filter(Boolean));
+const extra = new Set((process.argv.find((a) => a.startsWith("--with=")) ?? "").slice(7).split(",").filter(Boolean));
 const steps = [
   { id: "logic", name: "Shoe Finder logic (every answer combination)", args: ["scripts/check-shoe-finder.cjs"] },
   { id: "logic", name: "Fuel plan logic", args: ["scripts/check-fuel-plans.mjs"] },
@@ -17,13 +22,13 @@ const steps = [
   { id: "logic", name: "Spotify export logic", args: ["scripts/check-spotify-export.mjs"] },
   { id: "catalog", name: "Catalog, shoe, compare, music, fuel and pace pages on production", args: ["scripts/check-live.mjs", origin] },
   { id: "ui", name: "Tools in Chrome on production", args: ["scripts/check-tools-ui.mjs", origin] },
-  { id: "sitemap", name: "Every sitemap URL on production", args: ["scripts/check-discovery.mjs", origin] }
+  { id: "sitemap", optIn: true, name: "Every sitemap URL on production", args: ["scripts/check-discovery.mjs", origin] }
 ];
 
 const results = [];
 const started = Date.now();
 for (const step of steps) {
-  if (skip.has(step.id)) continue;
+  if (skip.has(step.id) || (step.optIn && !extra.has(step.id))) continue;
   console.log(`\n━━ ${step.name}`);
   const t = Date.now();
   let output = "";
