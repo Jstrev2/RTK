@@ -5,7 +5,10 @@
 # 1. On a push to main, publish any new guides: the guide-writing routine's
 #    sandbox can't reach runnertoolkit.com, so the sync is triggered here.
 # 2. Skip preview builds: routine branches merge to main, nobody opens their
-#    previews, and each build costs build minutes (VERCEL_COSTS.md).
+#    previews, and each build costs build minutes (VERCEL_COSTS.md). The
+#    routines' branches (guides-*, photos-*, fuel-audit-*, catalog-*) start no
+#    deployment at all (vercel.json git.deploymentEnabled): even this skip ran
+#    in a build container billed a full minute (December 18, 2026).
 # 3. Skip the production build when the push changed nothing the site is
 #    built from. Each production deploy also starts with an empty page
 #    cache, so every crawler visit re-renders pages until it refills.

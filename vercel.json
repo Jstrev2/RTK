@@ -1,5 +1,13 @@
 {
   "ignoreCommand": "bash scripts/vercel-ignore.sh",
+  "git": {
+    "deploymentEnabled": {
+      "guides-*": false,
+      "photos-*": false,
+      "fuel-audit-*": false,
+      "catalog-*": false
+    }
+  },
   "redirects": [
     {
       "source": "/",
