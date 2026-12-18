@@ -34,7 +34,7 @@
    "item_key": "brooks-adrenaline-gts-25",
    "name": "Brooks Adrenaline GTS 25",
    "popularity": 93,
-   "previous": 92,
+   "previous": 93,
    "zappos": {
     "menRank": 3,
     "womenRank": 6,
@@ -73,7 +73,7 @@
    "item_key": "brooks-ghost-18",
    "name": "Brooks Ghost 18",
    "popularity": 85,
-   "previous": 86,
+   "previous": 85,
    "zappos": {
     "menRank": 8,
     "womenRank": 11,
@@ -151,7 +151,7 @@
    "item_key": "nike-vomero-18",
    "name": "Nike Vomero 18",
    "popularity": 78,
-   "previous": 80,
+   "previous": 78,
    "zappos": {
     "menRank": 28,
     "womenRank": 14,
@@ -190,7 +190,7 @@
    "item_key": "brooks-adrenaline-gts-26",
    "name": "Brooks Adrenaline GTS 26",
    "popularity": 76,
-   "previous": 80,
+   "previous": 76,
    "zappos": {
     "menRank": 4,
     "womenRank": 20,
@@ -229,7 +229,7 @@
    "item_key": "hoka-bondi-9",
    "name": "Hoka Bondi 9",
    "popularity": 76,
-   "previous": 98,
+   "previous": 76,
    "zappos": {
     "menRank": 1,
     "womenRank": 1,
@@ -268,7 +268,7 @@
    "item_key": "nike-pegasus-42",
    "name": "Nike Pegasus 42",
    "popularity": 76,
-   "previous": 75,
+   "previous": 76,
    "zappos": {
     "menRank": 14,
     "womenRank": 25,
@@ -307,7 +307,7 @@
    "item_key": "new-balance-fresh-foam-x-880-v15",
    "name": "New Balance Fresh Foam X 880 v15",
    "popularity": 73,
-   "previous": 67,
+   "previous": 73,
    "zappos": {
     "menRank": 30,
     "womenRank": 41,
@@ -346,7 +346,7 @@
    "item_key": "brooks-glycerin-23",
    "name": "Brooks Glycerin 23",
    "popularity": 71,
-   "previous": 86,
+   "previous": 71,
    "zappos": {
     "menRank": 9,
     "womenRank": 7,
@@ -385,7 +385,7 @@
    "item_key": "on-cloudsurfer-2",
    "name": "On Cloudsurfer 2",
    "popularity": 69,
-   "previous": 78,
+   "previous": 69,
    "zappos": {
     "menRank": 5,
     "womenRank": 8,
@@ -418,7 +418,7 @@
    "item_key": "hoka-arahi-9",
    "name": "Hoka Arahi 9",
    "popularity": 67,
-   "previous": 65,
+   "previous": 67,
    "zappos": {
     "menRank": 25,
     "womenRank": 23,
@@ -457,7 +457,7 @@
    "item_key": "on-cloudrunner-3",
    "name": "On Cloudrunner 3",
    "popularity": 67,
-   "previous": 78,
+   "previous": 67,
    "zappos": {
     "menRank": 23,
     "womenRank": 3,
@@ -494,7 +494,7 @@
    "item_key": "saucony-endorphin-speed-5",
    "name": "Saucony Endorphin Speed 5",
    "popularity": 67,
-   "previous": 55,
+   "previous": 67,
    "zappos": {
     "menRank": 110,
     "womenRank": 93,
@@ -533,7 +533,7 @@
    "item_key": "saucony-ride-19",
    "name": "Saucony Ride 19",
    "popularity": 66,
-   "previous": 51,
+   "previous": 66,
    "zappos": {
     "menRank": 114,
     "womenRank": 129,
@@ -572,7 +572,7 @@
    "item_key": "brooks-glycerin-23-gts",
    "name": "Brooks Glycerin 23 GTS",
    "popularity": 65,
-   "previous": 79,
+   "previous": 65,
    "zappos": {
     "menRank": 10,
     "womenRank": 9,
@@ -611,7 +611,7 @@
    "item_key": "asics-gel-nimbus-28",
    "name": "ASICS Gel-Nimbus 28",
    "popularity": 62,
-   "previous": 76,
+   "previous": 62,
    "zappos": {
     "menRank": 12,
     "womenRank": 24,
@@ -650,7 +650,7 @@
    "item_key": "hoka-gaviota-6",
    "name": "Hoka Gaviota 6",
    "popularity": 62,
-   "previous": 76,
+   "previous": 62,
    "zappos": {
     "menRank": 19,
     "womenRank": 13,
@@ -689,7 +689,7 @@
    "item_key": "asics-gel-kayano-33",
    "name": "ASICS Gel-Kayano 33",
    "popularity": 61,
-   "previous": 71,
+   "previous": 61,
    "zappos": {
     "menRank": 43,
     "womenRank": 28,
@@ -728,7 +728,7 @@
    "item_key": "brooks-ghost-max-4",
    "name": "Brooks Ghost Max 4",
    "popularity": 61,
-   "previous": 64,
+   "previous": 61,
    "zappos": {
     "menRank": 29,
     "womenRank": 31,
@@ -767,7 +767,7 @@
    "item_key": "asics-gel-cumulus-28",
    "name": "ASICS Gel-Cumulus 28",
    "popularity": 59,
-   "previous": 63,
+   "previous": 59,
    "zappos": {
     "menRank": 22,
     "womenRank": 37,
@@ -806,7 +806,7 @@
    "item_key": "hoka-arahi-8",
    "name": "Hoka Arahi 8",
    "popularity": 58,
-   "previous": 82,
+   "previous": 58,
    "zappos": {
     "menRank": 2,
     "womenRank": 2,
@@ -842,7 +842,7 @@
    "item_key": "hoka-clifton-10",
    "name": "Hoka Clifton 10",
    "popularity": 58,
-   "previous": 67,
+   "previous": 58,
    "zappos": {
     "menRank": 406,
     "womenRank": 124,
@@ -878,7 +878,7 @@
    "item_key": "saucony-guide-19",
    "name": "Saucony Guide 19",
    "popularity": 58,
-   "previous": 46,
+   "previous": 58,
    "zappos": {
     "menRank": 174,
     "womenRank": 140,
@@ -917,7 +917,7 @@
    "item_key": "brooks-glycerin-max-2",
    "name": "Brooks Glycerin Max 2",
    "popularity": 57,
-   "previous": 71,
+   "previous": 57,
    "zappos": {
     "menRank": 58,
     "womenRank": 22,
@@ -988,7 +988,7 @@
    "item_key": "new-balance-sc-elite-v5",
    "name": "New Balance SC Elite v5",
    "popularity": 56,
-   "previous": 37,
+   "previous": 56,
    "zappos": {
     "menRank": 353,
     "womenRank": 251,
@@ -1026,7 +1026,7 @@
    "item_key": "nike-vomero-plus",
    "name": "Nike Vomero Plus",
    "popularity": 56,
-   "previous": 71,
+   "previous": 56,
    "zappos": {
     "menRank": 7,
     "womenRank": 12,
@@ -1065,7 +1065,7 @@
    "item_key": "saucony-endorphin-pro-5",
    "name": "Saucony Endorphin Pro 5",
    "popularity": 56,
-   "previous": 49,
+   "previous": 56,
    "zappos": {
     "menRank": 260,
     "womenRank": 88,
@@ -1104,7 +1104,7 @@
    "item_key": "asics-novablast-5",
    "name": "ASICS Novablast 5",
    "popularity": 55,
-   "previous": 65,
+   "previous": 55,
    "zappos": {
     "menRank": 65,
     "womenRank": 81,
@@ -1143,7 +1143,7 @@
    "item_key": "adidas-adizero-evo-sl",
    "name": "Adidas Adizero Evo SL",
    "popularity": 54,
-   "previous": 50,
+   "previous": 54,
    "zappos": {
     "menRank": 17,
     "womenRank": 56,
@@ -1177,7 +1177,7 @@
    "item_key": "asics-gel-excite-11",
    "name": "ASICS Gel-Excite 11",
    "popularity": 54,
-   "previous": 72,
+   "previous": 54,
    "zappos": {
     "menRank": 32,
     "womenRank": 21,
@@ -1213,7 +1213,7 @@
    "item_key": "new-balance-fresh-foam-x-1080-v15",
    "name": "New Balance Fresh Foam X 1080 v15",
    "popularity": 54,
-   "previous": 62,
+   "previous": 54,
    "zappos": {
     "menRank": 46,
     "womenRank": 59,
@@ -1252,7 +1252,7 @@
    "item_key": "brooks-ghost-17",
    "name": "Brooks Ghost 17",
    "popularity": 53,
-   "previous": 28,
+   "previous": 53,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #6 of 119",
@@ -1283,7 +1283,7 @@
    "item_key": "on-cloudswift-4",
    "name": "On Cloudswift 4",
    "popularity": 53,
-   "previous": 76,
+   "previous": 53,
    "zappos": {
     "menRank": 13,
     "womenRank": 5,
@@ -1317,7 +1317,7 @@
    "item_key": "adidas-adizero-boston-13",
    "name": "Adidas Adizero Boston 13",
    "popularity": 52,
-   "previous": 36,
+   "previous": 52,
    "zappos": {
     "menRank": 169,
     "womenRank": 318,
@@ -1347,10 +1347,43 @@
    }
   },
   {
+   "item_key": "nike-run-swift-3",
+   "name": "Nike Run Swift 3",
+   "popularity": 52,
+   "previous": 40,
+   "zappos": {
+    "menRank": 20,
+    "womenRank": 57,
+    "reviews": 80,
+    "listings": [
+     "men #20 \"Nike Run Swift 3\" (59 reviews, id 10020703)",
+     "women #57 \"Nike Run Swift 3\" (21 reviews, id 10025052)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 24950,
+    "keywords": [
+     "nike women's run swift 3 running shoes (12100)",
+     "nike men's run swift 3 running shoes (9900)",
+     "nike run swift 3 women's running shoes (2400)",
+     "nike women's run swift 3 running shoe (480)",
+     "men's nike run swift 3 running shoes (70)"
+    ],
+    "keywordCount": 5
+   },
+   "scores": {
+    "zappos": 73.4,
+    "runningWarehouse": 0,
+    "search": 74.8,
+    "reviews": 54.7
+   }
+  },
+  {
    "item_key": "on-cloudmonster-3",
    "name": "On Cloudmonster 3",
    "popularity": 52,
-   "previous": 68,
+   "previous": 52,
    "zappos": {
     "menRank": 16,
     "womenRank": 19,
@@ -1386,7 +1419,7 @@
    "item_key": "asics-novablast-6",
    "name": "ASICS Novablast 6",
    "popularity": 51,
-   "previous": 61,
+   "previous": 51,
    "zappos": {
     "menRank": 71,
     "womenRank": 83,
@@ -1425,7 +1458,7 @@
    "item_key": "brooks-glycerin-flex",
    "name": "Brooks Glycerin Flex",
    "popularity": 51,
-   "previous": 59,
+   "previous": 51,
    "zappos": {
     "menRank": 104,
     "womenRank": 61,
@@ -1464,7 +1497,7 @@
    "item_key": "new-balance-fuelcell-rebel-v5",
    "name": "New Balance FuelCell Rebel v5",
    "popularity": 51,
-   "previous": 62,
+   "previous": 51,
    "zappos": {
     "menRank": 66,
     "womenRank": 60,
@@ -1501,7 +1534,7 @@
    "item_key": "nike-pegasus-41",
    "name": "Nike Pegasus 41",
    "popularity": 51,
-   "previous": 63,
+   "previous": 51,
    "zappos": {
     "menRank": 429,
     "womenRank": 65,
@@ -1537,7 +1570,7 @@
    "item_key": "asics-gel-nimbus-27",
    "name": "ASICS Gel-Nimbus 27",
    "popularity": 49,
-   "previous": 59,
+   "previous": 49,
    "zappos": {
     "menRank": 103,
     "womenRank": 114,
@@ -1573,7 +1606,7 @@
    "item_key": "mizuno-wave-rider-30",
    "name": "Mizuno Wave Rider 30",
    "popularity": 49,
-   "previous": 37,
+   "previous": 49,
    "zappos": {
     "menRank": 151,
     "womenRank": 175,
@@ -1604,10 +1637,44 @@
    }
   },
   {
+   "item_key": "new-balance-fresh-foam-arishi-v4",
+   "name": "New Balance Fresh Foam Arishi v4",
+   "popularity": 49,
+   "previous": 66,
+   "zappos": {
+    "menRank": 34,
+    "womenRank": 29,
+    "reviews": 1327,
+    "listings": [
+     "men #34 \"New Balance Fresh Foam Arishi v4\" (596 reviews, id 9725945)",
+     "women #29 \"New Balance Fresh Foam Arishi v4\" (731 reviews, id 9726015)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 2780,
+    "keywords": [
+     "new balance women's fresh foam arishi v4 running (1900)",
+     "new balance men's fresh foam arishi v4 running shoe (590)",
+     "new balance fresh foam arishi v4 running shoe (90)",
+     "new balance kids' fresh foam arishi v4 running shoes (90)",
+     "new balance fresh foam arishi v4 women's running (70)",
+     "new balance fresh foam arishi v4 running shoe review (40)"
+    ],
+    "keywordCount": 6
+   },
+   "scores": {
+    "zappos": 67,
+    "runningWarehouse": 0,
+    "search": 48.4,
+    "reviews": 89.5
+   }
+  },
+  {
    "item_key": "new-balance-fresh-foam-x-more-v6",
    "name": "New Balance Fresh Foam X More v6",
    "popularity": 49,
-   "previous": 56,
+   "previous": 49,
    "zappos": {
     "menRank": 94,
     "womenRank": 89,
@@ -1646,7 +1713,7 @@
    "item_key": "on-cloudsurfer-next",
    "name": "On Cloudsurfer Next",
    "popularity": 49,
-   "previous": 58,
+   "previous": 49,
    "zappos": {
     "menRank": 100,
     "womenRank": 30,
@@ -1679,7 +1746,7 @@
    "item_key": "hoka-mach-7",
    "name": "Hoka Mach 7",
    "popularity": 47,
-   "previous": 66,
+   "previous": 47,
    "zappos": {
     "menRank": 18,
     "womenRank": 10,
@@ -1718,7 +1785,7 @@
    "item_key": "new-balance-ellipse",
    "name": "New Balance Ellipse",
    "popularity": 47,
-   "previous": 58,
+   "previous": 47,
    "zappos": {
     "menRank": 68,
     "womenRank": 78,
@@ -1755,7 +1822,7 @@
    "item_key": "saucony-endorphin-speed-6",
    "name": "Saucony Endorphin Speed 6",
    "popularity": 47,
-   "previous": 37,
+   "previous": 47,
    "zappos": {
     "menRank": 202,
     "womenRank": 151,
@@ -1794,7 +1861,7 @@
    "item_key": "brooks-ghost-max-3",
    "name": "Brooks Ghost Max 3",
    "popularity": 46,
-   "previous": 49,
+   "previous": 46,
    "zappos": {
     "menRank": 348,
     "womenRank": 339,
@@ -1830,7 +1897,7 @@
    "item_key": "brooks-revel-9",
    "name": "Brooks Revel 9",
    "popularity": 46,
-   "previous": 66,
+   "previous": 46,
    "zappos": {
     "menRank": 70,
     "womenRank": 15,
@@ -1866,7 +1933,7 @@
    "item_key": "asics-gel-kayano-32",
    "name": "ASICS Gel-Kayano 32",
    "popularity": 45,
-   "previous": 44,
+   "previous": 45,
    "zappos": {
     "menRank": 297,
     "womenRank": 403,
@@ -1905,7 +1972,7 @@
    "item_key": "saucony-hurricane-25",
    "name": "Saucony Hurricane 25",
    "popularity": 45,
-   "previous": 49,
+   "previous": 45,
    "zappos": {
     "menRank": 116,
     "womenRank": 150,
@@ -1944,7 +2011,7 @@
    "item_key": "brooks-addiction-gts-15",
    "name": "Brooks Addiction GTS 15",
    "popularity": 44,
-   "previous": 61,
+   "previous": 44,
    "zappos": {
     "menRank": 41,
     "womenRank": 27,
@@ -1973,7 +2040,7 @@
    "item_key": "brooks-ghost-amp",
    "name": "Brooks Ghost AMP",
    "popularity": 44,
-   "previous": 57,
+   "previous": 44,
    "zappos": {
     "menRank": 81,
     "womenRank": 45,
@@ -2012,7 +2079,7 @@
    "item_key": "hoka-rocket-x-3",
    "name": "Hoka Rocket X 3",
    "popularity": 44,
-   "previous": 31,
+   "previous": 44,
    "zappos": {
     "menRank": 456,
     "womenRank": 408,
@@ -2049,7 +2116,7 @@
    "item_key": "saucony-triumph-23",
    "name": "Saucony Triumph 23",
    "popularity": 44,
-   "previous": 46,
+   "previous": 44,
    "zappos": {
     "menRank": 201,
     "womenRank": 185,
@@ -2088,7 +2155,7 @@
    "item_key": "new-balance-fresh-foam-x-860-v14",
    "name": "New Balance Fresh Foam X 860 v14",
    "popularity": 43,
-   "previous": 48,
+   "previous": 43,
    "zappos": {
     "menRank": 419,
     "womenRank": 229,
@@ -2124,7 +2191,7 @@
    "item_key": "topo-athletic-atmos-2",
    "name": "Topo Athletic Atmos 2",
    "popularity": 43,
-   "previous": 51,
+   "previous": 43,
    "zappos": {
     "menRank": 190,
     "womenRank": 50,
@@ -2157,7 +2224,7 @@
    "item_key": "brooks-beast-gts-26",
    "name": "Brooks Beast GTS 26",
    "popularity": 42,
-   "previous": 55,
+   "previous": 42,
    "zappos": {
     "menRank": 15,
     "womenRank": null,
@@ -2190,7 +2257,7 @@
    "item_key": "new-balance-sc-trainer-v3",
    "name": "New Balance SC Trainer v3",
    "popularity": 42,
-   "previous": 40,
+   "previous": 42,
    "zappos": {
     "menRank": 238,
     "womenRank": 360,
@@ -2227,7 +2294,7 @@
    "item_key": "nike-structure-26",
    "name": "Nike Structure 26",
    "popularity": 42,
-   "previous": 48,
+   "previous": 42,
    "zappos": {
     "menRank": 39,
     "womenRank": 40,
@@ -2262,7 +2329,7 @@
    "item_key": "on-cloudsurfer-max",
    "name": "On Cloudsurfer Max",
    "popularity": 42,
-   "previous": 54,
+   "previous": 42,
    "zappos": {
     "menRank": 35,
     "womenRank": 42,
@@ -2294,7 +2361,7 @@
    "item_key": "asics-gt-2000-14",
    "name": "ASICS GT-2000 14",
    "popularity": 40,
-   "previous": 41,
+   "previous": 40,
    "zappos": {
     "menRank": 137,
     "womenRank": 94,
@@ -2324,6 +2391,42 @@
     "runningWarehouse": 38.5,
     "search": 23.8,
     "reviews": 63.3
+   }
+  },
+  {
+   "item_key": "asics-versablast-4",
+   "name": "ASICS Versablast 4",
+   "popularity": 40,
+   "previous": 49,
+   "zappos": {
+    "menRank": 111,
+    "womenRank": 368,
+    "reviews": 58,
+    "listings": [
+     "men #111 \"ASICS Versablast 4\" (24 reviews, id 9982840)",
+     "women #368 \"ASICS Versablast 4\" (34 reviews, id 9982836)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 16120,
+    "keywords": [
+     "asics men's versablast 4 running shoes (12100)",
+     "asics women's versablast 4 running shoes (2900)",
+     "asics versablast 4 running shoes (480)",
+     "asics versablast 4 women's running (170)",
+     "asics versablast 4 running shoe (110)",
+     "asics men's versablast 4 running (90)",
+     "are asics versablast 4 good for running (50)",
+     "asics versablast 4 running shoe women's (50)"
+    ],
+    "keywordCount": 12
+   },
+   "scores": {
+    "zappos": 36.4,
+    "runningWarehouse": 0,
+    "search": 69.6,
+    "reviews": 50.8
    }
   },
   {
@@ -2365,7 +2468,7 @@
    "item_key": "altra-experience-flow-3",
    "name": "Altra Experience Flow 3",
    "popularity": 39,
-   "previous": 30,
+   "previous": 39,
    "zappos": {
     "menRank": 195,
     "womenRank": 149,
@@ -2398,7 +2501,7 @@
    "item_key": "altra-fwd-via-2",
    "name": "Altra FWD VIA 2",
    "popularity": 39,
-   "previous": 44,
+   "previous": 39,
    "zappos": {
     "menRank": 101,
     "womenRank": 139,
@@ -2435,7 +2538,7 @@
    "item_key": "altra-torin-9",
    "name": "Altra Torin 9",
    "popularity": 39,
-   "previous": 41,
+   "previous": 39,
    "zappos": {
     "menRank": 115,
     "womenRank": 135,
@@ -2473,7 +2576,7 @@
    "item_key": "asics-gt-2000-15",
    "name": "ASICS GT-2000 15",
    "popularity": 39,
-   "previous": 36,
+   "previous": 39,
    "zappos": {
     "menRank": 52,
     "womenRank": 71,
@@ -2499,7 +2602,7 @@
    "item_key": "brooks-hyperion-max-3",
    "name": "Brooks Hyperion Max 3",
    "popularity": 39,
-   "previous": 35,
+   "previous": 39,
    "zappos": {
     "menRank": null,
     "womenRank": 338,
@@ -2537,7 +2640,7 @@
    "item_key": "nike-alphafly-4",
    "name": "Nike Alphafly 4",
    "popularity": 39,
-   "previous": 17,
+   "previous": 39,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #3 of 56",
@@ -2568,7 +2671,7 @@
    "item_key": "on-cloudmonster-2",
    "name": "On Cloudmonster 2",
    "popularity": 39,
-   "previous": 50,
+   "previous": 39,
    "zappos": {
     "menRank": 76,
     "womenRank": null,
@@ -2600,7 +2703,7 @@
    "item_key": "saucony-endorphin-azura",
    "name": "Saucony Endorphin Azura",
    "popularity": 39,
-   "previous": 48,
+   "previous": 39,
    "zappos": {
     "menRank": 102,
     "womenRank": 252,
@@ -2675,7 +2778,7 @@
    "item_key": "topo-athletic-phantom-4",
    "name": "Topo Athletic Phantom 4",
    "popularity": 39,
-   "previous": 38,
+   "previous": 39,
    "zappos": {
     "menRank": 117,
     "womenRank": 69,
@@ -2701,7 +2804,7 @@
    "item_key": "adidas-adizero-evo-sl-woven",
    "name": "Adidas Adizero Evo SL Woven",
    "popularity": 38,
-   "previous": 13,
+   "previous": 38,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #1 of 42",
@@ -2727,7 +2830,7 @@
    "item_key": "asics-gt-1000-14",
    "name": "ASICS GT-1000 14",
    "popularity": 38,
-   "previous": 52,
+   "previous": 38,
    "zappos": {
     "menRank": null,
     "womenRank": 49,
@@ -2761,7 +2864,7 @@
    "item_key": "hoka-skyward-x",
    "name": "Hoka Skyward X",
    "popularity": 38,
-   "previous": 42,
+   "previous": 38,
    "zappos": {
     "menRank": 237,
     "womenRank": null,
@@ -2794,7 +2897,7 @@
    "item_key": "nike-winflo-11",
    "name": "Nike Winflo 11",
    "popularity": 38,
-   "previous": 47,
+   "previous": 38,
    "zappos": {
     "menRank": 275,
     "womenRank": 131,
@@ -2827,7 +2930,7 @@
    "item_key": "topo-athletic-ultrafly-6",
    "name": "Topo Athletic Ultrafly 6",
    "popularity": 38,
-   "previous": 33,
+   "previous": 38,
    "zappos": {
     "menRank": 135,
     "womenRank": 77,
@@ -2853,7 +2956,7 @@
    "item_key": "altra-paradigm-8",
    "name": "Altra Paradigm 8",
    "popularity": 37,
-   "previous": 40,
+   "previous": 37,
    "zappos": {
     "menRank": 128,
     "womenRank": 136,
@@ -2888,7 +2991,7 @@
    "item_key": "asics-gt-1000-15",
    "name": "ASICS GT-1000 15",
    "popularity": 37,
-   "previous": 40,
+   "previous": 37,
    "zappos": {
     "menRank": 67,
     "womenRank": 48,
@@ -2922,7 +3025,7 @@
    "item_key": "brooks-hyperion-elite-5",
    "name": "Brooks Hyperion Elite 5",
    "popularity": 37,
-   "previous": 35,
+   "previous": 37,
    "zappos": {
     "menRank": 354,
     "womenRank": 348,
@@ -2955,7 +3058,7 @@
    "item_key": "asics-noosa-tri-16",
    "name": "ASICS Noosa Tri 16",
    "popularity": 36,
-   "previous": 46,
+   "previous": 36,
    "zappos": {
     "menRank": 107,
     "womenRank": 164,
@@ -2992,7 +3095,7 @@
    "item_key": "hoka-mach-x-3",
    "name": "Hoka Mach X 3",
    "popularity": 36,
-   "previous": 40,
+   "previous": 36,
    "zappos": {
     "menRank": 290,
     "womenRank": 154,
@@ -3028,7 +3131,7 @@
    "item_key": "hoka-rincon-5",
    "name": "Hoka Rincon 5",
    "popularity": 36,
-   "previous": 51,
+   "previous": 36,
    "zappos": {
     "menRank": 54,
     "womenRank": 36,
@@ -3059,7 +3162,7 @@
    "item_key": "new-balance-fuelcell-rebel-v4",
    "name": "New Balance FuelCell Rebel v4",
    "popularity": 36,
-   "previous": 39,
+   "previous": 36,
    "zappos": {
     "menRank": null,
     "womenRank": 308,
@@ -3094,7 +3197,7 @@
    "item_key": "adidas-adizero-adios-pro-4",
    "name": "Adidas Adizero Adios Pro 4",
    "popularity": 35,
-   "previous": 17,
+   "previous": 35,
    "zappos": {
     "menRank": 278,
     "womenRank": null,
@@ -3126,7 +3229,7 @@
    "item_key": "adidas-adizero-sl2",
    "name": "Adidas Adizero SL2",
    "popularity": 35,
-   "previous": 41,
+   "previous": 35,
    "zappos": {
     "menRank": null,
     "womenRank": 202,
@@ -3153,10 +3256,46 @@
    }
   },
   {
+   "item_key": "brooks-anthem-8",
+   "name": "Brooks Anthem 8",
+   "popularity": 35,
+   "previous": 45,
+   "zappos": {
+    "menRank": 53,
+    "womenRank": 53,
+    "reviews": 71,
+    "listings": [
+     "men #53 \"Brooks Anthem 8\" (31 reviews, id 10022311)",
+     "women #53 \"Brooks Anthem 8\" (40 reviews, id 10022312)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 1020,
+    "keywords": [
+     "brooks men's anthem 8 running shoes (390)",
+     "brooks running anthem (170, line)",
+     "brooks anthem vs ghost (140, line)",
+     "brooks anthem 8 running shoe (70)",
+     "brooks women's anthem 8 running shoes (70)",
+     "brooks anthem 8 vs ghost 17 (50)",
+     "brooks ghost vs anthem (50, line)",
+     "brooks anthem running shoe (40, line)"
+    ],
+    "keywordCount": 9
+   },
+   "scores": {
+    "zappos": 54.6,
+    "runningWarehouse": 0,
+    "search": 36.3,
+    "reviews": 53.2
+   }
+  },
+  {
    "item_key": "brooks-hyperion-elite-6",
    "name": "Brooks Hyperion Elite 6",
    "popularity": 35,
-   "previous": 18,
+   "previous": 35,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #12 of 56",
@@ -3182,7 +3321,7 @@
    "item_key": "new-balance-fresh-foam-680-v9",
    "name": "New Balance Fresh Foam 680 v9",
    "popularity": 35,
-   "previous": 50,
+   "previous": 35,
    "zappos": {
     "menRank": 51,
     "womenRank": 47,
@@ -3212,7 +3351,7 @@
    "item_key": "nike-downshifter-13",
    "name": "Nike Downshifter 13",
    "popularity": 35,
-   "previous": 43,
+   "previous": 35,
    "zappos": {
     "menRank": 129,
     "womenRank": null,
@@ -3244,7 +3383,7 @@
    "item_key": "nike-vaporfly-4",
    "name": "Nike Vaporfly 4",
    "popularity": 35,
-   "previous": 21,
+   "previous": 35,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #15 of 56",
@@ -3275,7 +3414,7 @@
    "item_key": "saucony-kinvara-16",
    "name": "Saucony Kinvara 16",
    "popularity": 35,
-   "previous": 41,
+   "previous": 35,
    "zappos": {
     "menRank": 180,
     "womenRank": 159,
@@ -3312,7 +3451,7 @@
    "item_key": "adidas-ultraboost-5x",
    "name": "Adidas Ultraboost 5X",
    "popularity": 34,
-   "previous": 42,
+   "previous": 34,
    "zappos": {
     "menRank": 279,
     "womenRank": 121,
@@ -3344,7 +3483,7 @@
    "item_key": "mizuno-wave-rider-29",
    "name": "Mizuno Wave Rider 29",
    "popularity": 34,
-   "previous": 16,
+   "previous": 34,
    "zappos": {
     "menRank": 438,
     "womenRank": 485,
@@ -3412,7 +3551,7 @@
    "item_key": "nike-journey-run",
    "name": "Nike Journey Run",
    "popularity": 34,
-   "previous": 47,
+   "previous": 34,
    "zappos": {
     "menRank": 61,
     "womenRank": 107,
@@ -3445,7 +3584,7 @@
    "item_key": "nike-revolution-8",
    "name": "Nike Revolution 8",
    "popularity": 34,
-   "previous": 44,
+   "previous": 34,
    "zappos": {
     "menRank": 95,
     "womenRank": 102,
@@ -3477,7 +3616,7 @@
    "item_key": "saucony-endorphin-elite-2",
    "name": "Saucony Endorphin Elite 2",
    "popularity": 34,
-   "previous": 12,
+   "previous": 34,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #7 of 56",
@@ -3504,7 +3643,7 @@
    "item_key": "adidas-hyperboost-edge",
    "name": "Adidas Hyperboost Edge",
    "popularity": 33,
-   "previous": 36,
+   "previous": 33,
    "zappos": {
     "menRank": 141,
     "womenRank": 79,
@@ -3539,7 +3678,7 @@
    "item_key": "altra-escalante-4",
    "name": "Altra Escalante 4",
    "popularity": 33,
-   "previous": 34,
+   "previous": 33,
    "zappos": {
     "menRank": 392,
     "womenRank": null,
@@ -3567,7 +3706,7 @@
    "item_key": "altra-escalante-5",
    "name": "Altra Escalante 5",
    "popularity": 33,
-   "previous": 44,
+   "previous": 33,
    "zappos": {
     "menRank": 166,
     "womenRank": 67,
@@ -3604,7 +3743,7 @@
    "item_key": "brooks-ariel-gts-26",
    "name": "Brooks Ariel GTS 26",
    "popularity": 33,
-   "previous": 43,
+   "previous": 33,
    "zappos": {
     "menRank": null,
     "womenRank": 34,
@@ -3629,7 +3768,7 @@
    "item_key": "nike-alphafly-3",
    "name": "Nike Alphafly 3",
    "popularity": 33,
-   "previous": 24,
+   "previous": 33,
    "zappos": null,
    "runningWarehouse": {
     "men": null,
@@ -3659,7 +3798,7 @@
    "item_key": "puma-fast-r-nitro-elite-3",
    "name": "Puma Fast-R Nitro Elite 3",
    "popularity": 33,
-   "previous": 8,
+   "previous": 33,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #1 of 56",
@@ -3684,7 +3823,7 @@
    "item_key": "saucony-hurricane-26",
    "name": "Saucony Hurricane 26",
    "popularity": 33,
-   "previous": 35,
+   "previous": 33,
    "zappos": {
     "menRank": 294,
     "womenRank": 221,
@@ -3723,7 +3862,7 @@
    "item_key": "asics-gel-nimbus-29",
    "name": "ASICS Gel-Nimbus 29",
    "popularity": 32,
-   "previous": 26,
+   "previous": 32,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #60 of 119",
@@ -3754,7 +3893,7 @@
    "item_key": "asics-gel-pulse-17",
    "name": "ASICS Gel-Pulse 17",
    "popularity": 32,
-   "previous": 40,
+   "previous": 32,
    "zappos": {
     "menRank": 120,
     "womenRank": 132,
@@ -3790,7 +3929,7 @@
    "item_key": "asics-sonicblast",
    "name": "ASICS Sonicblast",
    "popularity": 32,
-   "previous": 36,
+   "previous": 32,
    "zappos": {
     "menRank": 248,
     "womenRank": 489,
@@ -3821,10 +3960,45 @@
    }
   },
   {
+   "item_key": "brooks-trace-4",
+   "name": "Brooks Trace 4",
+   "popularity": 32,
+   "previous": 22,
+   "zappos": {
+    "menRank": null,
+    "womenRank": 321,
+    "reviews": 140,
+    "listings": [
+     "women #321 \"Brooks Trace 4\" (140 reviews, id 9981759)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 4870,
+    "keywords": [
+     "brooks trace 4 (3600)",
+     "brooks trace 4 running shoe (260)",
+     "brooks trace 4 running shoes (260)",
+     "brooks women's trace 4 running (260)",
+     "brooks trace running shoes (140, line)",
+     "brooks trace vs ghost (90, line)",
+     "brooks men's trace 4 running shoes (70)",
+     "brooks trace running shoe (70, line)"
+    ],
+    "keywordCount": 10
+   },
+   "scores": {
+    "zappos": 11.4,
+    "runningWarehouse": 0,
+    "search": 55.2,
+    "reviews": 61.6
+   }
+  },
+  {
    "item_key": "nike-downshifter-14",
    "name": "Nike Downshifter 14",
    "popularity": 32,
-   "previous": 42,
+   "previous": 32,
    "zappos": {
     "menRank": 109,
     "womenRank": 181,
@@ -3890,7 +4064,7 @@
    "item_key": "topo-athletic-magnifly-6",
    "name": "Topo Athletic Magnifly 6",
    "popularity": 31,
-   "previous": 22,
+   "previous": 31,
    "zappos": {
     "menRank": 162,
     "womenRank": 153,
@@ -3916,7 +4090,7 @@
    "item_key": "asics-magic-speed-5",
    "name": "ASICS Magic Speed 5",
    "popularity": 30,
-   "previous": 9,
+   "previous": 30,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #6 of 42",
@@ -3941,7 +4115,7 @@
    "item_key": "puma-deviate-nitro-elite-4",
    "name": "Puma Deviate Nitro Elite 4",
    "popularity": 30,
-   "previous": 17,
+   "previous": 30,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #17 of 56",
@@ -3967,7 +4141,7 @@
    "item_key": "topo-athletic-st-6",
    "name": "Topo Athletic ST-6",
    "popularity": 30,
-   "previous": 25,
+   "previous": 30,
    "zappos": {
     "menRank": 240,
     "womenRank": 137,
@@ -4026,7 +4200,7 @@
    "item_key": "altra-torin-8",
    "name": "Altra Torin 8",
    "popularity": 29,
-   "previous": 22,
+   "previous": 29,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #53 of 119",
@@ -4053,10 +4227,41 @@
    }
   },
   {
+   "item_key": "new-balance-fresh-foam-x-kaiha-road-v2",
+   "name": "New Balance Fresh Foam X Kaiha Road v2",
+   "popularity": 29,
+   "previous": 43,
+   "zappos": {
+    "menRank": 57,
+    "womenRank": 52,
+    "reviews": 37,
+    "listings": [
+     "men #57 \"New Balance Fresh Foam X Kaiha Road V2\" (22 reviews, id 10025780)",
+     "women #52 \"New Balance Fresh Foam X Kaiha Road V2\" (15 reviews, id 10025781)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 270,
+    "keywords": [
+     "new balance fresh foam x kaiha road running shoe (110, line)",
+     "new balance women's fresh foam x kaiha road running shoes (110, line)",
+     "new balance men's fresh foam kaiha road running shoe (50, line)"
+    ],
+    "keywordCount": 3
+   },
+   "scores": {
+    "zappos": 55,
+    "runningWarehouse": 0,
+    "search": 20.3,
+    "reviews": 45.3
+   }
+  },
+  {
    "item_key": "new-balance-fresh-foam-x-more-v5",
    "name": "New Balance Fresh Foam X More v5",
    "popularity": 29,
-   "previous": 31,
+   "previous": 29,
    "zappos": {
     "menRank": null,
     "womenRank": 415,
@@ -4091,7 +4296,7 @@
    "item_key": "nike-vomero-premium",
    "name": "Nike Vomero Premium",
    "popularity": 29,
-   "previous": 26,
+   "previous": 29,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #86 of 119",
@@ -4122,7 +4327,7 @@
    "item_key": "nike-winflo-12",
    "name": "Nike Winflo 12",
    "popularity": 29,
-   "previous": 40,
+   "previous": 29,
    "zappos": {
     "menRank": 123,
     "womenRank": 96,
@@ -4151,10 +4356,44 @@
    }
   },
   {
+   "item_key": "saucony-cohesion-19",
+   "name": "Saucony Cohesion 19",
+   "popularity": 29,
+   "previous": 25,
+   "zappos": {
+    "menRank": 113,
+    "womenRank": 147,
+    "reviews": 11,
+    "listings": [
+     "men #113 \"Saucony Cohesion 19\" (7 reviews, id 10049035)",
+     "women #147 \"Saucony Cohesion 19\" (4 reviews, id 10049241)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 2400,
+    "keywords": [
+     "saucony cohesion (1600, line)",
+     "saucony cohesion womens (260, line)",
+     "cohesion saucony women's (210, line)",
+     "saucony cohesion mens (110, line)",
+     "saucony cohesion shoes (110, line)",
+     "saucony cohesion women (110, line)"
+    ],
+    "keywordCount": 6
+   },
+   "scores": {
+    "zappos": 36,
+    "runningWarehouse": 0,
+    "search": 46.6,
+    "reviews": 30.9
+   }
+  },
+  {
    "item_key": "brooks-launch-12",
    "name": "Brooks Launch 12",
    "popularity": 28,
-   "previous": 43,
+   "previous": 28,
    "zappos": {
     "menRank": 37,
     "womenRank": 38,
@@ -4180,7 +4419,7 @@
    "item_key": "new-balance-fresh-foam-x-vongo-v6",
    "name": "New Balance Fresh Foam X Vongo v6",
    "popularity": 28,
-   "previous": 33,
+   "previous": 28,
    "zappos": {
     "menRank": null,
     "womenRank": 254,
@@ -4214,7 +4453,7 @@
    "item_key": "skechers-aero-spark",
    "name": "Skechers Aero Spark",
    "popularity": 28,
-   "previous": 13,
+   "previous": 28,
    "zappos": {
     "menRank": 409,
     "womenRank": 420,
@@ -4240,7 +4479,7 @@
    "item_key": "adidas-adizero-evo-sl-exo",
    "name": "Adidas Adizero Evo SL Exo",
    "popularity": 27,
-   "previous": 20,
+   "previous": 27,
    "zappos": {
     "menRank": null,
     "womenRank": 101,
@@ -4265,7 +4504,7 @@
    "item_key": "nike-pegasus-premium",
    "name": "Nike Pegasus Premium",
    "popularity": 27,
-   "previous": 22,
+   "previous": 27,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #28 of 42",
@@ -4296,7 +4535,7 @@
    "item_key": "on-cloudsurfer-3",
    "name": "On Cloudsurfer 3",
    "popularity": 27,
-   "previous": 18,
+   "previous": 27,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #52 of 119",
@@ -4357,7 +4596,7 @@
    "item_key": "topo-athletic-cyclone-3",
    "name": "Topo Athletic Cyclone 3",
    "popularity": 26,
-   "previous": 17,
+   "previous": 26,
    "zappos": {
     "menRank": 255,
     "womenRank": 280,
@@ -4383,7 +4622,7 @@
    "item_key": "topo-athletic-fli-lyte-6",
    "name": "Topo Athletic Fli-Lyte 6",
    "popularity": 26,
-   "previous": 17,
+   "previous": 26,
    "zappos": {
     "menRank": 205,
     "womenRank": null,
@@ -4464,7 +4703,7 @@
    "item_key": "brooks-glycerin-max-3",
    "name": "Brooks Glycerin Max 3",
    "popularity": 25,
-   "previous": 36,
+   "previous": 25,
    "zappos": {
     "menRank": 112,
     "womenRank": 46,
@@ -4496,7 +4735,7 @@
    "item_key": "hoka-cielo-x1-2-0",
    "name": "Hoka Cielo X1 2.0",
    "popularity": 25,
-   "previous": 14,
+   "previous": 25,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #23 of 56",
@@ -4520,7 +4759,7 @@
    "item_key": "nike-quest-6",
    "name": "Nike Quest 6",
    "popularity": 25,
-   "previous": 30,
+   "previous": 25,
    "zappos": {
     "menRank": 216,
     "womenRank": 207,
@@ -4552,7 +4791,7 @@
    "item_key": "adidas-adizero-adios-pro-5",
    "name": "Adidas Adizero Adios Pro 5",
    "popularity": 24,
-   "previous": 0,
+   "previous": 24,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #4 of 56",
@@ -4570,7 +4809,7 @@
    "item_key": "adidas-adizero-evo-sl-2",
    "name": "Adidas Adizero Evo SL 2",
    "popularity": 24,
-   "previous": 0,
+   "previous": 24,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #2 of 42",
@@ -4588,7 +4827,7 @@
    "item_key": "adidas-ultraboost-5",
    "name": "Adidas Ultraboost 5",
    "popularity": 24,
-   "previous": 25,
+   "previous": 24,
    "zappos": {
     "menRank": null,
     "womenRank": 384,
@@ -4620,7 +4859,7 @@
    "item_key": "asics-metaspeed-sky-tokyo",
    "name": "ASICS Metaspeed Sky Tokyo",
    "popularity": 24,
-   "previous": 8,
+   "previous": 24,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #16 of 56",
@@ -4701,7 +4940,7 @@
    "item_key": "puma-deviate-nitro-4",
    "name": "Puma Deviate Nitro 4",
    "popularity": 24,
-   "previous": 10,
+   "previous": 24,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #14 of 42",
@@ -4725,7 +4964,7 @@
    "item_key": "adidas-duramo-speed-2",
    "name": "Adidas Duramo Speed 2",
    "popularity": 23,
-   "previous": 26,
+   "previous": 23,
    "zappos": {
     "menRank": null,
     "womenRank": 307,
@@ -4754,7 +4993,7 @@
    "item_key": "altra-torin-st",
    "name": "Altra Torin ST",
    "popularity": 23,
-   "previous": 31,
+   "previous": 23,
    "zappos": {
     "menRank": 177,
     "womenRank": 63,
@@ -4780,7 +5019,7 @@
    "item_key": "asics-glideride-max",
    "name": "ASICS GlideRide Max",
    "popularity": 23,
-   "previous": 29,
+   "previous": 23,
    "zappos": {
     "menRank": 258,
     "womenRank": 215,
@@ -4811,7 +5050,7 @@
    "item_key": "asics-superblast-3",
    "name": "ASICS Superblast 3",
    "popularity": 23,
-   "previous": 13,
+   "previous": 23,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #18 of 42",
@@ -4842,7 +5081,7 @@
    "item_key": "mizuno-wave-inspire-22",
    "name": "Mizuno Wave Inspire 22",
    "popularity": 23,
-   "previous": 14,
+   "previous": 23,
    "zappos": {
     "menRank": 250,
     "womenRank": 291,
@@ -4868,7 +5107,7 @@
    "item_key": "mizuno-wave-rebellion-flash-3",
    "name": "Mizuno Wave Rebellion Flash 3",
    "popularity": 23,
-   "previous": 9,
+   "previous": 23,
    "zappos": {
     "menRank": 466,
     "womenRank": 500,
@@ -4894,7 +5133,7 @@
    "item_key": "new-balance-fuelcell-propel-v5",
    "name": "New Balance FuelCell Propel v5",
    "popularity": 23,
-   "previous": 30,
+   "previous": 23,
    "zappos": {
     "menRank": null,
     "womenRank": 166,
@@ -4926,7 +5165,7 @@
    "item_key": "asics-magic-speed-4",
    "name": "ASICS Magic Speed 4",
    "popularity": 22,
-   "previous": 23,
+   "previous": 22,
    "zappos": {
     "menRank": null,
     "womenRank": 427,
@@ -4955,7 +5194,7 @@
    "item_key": "hoka-clifton-pro",
    "name": "Hoka Clifton Pro",
    "popularity": 22,
-   "previous": 16,
+   "previous": 22,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #61 of 119",
@@ -5013,7 +5252,7 @@
    "item_key": "mizuno-neo-vista-2",
    "name": "Mizuno Neo Vista 2",
    "popularity": 22,
-   "previous": 15,
+   "previous": 22,
    "zappos": {
     "menRank": 465,
     "womenRank": 421,
@@ -5039,7 +5278,7 @@
    "item_key": "puma-deviate-nitro-3",
    "name": "Puma Deviate Nitro 3",
    "popularity": 22,
-   "previous": 1,
+   "previous": 22,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #4 of 42",
@@ -5063,7 +5302,7 @@
    "item_key": "puma-velocity-nitro-4",
    "name": "Puma Velocity Nitro 4",
    "popularity": 22,
-   "previous": 27,
+   "previous": 22,
    "zappos": {
     "menRank": null,
     "womenRank": 210,
@@ -5093,7 +5332,7 @@
    "item_key": "puma-velocity-nitro-5",
    "name": "Puma Velocity Nitro 5",
    "popularity": 22,
-   "previous": 15,
+   "previous": 22,
    "zappos": {
     "menRank": 386,
     "womenRank": 303,
@@ -5126,7 +5365,7 @@
    "item_key": "saucony-endorphin-elite-3",
    "name": "Saucony Endorphin Elite 3",
    "popularity": 22,
-   "previous": 11,
+   "previous": 22,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #24 of 56",
@@ -5208,7 +5447,7 @@
    "item_key": "skechers-aero-razor",
    "name": "Skechers Aero Razor",
    "popularity": 22,
-   "previous": 11,
+   "previous": 22,
    "zappos": {
     "menRank": 326,
     "womenRank": 497,
@@ -5258,7 +5497,7 @@
    "item_key": "asics-gt-4000-4",
    "name": "ASICS GT-4000 4",
    "popularity": 21,
-   "previous": 32,
+   "previous": 21,
    "zappos": {
     "menRank": null,
     "womenRank": 75,
@@ -5281,7 +5520,7 @@
    "item_key": "asics-metaspeed-ray",
    "name": "ASICS Metaspeed Ray",
    "popularity": 21,
-   "previous": 0,
+   "previous": 21,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #9 of 56",
@@ -5355,7 +5594,7 @@
    "item_key": "hoka-skyward-x-2",
    "name": "Hoka Skyward X 2",
    "popularity": 21,
-   "previous": 29,
+   "previous": 21,
    "zappos": {
     "menRank": 194,
     "womenRank": 80,
@@ -5405,7 +5644,7 @@
    "item_key": "salomon-aero-glide-4",
    "name": "Salomon Aero Glide 4",
    "popularity": 21,
-   "previous": 22,
+   "previous": 21,
    "zappos": {
     "menRank": 229,
     "womenRank": 179,
@@ -5487,7 +5726,7 @@
    "item_key": "asics-metaspeed-edge-tokyo",
    "name": "ASICS Metaspeed Edge Tokyo",
    "popularity": 20,
-   "previous": 5,
+   "previous": 20,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #18 of 56",
@@ -5567,7 +5806,7 @@
    "item_key": "brooks-hyperion-max-4",
    "name": "Brooks Hyperion Max 4",
    "popularity": 20,
-   "previous": 24,
+   "previous": 20,
    "zappos": {
     "menRank": 206,
     "womenRank": 189,
@@ -5599,7 +5838,7 @@
    "item_key": "mizuno-neo-zen-2",
    "name": "Mizuno Neo Zen 2",
    "popularity": 20,
-   "previous": 23,
+   "previous": 20,
    "zappos": {
     "menRank": 330,
     "womenRank": 322,
@@ -5634,7 +5873,7 @@
    "item_key": "new-balance-sc-elite-6",
    "name": "New Balance SC Elite 6",
    "popularity": 20,
-   "previous": 0,
+   "previous": 20,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #6 of 56",
@@ -5652,7 +5891,7 @@
    "item_key": "on-cloudboom-strike",
    "name": "On Cloudboom Strike",
    "popularity": 20,
-   "previous": 4,
+   "previous": 20,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #11 of 56",
@@ -5676,7 +5915,7 @@
    "item_key": "adidas-adizero-adios-pro-evo-3",
    "name": "Adidas Adizero Adios Pro Evo 3",
    "popularity": 19,
-   "previous": 0,
+   "previous": 19,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #13 of 56",
@@ -5750,7 +5989,7 @@
    "item_key": "asics-megablast",
    "name": "ASICS Megablast",
    "popularity": 19,
-   "previous": 10,
+   "previous": 19,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #19 of 42",
@@ -5864,7 +6103,7 @@
    "item_key": "mizuno-wave-sky-9",
    "name": "Mizuno Wave Sky 9",
    "popularity": 19,
-   "previous": 18,
+   "previous": 19,
    "zappos": {
     "menRank": 283,
     "womenRank": 354,
@@ -6020,7 +6259,7 @@
    "item_key": "nike-structure-plus",
    "name": "Nike Structure Plus",
    "popularity": 18,
-   "previous": 24,
+   "previous": 18,
    "zappos": {
     "menRank": 105,
     "womenRank": 95,
@@ -6071,7 +6310,7 @@
    "item_key": "skechers-aero-burst",
    "name": "Skechers Aero Burst",
    "popularity": 18,
-   "previous": 17,
+   "previous": 18,
    "zappos": {
     "menRank": 364,
     "womenRank": 419,
@@ -6097,7 +6336,7 @@
    "item_key": "topo-athletic-aura-2",
    "name": "Topo Athletic Aura 2",
    "popularity": 18,
-   "previous": 23,
+   "previous": 18,
    "zappos": {
     "menRank": 106,
     "womenRank": 130,
@@ -6123,7 +6362,7 @@
    "item_key": "mizuno-wave-inspire-23",
    "name": "Mizuno Wave Inspire 23",
    "popularity": 17,
-   "previous": 5,
+   "previous": 17,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #37 of 119",
@@ -6203,7 +6442,7 @@
    "item_key": "puma-foreverrun-nitro-3",
    "name": "Puma ForeverRun Nitro 3",
    "popularity": 17,
-   "previous": 8,
+   "previous": 17,
    "zappos": {
     "menRank": 344,
     "womenRank": 391,
@@ -6235,7 +6474,7 @@
    "item_key": "salomon-aero-blaze-4",
    "name": "Salomon Aero Blaze 4",
    "popularity": 17,
-   "previous": 14,
+   "previous": 17,
    "zappos": {
     "menRank": 179,
     "womenRank": 195,
@@ -6261,7 +6500,7 @@
    "item_key": "saucony-echelon-11",
    "name": "Saucony Echelon 11",
    "popularity": 17,
-   "previous": 19,
+   "previous": 17,
    "zappos": {
     "menRank": 320,
     "womenRank": 362,
@@ -6315,7 +6554,7 @@
    "item_key": "skechers-aero-elite",
    "name": "Skechers Aero Elite",
    "popularity": 17,
-   "previous": 0,
+   "previous": 17,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #10 of 56",
@@ -6326,6 +6565,40 @@
     "zappos": 0,
     "runningWarehouse": 66.6,
     "search": 0,
+    "reviews": 0
+   }
+  },
+  {
+   "item_key": "adidas-response-2",
+   "name": "Adidas Response 2",
+   "popularity": 16,
+   "previous": 12,
+   "zappos": {
+    "menRank": 217,
+    "womenRank": 296,
+    "reviews": 0,
+    "listings": [
+     "men #217 \"adidas Response 2 Running Shoes\" (0 reviews, id 10023334)",
+     "women #296 \"adidas Response 2 Running Shoes\" (0 reviews, id 10023328)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 1130,
+    "keywords": [
+     "adidas men's response 2 running shoes (720)",
+     "response adidas running shoes (140, line)",
+     "adidas men's response running shoes (90, line)",
+     "adidas response 2 men's running shoes (90)",
+     "adidas men response 2 running shoes (50)",
+     "adidas response 2.0 running shoes (40)"
+    ],
+    "keywordCount": 6
+   },
+   "scores": {
+    "zappos": 19.7,
+    "runningWarehouse": 0,
+    "search": 37.6,
     "reviews": 0
    }
   },
@@ -6385,7 +6658,7 @@
    "item_key": "hoka-cielo-x1-3-0",
    "name": "Hoka Cielo X1 3.0",
    "popularity": 16,
-   "previous": 9,
+   "previous": 16,
    "zappos": {
     "menRank": 350,
     "womenRank": 344,
@@ -6411,7 +6684,7 @@
    "item_key": "nike-pegasus-plus-2",
    "name": "Nike Pegasus Plus 2",
    "popularity": 16,
-   "previous": 15,
+   "previous": 16,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #105 of 119",
@@ -6573,7 +6846,7 @@
    "item_key": "altra-vanish-tempo-2",
    "name": "Altra Vanish Tempo 2",
    "popularity": 15,
-   "previous": 0,
+   "previous": 15,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #11 of 42",
@@ -6591,7 +6864,7 @@
    "item_key": "asics-sonicblast-2",
    "name": "ASICS Sonicblast 2",
    "popularity": 15,
-   "previous": 0,
+   "previous": 15,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #10 of 42",
@@ -6609,7 +6882,7 @@
    "item_key": "brooks-revel-max-2",
    "name": "Brooks Revel Max 2",
    "popularity": 15,
-   "previous": 28,
+   "previous": 15,
    "zappos": {
     "menRank": 62,
     "womenRank": 126,
@@ -6638,7 +6911,7 @@
    "item_key": "on-cloudrunner-3-max",
    "name": "On Cloudrunner 3 Max",
    "popularity": 15,
-   "previous": 26,
+   "previous": 15,
    "zappos": {
     "menRank": 85,
     "womenRank": 73,
@@ -6734,7 +7007,7 @@
    "item_key": "asics-bloomstride",
    "name": "ASICS Bloomstride",
    "popularity": 14,
-   "previous": 24,
+   "previous": 14,
    "zappos": {
     "menRank": null,
     "womenRank": 111,
@@ -6781,7 +7054,7 @@
    "item_key": "mizuno-hyperwarp-elite",
    "name": "Mizuno Hyperwarp Elite",
    "popularity": 14,
-   "previous": 0,
+   "previous": 14,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #20 of 56",
@@ -6799,7 +7072,7 @@
    "item_key": "mizuno-wave-rebellion-pro-3",
    "name": "Mizuno Wave Rebellion Pro 3",
    "popularity": 14,
-   "previous": 8,
+   "previous": 14,
    "zappos": {
     "menRank": 372,
     "womenRank": 370,
@@ -6857,7 +7130,7 @@
    "item_key": "on-cloudboom-strike-2",
    "name": "On Cloudboom Strike 2",
    "popularity": 14,
-   "previous": 8,
+   "previous": 14,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #34 of 56",
@@ -6903,7 +7176,7 @@
    "item_key": "puma-deviate-pure-nitro",
    "name": "Puma Deviate Pure Nitro",
    "popularity": 14,
-   "previous": 13,
+   "previous": 14,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #109 of 119",
@@ -6927,7 +7200,7 @@
    "item_key": "salomon-aero-blaze-3",
    "name": "Salomon Aero Blaze 3",
    "popularity": 14,
-   "previous": 24,
+   "previous": 14,
    "zappos": {
     "menRank": 89,
     "womenRank": null,
@@ -6949,7 +7222,7 @@
    "item_key": "asics-dynablast-6",
    "name": "ASICS Dynablast 6",
    "popularity": 13,
-   "previous": 7,
+   "previous": 13,
    "zappos": {
     "menRank": 339,
     "womenRank": 298,
@@ -7003,7 +7276,7 @@
    "item_key": "mizuno-hyperwarp-pure",
    "name": "Mizuno Hyperwarp Pure",
    "popularity": 13,
-   "previous": 0,
+   "previous": 13,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #21 of 56",
@@ -7021,7 +7294,7 @@
    "item_key": "mount-to-coast-p1",
    "name": "Mount to Coast P1",
    "popularity": 13,
-   "previous": 0,
+   "previous": 13,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #29 of 119",
@@ -7057,6 +7330,27 @@
     "zappos": 0,
     "runningWarehouse": 0,
     "search": 42.9,
+    "reviews": 0
+   }
+  },
+  {
+   "item_key": "nike-flex-experience-run-12",
+   "name": "Nike Flex Experience Run 12",
+   "popularity": 13,
+   "previous": 10,
+   "zappos": null,
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 1600,
+    "keywords": [
+     "nike men's flex experience run 12 running shoes (1600)"
+    ],
+    "keywordCount": 1
+   },
+   "scores": {
+    "zappos": 0,
+    "runningWarehouse": 0,
+    "search": 41.8,
     "reviews": 0
    }
   },
@@ -7110,7 +7404,7 @@
    "item_key": "topo-athletic-specter-3",
    "name": "Topo Athletic Specter 3",
    "popularity": 13,
-   "previous": 5,
+   "previous": 13,
    "zappos": {
     "menRank": null,
     "womenRank": 494,
@@ -7135,7 +7429,7 @@
    "item_key": "altra-vanish-pulse",
    "name": "Altra Vanish Pulse",
    "popularity": 12,
-   "previous": 0,
+   "previous": 12,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #15 of 42",
@@ -7179,7 +7473,7 @@
    "item_key": "mizuno-neo-zen",
    "name": "Mizuno Neo Zen",
    "popularity": 12,
-   "previous": 13,
+   "previous": 12,
    "zappos": {
     "menRank": 450,
     "womenRank": 478,
@@ -7202,6 +7496,29 @@
     "runningWarehouse": 0,
     "search": 4.1,
     "reviews": 54.4
+   }
+  },
+  {
+   "item_key": "mizuno-wave-creation-25-ssw",
+   "name": "Mizuno Wave Creation 25 SSW",
+   "popularity": 12,
+   "previous": 14,
+   "zappos": {
+    "menRank": 359,
+    "womenRank": 353,
+    "reviews": 47,
+    "listings": [
+     "men #359 \"Mizuno Wave Creation 25 SSW\" (30 reviews, id 9948936)",
+     "women #353 \"Mizuno Wave Creation 25 SSW\" (17 reviews, id 9948967)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": null,
+   "scores": {
+    "zappos": 9,
+    "runningWarehouse": 0,
+    "search": 0,
+    "reviews": 48.2
    }
   },
   {
@@ -7252,7 +7569,7 @@
    "item_key": "salomon-aero-glide-3",
    "name": "Salomon Aero Glide 3",
    "popularity": 12,
-   "previous": 15,
+   "previous": 12,
    "zappos": {
     "menRank": null,
     "womenRank": 293,
@@ -7274,7 +7591,7 @@
    "item_key": "saucony-paramount-max",
    "name": "Saucony Paramount Max",
    "popularity": 12,
-   "previous": 10,
+   "previous": 12,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #89 of 119",
@@ -7321,7 +7638,7 @@
    "item_key": "diadora-nucleo-2",
    "name": "Diadora Nucleo 2",
    "popularity": 11,
-   "previous": 6,
+   "previous": 11,
    "zappos": {
     "menRank": 291,
     "womenRank": null,
@@ -7346,7 +7663,7 @@
    "item_key": "diadora-nucleo-3",
    "name": "Diadora Nucleo 3",
    "popularity": 11,
-   "previous": 2,
+   "previous": 11,
    "zappos": {
     "menRank": 416,
     "womenRank": null,
@@ -7392,7 +7709,7 @@
    "item_key": "mizuno-hyperwarp-pacer",
    "name": "Mizuno Hyperwarp Pacer",
    "popularity": 11,
-   "previous": 1,
+   "previous": 11,
    "zappos": {
     "menRank": 431,
     "womenRank": 453,
@@ -7418,7 +7735,7 @@
    "item_key": "mizuno-hyperwarp-pro",
    "name": "Mizuno Hyperwarp Pro",
    "popularity": 11,
-   "previous": 0,
+   "previous": 11,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #22 of 56",
@@ -7480,7 +7797,7 @@
    "item_key": "altra-experience-flow-st",
    "name": "Altra Experience Flow ST",
    "popularity": 10,
-   "previous": 0,
+   "previous": 10,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #40 of 119",
@@ -7498,7 +7815,7 @@
    "item_key": "altra-vanish-carbon-3",
    "name": "Altra Vanish Carbon 3",
    "popularity": 10,
-   "previous": 0,
+   "previous": 10,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #25 of 56",
@@ -7587,7 +7904,7 @@
    "item_key": "nike-zoom-fly-6",
    "name": "Nike Zoom Fly 6",
    "popularity": 10,
-   "previous": 3,
+   "previous": 10,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #23 of 42",
@@ -7612,7 +7929,7 @@
    "item_key": "asics-glideride-max-2",
    "name": "ASICS GlideRide Max 2",
    "popularity": 9,
-   "previous": 6,
+   "previous": 9,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #93 of 119",
@@ -7660,7 +7977,7 @@
    "item_key": "asics-s4-yogiri",
    "name": "ASICS S4+ Yogiri",
    "popularity": 9,
-   "previous": 0,
+   "previous": 9,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #27 of 56",
@@ -7700,7 +8017,7 @@
    "item_key": "new-balance-sc-rebel-v1",
    "name": "New Balance SC Rebel v1",
    "popularity": 9,
-   "previous": 0,
+   "previous": 9,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #20 of 42",
@@ -7718,7 +8035,7 @@
    "item_key": "puma-magnify-nitro-3",
    "name": "Puma Magnify Nitro 3",
    "popularity": 9,
-   "previous": 6,
+   "previous": 9,
    "zappos": {
     "menRank": 376,
     "womenRank": 433,
@@ -7773,7 +8090,7 @@
    "item_key": "mizuno-wave-sky-8",
    "name": "Mizuno Wave Sky 8",
    "popularity": 8,
-   "previous": 9,
+   "previous": 8,
    "zappos": {
     "menRank": null,
     "womenRank": 448,
@@ -7802,7 +8119,7 @@
    "item_key": "mizuno-wave-sky-prime",
    "name": "Mizuno Wave Sky Prime",
    "popularity": 8,
-   "previous": 12,
+   "previous": 8,
    "zappos": {
     "menRank": 333,
     "womenRank": 201,
@@ -7828,7 +8145,7 @@
    "item_key": "puma-foreverrun-nitro-2",
    "name": "Puma ForeverRun Nitro 2",
    "popularity": 8,
-   "previous": 9,
+   "previous": 8,
    "zappos": {
     "menRank": 374,
     "womenRank": null,
@@ -7857,7 +8174,7 @@
    "item_key": "puma-magmax-nitro",
    "name": "Puma MagMax Nitro",
    "popularity": 8,
-   "previous": 4,
+   "previous": 8,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #79 of 119",
@@ -7881,7 +8198,7 @@
    "item_key": "skechers-aero-tempo",
    "name": "Skechers Aero Tempo",
    "popularity": 8,
-   "previous": 0,
+   "previous": 8,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #22 of 42",
@@ -7899,7 +8216,7 @@
    "item_key": "adidas-adizero-prime-x-3-strung",
    "name": "Adidas Adizero Prime X 3 Strung",
    "popularity": 7,
-   "previous": 0,
+   "previous": 7,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #29 of 42",
@@ -7944,7 +8261,7 @@
    "item_key": "mizuno-wave-horizon-9",
    "name": "Mizuno Wave Horizon 9",
    "popularity": 7,
-   "previous": 6,
+   "previous": 7,
    "zappos": {
     "menRank": 301,
     "womenRank": 364,
@@ -7970,7 +8287,7 @@
    "item_key": "on-cloudboom-strike-2-lightspray",
    "name": "On Cloudboom Strike 2 LightSpray",
    "popularity": 7,
-   "previous": 3,
+   "previous": 7,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #40 of 56",
@@ -7995,7 +8312,7 @@
    "item_key": "salomon-s-lab-phantasm-3",
    "name": "Salomon S/Lab Phantasm 3",
    "popularity": 7,
-   "previous": 5,
+   "previous": 7,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #46 of 56",
@@ -8020,7 +8337,7 @@
    "item_key": "salomon-s-lab-phantasm-3-sc",
    "name": "Salomon S/Lab Phantasm 3 SC",
    "popularity": 7,
-   "previous": 0,
+   "previous": 7,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #30 of 56",
@@ -8038,7 +8355,7 @@
    "item_key": "tracksmith-eliot-racer",
    "name": "Tracksmith Eliot Racer",
    "popularity": 7,
-   "previous": 0,
+   "previous": 7,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #32 of 56",
@@ -8056,7 +8373,7 @@
    "item_key": "craft-nordlite-tempo",
    "name": "Craft Nordlite Tempo",
    "popularity": 6,
-   "previous": 12,
+   "previous": 6,
    "zappos": {
     "menRank": 182,
     "womenRank": 483,
@@ -8079,7 +8396,7 @@
    "item_key": "diadora-gara-carbon-3",
    "name": "Diadora Gara Carbon 3",
    "popularity": 6,
-   "previous": 0,
+   "previous": 6,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #33 of 56",
@@ -8097,7 +8414,7 @@
    "item_key": "mizuno-hyperwarp-elite-2",
    "name": "Mizuno Hyperwarp Elite 2",
    "popularity": 6,
-   "previous": 1,
+   "previous": 6,
    "zappos": {
     "menRank": 432,
     "womenRank": 454,
@@ -8123,7 +8440,7 @@
    "item_key": "mizuno-neo-vista-3",
    "name": "Mizuno Neo Vista 3",
    "popularity": 6,
-   "previous": 4,
+   "previous": 6,
    "zappos": {
     "menRank": 335,
     "womenRank": 396,
@@ -8146,10 +8463,33 @@
    }
   },
   {
+   "item_key": "nike-run-defy",
+   "name": "Nike Run Defy",
+   "popularity": 6,
+   "previous": 15,
+   "zappos": null,
+   "runningWarehouse": null,
+   "searches": {
+    "monthly": 270,
+    "keywords": [
+     "nike run defy women's running shoes (110)",
+     "women's nike run defy running shoes (110)",
+     "nike run defy mens running shoes (50)"
+    ],
+    "keywordCount": 3
+   },
+   "scores": {
+    "zappos": 0,
+    "runningWarehouse": 0,
+    "search": 20.3,
+    "reviews": 0
+   }
+  },
+  {
    "item_key": "salomon-s-lab-spectur",
    "name": "Salomon S/Lab Spectur",
    "popularity": 6,
-   "previous": 0,
+   "previous": 6,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #35 of 56",
@@ -8233,7 +8573,7 @@
    "item_key": "diadora-cellula-2",
    "name": "Diadora Cellula 2",
    "popularity": 5,
-   "previous": 4,
+   "previous": 5,
    "zappos": {
     "menRank": 397,
     "womenRank": null,
@@ -8258,7 +8598,7 @@
    "item_key": "mizuno-wave-inspire-21",
    "name": "Mizuno Wave Inspire 21",
    "popularity": 5,
-   "previous": 6,
+   "previous": 5,
    "zappos": {
     "menRank": null,
     "womenRank": 406,
@@ -8310,7 +8650,7 @@
    "item_key": "nike-streakfly-2",
    "name": "Nike Streakfly 2",
    "popularity": 5,
-   "previous": 4,
+   "previous": 5,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #52 of 56",
@@ -8334,7 +8674,7 @@
    "item_key": "on-cloudboom-strike-lightspray",
    "name": "On Cloudboom Strike LightSpray",
    "popularity": 5,
-   "previous": 2,
+   "previous": 5,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #47 of 56",
@@ -8358,7 +8698,7 @@
    "item_key": "on-cloudmonster-3-hyper",
    "name": "On Cloudmonster 3 Hyper",
    "popularity": 5,
-   "previous": 0,
+   "previous": 5,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #27 of 42",
@@ -8398,7 +8738,7 @@
    "item_key": "puma-fast-rb-nitro-elite-2",
    "name": "Puma Fast-RB Nitro Elite 2",
    "popularity": 5,
-   "previous": 0,
+   "previous": 5,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #36 of 56",
@@ -8437,7 +8777,7 @@
    "item_key": "topo-athletic-specter-2",
    "name": "Topo Athletic Specter 2",
    "popularity": 5,
-   "previous": 0,
+   "previous": 5,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #31 of 42",
@@ -8476,7 +8816,7 @@
    "item_key": "asics-gel-slowcush",
    "name": "ASICS GEL-Slowcush",
    "popularity": 4,
-   "previous": 0,
+   "previous": 4,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #81 of 119",
@@ -8494,7 +8834,7 @@
    "item_key": "asics-yogiri-speed",
    "name": "ASICS Yogiri Speed",
    "popularity": 4,
-   "previous": 0,
+   "previous": 4,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #39 of 56",
@@ -8533,7 +8873,7 @@
    "item_key": "mizuno-hyperwarp-pure-2",
    "name": "Mizuno Hyperwarp Pure 2",
    "popularity": 4,
-   "previous": 0,
+   "previous": 4,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #43 of 56",
@@ -8551,7 +8891,7 @@
    "item_key": "mizuno-hyperwarp-racer",
    "name": "Mizuno Hyperwarp Racer",
    "popularity": 4,
-   "previous": 0,
+   "previous": 4,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #41 of 56",
@@ -8612,7 +8952,7 @@
    "item_key": "salomon-s-lab-phantasm-2",
    "name": "Salomon S/Lab Phantasm 2",
    "popularity": 4,
-   "previous": 0,
+   "previous": 4,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #49 of 56",
@@ -8630,7 +8970,7 @@
    "item_key": "saucony-procyon-max",
    "name": "Saucony Procyon Max",
    "popularity": 4,
-   "previous": 5,
+   "previous": 4,
    "zappos": {
     "menRank": 355,
     "womenRank": 417,
@@ -8653,7 +8993,7 @@
    "item_key": "topo-athletic-specter-elite",
    "name": "Topo Athletic Specter Elite",
    "popularity": 4,
-   "previous": 0,
+   "previous": 4,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #38 of 56",
@@ -8699,7 +9039,7 @@
    "item_key": "adidas-adizero-takumi-sen-11",
    "name": "Adidas Adizero Takumi Sen 11",
    "popularity": 3,
-   "previous": 2,
+   "previous": 3,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #51 of 56",
@@ -8767,7 +9107,7 @@
    "item_key": "diadora-corsa",
    "name": "Diadora Corsa",
    "popularity": 3,
-   "previous": 5,
+   "previous": 3,
    "zappos": {
     "menRank": 325,
     "womenRank": null,
@@ -8792,7 +9132,7 @@
    "item_key": "mount-to-coast-c1",
    "name": "Mount to Coast C1",
    "popularity": 3,
-   "previous": 0,
+   "previous": 3,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #82 of 119",
@@ -8816,7 +9156,7 @@
    "item_key": "on-cloudboom-volt",
    "name": "On Cloudboom Volt",
    "popularity": 3,
-   "previous": 0,
+   "previous": 3,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #45 of 56",
@@ -8834,7 +9174,7 @@
    "item_key": "puma-magmax-nitro-2",
    "name": "Puma MagMax Nitro 2",
    "popularity": 3,
-   "previous": 0,
+   "previous": 3,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #94 of 119",
@@ -8852,7 +9192,7 @@
    "item_key": "tracksmith-eliot-ryder",
    "name": "Tracksmith Eliot Ryder",
    "popularity": 3,
-   "previous": 0,
+   "previous": 3,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #83 of 119",
@@ -8870,7 +9210,7 @@
    "item_key": "craft-pacer",
    "name": "Craft Pacer",
    "popularity": 2,
-   "previous": 0,
+   "previous": 2,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #101 of 119",
@@ -8888,7 +9228,7 @@
    "item_key": "diadora-atomo-star",
    "name": "Diadora Atomo Star",
    "popularity": 2,
-   "previous": 0,
+   "previous": 2,
    "zappos": null,
    "runningWarehouse": {
     "men": "Performance Trainers #39 of 42",
@@ -8906,7 +9246,7 @@
    "item_key": "new-balance-sc-pacer-v2",
    "name": "New Balance SC Pacer v2",
    "popularity": 2,
-   "previous": 1,
+   "previous": 2,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #53 of 56",
@@ -8930,7 +9270,7 @@
    "item_key": "adidas-adizero-adios-9",
    "name": "Adidas Adizero Adios 9",
    "popularity": 1,
-   "previous": 0,
+   "previous": 1,
    "zappos": null,
    "runningWarehouse": {
     "men": "Super Shoes #50 of 56",
@@ -8948,7 +9288,7 @@
    "item_key": "adidas-hyperboost-run",
    "name": "Adidas Hyperboost Run",
    "popularity": 1,
-   "previous": 0,
+   "previous": 1,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #110 of 119",
@@ -8987,7 +9327,7 @@
    "item_key": "mizuno-wave-rebellion-flash-2",
    "name": "Mizuno Wave Rebellion Flash 2",
    "popularity": 1,
-   "previous": 2,
+   "previous": 1,
    "zappos": {
     "menRank": 402,
     "womenRank": 480,
@@ -9010,7 +9350,7 @@
    "item_key": "mizuno-wave-rebellion-pro-2",
    "name": "Mizuno Wave Rebellion Pro 2",
    "popularity": 1,
-   "previous": 3,
+   "previous": 1,
    "zappos": {
     "menRank": 452,
     "womenRank": 405,
@@ -9033,7 +9373,7 @@
    "item_key": "mount-to-coast-r1",
    "name": "Mount to Coast R1",
    "popularity": 1,
-   "previous": 0,
+   "previous": 1,
    "zappos": null,
    "runningWarehouse": {
     "men": "Daily Trainers #111 of 119",
@@ -9088,6 +9428,21 @@
    "name": "Adidas Duramo Speed",
    "popularity": 0,
    "previous": 0,
+   "zappos": null,
+   "runningWarehouse": null,
+   "searches": null,
+   "scores": {
+    "zappos": 0,
+    "runningWarehouse": 0,
+    "search": 0,
+    "reviews": 0
+   }
+  },
+  {
+   "item_key": "adidas-galaxy-8",
+   "name": "Adidas Galaxy 8",
+   "popularity": 0,
+   "previous": 10,
    "zappos": null,
    "runningWarehouse": null,
    "searches": null,
@@ -9159,6 +9514,21 @@
    }
   },
   {
+   "item_key": "adidas-zenboost",
+   "name": "Adidas Zenboost",
+   "popularity": 0,
+   "previous": 20,
+   "zappos": null,
+   "runningWarehouse": null,
+   "searches": null,
+   "scores": {
+    "zappos": 0,
+    "runningWarehouse": 0,
+    "search": 0,
+    "reviews": 0
+   }
+  },
+  {
    "item_key": "altra-fwd-experience",
    "name": "Altra FWD Experience",
    "popularity": 0,
@@ -9172,6 +9542,21 @@
     ],
     "keywordCount": 1
    },
+   "scores": {
+    "zappos": 0,
+    "runningWarehouse": 0,
+    "search": 0,
+    "reviews": 0
+   }
+  },
+  {
+   "item_key": "asics-gel-kinsei-max",
+   "name": "ASICS GEL-Kinsei Max",
+   "popularity": 0,
+   "previous": 0,
+   "zappos": null,
+   "runningWarehouse": null,
+   "searches": null,
    "scores": {
     "zappos": 0,
     "runningWarehouse": 0,
@@ -9513,6 +9898,21 @@
    }
   },
   {
+   "item_key": "nike-quest-7",
+   "name": "Nike Quest 7",
+   "popularity": 0,
+   "previous": 30,
+   "zappos": null,
+   "runningWarehouse": null,
+   "searches": null,
+   "scores": {
+    "zappos": 0,
+    "runningWarehouse": 0,
+    "search": 0,
+    "reviews": 0
+   }
+  },
+  {
    "item_key": "on-cloudboom-max",
    "name": "On Cloudboom Max",
    "popularity": 0,
@@ -9565,6 +9965,21 @@
    "name": "On Cloudmonster Hyper",
    "popularity": 0,
    "previous": 0,
+   "zappos": null,
+   "runningWarehouse": null,
+   "searches": null,
+   "scores": {
+    "zappos": 0,
+    "runningWarehouse": 0,
+    "search": 0,
+    "reviews": 0
+   }
+  },
+  {
+   "item_key": "on-cloudspark",
+   "name": "On Cloudspark",
+   "popularity": 0,
+   "previous": 5,
    "zappos": null,
    "runningWarehouse": null,
    "searches": null,
