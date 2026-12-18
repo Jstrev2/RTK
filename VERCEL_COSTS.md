@@ -108,7 +108,7 @@ Every cache miss has a reason (`cacheReason`, CDN requests that missed, MISS/STA
 | 1 | `/api/music/library` rebuilds every 6 h instead of hourly (the same window as its data cache), and the music cron still refreshes it when songs are added. | `app/api/music/library/route.ts` |
 | 2, 1 | Ignored build step: preview builds are skipped, and production builds are skipped when a push only touches `content/`, `scripts/`, `.github/`, top-level `*.md` or `data/` files that app code doesn't import. Over Dec 5–18 that rule would have skipped 10 production builds. | `scripts/vercel-ignore.sh` |
 | 1, 3 | robots.txt turns away AI training and SEO-tool crawlers: GPTBot, ClaudeBot, Amazonbot, meta-externalagent, ShapBot, AhrefsBot, SemrushBot and others. Search engines, OAI-SearchBot, ChatGPT-User, PerplexityBot, Applebot and Meta-WebIndexer stay allowed. | `app/robots.ts` |
-| 1, 3 | Firewall rule "Block crawlers that send no visitors" denies the same list at the edge, for the crawlers that ignore robots.txt. **Staged, not live:** the CLI won't let an agent publish firewall changes (see "Left for Jon"). | Vercel Firewall |
+| 1, 3 | Firewall rule "Block crawlers that send no visitors" denies the same list at the edge, for the crawlers that ignore robots.txt. Live since Dec 18 about 20:10 UTC, after Jon approved the publish. A GPTBot or AhrefsBot request now gets 403. | Vercel Firewall |
 
 Not changed, by design: the Vercel plan, billing and spend settings, search engines and OAI-SearchBot.
 
@@ -145,7 +145,7 @@ _Filled in once full days after the Dec 18 deploy are billed. The first clean te
 
 ## Left for Jon
 
-- **Publish the firewall rule** (one command, about 10 seconds): `! npx vercel firewall publish`. It needs a person to confirm, and the CLI refuses agents. robots.txt already covers the crawlers that obey it.
+- ~~Publish the firewall rule~~: done Dec 18. To change it later, `npx vercel firewall rules inspect "Block crawlers that send no visitors"`. Publishing needs a person's approval: the CLI prints an effects digest for `--confirm-name fun-run --effects-digest <digest>`.
 - **sideline-vegas-props builds ($9.76 so far, about 3x runnertoolkit's whole usage).** This is outside this goal. Giving it an ignored build step like this one, or deploying it less often, would save more than everything above.
 
 ## How to re-check
