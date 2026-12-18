@@ -82,8 +82,9 @@ the numbers, not like a friend trying to be likable.
 ## Banned: AI tells and filler (checked)
 
 If a draft contains any of these, it isn't done. The full list lives in
-`BANNED`, `BANNED_STEMS` and `PATTERNS` in the check script; these are the
-families.
+`BANNED`, `BANNED_STEMS` and `PATTERNS` in `scripts/rundown/voice-rules.mjs`,
+which the guide check and the social check (`scripts/social/check-social.mjs`)
+both use; these are the families.
 
 - **Throat-clearing and signposts:** "here's the thing / deal / catch / how /
   where / what / why", "here are the", "the short version", "the bottom line",

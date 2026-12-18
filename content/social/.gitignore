@@ -1,0 +1,3 @@
+# Rendered media: python scripts/social/build.py rebuilds it from the repo photos and fonts.
+*.mp4
+*.jpg

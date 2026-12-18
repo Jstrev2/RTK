@@ -1,0 +1,221 @@
+{
+  "note": "Source for the social queue. Edit the copy here, then run `python scripts/social/build.py` (renders the media and writes every .md file in content/social/) and `node scripts/social/check-social.mjs`. Nothing here is posted automatically: Jon approves the batch, then schedules it in each app.",
+  "window": { "start": "2026-12-21", "end": "2027-01-03", "timezone": "Central (CT)" },
+  "credit_names": {
+    "feet-pack": "Marines from Arlington, VA",
+    "night-run-party": "U.S. Marine Corps, Lance Cpl. Isaac De Leon",
+    "night-run-wave": "U.S. Navy, Sheryl Sullivan",
+    "finish-arch": "U.S. Navy, MC2 Tucker M. Yates",
+    "park-road-runner": "European Commission, Christophe Licoppe"
+  },
+  "x": [
+    {
+      "id": "x01",
+      "slug": "daily-trainer-poll",
+      "title": "Daily trainer poll",
+      "date": "2026-12-21",
+      "time": "08:00",
+      "topic": "shoes",
+      "text": "Four daily trainers within $10 and 1.2 oz of each other:\n\nNike Pegasus 42: $145, 9.8 oz\nHoka Clifton 11: $155, 9.7 oz\nBrooks Ghost 18: $150, 10.2 oz\nASICS Novablast 6: $155, 9.0 oz\n\nMen's weights. Which one gets most of your miles? Not on the list: reply with yours.",
+      "poll": { "options": ["Pegasus 42", "Clifton 11", "Ghost 18", "Novablast 6"], "length": "2 days" },
+      "sources": "Prices and men's weights: data/shoe-models-authored.json (nike-pegasus-42, hoka-clifton-11, brooks-ghost-18, asics-novablast-6)."
+    },
+    {
+      "id": "x02",
+      "slug": "last-mile-song",
+      "title": "The last-mile song",
+      "date": "2026-12-22",
+      "time": "08:00",
+      "topic": "music",
+      "text": "One song for the last mile of a race. Which one?\n\nSong and artist. No explanation needed.",
+      "image": { "photo": "finish-arch", "fx": 0.55, "fy": 0.5, "kicker": "Race day", "headline": "Last mile. *One song.*" }
+    },
+    {
+      "id": "x03",
+      "slug": "christmas-songs-poll",
+      "title": "Christmas songs poll",
+      "date": "2026-12-23",
+      "time": "08:00",
+      "topic": "music",
+      "text": "When do Christmas songs belong on a running playlist?\n\nReply with the one that makes the cut.",
+      "poll": { "options": ["All of December", "Christmas Eve and Day", "Never", "All year"], "length": "2 days" }
+    },
+    {
+      "id": "x04",
+      "slug": "shoes-under-the-tree",
+      "title": "Shoes under the tree",
+      "date": "2026-12-25",
+      "time": "09:00",
+      "topic": "shoes",
+      "text": "Running shoes under the tree this morning? Reply with the pair, photos welcome.\n\nNo new pair: which shoes are you running in today?",
+      "image": { "photo": "colored-laces", "fx": 0.5, "fy": 0.5, "kicker": "Dec 25", "headline": "New pair *under the tree?*" }
+    },
+    {
+      "id": "x05",
+      "slug": "miles-per-pair",
+      "title": "Miles per pair",
+      "date": "2026-12-26",
+      "time": "08:30",
+      "topic": "shoes",
+      "text": "How many miles do you get out of a pair before you retire it?\n\nReply with the shoe and the number, and what tells you it's done: the mileage, the foam or your legs.",
+      "image": { "photo": "muddy-trail-shoe", "fx": 0.45, "fy": 0.45, "kicker": "Retirement", "headline": "How many *miles per pair?*" }
+    },
+    {
+      "id": "x06",
+      "slug": "long-run-audio-poll",
+      "title": "Long-run audio poll",
+      "date": "2026-12-28",
+      "time": "08:00",
+      "topic": "music",
+      "text": "Long run, 90 minutes or more. What's in your ears?\n\nReply with what's queued up for this week's long run.",
+      "poll": { "options": ["Music", "Podcasts", "Audiobooks", "Nothing"], "length": "2 days" }
+    },
+    {
+      "id": "x07",
+      "slug": "music-finder",
+      "title": "Music Finder (site mention)",
+      "date": "2026-12-29",
+      "time": "08:00",
+      "topic": "music",
+      "mentions_site": true,
+      "text": "At 170 steps a minute, a 170 BPM song puts a step on every beat. An 85 BPM song works too: two steps a beat.\n\nThe Runner Toolkit Music Finder matches songs to your stride from your pace: runnertoolkit.com/tools/music\n\nWhat's the one song you always run to?",
+      "sources": "Step math: lib/music/shared.ts stepsFor (on the beat, or two steps a beat). Finder: app/tools/music/layout.tsx description."
+    },
+    {
+      "id": "x08",
+      "slug": "song-of-2026",
+      "title": "Song of 2026",
+      "date": "2026-12-31",
+      "time": "08:00",
+      "topic": "music",
+      "text": "Last run of 2026 coming up. Which song did you play on runs more than any other this year?",
+      "image": { "photo": "stage-band-runners", "fx": 0.45, "fy": 0.5, "kicker": "Dec 31", "headline": "Your running *song of 2026?*" }
+    },
+    {
+      "id": "x09",
+      "slug": "shoe-finder",
+      "title": "Shoe finder (site mention)",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "topic": "shoes",
+      "mentions_site": true,
+      "text": "New pair for 2027? The Runner Toolkit shoe finder asks what they're for, how they should feel, what your feet need and your budget, then picks up to three road shoes with a reason for each: runnertoolkit.com/tools/shoe-selector\n\nAlready bought? Reply with the pair.",
+      "sources": "Finder steps: app/tools/shoe-selector/finder.tsx headings and layout.tsx description."
+    },
+    {
+      "id": "x10",
+      "slug": "first-race-shoe-poll",
+      "title": "First race shoe poll",
+      "date": "2027-01-03",
+      "time": "08:00",
+      "topic": "shoes",
+      "text": "First race of 2027: what's on your feet?\n\nReply with the race and the shoe.",
+      "poll": { "options": ["Carbon-plated racer", "Daily trainer", "Lightweight trainer", "No race planned yet"], "length": "2 days" }
+    }
+  ],
+  "tiktok": [
+    {
+      "id": "tt01",
+      "slug": "rebuy-shoe",
+      "title": "The shoe you'd buy again",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "topic": "shoes",
+      "caption": "The running shoe you'd buy again without trying it on. Comment the model and how many pairs you've owned.",
+      "hashtags": ["running", "runningshoes", "runtok", "runnersoftiktok"],
+      "slides": [
+        { "type": "photo", "photo": "sunset-sidewalk-stride", "fx": 0.75, "kicker": "Runners", "text": "Which shoe would you *buy again* without trying it on?" },
+        { "type": "photo", "photo": "trail-ridge", "fx": 0.56, "text": "Not the new one you're curious about." },
+        { "type": "photo", "photo": "lake-trail-race", "fx": 0.62, "text": "The pair you'd *reorder today.* Same size, same color." },
+        { "type": "bib", "kicker": "In the comments", "text": "Model, plus how many pairs you've owned.", "tear": "Comments open" }
+      ]
+    },
+    {
+      "id": "tt02",
+      "slug": "christmas-songs",
+      "title": "Christmas songs on a run",
+      "date": "2026-12-24",
+      "time": "11:00",
+      "topic": "music",
+      "caption": "Christmas songs on a run: yes or no? If yes, which one goes first?",
+      "hashtags": ["running", "runningmusic", "christmasmusic", "runtok"],
+      "poll_sticker": { "question": "Christmas songs on a run?", "options": ["Yes", "No"] },
+      "slides": [
+        { "type": "photo", "photo": "night-run-party", "fx": 0.24, "kicker": "Dec 24", "text": "Christmas songs on a run. *Yes or no?*" },
+        { "type": "photo", "photo": "snow-city-run", "fx": 0.38, "kicker": "Team yes", "text": "Mariah on repeat until the 25th." },
+        { "type": "photo", "photo": "snow-park-run", "fx": 0.45, "kicker": "Team no", "text": "Same playlist as July. The run doesn't know it's Christmas." },
+        { "type": "bib", "kicker": "Your turn", "text": "Pick a team. Team yes: name the song.", "tear": "Comments open" }
+      ]
+    },
+    {
+      "id": "tt03",
+      "slug": "5k-in-three-songs",
+      "title": "Your 5K in three songs",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "topic": "music",
+      "caption": "Your 5K in three songs: the start, mile 2, the last 400 meters. Comment yours in order.",
+      "hashtags": ["running", "runningmusic", "5k", "runtok"],
+      "slides": [
+        { "type": "photo", "photo": "avenue-solo", "fx": 0.6, "kicker": "Playlist", "text": "Your 5K in *three songs.*" },
+        { "type": "photo", "photo": "parkrun-start", "fx": 0.38, "kicker": "Song 1", "text": "The start. Something that keeps you from going out too fast." },
+        { "type": "photo", "photo": "night-run-wave", "fx": 0.5, "kicker": "Song 2", "text": "Mile 2, when the race goes quiet." },
+        { "type": "photo", "photo": "track-sprint", "fx": 0.62, "kicker": "Song 3", "text": "The *last 400 meters.*" },
+        { "type": "bib", "kicker": "In the comments", "text": "Three songs, in order.", "tear": "Comments open" }
+      ]
+    },
+    {
+      "id": "tt04",
+      "slug": "shoe-rotation",
+      "title": "Shoe rotation check",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "topic": "shoes",
+      "caption": "Shoe rotation check: 1, 2 or 3+ pairs? Comment your number and the shoes in it.",
+      "hashtags": ["running", "runningshoes", "shoerotation", "runtok"],
+      "poll_sticker": { "question": "Pairs in your rotation?", "options": ["1", "2", "3+"] },
+      "slides": [
+        { "type": "photo", "photo": "feet-pack", "fx": 0.5, "kicker": "Rotation check", "text": "How many pairs of running shoes are you *rotating* right now?" },
+        { "type": "number", "num": "1", "text": "One pair for every run." },
+        { "type": "number", "num": "2", "text": "An easy-day pair and a fast-day pair." },
+        { "type": "number", "num": "3+", "text": "A pair for every kind of run, and a shelf to prove it." },
+        { "type": "bib", "kicker": "In the comments", "text": "Your number, and the shoes.", "tear": "Comments open" }
+      ]
+    },
+    {
+      "id": "tt05",
+      "slug": "first-run-2027",
+      "title": "First run of 2027",
+      "date": "2027-01-01",
+      "time": "11:00",
+      "topic": "shoes and music",
+      "caption": "First run of 2027. Comment the shoe and the song.",
+      "hashtags": ["running", "newyearrun", "runningshoes", "runningmusic"],
+      "slides": [
+        { "type": "photo", "photo": "park-road-runner", "fx": 0.48, "kicker": "Jan 1", "text": "First run of *2027.*" },
+        { "type": "photo", "photo": "muddy-trail-shoe", "fx": 0.45, "text": "What's on *your feet?*" },
+        { "type": "photo", "photo": "headphones-wood", "fx": 0.5, "text": "What's *playing?*" },
+        { "type": "bib", "kicker": "In the comments", "text": "Shoe first, then the song.", "tear": "Comments open" }
+      ]
+    },
+    {
+      "id": "tt06",
+      "slug": "run-to-the-beat",
+      "title": "Run to the beat (site mention)",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "topic": "music",
+      "mentions_site": true,
+      "caption": "Count your steps for 15 seconds and multiply by 4. That's your cadence, and the BPM to look for. Half that BPM works too. Comment your cadence and a song that matches it. Music Finder: runnertoolkit.com/tools/music",
+      "hashtags": ["running", "runningmusic", "cadence", "runtok"],
+      "sources": "Step math: lib/music/shared.ts stepsFor (on the beat, or two steps a beat). Finder: app/tools/music/layout.tsx description.",
+      "slides": [
+        { "type": "photo", "photo": "treadmill-silhouette", "fx": 0.62, "kicker": "Run to the beat", "text": "Songs that match your stride, in *three steps.*" },
+        { "type": "number", "num": "1", "kicker": "Step", "text": "Count your steps for 15 seconds. *Times 4* is your cadence." },
+        { "type": "number", "num": "2", "kicker": "Step", "text": "A song at that BPM puts a step on *every beat.*" },
+        { "type": "number", "num": "3", "kicker": "Step", "text": "Half that BPM works too. At 170 steps: *170 or 85 BPM.*" },
+        { "type": "bib", "kicker": "Runner Toolkit", "text": "What's your cadence? Comment it with a song that matches.", "tear": "runnertoolkit.com/tools/music" }
+      ]
+    }
+  ]
+}
