@@ -628,17 +628,22 @@ const newestPerFamily = (shoes: ContentShoe[]) => {
   return [...best.values()];
 };
 
+/**
+ * Lists sort by popularity (POPULARITY.md): what runners buy and search for
+ * most. Fit points for the list's criteria, then the newer release, only
+ * break ties.
+ */
 const rankShoes = (shoes: ContentShoe[], facets: Facet[], now: number): RankedShoe[] =>
   shoes
     .map((shoe) => {
       const recency = recencyPoints(shoe, now);
       const fit = facets.reduce((sum, f) => sum + (f.fit ? f.fit.points(shoe) : 0), 0);
-      return { shoe, rank: 0, score: shoe.popularity + recency + fit, popularity: shoe.popularity, recency, fit };
+      return { shoe, rank: 0, score: shoe.popularity, popularity: shoe.popularity, recency, fit };
     })
     .sort(
       (a, b) =>
-        b.score - a.score ||
         b.popularity - a.popularity ||
+        b.fit - a.fit ||
         b.shoe.releasedAt - a.shoe.releasedAt ||
         a.shoe.id.localeCompare(b.shoe.id)
     )
@@ -851,9 +856,6 @@ export type FaqItem = { q: string; a: string };
 
 const s = (count: number, word: string, plural = `${word}s`) => `${count} ${count === 1 ? word : plural}`;
 
-const by = <T,>(items: T[], value: (item: T) => number, dir: 1 | -1 = 1) =>
-  [...items].sort((a, b) => dir * (value(a) - value(b)))[0];
-
 export type CollectionStats = {
   count: number;
   minPrice: number;
@@ -917,20 +919,17 @@ export const collectionIntro = (collection: Collection): string[] => {
   }
   paragraphs.push(set);
 
-  const mostPopular = by(collection.ranked, (r) => r.popularity, -1);
   let lead = `${The(top)} ranks first: ${money(t.price)}, ${t.weightMens ? `${oz(t.weightMens)}, ` : ""}a ${mm(t.stack)} heel stack and ${mm(t.drop)} of drop.`;
-  if (mostPopular.shoe.id === t.id) {
-    const shared = collection.ranked.filter((r) => r.popularity === t.popularity).length > 1;
-    lead += shared
-      ? ` It shares the list's top popularity score (${t.popularity} out of 100)`
-      : ` It has the highest popularity score on the list (${t.popularity} out of 100)`;
-    if (!second) lead += ".";
-    else if (top.score === second.score) lead += `, and ${the(second)} ties it on points, so the tiebreak decides.`;
-    else lead += `, and ${the(second)} sits ${round1(top.score - second.score)} points behind.`;
-  } else {
-    const edge = top.recency > mostPopular.recency ? "is newer" : "fits the criteria more squarely";
-    lead += ` ${The(mostPopular)} has a higher popularity score (${mostPopular.popularity} to ${t.popularity}), but ${the(top)} ${edge}.`;
-  }
+  const shared = collection.ranked.filter((r) => r.popularity === t.popularity).length > 1;
+  lead += shared
+    ? ` It shares the list's top popularity score (${t.popularity} out of 100)`
+    : ` It has the highest popularity score on the list (${t.popularity} out of 100)`;
+  if (!second) lead += ".";
+  else if (top.popularity === second.popularity) {
+    const why =
+      top.fit > second.fit ? "it fits the criteria more squarely" : top.shoe.releasedAt > second.shoe.releasedAt ? "it is newer" : "";
+    lead += why ? ` with ${the(second)}, and goes first because ${why}.` : ` with ${the(second)}.`;
+  } else lead += `, and ${the(second)} sits ${round1(top.popularity - second.popularity)} points behind.`;
   if (t.pros.length) lead += ` Its best trait: ${lowerFirst(t.pros[0])}.`;
   paragraphs.push(lead);
 
@@ -970,11 +969,11 @@ export const collectionIntro = (collection: Collection): string[] => {
 
 export const rankingRule = (collection: Collection) => {
   let rule =
-    "How we rank: each shoe starts with our 0 to 100 popularity score (our own estimate, not sales data), gets 5 points if it came out in the last 12 months (2 if in the last 24)";
+    "How we rank: by popularity score, 0 to 100, built from where each shoe sits in Zappos' and Running Warehouse's best-seller rankings, its Zappos review count and how often it is searched for on Google in the US.";
   rule += collection.fitNotes.length
-    ? `, plus fit points for these criteria: ${collection.fitNotes.join("; ")}.`
-    : ".";
-  rule += " Ties go to the higher popularity score. We don't take payment for placement.";
+    ? ` Ties go to the shoe with more fit points (${collection.fitNotes.join("; ")}), then to the newer one.`
+    : " Ties go to the newer shoe.";
+  rule += " We don't take payment for placement.";
   return rule;
 };
 
@@ -1012,7 +1011,7 @@ export const collectionFaq = (collection: Collection): FaqItem[] => {
               : ` at the same price`
           }.`
         : ""
-    } The ranking leans on our own popularity estimate and how new the shoe is, so check the specs against how you run.`
+    } The order follows what runners buy and search for most, not how a shoe will suit you, so check the specs against how you run.`
   });
 
   if (st.minPrice !== st.maxPrice) {

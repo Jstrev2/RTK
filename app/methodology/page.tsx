@@ -57,14 +57,46 @@ export default function MethodologyPage() {
         <span className="eyebrow">Popularity ranking</span>
         <h2 className="section-title">Where the shoe ranking comes from.</h2>
         <p>
-          Every shoe in the catalog carries a popularity score from 0 to 100.
-          It&apos;s our own estimate, set when the shoe is added: a brand&apos;s
-          best-known everyday trainers sit around 80 to 95, niche models around
-          45 to 60. It is not sales data, and no brand or retailer can pay to
-          move a shoe up. A shoe that has been replaced by a newer version
-          drops 15 points, so current models lead. The numbered list on the
-          homepage and the default order of the shoe catalog both come from
-          this score.
+          Every shoe in the catalog carries a popularity score from 0 to 100,
+          measured from four public numbers. We read them in December 2026:
+        </p>
+        <ul>
+          <li>
+            <strong>Zappos best-seller rank (25%).</strong> Where the shoe sits in
+            Zappos&apos; men&apos;s or women&apos;s running shoes, sorted by Best
+            Sellers.
+          </li>
+          <li>
+            <strong>Running Warehouse popularity rank (25%).</strong> Where the shoe
+            sits on Running Warehouse&apos;s men&apos;s or women&apos;s road shoe
+            page, sorted by Popularity, among daily trainers, performance trainers
+            or super shoes.
+          </li>
+          <li>
+            <strong>US Google searches (30%).</strong> Monthly searches naming the
+            shoe, from a Semrush keyword export. Searches for a model with no
+            version number count toward its newest version.
+          </li>
+          <li>
+            <strong>Zappos reviews (20%).</strong> How many customer reviews the
+            shoe has at Zappos.
+          </li>
+        </ul>
+        <p>
+          Ranks and counts are put on a log scale, so first place counts for more
+          than the gap between 300th and 310th. A shoe a store doesn&apos;t sell
+          gets no points from that store, and a shoe with none of the four signals
+          scores 0. It measures what runners buy and search for, not how good a
+          shoe is or whether it suits you. Two stores are not the whole market, and
+          a store&apos;s best-seller order moves with its sales and clearance.
+        </p>
+        <p>
+          The default order of the shoe catalog, the numbered list on the
+          homepage, the Shoe Finder&apos;s picks and every best-of list come from
+          this score. When a newer version of a shoe is in the catalog, the older
+          one drops 15 points in the catalog, homepage and Finder order, so current
+          models lead. Best-of lists show only the newest version. No brand or
+          retailer can pay to move a shoe up.
         </p>
       </section>
 

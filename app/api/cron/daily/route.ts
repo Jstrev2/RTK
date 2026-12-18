@@ -71,6 +71,13 @@ export async function GET(request: Request) {
     const pictured = "stored" in images ? images.stored : [];
 
     const synced = catalog.ok ? [...catalog.added, ...catalog.updated, ...catalog.reactivated, ...catalog.deactivated] : [];
+    // Popularity-only changes re-sort the lists but leave each shoe's own page
+    // as it was, so refresh the lists without pinging search engines.
+    if (!dryRun && catalog.ok && catalog.reranked.length) {
+      revalidateTag("shoes");
+      revalidatePath("/shoes", "page");
+      revalidatePath("/");
+    }
     const touched = [...new Set([...synced, ...pictured])];
     let indexNow: Awaited<ReturnType<typeof submitToIndexNow>> | null = null;
     if (!dryRun && touched.length) {

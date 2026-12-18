@@ -106,10 +106,9 @@ already spells it: `Hoka`, `On`, `Puma`, `ASICS`, `New Balance`...), `price`
 (US MSRP, integer), `usage_types`, `foot_strike`, `cadence`, `toe_box`,
 `cushion`, `stability`, `surfaces` (`["road"]`), `weight_range`, `stack` (heel,
 mm), `drop` (mm), `weight_mens` and `weight_womens` (oz, US 9 / US 7),
-`description`, `pros` (2 or 3), `cons` (2 or 3), `popularity` (0 to 100,
-compare with similar rows: a brand's flagship trainer 80 to 95, niche models
-45 to 60), `release_year`, `release_date` (YYYY-MM-DD, the US release),
-`product_url` (null).
+`description`, `pros` (2 or 3), `cons` (2 or 3), `popularity` (write 0;
+the last bullet below sets it), `release_year`, `release_date` (YYYY-MM-DD, the
+US release), `product_url` (null).
 
 - Price, drop and weights come from a retailer or brand product page. If the
   brand has not published a number, carry the previous version's value and
@@ -122,6 +121,13 @@ compare with similar rows: a brand's flagship trainer 80 to 95, niche models
   `"<removed key>": "<current key>"` to `data/shoe-redirects.json` so its
   visitors land there.
 - Keep the array sorted by `item_key`, two-space JSON, same as now.
+- Never set `popularity` by hand. After the rows are in, run
+  `node scripts/catalog/popularity.mjs --write`. It scores every row from the
+  saved store rankings in `data/popularity/` and the Semrush export, with no
+  network, so it works here (see `POPULARITY.md`). A new shoe usually scores
+  low until the store lists are read again; that is expected. Searches that
+  name a model with no version move to the newest version, so the previous
+  version's score drops too. Commit the changed scores with the new rows.
 
 Record where every new shoe came from in
 `data/catalog-evidence/<today>-shoes.json` (same shape as

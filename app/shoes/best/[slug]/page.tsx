@@ -117,7 +117,7 @@ export default async function CollectionPage({ params }: Props) {
           </nav>
           <h1>{title}</h1>
           <p className="page-hero-sub">
-            {listHeading(collection)}. Ranked by our popularity score, freshness and fit.
+            {listHeading(collection)}. Ranked by popularity: what runners buy and search for most.
           </p>
           <div className="bib-stats">
             <span className="split">

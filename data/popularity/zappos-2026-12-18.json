@@ -1,0 +1,8748 @@
+{
+ "source": "zappos.com running shoes, sorted by Best Sellers",
+ "fetched": "2026-12-18",
+ "lists": {
+  "men": {
+   "url": "https://www.zappos.com/men-running-shoes/CK_XARC81wEY0O4BwAEC4gIEAQIDGA.zso?s=recentSalesStyle/desc/",
+   "total": 468,
+   "items": [
+    {
+     "rank": 1,
+     "brand": "HOKA",
+     "name": "Bondi 9",
+     "productId": "9984272",
+     "reviews": 480,
+     "rating": 4,
+     "price": "$140.00"
+    },
+    {
+     "rank": 2,
+     "brand": "HOKA",
+     "name": "Arahi 8",
+     "productId": "10004312",
+     "reviews": 168,
+     "rating": 4,
+     "price": "$97.50"
+    },
+    {
+     "rank": 3,
+     "brand": "Brooks",
+     "name": "Adrenaline GTS 25",
+     "productId": "10002904",
+     "reviews": 660,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 4,
+     "brand": "Brooks",
+     "name": "Adrenaline GTS 26",
+     "productId": "7926537",
+     "reviews": 15,
+     "rating": 5,
+     "price": "$154.95"
+    },
+    {
+     "rank": 5,
+     "brand": "On",
+     "name": "Cloudsurfer 2",
+     "productId": "9981514",
+     "reviews": 38,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 6,
+     "brand": "HOKA",
+     "name": "Clifton 11",
+     "productId": "10047344",
+     "reviews": 27,
+     "rating": 4,
+     "price": "$155.00"
+    },
+    {
+     "rank": 7,
+     "brand": "Nike",
+     "name": "Vomero Plus",
+     "productId": "10054371",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$126.00"
+    },
+    {
+     "rank": 8,
+     "brand": "Brooks",
+     "name": "Ghost 18",
+     "productId": "10041249",
+     "reviews": 235,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 9,
+     "brand": "Brooks",
+     "name": "Glycerin 23",
+     "productId": "10023547",
+     "reviews": 250,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 10,
+     "brand": "Brooks",
+     "name": "Glycerin GTS 23",
+     "productId": "10023553",
+     "reviews": 118,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 11,
+     "brand": "HOKA",
+     "name": "Challenger 8",
+     "productId": "10004316",
+     "reviews": 99,
+     "rating": 4,
+     "price": "$124.00"
+    },
+    {
+     "rank": 12,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 28",
+     "productId": "10046782",
+     "reviews": 116,
+     "rating": 4,
+     "price": "$129.95"
+    },
+    {
+     "rank": 13,
+     "brand": "On",
+     "name": "Cloudswift 4",
+     "productId": "9981516",
+     "reviews": 46,
+     "rating": 4,
+     "price": "$169.96"
+    },
+    {
+     "rank": 14,
+     "brand": "Nike",
+     "name": "Air Zoom Pegasus 42",
+     "productId": "10043215",
+     "reviews": 69,
+     "rating": 5,
+     "price": "$101.50"
+    },
+    {
+     "rank": 15,
+     "brand": "Brooks",
+     "name": "Beast GTS 26",
+     "productId": "10023544",
+     "reviews": 145,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 16,
+     "brand": "On",
+     "name": "Cloudmonster 3",
+     "productId": "10025082",
+     "reviews": 16,
+     "rating": 4,
+     "price": "$123.50"
+    },
+    {
+     "rank": 17,
+     "brand": "adidas",
+     "name": "adiZero Evo SL Running Shoes",
+     "productId": "10046273",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$78.00"
+    },
+    {
+     "rank": 18,
+     "brand": "HOKA",
+     "name": "Mach 7",
+     "productId": "10026936",
+     "reviews": 20,
+     "rating": 4,
+     "price": "$116.00"
+    },
+    {
+     "rank": 19,
+     "brand": "HOKA",
+     "name": "Gaviota 6",
+     "productId": "10026956",
+     "reviews": 61,
+     "rating": 4,
+     "price": "$179.95"
+    },
+    {
+     "rank": 20,
+     "brand": "Nike",
+     "name": "Run Swift 3",
+     "productId": "10020703",
+     "reviews": 59,
+     "rating": 5,
+     "price": "$63.75"
+    },
+    {
+     "rank": 21,
+     "brand": "HOKA",
+     "name": "Clifton 11 GTX",
+     "productId": "10047343",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 22,
+     "brand": "ASICS",
+     "name": "GEL-Cumulus 28",
+     "productId": "10061872",
+     "reviews": 31,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 23,
+     "brand": "On",
+     "name": "Cloudrunner 3",
+     "productId": "10025094",
+     "reviews": 17,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 24,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Cruz v3",
+     "productId": "9886729",
+     "reviews": 206,
+     "rating": 4,
+     "price": "$74.95"
+    },
+    {
+     "rank": 25,
+     "brand": "HOKA",
+     "name": "Arahi 9",
+     "productId": "10047347",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$154.95"
+    },
+    {
+     "rank": 26,
+     "brand": "ASICS",
+     "name": "GEL-Venture 11",
+     "productId": "10056651",
+     "reviews": 90,
+     "rating": 4,
+     "price": "$59.95"
+    },
+    {
+     "rank": 27,
+     "brand": "Altra",
+     "name": "Lone Peak 9+",
+     "productId": "10029321",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$111.93"
+    },
+    {
+     "rank": 28,
+     "brand": "Nike",
+     "name": "Vomero 18",
+     "productId": "10020711",
+     "reviews": 183,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 29,
+     "brand": "Brooks",
+     "name": "Ghost Max 4",
+     "productId": "10048552",
+     "reviews": 26,
+     "rating": 5,
+     "price": "$164.95"
+    },
+    {
+     "rank": 30,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 880 v15",
+     "productId": "9982268",
+     "reviews": 245,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 31,
+     "brand": "Brooks",
+     "name": "Ghost Trail",
+     "productId": "10023731",
+     "reviews": 91,
+     "rating": 5,
+     "price": "$119.95"
+    },
+    {
+     "rank": 32,
+     "brand": "ASICS",
+     "name": "GEL-Excite 11",
+     "productId": "10023992",
+     "reviews": 88,
+     "rating": 4,
+     "price": "$64.95"
+    },
+    {
+     "rank": 33,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi v4 GTX",
+     "productId": "9826563",
+     "reviews": 81,
+     "rating": 4,
+     "price": "$84.95"
+    },
+    {
+     "rank": 34,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi v4",
+     "productId": "9725945",
+     "reviews": 596,
+     "rating": 4,
+     "price": "$69.95"
+    },
+    {
+     "rank": 35,
+     "brand": "On",
+     "name": "Cloudsurfer Max",
+     "productId": "10002537",
+     "reviews": 13,
+     "rating": 3,
+     "price": "$117.00"
+    },
+    {
+     "rank": 36,
+     "brand": "Brooks",
+     "name": "Ghost Max Slip Resistant",
+     "productId": "10050299",
+     "reviews": 16,
+     "rating": 5,
+     "price": "$174.95"
+    },
+    {
+     "rank": 37,
+     "brand": "Brooks",
+     "name": "Launch 12",
+     "productId": "10023733",
+     "reviews": 50,
+     "rating": 5,
+     "price": "$99.95"
+    },
+    {
+     "rank": 38,
+     "brand": "HOKA",
+     "name": "Challenger 8 GTX",
+     "productId": "10026940",
+     "reviews": 17,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 39,
+     "brand": "Nike",
+     "name": "Structure 26",
+     "productId": "10020704",
+     "reviews": 43,
+     "rating": 4,
+     "price": "$95.51"
+    },
+    {
+     "rank": 40,
+     "brand": "HOKA",
+     "name": "Transport 2 GTX",
+     "productId": "10047351",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 41,
+     "brand": "Brooks",
+     "name": "Addiction GTS 15",
+     "productId": "9515288",
+     "reviews": 709,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 42,
+     "brand": "HOKA",
+     "name": "Speedgoat 7",
+     "productId": "10026938",
+     "reviews": 31,
+     "rating": 3,
+     "price": "$164.95"
+    },
+    {
+     "rank": 43,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 33",
+     "productId": "10072330",
+     "reviews": 68,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 44,
+     "brand": "On",
+     "name": "Cloudvista 3 Waterproof",
+     "productId": "10047758",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 45,
+     "brand": "ASICS",
+     "name": "GEL-Contend 10",
+     "productId": "10072329",
+     "reviews": 18,
+     "rating": 4,
+     "price": "$69.95"
+    },
+    {
+     "rank": 46,
+     "brand": "New Balance",
+     "name": "1080v15",
+     "productId": "10025778",
+     "reviews": 275,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 47,
+     "brand": "Salomon",
+     "name": "XA Pro 3D V9 GORE-TEX",
+     "productId": "9883392",
+     "reviews": 295,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 48,
+     "brand": "HOKA",
+     "name": "Solimar 2",
+     "productId": "10026957",
+     "reviews": 23,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 49,
+     "brand": "Altra",
+     "name": "Lone Peak 9",
+     "productId": "9982965",
+     "reviews": 19,
+     "rating": 4,
+     "price": "$101.43"
+    },
+    {
+     "rank": 50,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 860 v15",
+     "productId": "10025783",
+     "reviews": 81,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 51,
+     "brand": "New Balance",
+     "name": "Fresh Foam 680 V9",
+     "productId": "10025779",
+     "reviews": 83,
+     "rating": 4,
+     "price": "$62.85"
+    },
+    {
+     "rank": 52,
+     "brand": "ASICS",
+     "name": "GT-2000 15",
+     "productId": "10083156",
+     "reviews": 25,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 53,
+     "brand": "Brooks",
+     "name": "Anthem 8",
+     "productId": "10022311",
+     "reviews": 31,
+     "rating": 4,
+     "price": "$89.95"
+    },
+    {
+     "rank": 54,
+     "brand": "HOKA",
+     "name": "Rincon 5",
+     "productId": "10047345",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 55,
+     "brand": "HOKA",
+     "name": "Speedgoat 7 GTX",
+     "productId": "10047349",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$179.95"
+    },
+    {
+     "rank": 56,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi V4 Utility",
+     "productId": "10048683",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$79.95"
+    },
+    {
+     "rank": 57,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Kaiha Road V2",
+     "productId": "10025780",
+     "reviews": 22,
+     "rating": 4,
+     "price": "$68.21"
+    },
+    {
+     "rank": 58,
+     "brand": "Brooks",
+     "name": "Glycerin Max 2",
+     "productId": "10023551",
+     "reviews": 167,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 59,
+     "brand": "Vibram FiveFingers",
+     "name": "KSO EVO",
+     "productId": "8260192",
+     "reviews": 93,
+     "rating": 4,
+     "price": "$130.00"
+    },
+    {
+     "rank": 60,
+     "brand": "On",
+     "name": "Cloudvista 3",
+     "productId": "10047756",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 61,
+     "brand": "Nike",
+     "name": "Journey Run",
+     "productId": "10020699",
+     "reviews": 39,
+     "rating": 5,
+     "price": "$57.00"
+    },
+    {
+     "rank": 62,
+     "brand": "Brooks",
+     "name": "Revel Max 2",
+     "productId": "10073437",
+     "reviews": 0,
+     "rating": null,
+     "price": "$119.95"
+    },
+    {
+     "rank": 63,
+     "brand": "Nike",
+     "name": "Air Zoom Pegasus 42 GORE-TEX",
+     "productId": "10066975",
+     "reviews": 0,
+     "rating": null,
+     "price": "$115.50"
+    },
+    {
+     "rank": 64,
+     "brand": "Under Armour",
+     "name": "Charged Assert 11",
+     "productId": "10013988",
+     "reviews": 120,
+     "rating": 5,
+     "price": "$75.00"
+    },
+    {
+     "rank": 65,
+     "brand": "ASICS",
+     "name": "Novablast 5",
+     "productId": "9981812",
+     "reviews": 318,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 66,
+     "brand": "New Balance",
+     "name": "FuelCell Rebel v5",
+     "productId": "10004197",
+     "reviews": 261,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 67,
+     "brand": "ASICS",
+     "name": "GT-1000 15",
+     "productId": "10072326",
+     "reviews": 3,
+     "rating": 3,
+     "price": "$99.95"
+    },
+    {
+     "rank": 68,
+     "brand": "New Balance",
+     "name": "Ellipse V1",
+     "productId": "10041338",
+     "reviews": 132,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 69,
+     "brand": "Salomon",
+     "name": "Speedcross 6",
+     "productId": "9721357",
+     "reviews": 710,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 70,
+     "brand": "Brooks",
+     "name": "Revel 9",
+     "productId": "10049842",
+     "reviews": 20,
+     "rating": 5,
+     "price": "$99.95"
+    },
+    {
+     "rank": 71,
+     "brand": "ASICS",
+     "name": "Novablast 6",
+     "productId": "10079585",
+     "reviews": 77,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 72,
+     "brand": "HOKA",
+     "name": "Stinson 8",
+     "productId": "10047346",
+     "reviews": 5,
+     "rating": 3,
+     "price": "$179.95"
+    },
+    {
+     "rank": 73,
+     "brand": "Brooks",
+     "name": "Ghost Trail 2",
+     "productId": "10073439",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 74,
+     "brand": "Nike",
+     "name": "Pegasus 42 Easyon",
+     "productId": "10054011",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$101.50"
+    },
+    {
+     "rank": 75,
+     "brand": "Salomon",
+     "name": "Speedcross 6 GTX",
+     "productId": "9721351",
+     "reviews": 551,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 76,
+     "brand": "On",
+     "name": "Cloudmonster 2",
+     "productId": "10003499",
+     "reviews": 32,
+     "rating": 4,
+     "price": "$126.00"
+    },
+    {
+     "rank": 77,
+     "brand": "On",
+     "name": "Cloudsurfer Trail 2",
+     "productId": "10002538",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 78,
+     "brand": "ASICS",
+     "name": "Fuji Lite 6",
+     "productId": "10024005",
+     "reviews": 0,
+     "rating": null,
+     "price": "$64.97"
+    },
+    {
+     "rank": 79,
+     "brand": "Brooks",
+     "name": "Ghost 18 GTX",
+     "productId": "10048563",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$179.95"
+    },
+    {
+     "rank": 80,
+     "brand": "Merrell",
+     "name": "Nova 4",
+     "productId": "9991737",
+     "reviews": 19,
+     "rating": 4,
+     "price": "$104.99"
+    },
+    {
+     "rank": 81,
+     "brand": "Brooks",
+     "name": "Ghost Amp",
+     "productId": "10048550",
+     "reviews": 52,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 82,
+     "brand": "adidas",
+     "name": "AdizeroEVO SL 2 EXO Running Shoes",
+     "productId": "10047153",
+     "reviews": 0,
+     "rating": null,
+     "price": "$97.50"
+    },
+    {
+     "rank": 83,
+     "brand": "Merrell",
+     "name": "Nova 4 Waterproof",
+     "productId": "9991739",
+     "reviews": 25,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 84,
+     "brand": "On",
+     "name": "Cloudsurfer Trail",
+     "productId": "9983686",
+     "reviews": 18,
+     "rating": 3,
+     "price": "$110.50"
+    },
+    {
+     "rank": 85,
+     "brand": "On",
+     "name": "Cloudrunner 3 Max",
+     "productId": "10047759",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$179.95"
+    },
+    {
+     "rank": 86,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi v4 Tiralux",
+     "productId": "10004195",
+     "reviews": 24,
+     "rating": 4,
+     "price": "$69.95"
+    },
+    {
+     "rank": 87,
+     "brand": "ASICS",
+     "name": "Gel-Nimbus 28 ATC",
+     "productId": "10056647",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$129.95"
+    },
+    {
+     "rank": 88,
+     "brand": "adidas",
+     "name": "adiZero EVO SL All Terrain Running Shoes",
+     "productId": "10047156",
+     "reviews": 0,
+     "rating": null,
+     "price": "$112.00"
+    },
+    {
+     "rank": 89,
+     "brand": "Salomon",
+     "name": "Aero Blaze 3",
+     "productId": "10003324",
+     "reviews": 3,
+     "rating": 5,
+     "price": "$84.00"
+    },
+    {
+     "rank": 90,
+     "brand": "New Balance",
+     "name": "Tektrel",
+     "productId": "9919087",
+     "reviews": 153,
+     "rating": 4,
+     "price": "$61.71"
+    },
+    {
+     "rank": 91,
+     "brand": "Salomon",
+     "name": "XA Pro 3D V9",
+     "productId": "9883393",
+     "reviews": 253,
+     "rating": 4,
+     "price": "$150.00"
+    },
+    {
+     "rank": 92,
+     "brand": "HOKA",
+     "name": "Mafate 5",
+     "productId": "10004308",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$184.95"
+    },
+    {
+     "rank": 93,
+     "brand": "Brooks",
+     "name": "Cascadia 20",
+     "productId": "10050298",
+     "reviews": 26,
+     "rating": 5,
+     "price": "$159.95"
+    },
+    {
+     "rank": 94,
+     "brand": "New Balance",
+     "name": "Fresh Foam X More v6",
+     "productId": "10004199",
+     "reviews": 93,
+     "rating": 5,
+     "price": "$124.95"
+    },
+    {
+     "rank": 95,
+     "brand": "Nike",
+     "name": "Revolution 8",
+     "productId": "10020709",
+     "reviews": 71,
+     "rating": 4,
+     "price": "$44.97"
+    },
+    {
+     "rank": 96,
+     "brand": "On",
+     "name": "Cloudhorizon 2 Waterproof",
+     "productId": "10025099",
+     "reviews": 1,
+     "rating": 2,
+     "price": "$199.96"
+    },
+    {
+     "rank": 97,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Hierro v9",
+     "productId": "9982262",
+     "reviews": 183,
+     "rating": 4,
+     "price": "$119.95"
+    },
+    {
+     "rank": 98,
+     "brand": "Nike",
+     "name": "Vomero 18 GORE-TEX",
+     "productId": "10031810",
+     "reviews": 22,
+     "rating": 4,
+     "price": "$122.50"
+    },
+    {
+     "rank": 99,
+     "brand": "adidas",
+     "name": "Run Falcon 6",
+     "productId": "10047170",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$50.60"
+    },
+    {
+     "rank": 100,
+     "brand": "On",
+     "name": "Cloudsurfer Next",
+     "productId": "9956735",
+     "reviews": 46,
+     "rating": 4,
+     "price": "$149.96"
+    },
+    {
+     "rank": 101,
+     "brand": "Altra",
+     "name": "FWD VIA 2",
+     "productId": "10029325",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$164.95"
+    },
+    {
+     "rank": 102,
+     "brand": "Saucony",
+     "name": "Endorphin Azura",
+     "productId": "10028248",
+     "reviews": 58,
+     "rating": 5,
+     "price": "$101.97"
+    },
+    {
+     "rank": 103,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 27",
+     "productId": "9982610",
+     "reviews": 265,
+     "rating": 4,
+     "price": "$90.75"
+    },
+    {
+     "rank": 104,
+     "brand": "Brooks",
+     "name": "Glycerin Flex",
+     "productId": "10023546",
+     "reviews": 111,
+     "rating": 5,
+     "price": "$111.14"
+    },
+    {
+     "rank": 105,
+     "brand": "Nike",
+     "name": "Structure Plus",
+     "productId": "10066750",
+     "reviews": 0,
+     "rating": null,
+     "price": "$153.00"
+    },
+    {
+     "rank": 106,
+     "brand": "Topo Athletic",
+     "name": "Aura 2",
+     "productId": "10056132",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$164.85"
+    },
+    {
+     "rank": 107,
+     "brand": "ASICS",
+     "name": "Noosa Tri 16",
+     "productId": "9955419",
+     "reviews": 79,
+     "rating": 4,
+     "price": "$99.95"
+    },
+    {
+     "rank": 108,
+     "brand": "HOKA",
+     "name": "Clifton 9 GTX",
+     "productId": "9874960",
+     "reviews": 911,
+     "rating": 4,
+     "price": "$107.25"
+    },
+    {
+     "rank": 109,
+     "brand": "Nike",
+     "name": "Downshifter 14",
+     "productId": "10043214",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$60.00"
+    },
+    {
+     "rank": 110,
+     "brand": "Saucony",
+     "name": "Endorphin Speed 5",
+     "productId": "10001352",
+     "reviews": 106,
+     "rating": 5,
+     "price": "$106.43"
+    },
+    {
+     "rank": 111,
+     "brand": "ASICS",
+     "name": "Versablast 4",
+     "productId": "9982840",
+     "reviews": 24,
+     "rating": 4,
+     "price": "$56.00"
+    },
+    {
+     "rank": 112,
+     "brand": "Brooks",
+     "name": "Glycerin Max 3",
+     "productId": "10073427",
+     "reviews": 0,
+     "rating": null,
+     "price": "$199.95"
+    },
+    {
+     "rank": 113,
+     "brand": "Saucony",
+     "name": "Cohesion 19",
+     "productId": "10049035",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$69.95"
+    },
+    {
+     "rank": 114,
+     "brand": "Saucony",
+     "name": "Ride 19",
+     "productId": "10028243",
+     "reviews": 54,
+     "rating": 5,
+     "price": "$114.95"
+    },
+    {
+     "rank": 115,
+     "brand": "Altra",
+     "name": "Torin 9",
+     "productId": "10059527",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 116,
+     "brand": "Saucony",
+     "name": "Hurricane 25",
+     "productId": "10001344",
+     "reviews": 48,
+     "rating": 5,
+     "price": "$85.00"
+    },
+    {
+     "rank": 117,
+     "brand": "Topo Athletic",
+     "name": "Phantom 4",
+     "productId": "10012848",
+     "reviews": 93,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 118,
+     "brand": "Topo Athletic",
+     "name": "Terraventure 5",
+     "productId": "10034447",
+     "reviews": 26,
+     "rating": 4,
+     "price": "$144.95"
+    },
+    {
+     "rank": 119,
+     "brand": "ASICS",
+     "name": "Novablast 6 GTX",
+     "productId": "10083171",
+     "reviews": 9,
+     "rating": 5,
+     "price": "$174.95"
+    },
+    {
+     "rank": 120,
+     "brand": "ASICS",
+     "name": "Gel-Pulse 17",
+     "productId": "10056649",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$89.95"
+    },
+    {
+     "rank": 121,
+     "brand": "On",
+     "name": "Cloudsurfer Trail 2 Waterproof",
+     "productId": "10002554",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$180.00"
+    },
+    {
+     "rank": 122,
+     "brand": "Brooks",
+     "name": "Revel Max",
+     "productId": "10023735",
+     "reviews": 15,
+     "rating": 5,
+     "price": "$99.95"
+    },
+    {
+     "rank": 123,
+     "brand": "Nike",
+     "name": "Air Winflo 12",
+     "productId": "10043212",
+     "reviews": 15,
+     "rating": 5,
+     "price": "$82.63"
+    },
+    {
+     "rank": 124,
+     "brand": "Arc'teryx",
+     "name": "Sylan 2",
+     "productId": "10029178",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$154.00"
+    },
+    {
+     "rank": 125,
+     "brand": "Arc'teryx",
+     "name": "Norvan LD 4",
+     "productId": "9985942",
+     "reviews": 14,
+     "rating": 4,
+     "price": "$127.50"
+    },
+    {
+     "rank": 126,
+     "brand": "Topo Athletic",
+     "name": "Ultraventure 5 GTX",
+     "productId": "10056141",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 127,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 880 v15 GORE-TEX",
+     "productId": "10004194",
+     "reviews": 21,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 128,
+     "brand": "Altra",
+     "name": "Paradigm 8",
+     "productId": "10013664",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$84.97"
+    },
+    {
+     "rank": 129,
+     "brand": "Nike",
+     "name": "Downshifter 13",
+     "productId": "10020706",
+     "reviews": 63,
+     "rating": 5,
+     "price": "$48.75"
+    },
+    {
+     "rank": 130,
+     "brand": "SKECHERS",
+     "name": "Skechers Hands Free Slip-ins Max Cushion Premier 2.0",
+     "productId": "9958606",
+     "reviews": 117,
+     "rating": 4,
+     "price": "$112.50"
+    },
+    {
+     "rank": 131,
+     "brand": "New Balance",
+     "name": "Made in USA 1540v4",
+     "productId": "10048686",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 132,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 28 TR",
+     "productId": "10046846",
+     "reviews": 0,
+     "rating": null,
+     "price": "$139.95"
+    },
+    {
+     "rank": 133,
+     "brand": "Salomon",
+     "name": "Speedcross 6 GORE-TEX",
+     "productId": "10034940",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 134,
+     "brand": "Salomon",
+     "name": "Aero Blaze 4 Gravel GTX",
+     "productId": "10054756",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 135,
+     "brand": "Topo Athletic",
+     "name": "Ultrafly 6",
+     "productId": "10034452",
+     "reviews": 18,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 136,
+     "brand": "adidas",
+     "name": "Terrex Rockadia Trail Running",
+     "productId": "10046306",
+     "reviews": 6,
+     "rating": 5,
+     "price": "$70.00"
+    },
+    {
+     "rank": 137,
+     "brand": "ASICS",
+     "name": "Gt-2000 14",
+     "productId": "10024034",
+     "reviews": 81,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 138,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour",
+     "productId": "9985011",
+     "reviews": 72,
+     "rating": 5,
+     "price": "$80.00"
+    },
+    {
+     "rank": 139,
+     "brand": "New Balance",
+     "name": "Fuelcell Rebel Trail",
+     "productId": "10025786",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$97.46"
+    },
+    {
+     "rank": 140,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Core Track",
+     "productId": "10086880",
+     "reviews": 0,
+     "rating": null,
+     "price": "$58.50"
+    },
+    {
+     "rank": 141,
+     "brand": "adidas",
+     "name": "Hyperboost Edge Running Shoes",
+     "productId": "10047151",
+     "reviews": 0,
+     "rating": null,
+     "price": "$130.00"
+    },
+    {
+     "rank": 142,
+     "brand": "SKECHERS",
+     "name": "Glide-step Vortex Hands Free Slip-in",
+     "productId": "10038761",
+     "reviews": 39,
+     "rating": 5,
+     "price": "$59.99"
+    },
+    {
+     "rank": 143,
+     "brand": "Saucony",
+     "name": "Excursion TR17",
+     "productId": "9960954",
+     "reviews": 65,
+     "rating": 4,
+     "price": "$74.99"
+    },
+    {
+     "rank": 144,
+     "brand": "ASICS",
+     "name": "GT-2000 15 Lite-Show",
+     "productId": "10088158",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 145,
+     "brand": "adidas",
+     "name": "Runfalcon 6",
+     "productId": "10099369",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$51.54"
+    },
+    {
+     "rank": 146,
+     "brand": "Topo Athletic",
+     "name": "Phantom 4 WP",
+     "productId": "10012850",
+     "reviews": 17,
+     "rating": 5,
+     "price": "$164.95"
+    },
+    {
+     "rank": 147,
+     "brand": "adidas",
+     "name": "Run 72",
+     "productId": "9953648",
+     "reviews": 851,
+     "rating": 5,
+     "price": "$63.00"
+    },
+    {
+     "rank": 148,
+     "brand": "On",
+     "name": "Cloudhorizon 2",
+     "productId": "10025095",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 149,
+     "brand": "adidas",
+     "name": "Kaptir 4.0 Shoes",
+     "productId": "10000095",
+     "reviews": 6,
+     "rating": 4,
+     "price": "$65.57"
+    },
+    {
+     "rank": 150,
+     "brand": "Altra",
+     "name": "Lone Peak 9+ GTX",
+     "productId": "10029330",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$179.95"
+    },
+    {
+     "rank": 151,
+     "brand": "Mizuno",
+     "name": "Wave Rider 30",
+     "productId": "10049562",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 152,
+     "brand": "Nike",
+     "name": "Air Max Torch 4",
+     "productId": "7489380",
+     "reviews": 43,
+     "rating": 4,
+     "price": "$75.00"
+    },
+    {
+     "rank": 153,
+     "brand": "Salomon",
+     "name": "Aero Blaze",
+     "productId": "10003529",
+     "reviews": 22,
+     "rating": 5,
+     "price": "$77.00"
+    },
+    {
+     "rank": 154,
+     "brand": "Vibram FiveFingers",
+     "name": "Spidrwalk",
+     "productId": "10036014",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 155,
+     "brand": "Vibram FiveFingers",
+     "name": "Trailope",
+     "productId": "10017765",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 156,
+     "brand": "Salomon",
+     "name": "Aero Blaze GRVL",
+     "productId": "10003323",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$91.00"
+    },
+    {
+     "rank": 157,
+     "brand": "Mizuno",
+     "name": "Wave Rider 30 Uni Tsukiakari",
+     "productId": "10049567",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 158,
+     "brand": "Arc'teryx",
+     "name": "Norvan LD 4 GTX",
+     "productId": "9985945",
+     "reviews": 11,
+     "rating": 5,
+     "price": "$140.00"
+    },
+    {
+     "rank": 159,
+     "brand": "Merrell",
+     "name": "Agility Peak 6",
+     "productId": "10036814",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 160,
+     "brand": "The North Face",
+     "name": "Altamesa 500 V2",
+     "productId": "10029641",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 161,
+     "brand": "PUMA",
+     "name": "H-Street Leather Shoes",
+     "productId": "10064043",
+     "reviews": 0,
+     "rating": null,
+     "price": "$42.75"
+    },
+    {
+     "rank": 162,
+     "brand": "Topo Athletic",
+     "name": "Magnifly 6",
+     "productId": "10034443",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 163,
+     "brand": "Under Armour",
+     "name": "Surge 5 Running Shoes",
+     "productId": "10048680",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$58.50"
+    },
+    {
+     "rank": 164,
+     "brand": "Salomon",
+     "name": "Genesis",
+     "productId": "9937204",
+     "reviews": 93,
+     "rating": 5,
+     "price": "$97.50"
+    },
+    {
+     "rank": 165,
+     "brand": "Topo Athletic",
+     "name": "Traverse",
+     "productId": "9932249",
+     "reviews": 213,
+     "rating": 4,
+     "price": "$93.00"
+    },
+    {
+     "rank": 166,
+     "brand": "Altra",
+     "name": "Escalante 5",
+     "productId": "10059520",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$139.95"
+    },
+    {
+     "rank": 167,
+     "brand": "Salomon",
+     "name": "XA Pro 3D V9 GORE-TEX",
+     "productId": "10054751",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 168,
+     "brand": "Salomon",
+     "name": "Genesis 2",
+     "productId": "10054757",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 169,
+     "brand": "adidas",
+     "name": "Adizero Boston 13 Running Shoes",
+     "productId": "10015214",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$112.00"
+    },
+    {
+     "rank": 170,
+     "brand": "Saucony",
+     "name": "Cohesion 18",
+     "productId": "10001345",
+     "reviews": 26,
+     "rating": 4,
+     "price": "$67.94"
+    },
+    {
+     "rank": 171,
+     "brand": "La Sportiva",
+     "name": "Bushido III",
+     "productId": "9966881",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$74.00"
+    },
+    {
+     "rank": 172,
+     "brand": "ASICS",
+     "name": "Trabuco Max 5",
+     "productId": "10056648",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$119.95"
+    },
+    {
+     "rank": 173,
+     "brand": "adidas",
+     "name": "Terrex Agravic GTX 2 Trail Running Shoes",
+     "productId": "10046453",
+     "reviews": 0,
+     "rating": null,
+     "price": "$112.00"
+    },
+    {
+     "rank": 174,
+     "brand": "Saucony",
+     "name": "Guide 19",
+     "productId": "10028242",
+     "reviews": 33,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 175,
+     "brand": "Teva",
+     "name": "Hurricane Trailsetter",
+     "productId": "10028494",
+     "reviews": 0,
+     "rating": null,
+     "price": "$60.75"
+    },
+    {
+     "rank": 176,
+     "brand": "Altra",
+     "name": "Lone Peak 9 GTX",
+     "productId": "10029328",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 177,
+     "brand": "Altra",
+     "name": "Torin ST",
+     "productId": "10059523",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 178,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Pro",
+     "productId": "9979296",
+     "reviews": 22,
+     "rating": 4,
+     "price": "$180.00"
+    },
+    {
+     "rank": 179,
+     "brand": "Salomon",
+     "name": "Aero Blaze 4",
+     "productId": "10054752",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 180,
+     "brand": "Saucony",
+     "name": "Kinvara 16",
+     "productId": "10001350",
+     "reviews": 28,
+     "rating": 4,
+     "price": "$129.95"
+    },
+    {
+     "rank": 181,
+     "brand": "Mizuno",
+     "name": "Neo Zen 2 Tsukiakari",
+     "productId": "10049568",
+     "reviews": 0,
+     "rating": null,
+     "price": "$112.00"
+    },
+    {
+     "rank": 182,
+     "brand": "Craft",
+     "name": "Nordlite Tempo Running Shoe",
+     "productId": "10032751",
+     "reviews": 0,
+     "rating": null,
+     "price": "$72.00"
+    },
+    {
+     "rank": 183,
+     "brand": "Nike",
+     "name": "Air Winflo 12 Print",
+     "productId": "10054029",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$91.97"
+    },
+    {
+     "rank": 184,
+     "brand": "SKECHERS",
+     "name": "Hands Free Slip-ins Max Cushioning Glide-Step - Advert Sneaker",
+     "productId": "9994325",
+     "reviews": 314,
+     "rating": 5,
+     "price": "$100.95"
+    },
+    {
+     "rank": 185,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 2.0",
+     "productId": "9948233",
+     "reviews": 57,
+     "rating": 4,
+     "price": "$49.99"
+    },
+    {
+     "rank": 186,
+     "brand": "adidas",
+     "name": "Supernova Rise 3 Running Shoes",
+     "productId": "10023336",
+     "reviews": 0,
+     "rating": null,
+     "price": "$119.80"
+    },
+    {
+     "rank": 187,
+     "brand": "Saucony",
+     "name": "Cohesion 17",
+     "productId": "9921017",
+     "reviews": 38,
+     "rating": 4,
+     "price": "$68.00"
+    },
+    {
+     "rank": 188,
+     "brand": "TYR",
+     "name": "Maverick Running Shoes",
+     "productId": "10035322",
+     "reviews": 34,
+     "rating": 5,
+     "price": "$105.00"
+    },
+    {
+     "rank": 189,
+     "brand": "New Balance",
+     "name": "Ellipsev1 Pykrete Pack",
+     "productId": "10048685",
+     "reviews": 3,
+     "rating": 2,
+     "price": "$109.95"
+    },
+    {
+     "rank": 190,
+     "brand": "Topo Athletic",
+     "name": "Atmos 2",
+     "productId": "10034439",
+     "reviews": 27,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 191,
+     "brand": "Under Armour",
+     "name": "Ascend Running Shoes",
+     "productId": "10022469",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$56.25"
+    },
+    {
+     "rank": 192,
+     "brand": "Altra",
+     "name": "Experience Wild 3+",
+     "productId": "10029318",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 193,
+     "brand": "Nike",
+     "name": "Revolution 8 EasyOn",
+     "productId": "10031834",
+     "reviews": 27,
+     "rating": 4,
+     "price": "$75.00"
+    },
+    {
+     "rank": 194,
+     "brand": "HOKA",
+     "name": "Skyward X 2",
+     "productId": "10026970",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$224.95"
+    },
+    {
+     "rank": 195,
+     "brand": "Altra",
+     "name": "Experience Flow 3",
+     "productId": "10029323",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$144.95"
+    },
+    {
+     "rank": 196,
+     "brand": "SKECHERS",
+     "name": "Go Run Trail Altitude 2.0 Altaridge",
+     "productId": "10069395",
+     "reviews": 6,
+     "rating": 5,
+     "price": "$78.71"
+    },
+    {
+     "rank": 197,
+     "brand": "Merrell",
+     "name": "Vapor Glove 7",
+     "productId": "10032300",
+     "reviews": 0,
+     "rating": null,
+     "price": "$109.95"
+    },
+    {
+     "rank": 198,
+     "brand": "Salomon",
+     "name": "Aero Blaze 4 Gravel",
+     "productId": "10054753",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 199,
+     "brand": "Salomon",
+     "name": "Aero Glide 4 Grvl",
+     "productId": "10034912",
+     "reviews": 41,
+     "rating": 5,
+     "price": "$159.95"
+    },
+    {
+     "rank": 200,
+     "brand": "KEEN",
+     "name": "Roam",
+     "productId": "10031276",
+     "reviews": 16,
+     "rating": 5,
+     "price": "$165.00"
+    },
+    {
+     "rank": 201,
+     "brand": "Saucony",
+     "name": "Triumph 23",
+     "productId": "10001343",
+     "reviews": 50,
+     "rating": 5,
+     "price": "$129.34"
+    },
+    {
+     "rank": 202,
+     "brand": "Saucony",
+     "name": "Endorphin Speed 6",
+     "productId": "10072043",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$179.95"
+    },
+    {
+     "rank": 203,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Hands-Free Slip-Ins",
+     "productId": "10062552",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$80.00"
+    },
+    {
+     "rank": 204,
+     "brand": "ASICS",
+     "name": "Blazeblast",
+     "productId": "10083157",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$154.95"
+    },
+    {
+     "rank": 205,
+     "brand": "Topo Athletic",
+     "name": "Fli-Lyte 6",
+     "productId": "10012849",
+     "reviews": 15,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 206,
+     "brand": "Brooks",
+     "name": "Hyperion Max 4",
+     "productId": "10049843",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$199.95"
+    },
+    {
+     "rank": 207,
+     "brand": "Xero Shoes",
+     "name": "Prio",
+     "productId": "9989635",
+     "reviews": 328,
+     "rating": 5,
+     "price": "$89.99"
+    },
+    {
+     "rank": 208,
+     "brand": "Altra",
+     "name": "Timp 6 GTX",
+     "productId": "10029333",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$184.95"
+    },
+    {
+     "rank": 209,
+     "brand": "SKECHERS",
+     "name": "Max Run Vorteza",
+     "productId": "10038768",
+     "reviews": 20,
+     "rating": 5,
+     "price": "$77.00"
+    },
+    {
+     "rank": 210,
+     "brand": "Nike",
+     "name": "Pegasus Trail 5 GORE-TEX",
+     "productId": "10031838",
+     "reviews": 65,
+     "rating": 4,
+     "price": "$116.94"
+    },
+    {
+     "rank": 211,
+     "brand": "Topo Athletic",
+     "name": "Terraventure 5 GTX",
+     "productId": "10056142",
+     "reviews": 0,
+     "rating": null,
+     "price": "$174.95"
+    },
+    {
+     "rank": 212,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 2.0 Lockhart Hands Free Slip-In",
+     "productId": "10015878",
+     "reviews": 15,
+     "rating": 5,
+     "price": "$72.25"
+    },
+    {
+     "rank": 213,
+     "brand": "HOKA",
+     "name": "Mafate Speed 2",
+     "productId": "9984398",
+     "reviews": 57,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 214,
+     "brand": "Salomon",
+     "name": "Aero Glide",
+     "productId": "10003321",
+     "reviews": 6,
+     "rating": 5,
+     "price": "$104.00"
+    },
+    {
+     "rank": 215,
+     "brand": "KEEN",
+     "name": "Roam Waterproof Trail Running Shoes",
+     "productId": "10050425",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 216,
+     "brand": "Nike",
+     "name": "Quest 6",
+     "productId": "10020724",
+     "reviews": 17,
+     "rating": 5,
+     "price": "$85.00"
+    },
+    {
+     "rank": 217,
+     "brand": "adidas",
+     "name": "Response 2 Running Shoes",
+     "productId": "10023334",
+     "reviews": 0,
+     "rating": null,
+     "price": "$75.00"
+    },
+    {
+     "rank": 218,
+     "brand": "Topo Athletic",
+     "name": "Terraventure 4 WP",
+     "productId": "9902939",
+     "reviews": 71,
+     "rating": 4,
+     "price": "$104.94"
+    },
+    {
+     "rank": 219,
+     "brand": "Merrell",
+     "name": "Trail Glove 8",
+     "productId": "10032289",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 220,
+     "brand": "Salomon",
+     "name": "XA Pro 3D V9 GORE-TEX",
+     "productId": "10055426",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 221,
+     "brand": "Topo Athletic",
+     "name": "Pursuit 3",
+     "productId": "10034441",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 222,
+     "brand": "Topo Athletic",
+     "name": "Rekovr 2",
+     "productId": "9486881",
+     "reviews": 90,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 223,
+     "brand": "Saucony",
+     "name": "Triumph 24",
+     "productId": "10049077",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 224,
+     "brand": "Columbia",
+     "name": "Fairbanks Low",
+     "productId": "9163973",
+     "reviews": 436,
+     "rating": 4,
+     "price": "$85.00"
+    },
+    {
+     "rank": 225,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 1540v4",
+     "productId": "9956258",
+     "reviews": 105,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 226,
+     "brand": "Saucony",
+     "name": "Xodus Ultra 4 GTX",
+     "productId": "10089663",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$199.95"
+    },
+    {
+     "rank": 227,
+     "brand": "Salomon",
+     "name": "Genesis 2 Gtx",
+     "productId": "10054750",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$170.00"
+    },
+    {
+     "rank": 228,
+     "brand": "ASICS",
+     "name": "Novablast 6 Lite-Show",
+     "productId": "10088159",
+     "reviews": 0,
+     "rating": null,
+     "price": "$164.95"
+    },
+    {
+     "rank": 229,
+     "brand": "Salomon",
+     "name": "Aero Glide 4",
+     "productId": "10034914",
+     "reviews": 20,
+     "rating": 5,
+     "price": "$160.00"
+    },
+    {
+     "rank": 230,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Premier 3 Hands Free Slip-In",
+     "productId": "10084650",
+     "reviews": 0,
+     "rating": null,
+     "price": "$108.00"
+    },
+    {
+     "rank": 231,
+     "brand": "Nike",
+     "name": "Air Winflo 12 GORE-TEX",
+     "productId": "10066977",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$130.00"
+    },
+    {
+     "rank": 232,
+     "brand": "Saucony",
+     "name": "Lancer Run",
+     "productId": "10001346",
+     "reviews": 0,
+     "rating": null,
+     "price": "$89.95"
+    },
+    {
+     "rank": 233,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Waterproof",
+     "productId": "10062556",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$100.00"
+    },
+    {
+     "rank": 234,
+     "brand": "SKECHERS",
+     "name": "Go Run Trail Altitude 2.0 - Mar",
+     "productId": "9948236",
+     "reviews": 11,
+     "rating": 4,
+     "price": "$72.90"
+    },
+    {
+     "rank": 235,
+     "brand": "KIZIK",
+     "name": "Freedom Trail Hands-Free",
+     "productId": "10056448",
+     "reviews": 28,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 236,
+     "brand": "Brooks",
+     "name": "Cascadia 20 Gtx",
+     "productId": "10050302",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$189.95"
+    },
+    {
+     "rank": 237,
+     "brand": "HOKA",
+     "name": "Skyward X",
+     "productId": "9920036",
+     "reviews": 408,
+     "rating": 4,
+     "price": "$157.50"
+    },
+    {
+     "rank": 238,
+     "brand": "New Balance",
+     "name": "FuelCell SuperComp Trainer v3",
+     "productId": "9956262",
+     "reviews": 74,
+     "rating": 5,
+     "price": "$189.95"
+    },
+    {
+     "rank": 239,
+     "brand": "Salomon",
+     "name": "XA Pro 3D",
+     "productId": "10003561",
+     "reviews": 2,
+     "rating": 2,
+     "price": "$150.00"
+    },
+    {
+     "rank": 240,
+     "brand": "Topo Athletic",
+     "name": "St-6",
+     "productId": "10034454",
+     "reviews": 9,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 241,
+     "brand": "Altra",
+     "name": "Timp 6",
+     "productId": "10029314",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$154.99"
+    },
+    {
+     "rank": 242,
+     "brand": "Saucony",
+     "name": "Omni St 23",
+     "productId": "10028249",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 243,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Zipline",
+     "productId": "9825717",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$350.00"
+    },
+    {
+     "rank": 244,
+     "brand": "Saucony",
+     "name": "Endorphin Cheetah",
+     "productId": "9824629",
+     "reviews": 21,
+     "rating": 4,
+     "price": "$76.00"
+    },
+    {
+     "rank": 245,
+     "brand": "Saucony",
+     "name": "Peregrine 16",
+     "productId": "10028252",
+     "reviews": 17,
+     "rating": 5,
+     "price": "$119.95"
+    },
+    {
+     "rank": 246,
+     "brand": "La Sportiva",
+     "name": "Bushido III",
+     "productId": "9929550",
+     "reviews": 3,
+     "rating": 3,
+     "price": "$159.95"
+    },
+    {
+     "rank": 247,
+     "brand": "La Sportiva",
+     "name": "Wildcat 2.0 GTX",
+     "productId": "9990386",
+     "reviews": 14,
+     "rating": 4,
+     "price": "$185.00"
+    },
+    {
+     "rank": 248,
+     "brand": "ASICS",
+     "name": "Sonicblast",
+     "productId": "10045697",
+     "reviews": 34,
+     "rating": 5,
+     "price": "$117.00"
+    },
+    {
+     "rank": 249,
+     "brand": "Salomon",
+     "name": "Ultra Glide 4",
+     "productId": "10034921",
+     "reviews": 40,
+     "rating": 5,
+     "price": "$160.00"
+    },
+    {
+     "rank": 250,
+     "brand": "Mizuno",
+     "name": "Wave Inspire 22",
+     "productId": "10027237",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$119.95"
+    },
+    {
+     "rank": 251,
+     "brand": "SKECHERS",
+     "name": "Waterproof Equalizer 5.0 Trail Tumbler Ridge",
+     "productId": "10050498",
+     "reviews": 40,
+     "rating": 5,
+     "price": "$115.00"
+    },
+    {
+     "rank": 252,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 2.0 - Empower Hands Free Slip-Ins",
+     "productId": "9948238",
+     "reviews": 75,
+     "rating": 4,
+     "price": "$85.00"
+    },
+    {
+     "rank": 253,
+     "brand": "Topo Athletic",
+     "name": "MTN Racer 4",
+     "productId": "10012846",
+     "reviews": 64,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 254,
+     "brand": "Xero Shoes",
+     "name": "HFS II",
+     "productId": "9984692",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$129.99"
+    },
+    {
+     "rank": 255,
+     "brand": "Topo Athletic",
+     "name": "Cyclone 3",
+     "productId": "9987416",
+     "reviews": 16,
+     "rating": 5,
+     "price": "$154.95"
+    },
+    {
+     "rank": 256,
+     "brand": "adidas",
+     "name": "Terrex Agravic SL Trail Running Shoes",
+     "productId": "10046297",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 257,
+     "brand": "PUMA",
+     "name": "Electrify Nitro 5 Running Shoes",
+     "productId": "10064018",
+     "reviews": 0,
+     "rating": null,
+     "price": "$80.00"
+    },
+    {
+     "rank": 258,
+     "brand": "ASICS",
+     "name": "Glideride Max",
+     "productId": "9955404",
+     "reviews": 30,
+     "rating": 5,
+     "price": "$119.00"
+    },
+    {
+     "rank": 259,
+     "brand": "Saucony",
+     "name": "Ride TR3 GORE-TEX",
+     "productId": "10049078",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 260,
+     "brand": "Saucony",
+     "name": "Endorphin Pro 5",
+     "productId": "10028255",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$239.95"
+    },
+    {
+     "rank": 261,
+     "brand": "KIZIK",
+     "name": "Freedom Run Hands-Free",
+     "productId": "10034708",
+     "reviews": 79,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 262,
+     "brand": "Saucony",
+     "name": "Excursion TR18 GORE-TEX",
+     "productId": "10049086",
+     "reviews": 3,
+     "rating": 5,
+     "price": "$119.95"
+    },
+    {
+     "rank": 263,
+     "brand": "Saucony",
+     "name": "Guide TR GORE-TEX",
+     "productId": "10049089",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 264,
+     "brand": "Altra",
+     "name": "Olympus 7",
+     "productId": "10059528",
+     "reviews": 0,
+     "rating": null,
+     "price": "$194.95"
+    },
+    {
+     "rank": 265,
+     "brand": "ASICS",
+     "name": "GT-2000 14 TR",
+     "productId": "10024041",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 266,
+     "brand": "SKECHERS",
+     "name": "Glide-step Vortex Avalin",
+     "productId": "10038764",
+     "reviews": 10,
+     "rating": 3,
+     "price": "$49.99"
+    },
+    {
+     "rank": 267,
+     "brand": "Mizuno",
+     "name": "Wave Rider 29 Hanabi",
+     "productId": "10002711",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$149.95"
+    },
+    {
+     "rank": 268,
+     "brand": "Xero Shoes",
+     "name": "Prio",
+     "productId": "9984700",
+     "reviews": 3,
+     "rating": 2,
+     "price": "$99.99"
+    },
+    {
+     "rank": 269,
+     "brand": "HOKA",
+     "name": "Mafate X",
+     "productId": "9984295",
+     "reviews": 33,
+     "rating": 4,
+     "price": "$224.95"
+    },
+    {
+     "rank": 270,
+     "brand": "Salomon",
+     "name": "Xa Pro 3d V9 GORE-TEX",
+     "productId": "10034925",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 271,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Vista 2 Uni Origami",
+     "productId": "10027254",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 272,
+     "brand": "Teva",
+     "name": "Hurricane Trailsetter GTX",
+     "productId": "10049353",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 273,
+     "brand": "KEEN",
+     "name": "Roam Leather Trail Running Shoes",
+     "productId": "10050429",
+     "reviews": 0,
+     "rating": null,
+     "price": "$169.95"
+    },
+    {
+     "rank": 274,
+     "brand": "Craft",
+     "name": "Nordlite Ultra 2 Running Shoes",
+     "productId": "10032744",
+     "reviews": 0,
+     "rating": null,
+     "price": "$81.00"
+    },
+    {
+     "rank": 275,
+     "brand": "Nike",
+     "name": "Winflo 11",
+     "productId": "10020707",
+     "reviews": 47,
+     "rating": 4,
+     "price": "$87.97"
+    },
+    {
+     "rank": 276,
+     "brand": "Craft",
+     "name": "Xplor Pro",
+     "productId": "10032748",
+     "reviews": 0,
+     "rating": null,
+     "price": "$85.00"
+    },
+    {
+     "rank": 277,
+     "brand": "Topo Athletic",
+     "name": "Vista",
+     "productId": "10012847",
+     "reviews": 66,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 278,
+     "brand": "adidas",
+     "name": "Adizero Adios Pro 4 Running Shoes",
+     "productId": "10023338",
+     "reviews": 0,
+     "rating": null,
+     "price": "$158.10"
+    },
+    {
+     "rank": 279,
+     "brand": "adidas",
+     "name": "Ultraboost 5X Running Shoes",
+     "productId": "9982016",
+     "reviews": 8,
+     "rating": 3,
+     "price": "$111.95"
+    },
+    {
+     "rank": 280,
+     "brand": "The North Face",
+     "name": "Offtrail TR GORE-TEX",
+     "productId": "9961062",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$200.00"
+    },
+    {
+     "rank": 281,
+     "brand": "The North Face",
+     "name": "Altamesa 300 V2",
+     "productId": "10029649",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 282,
+     "brand": "KEEN",
+     "name": "Seek Trail Running Shoes",
+     "productId": "10025645",
+     "reviews": 32,
+     "rating": 5,
+     "price": "$155.06"
+    },
+    {
+     "rank": 283,
+     "brand": "Mizuno",
+     "name": "Wave Sky 9",
+     "productId": "10002702",
+     "reviews": 12,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 284,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 33 Platinum",
+     "productId": "10079587",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$184.95"
+    },
+    {
+     "rank": 285,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 28 Platinum",
+     "productId": "10079590",
+     "reviews": 2,
+     "rating": 2,
+     "price": "$139.95"
+    },
+    {
+     "rank": 286,
+     "brand": "Under Armour",
+     "name": "Charged Rogue 6",
+     "productId": "10022470",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$68.00"
+    },
+    {
+     "rank": 287,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "Euphoria",
+     "productId": "10022332",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$144.00"
+    },
+    {
+     "rank": 288,
+     "brand": "New Balance",
+     "name": "Ellipse V1 Breathe",
+     "productId": "10041339",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$144.95"
+    },
+    {
+     "rank": 289,
+     "brand": "Altra",
+     "name": "Superior 7",
+     "productId": "9982956",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 290,
+     "brand": "HOKA",
+     "name": "Mach X 3",
+     "productId": "10004300",
+     "reviews": 21,
+     "rating": 5,
+     "price": "$189.95"
+    },
+    {
+     "rank": 291,
+     "brand": "Diadora",
+     "name": "Nucleo 2",
+     "productId": "10075794",
+     "reviews": 0,
+     "rating": null,
+     "price": "$136.00"
+    },
+    {
+     "rank": 292,
+     "brand": "ASICS",
+     "name": "Hyper Throw 3",
+     "productId": "10062068",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$79.95"
+    },
+    {
+     "rank": 293,
+     "brand": "Saucony",
+     "name": "Ride TR3",
+     "productId": "10049087",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 294,
+     "brand": "Saucony",
+     "name": "Hurricane 26",
+     "productId": "10049036",
+     "reviews": 15,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 295,
+     "brand": "Oboz",
+     "name": "Katabatic Wind Low",
+     "productId": "9992403",
+     "reviews": 31,
+     "rating": 5,
+     "price": "$200.00"
+    },
+    {
+     "rank": 296,
+     "brand": "The North Face",
+     "name": "VECTIV Enduris 4",
+     "productId": "9984403",
+     "reviews": 28,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 297,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 32",
+     "productId": "10023555",
+     "reviews": 211,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 298,
+     "brand": "INOV8",
+     "name": "Roadfly Zero",
+     "productId": "10008596",
+     "reviews": 0,
+     "rating": null,
+     "price": "$154.95"
+    },
+    {
+     "rank": 299,
+     "brand": "SKECHERS",
+     "name": "Go Run Ascend Hands Free Slip-In",
+     "productId": "10084648",
+     "reviews": 0,
+     "rating": null,
+     "price": "$66.50"
+    },
+    {
+     "rank": 300,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Kauska",
+     "productId": "10015879",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$60.36"
+    },
+    {
+     "rank": 301,
+     "brand": "Mizuno",
+     "name": "Wave Horizon 9",
+     "productId": "10027247",
+     "reviews": 0,
+     "rating": null,
+     "price": "$162.00"
+    },
+    {
+     "rank": 302,
+     "brand": "Salomon",
+     "name": "Speedcross 6",
+     "productId": "10003318",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$170.00"
+    },
+    {
+     "rank": 303,
+     "brand": "Scarpa",
+     "name": "Spin Planet",
+     "productId": "9836065",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$169.00"
+    },
+    {
+     "rank": 304,
+     "brand": "Saucony",
+     "name": "Kilkenny XC 10 - Flats",
+     "productId": "10001355",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$84.95"
+    },
+    {
+     "rank": 305,
+     "brand": "Teva",
+     "name": "Hurricane Trailsetter Mid GTX",
+     "productId": "10049356",
+     "reviews": 0,
+     "rating": null,
+     "price": "$174.95"
+    },
+    {
+     "rank": 306,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Rushline",
+     "productId": "10062557",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$70.00"
+    },
+    {
+     "rank": 307,
+     "brand": "KEEN",
+     "name": "Wander Trail Running Shoes",
+     "productId": "10050433",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 308,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Sequoya Hands-Free Slip-Ins",
+     "productId": "10062554",
+     "reviews": 0,
+     "rating": null,
+     "price": "$70.00"
+    },
+    {
+     "rank": 309,
+     "brand": "Craft",
+     "name": "Pacer 2",
+     "productId": "10032746",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$70.00"
+    },
+    {
+     "rank": 310,
+     "brand": "SKECHERS",
+     "name": "Max Cushion Premier 2.0 Vantage",
+     "productId": "9948231",
+     "reviews": 312,
+     "rating": 4,
+     "price": "$89.82"
+    },
+    {
+     "rank": 311,
+     "brand": "New Balance",
+     "name": "Fuelcell Flite-S",
+     "productId": "10025832",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$56.25"
+    },
+    {
+     "rank": 312,
+     "brand": "Merrell",
+     "name": "Morphlite",
+     "productId": "9918634",
+     "reviews": 74,
+     "rating": 4,
+     "price": "$94.86"
+    },
+    {
+     "rank": 313,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "Veil",
+     "productId": "10056619",
+     "reviews": 0,
+     "rating": null,
+     "price": "$175.00"
+    },
+    {
+     "rank": 314,
+     "brand": "ASICS",
+     "name": "GT-2000 15 TR",
+     "productId": "10083166",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$159.95"
+    },
+    {
+     "rank": 315,
+     "brand": "INOV8",
+     "name": "TrailFly Max V2",
+     "productId": "10048964",
+     "reviews": 0,
+     "rating": null,
+     "price": "$116.97"
+    },
+    {
+     "rank": 316,
+     "brand": "Topo Athletic",
+     "name": "Connect",
+     "productId": "10034446",
+     "reviews": 6,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 317,
+     "brand": "Altra",
+     "name": "Experience Wild 3",
+     "productId": "10029335",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 318,
+     "brand": "Reebok",
+     "name": "Energen Run 4",
+     "productId": "9985615",
+     "reviews": 0,
+     "rating": null,
+     "price": "$54.95"
+    },
+    {
+     "rank": 319,
+     "brand": "Vibram FiveFingers",
+     "name": "Trailope WP",
+     "productId": "10050013",
+     "reviews": 0,
+     "rating": null,
+     "price": "$219.95"
+    },
+    {
+     "rank": 320,
+     "brand": "Saucony",
+     "name": "Echelon 11",
+     "productId": "10049075",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 321,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour",
+     "productId": "10007022",
+     "reviews": 28,
+     "rating": 5,
+     "price": "$53.16"
+    },
+    {
+     "rank": 322,
+     "brand": "Cole Haan",
+     "name": "Originalgrand Everarc Skyweave Runner Sneakers",
+     "productId": "10058573",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$102.50"
+    },
+    {
+     "rank": 323,
+     "brand": "Altra",
+     "name": "Motiv Flex",
+     "productId": "10059519",
+     "reviews": 0,
+     "rating": null,
+     "price": "$124.95"
+    },
+    {
+     "rank": 324,
+     "brand": "TYR",
+     "name": "Valkyrie Elite Carbon Runner",
+     "productId": "10017649",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$250.00"
+    },
+    {
+     "rank": 325,
+     "brand": "Diadora",
+     "name": "Corsa",
+     "productId": "10072689",
+     "reviews": 0,
+     "rating": null,
+     "price": "$155.00"
+    },
+    {
+     "rank": 326,
+     "brand": "SKECHERS",
+     "name": "Aero Razor",
+     "productId": "10069564",
+     "reviews": 12,
+     "rating": 5,
+     "price": "$98.00"
+    },
+    {
+     "rank": 327,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Sarasota",
+     "productId": "10015884",
+     "reviews": 9,
+     "rating": 4,
+     "price": "$78.21"
+    },
+    {
+     "rank": 328,
+     "brand": "SKECHERS",
+     "name": "Hands Free Slip-ins Max Cushioning Endeavour",
+     "productId": "10015883",
+     "reviews": 0,
+     "rating": null,
+     "price": "$83.90"
+    },
+    {
+     "rank": 329,
+     "brand": "adidas",
+     "name": "Terrex Agravic SL Trail Running Shoes",
+     "productId": "10072785",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 330,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen 2",
+     "productId": "10027251",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$160.00"
+    },
+    {
+     "rank": 331,
+     "brand": "Saucony",
+     "name": "Xodus Ultra 4",
+     "productId": "10001353",
+     "reviews": 17,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 332,
+     "brand": "Under Armour",
+     "name": "Charged Rogue 5",
+     "productId": "9978768",
+     "reviews": 72,
+     "rating": 5,
+     "price": "$73.30"
+    },
+    {
+     "rank": 333,
+     "brand": "Mizuno",
+     "name": "Sky Prime",
+     "productId": "10049566",
+     "reviews": 0,
+     "rating": null,
+     "price": "$200.00"
+    },
+    {
+     "rank": 334,
+     "brand": "PUMA",
+     "name": "Darter Pro 2 Running Shoes",
+     "productId": "10044735",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$54.75"
+    },
+    {
+     "rank": 335,
+     "brand": "Mizuno",
+     "name": "Neo Vista 3",
+     "productId": "10049565",
+     "reviews": 0,
+     "rating": null,
+     "price": "$200.00"
+    },
+    {
+     "rank": 336,
+     "brand": "Craft",
+     "name": "Pure Trail X Running Shoes",
+     "productId": "10032743",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$95.00"
+    },
+    {
+     "rank": 337,
+     "brand": "Columbia",
+     "name": "PFG Whipray",
+     "productId": "10028794",
+     "reviews": 0,
+     "rating": null,
+     "price": "$98.00"
+    },
+    {
+     "rank": 338,
+     "brand": "Reebok",
+     "name": "Zig Dynamica 5",
+     "productId": "9918690",
+     "reviews": 61,
+     "rating": 4,
+     "price": "$68.39"
+    },
+    {
+     "rank": 339,
+     "brand": "ASICS",
+     "name": "Dynablast 6",
+     "productId": "10083165",
+     "reviews": 0,
+     "rating": null,
+     "price": "$99.95"
+    },
+    {
+     "rank": 340,
+     "brand": "Mizuno",
+     "name": "Neo Daichi 10 Baseball Shoes",
+     "productId": "10066444",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 341,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 1440",
+     "productId": "9919090",
+     "reviews": 140,
+     "rating": 4,
+     "price": "$73.08"
+    },
+    {
+     "rank": 342,
+     "brand": "New Balance",
+     "name": "FuelCell SuperComp Pacer",
+     "productId": "9601529",
+     "reviews": 24,
+     "rating": 4,
+     "price": "$150.00"
+    },
+    {
+     "rank": 343,
+     "brand": "Scarpa",
+     "name": "Golden Gate 2",
+     "productId": "10029469",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$179.00"
+    },
+    {
+     "rank": 344,
+     "brand": "PUMA",
+     "name": "Foreverrun Nitro 3 Running Shoes",
+     "productId": "10064025",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 345,
+     "brand": "The North Face",
+     "name": "Altamesa 500",
+     "productId": "9926077",
+     "reviews": 311,
+     "rating": 5,
+     "price": "$155.00"
+    },
+    {
+     "rank": 346,
+     "brand": "INOV8",
+     "name": "RoadFly",
+     "productId": "9963491",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$124.15"
+    },
+    {
+     "rank": 347,
+     "brand": "PUMA",
+     "name": "Electrify Nitro 5 GTX Running Shoes",
+     "productId": "10064030",
+     "reviews": 0,
+     "rating": null,
+     "price": "$100.76"
+    },
+    {
+     "rank": 348,
+     "brand": "Brooks",
+     "name": "Ghost Max 3",
+     "productId": "10002906",
+     "reviews": 392,
+     "rating": 5,
+     "price": "$93.72"
+    },
+    {
+     "rank": 349,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Dream",
+     "productId": "9989456",
+     "reviews": 0,
+     "rating": null,
+     "price": "$151.25"
+    },
+    {
+     "rank": 350,
+     "brand": "HOKA",
+     "name": "Cielo X1 3.0",
+     "productId": "10026959",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$274.95"
+    },
+    {
+     "rank": 351,
+     "brand": "Columbia",
+     "name": "Konos TRS",
+     "productId": "10001842",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$115.00"
+    },
+    {
+     "rank": 352,
+     "brand": "Columbia",
+     "name": "PFG Printed Dry Tortugas",
+     "productId": "10051747",
+     "reviews": 0,
+     "rating": null,
+     "price": "$120.00"
+    },
+    {
+     "rank": 353,
+     "brand": "New Balance",
+     "name": "FuelCell SuperComp Elite v5",
+     "productId": "10004213",
+     "reviews": 86,
+     "rating": 5,
+     "price": "$238.86"
+    },
+    {
+     "rank": 354,
+     "brand": "Brooks",
+     "name": "Hyperion Elite 5",
+     "productId": "10003601",
+     "reviews": 65,
+     "rating": 5,
+     "price": "$179.95"
+    },
+    {
+     "rank": 355,
+     "brand": "Saucony",
+     "name": "Procyon Max",
+     "productId": "10049079",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$119.95"
+    },
+    {
+     "rank": 356,
+     "brand": "Saucony",
+     "name": "Guide TR",
+     "productId": "10049084",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$150.00"
+    },
+    {
+     "rank": 357,
+     "brand": "ASICS",
+     "name": "GT-2000 15 GTX",
+     "productId": "10086061",
+     "reviews": 0,
+     "rating": null,
+     "price": "$169.95"
+    },
+    {
+     "rank": 358,
+     "brand": "Merrell",
+     "name": "Agility Peak 6 Boa",
+     "productId": "10056006",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 359,
+     "brand": "Mizuno",
+     "name": "Wave Creation 25 SSW",
+     "productId": "9948936",
+     "reviews": 30,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 360,
+     "brand": "Salomon",
+     "name": "Pulsar",
+     "productId": "10003555",
+     "reviews": 23,
+     "rating": 5,
+     "price": "$139.95"
+    },
+    {
+     "rank": 361,
+     "brand": "Columbia",
+     "name": "Newton Alpine Low",
+     "productId": "10051750",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$120.00"
+    },
+    {
+     "rank": 362,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Premier Ascendant Hands Free Slip-Ins",
+     "productId": "9848913",
+     "reviews": 479,
+     "rating": 5,
+     "price": "$85.00"
+    },
+    {
+     "rank": 363,
+     "brand": "La Sportiva",
+     "name": "Prodigio Max",
+     "productId": "10006202",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$185.00"
+    },
+    {
+     "rank": 364,
+     "brand": "SKECHERS",
+     "name": "Aero Burst",
+     "productId": "10069561",
+     "reviews": 134,
+     "rating": 5,
+     "price": "$155.00"
+    },
+    {
+     "rank": 365,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 33 Lite-Show",
+     "productId": "10088160",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$179.95"
+    },
+    {
+     "rank": 366,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Kaiha Road v1",
+     "productId": "9982265",
+     "reviews": 12,
+     "rating": 4,
+     "price": "$83.97"
+    },
+    {
+     "rank": 367,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen 2",
+     "productId": "10027246",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 368,
+     "brand": "ASICS",
+     "name": "Novablast 6 Tenka",
+     "productId": "10088154",
+     "reviews": 0,
+     "rating": null,
+     "price": "$164.95"
+    },
+    {
+     "rank": 369,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Accera",
+     "productId": "10027238",
+     "reviews": 0,
+     "rating": null,
+     "price": "$200.00"
+    },
+    {
+     "rank": 370,
+     "brand": "SKECHERS",
+     "name": "Go Run Elevate 2.0 - Fluid Motion",
+     "productId": "9977199",
+     "reviews": 31,
+     "rating": 4,
+     "price": "$63.60"
+    },
+    {
+     "rank": 371,
+     "brand": "Saucony",
+     "name": "Endorphin LD",
+     "productId": "10001356",
+     "reviews": 0,
+     "rating": null,
+     "price": "$123.50"
+    },
+    {
+     "rank": 372,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Pro 3",
+     "productId": "10065122",
+     "reviews": 0,
+     "rating": null,
+     "price": "$125.00"
+    },
+    {
+     "rank": 373,
+     "brand": "Columbia",
+     "name": "Konos Speed Trail ATR",
+     "productId": "10028806",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 374,
+     "brand": "PUMA",
+     "name": "Foreverrun Nitro 2 Running Shoes",
+     "productId": "10044739",
+     "reviews": 0,
+     "rating": null,
+     "price": "$87.00"
+    },
+    {
+     "rank": 375,
+     "brand": "KEEN",
+     "name": "Roam Trail Running Shoes",
+     "productId": "10050426",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$165.00"
+    },
+    {
+     "rank": 376,
+     "brand": "PUMA",
+     "name": "Magnify Nitro 3 Running Shoes",
+     "productId": "10044722",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$159.95"
+    },
+    {
+     "rank": 377,
+     "brand": "Scarpa",
+     "name": "Rush 2 Pro GTX",
+     "productId": "9988179",
+     "reviews": 6,
+     "rating": 5,
+     "price": "$189.00"
+    },
+    {
+     "rank": 378,
+     "brand": "INOV8",
+     "name": "Bare-XF Pro",
+     "productId": "9985956",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$157.81"
+    },
+    {
+     "rank": 379,
+     "brand": "Mizuno",
+     "name": "M.neo Vista 3 Uni Tsukiakari",
+     "productId": "10049560",
+     "reviews": 0,
+     "rating": null,
+     "price": "$199.95"
+    },
+    {
+     "rank": 380,
+     "brand": "INOV8",
+     "name": "Trailfly V2",
+     "productId": "10025888",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$159.95"
+    },
+    {
+     "rank": 381,
+     "brand": "Lowa",
+     "name": "Skyterra",
+     "productId": "10037968",
+     "reviews": 0,
+     "rating": null,
+     "price": "$190.00"
+    },
+    {
+     "rank": 382,
+     "brand": "Mizuno",
+     "name": "Wave Rider 10 Cordura",
+     "productId": "10055771",
+     "reviews": 0,
+     "rating": null,
+     "price": "$136.00"
+    },
+    {
+     "rank": 383,
+     "brand": "Vibram FiveFingers",
+     "name": "Breezandal",
+     "productId": "10004925",
+     "reviews": 0,
+     "rating": null,
+     "price": "$105.00"
+    },
+    {
+     "rank": 384,
+     "brand": "adidas",
+     "name": "Supernova Ease Running Shoes",
+     "productId": "9982002",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$59.98"
+    },
+    {
+     "rank": 385,
+     "brand": "SKECHERS",
+     "name": "Hands Free Slip-ins Max Cushioning Endeavour",
+     "productId": "9985010",
+     "reviews": 97,
+     "rating": 5,
+     "price": "$100.00"
+    },
+    {
+     "rank": 386,
+     "brand": "PUMA",
+     "name": "Velocity Nitro 5 Running Shoes",
+     "productId": "10064019",
+     "reviews": 0,
+     "rating": null,
+     "price": "$139.95"
+    },
+    {
+     "rank": 387,
+     "brand": "adidas",
+     "name": "Terrex Agravic Tt Trail Running Shoes",
+     "productId": "10046312",
+     "reviews": 0,
+     "rating": null,
+     "price": "$185.00"
+    },
+    {
+     "rank": 388,
+     "brand": "INOV8",
+     "name": "TrailFly Max",
+     "productId": "9963490",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$71.98"
+    },
+    {
+     "rank": 389,
+     "brand": "INOV8",
+     "name": "F-Fly Max",
+     "productId": "9985953",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$112.06"
+    },
+    {
+     "rank": 390,
+     "brand": "La Sportiva",
+     "name": "Prodigio 2",
+     "productId": "10031571",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 391,
+     "brand": "Columbia",
+     "name": "Konos Featherweight",
+     "productId": "9989619",
+     "reviews": 16,
+     "rating": 4,
+     "price": "$91.72"
+    },
+    {
+     "rank": 392,
+     "brand": "Altra",
+     "name": "Escalante 4",
+     "productId": "9963736",
+     "reviews": 263,
+     "rating": 4,
+     "price": "$130.00"
+    },
+    {
+     "rank": 393,
+     "brand": "Helly Hansen",
+     "name": "Buzzard Trail Runner",
+     "productId": "10012484",
+     "reviews": 0,
+     "rating": null,
+     "price": "$130.00"
+    },
+    {
+     "rank": 394,
+     "brand": "Columbia",
+     "name": "Benson II",
+     "productId": "10051753",
+     "reviews": 0,
+     "rating": null,
+     "price": "$80.00"
+    },
+    {
+     "rank": 395,
+     "brand": "Mizuno",
+     "name": "Wave Prophecy 14",
+     "productId": "10002712",
+     "reviews": 0,
+     "rating": null,
+     "price": "$250.00"
+    },
+    {
+     "rank": 396,
+     "brand": "New Balance",
+     "name": "FuelCell XC7 v5",
+     "productId": "9956254",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$74.95"
+    },
+    {
+     "rank": 397,
+     "brand": "Diadora",
+     "name": "Cellula 2",
+     "productId": "10075793",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$185.00"
+    },
+    {
+     "rank": 398,
+     "brand": "Cole Haan",
+     "name": "OriginalGrand Quadstreak Runner 2.0 Sneakers",
+     "productId": "10058582",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 399,
+     "brand": "Cole Haan",
+     "name": "Originalgrand Quadstar 2.0 Runner Sneakers",
+     "productId": "10058594",
+     "reviews": 0,
+     "rating": null,
+     "price": "$162.40"
+    },
+    {
+     "rank": 400,
+     "brand": "adidas",
+     "name": "Terrex Agravic 4",
+     "productId": "10027566",
+     "reviews": 0,
+     "rating": null,
+     "price": "$145.00"
+    },
+    {
+     "rank": 401,
+     "brand": "Merrell",
+     "name": "Mtl Long Sky 2 Matryx",
+     "productId": "10056014",
+     "reviews": 0,
+     "rating": null,
+     "price": "$127.46"
+    },
+    {
+     "rank": 402,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Flash 2",
+     "productId": "9948928",
+     "reviews": 0,
+     "rating": null,
+     "price": "$85.00"
+    },
+    {
+     "rank": 403,
+     "brand": "Lowa",
+     "name": "Fortux GTX QC",
+     "productId": "9977585",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$235.00"
+    },
+    {
+     "rank": 404,
+     "brand": "Reebok",
+     "name": "Next Mile",
+     "productId": "10082301",
+     "reviews": 0,
+     "rating": null,
+     "price": "$72.00"
+    },
+    {
+     "rank": 405,
+     "brand": "PUMA",
+     "name": "Voyage Nitro Trail Running Shoes",
+     "productId": "10004697",
+     "reviews": 0,
+     "rating": null,
+     "price": "$96.00"
+    },
+    {
+     "rank": 406,
+     "brand": "HOKA",
+     "name": "Clifton 10",
+     "productId": "9984276",
+     "reviews": 864,
+     "rating": 4,
+     "price": "$108.50"
+    },
+    {
+     "rank": 407,
+     "brand": "INOV8",
+     "name": "TrailFly Zero V2",
+     "productId": "10008585",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$174.95"
+    },
+    {
+     "rank": 408,
+     "brand": "TYR",
+     "name": "Valkyrie Speedworks Runner",
+     "productId": "10017648",
+     "reviews": 47,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 409,
+     "brand": "SKECHERS",
+     "name": "Aero Spark",
+     "productId": "10069560",
+     "reviews": 20,
+     "rating": 5,
+     "price": "$145.00"
+    },
+    {
+     "rank": 410,
+     "brand": "Mizuno",
+     "name": "Wave Prophecy 15",
+     "productId": "10027248",
+     "reviews": 0,
+     "rating": null,
+     "price": "$250.00"
+    },
+    {
+     "rank": 411,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen 2 Uni Origami",
+     "productId": "10027253",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 412,
+     "brand": "Teva",
+     "name": "Aventrail R2T Shoes",
+     "productId": "10049351",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 413,
+     "brand": "Mizuno",
+     "name": "Rebellion Pro 3",
+     "productId": "10065123",
+     "reviews": 0,
+     "rating": null,
+     "price": "$156.00"
+    },
+    {
+     "rank": 414,
+     "brand": "SKECHERS",
+     "name": "Hands Free Slip-ins Go Run Now - Starfuse Sneaker",
+     "productId": "9994309",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$76.37"
+    },
+    {
+     "rank": 415,
+     "brand": "Mizuno",
+     "name": "Wave Rider 10",
+     "productId": "10055772",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 416,
+     "brand": "Diadora",
+     "name": "Nucleo 3",
+     "productId": "10077970",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 417,
+     "brand": "Craft",
+     "name": "Xplor 2",
+     "productId": "10032745",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$150.00"
+    },
+    {
+     "rank": 418,
+     "brand": "Scarpa",
+     "name": "Ribelle Run 2",
+     "productId": "9988183",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$199.00"
+    },
+    {
+     "rank": 419,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 860v14",
+     "productId": "9918676",
+     "reviews": 363,
+     "rating": 5,
+     "price": "$139.95"
+    },
+    {
+     "rank": 420,
+     "brand": "Mizuno",
+     "name": "Wave Sky 9",
+     "productId": "10049570",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$138.65"
+    },
+    {
+     "rank": 421,
+     "brand": "The North Face",
+     "name": "Summit VECTIV Pro 3",
+     "productId": "9985961",
+     "reviews": 11,
+     "rating": 4,
+     "price": "$250.00"
+    },
+    {
+     "rank": 422,
+     "brand": "Columbia",
+     "name": "Benson CRZ",
+     "productId": "9987254",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$90.00"
+    },
+    {
+     "rank": 423,
+     "brand": "New Balance",
+     "name": "Fuelcell Supercomp LD-X V3",
+     "productId": "10025835",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$127.50"
+    },
+    {
+     "rank": 424,
+     "brand": "INOV8",
+     "name": "Roadfly Max",
+     "productId": "10025889",
+     "reviews": 0,
+     "rating": null,
+     "price": "$136.02"
+    },
+    {
+     "rank": 425,
+     "brand": "Lowa",
+     "name": "Madrix Evo",
+     "productId": "10037967",
+     "reviews": 0,
+     "rating": null,
+     "price": "$204.95"
+    },
+    {
+     "rank": 426,
+     "brand": "La Sportiva",
+     "name": "Akasha II",
+     "productId": "9604711",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$195.00"
+    },
+    {
+     "rank": 427,
+     "brand": "ASICS",
+     "name": "Metafuji Trail",
+     "productId": "9982381",
+     "reviews": 16,
+     "rating": 4,
+     "price": "$249.95"
+    },
+    {
+     "rank": 428,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Flash 3 Hanabi",
+     "productId": "10065125",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 429,
+     "brand": "Nike",
+     "name": "Pegasus 41",
+     "productId": "10020696",
+     "reviews": 133,
+     "rating": 5,
+     "price": "$116.97"
+    },
+    {
+     "rank": 430,
+     "brand": "Helly Hansen",
+     "name": "Kestrel Trail Runner",
+     "productId": "9988617",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 431,
+     "brand": "Mizuno",
+     "name": "Hyperwarp Pacer",
+     "productId": "10076024",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 432,
+     "brand": "Mizuno",
+     "name": "Hyperwarp Elite 2",
+     "productId": "10076025",
+     "reviews": 0,
+     "rating": null,
+     "price": "$250.00"
+    },
+    {
+     "rank": 433,
+     "brand": "The North Face",
+     "name": "Altamesa 300",
+     "productId": "9926078",
+     "reviews": 151,
+     "rating": 5,
+     "price": "$129.00"
+    },
+    {
+     "rank": 434,
+     "brand": "INOV8",
+     "name": "Trailtalon",
+     "productId": "9963487",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$159.95"
+    },
+    {
+     "rank": 435,
+     "brand": "TYR",
+     "name": "Drop Zero Stability Straps Barefoot Trainer",
+     "productId": "9978676",
+     "reviews": 90,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 436,
+     "brand": "La Sportiva",
+     "name": "Prodigio",
+     "productId": "9929549",
+     "reviews": 3,
+     "rating": 5,
+     "price": "$165.00"
+    },
+    {
+     "rank": 437,
+     "brand": "ECCO",
+     "name": "Biom C-trail Nova Sneaker",
+     "productId": "10012070",
+     "reviews": 0,
+     "rating": null,
+     "price": "$194.95"
+    },
+    {
+     "rank": 438,
+     "brand": "Mizuno",
+     "name": "Wave Rider 29",
+     "productId": "10002703",
+     "reviews": 114,
+     "rating": 5,
+     "price": "$134.95"
+    },
+    {
+     "rank": 439,
+     "brand": "On",
+     "name": "Cloudvista 2",
+     "productId": "9956712",
+     "reviews": 10,
+     "rating": 3,
+     "price": "$115.00"
+    },
+    {
+     "rank": 440,
+     "brand": "ASICS",
+     "name": "Novablast 6 Platinum",
+     "productId": "10079588",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 441,
+     "brand": "ASICS",
+     "name": "GT-2000 14 ATC",
+     "productId": "10046447",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 442,
+     "brand": "Helly Hansen",
+     "name": "Skyhawk TR",
+     "productId": "10012481",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 443,
+     "brand": "Lowa",
+     "name": "Amplux 2",
+     "productId": "10000422",
+     "reviews": 0,
+     "rating": null,
+     "price": "$175.00"
+    },
+    {
+     "rank": 444,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen Hanabi",
+     "productId": "10002717",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 445,
+     "brand": "Diadora",
+     "name": "Mythos Blushield Vigore V",
+     "productId": "10075795",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 446,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour",
+     "productId": "10007024",
+     "reviews": 32,
+     "rating": 4,
+     "price": "$75.74"
+    },
+    {
+     "rank": 447,
+     "brand": "Saucony",
+     "name": "Kilkenny XC 10 Spike",
+     "productId": "10049085",
+     "reviews": 0,
+     "rating": null,
+     "price": "$85.00"
+    },
+    {
+     "rank": 448,
+     "brand": "Saucony",
+     "name": "Peregrine 16 Gtx",
+     "productId": "10028256",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$144.95"
+    },
+    {
+     "rank": 449,
+     "brand": "New Balance",
+     "name": "Ellipse",
+     "productId": "10072522",
+     "reviews": 0,
+     "rating": null,
+     "price": "$144.95"
+    },
+    {
+     "rank": 450,
+     "brand": "Mizuno",
+     "name": "Neo Zen",
+     "productId": "9985726",
+     "reviews": 39,
+     "rating": 5,
+     "price": "$160.00"
+    },
+    {
+     "rank": 451,
+     "brand": "HOKA",
+     "name": "Tecton X 3",
+     "productId": "9958304",
+     "reviews": 54,
+     "rating": 4,
+     "price": "$178.75"
+    },
+    {
+     "rank": 452,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Pro 2",
+     "productId": "9948934",
+     "reviews": 0,
+     "rating": null,
+     "price": "$175.00"
+    },
+    {
+     "rank": 453,
+     "brand": "ASICS",
+     "name": "Novablast 5 TR",
+     "productId": "10024026",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 454,
+     "brand": "ASICS",
+     "name": "Novablast 5 ATC",
+     "productId": "10024011",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 455,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Wave",
+     "productId": "9979363",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$270.00"
+    },
+    {
+     "rank": 456,
+     "brand": "HOKA",
+     "name": "Rocket X 3",
+     "productId": "10004351",
+     "reviews": 23,
+     "rating": 5,
+     "price": "$249.95"
+    },
+    {
+     "rank": 457,
+     "brand": "Merrell",
+     "name": "Promorph",
+     "productId": "10013893",
+     "reviews": 0,
+     "rating": null,
+     "price": "$119.96"
+    },
+    {
+     "rank": 458,
+     "brand": "SKECHERS",
+     "name": "Go Run Glide-step Arch-fit",
+     "productId": "10038765",
+     "reviews": 31,
+     "rating": 5,
+     "price": "$90.00"
+    },
+    {
+     "rank": 459,
+     "brand": "Columbia",
+     "name": "Konos Trillium ATR Outdry",
+     "productId": "10051776",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 460,
+     "brand": "ECCO",
+     "name": "Biom 2.1 Cross Mountain Traverse Trail Running Shoe",
+     "productId": "9984133",
+     "reviews": 0,
+     "rating": null,
+     "price": "$174.95"
+    },
+    {
+     "rank": 461,
+     "brand": "ASICS",
+     "name": "Novablast 5 Platinum",
+     "productId": "10046842",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 462,
+     "brand": "Lowa",
+     "name": "Amplex 2 GTX",
+     "productId": "10011728",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$185.00"
+    },
+    {
+     "rank": 463,
+     "brand": "Salomon",
+     "name": "XA Pro 3D V9 GORE-TEX",
+     "productId": "10034933",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$170.00"
+    },
+    {
+     "rank": 464,
+     "brand": "SKECHERS",
+     "name": "Glide-Step Arch Fit Hands Free Slip-In",
+     "productId": "10084651",
+     "reviews": 0,
+     "rating": null,
+     "price": "$115.00"
+    },
+    {
+     "rank": 465,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Vista 2",
+     "productId": "10027245",
+     "reviews": 88,
+     "rating": 5,
+     "price": "$200.00"
+    },
+    {
+     "rank": 466,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Flash 3",
+     "productId": "10027252",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 467,
+     "brand": "adidas",
+     "name": "Terrex Agravic Tt Lightstrikepro Trail Running Shoes",
+     "productId": "10072760",
+     "reviews": 0,
+     "rating": null,
+     "price": "$184.95"
+    },
+    {
+     "rank": 468,
+     "brand": "Reebok",
+     "name": "Swiftstrike",
+     "productId": "10088224",
+     "reviews": 0,
+     "rating": null,
+     "price": "$61.90"
+    }
+   ]
+  },
+  "women": {
+   "url": "https://www.zappos.com/women-running-shoes/CK_XARC81wEY0O4BwAEB4gIEAQIDGA.zso?s=recentSalesStyle/desc/",
+   "total": 502,
+   "items": [
+    {
+     "rank": 1,
+     "brand": "HOKA",
+     "name": "Bondi 9",
+     "productId": "9984296",
+     "reviews": 2603,
+     "rating": 4,
+     "price": "$140.00"
+    },
+    {
+     "rank": 2,
+     "brand": "HOKA",
+     "name": "Arahi 8",
+     "productId": "10004295",
+     "reviews": 342,
+     "rating": 4,
+     "price": "$97.50"
+    },
+    {
+     "rank": 3,
+     "brand": "On",
+     "name": "Cloudrunner 3",
+     "productId": "10025085",
+     "reviews": 54,
+     "rating": 4,
+     "price": "$104.00"
+    },
+    {
+     "rank": 4,
+     "brand": "HOKA",
+     "name": "Clifton 11",
+     "productId": "10047368",
+     "reviews": 68,
+     "rating": 4,
+     "price": "$155.00"
+    },
+    {
+     "rank": 5,
+     "brand": "On",
+     "name": "Cloudswift 4",
+     "productId": "9981519",
+     "reviews": 55,
+     "rating": 4,
+     "price": "$169.96"
+    },
+    {
+     "rank": 6,
+     "brand": "Brooks",
+     "name": "Adrenaline GTS 25",
+     "productId": "10002909",
+     "reviews": 1080,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 7,
+     "brand": "Brooks",
+     "name": "Glycerin 23",
+     "productId": "10023549",
+     "reviews": 430,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 8,
+     "brand": "On",
+     "name": "Cloudsurfer 2",
+     "productId": "9981529",
+     "reviews": 75,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 9,
+     "brand": "Brooks",
+     "name": "Glycerin GTS 23",
+     "productId": "10023550",
+     "reviews": 204,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 10,
+     "brand": "HOKA",
+     "name": "Mach 7",
+     "productId": "10026934",
+     "reviews": 42,
+     "rating": 4,
+     "price": "$116.00"
+    },
+    {
+     "rank": 11,
+     "brand": "Brooks",
+     "name": "Ghost 18",
+     "productId": "10041250",
+     "reviews": 341,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 12,
+     "brand": "Nike",
+     "name": "Vomero Plus",
+     "productId": "10066749",
+     "reviews": 1,
+     "rating": 2,
+     "price": "$126.00"
+    },
+    {
+     "rank": 13,
+     "brand": "HOKA",
+     "name": "Gaviota 6",
+     "productId": "10026951",
+     "reviews": 121,
+     "rating": 4,
+     "price": "$179.95"
+    },
+    {
+     "rank": 14,
+     "brand": "Nike",
+     "name": "Vomero 18",
+     "productId": "10020719",
+     "reviews": 188,
+     "rating": 5,
+     "price": "$98.45"
+    },
+    {
+     "rank": 15,
+     "brand": "Brooks",
+     "name": "Revel 9",
+     "productId": "10049642",
+     "reviews": 31,
+     "rating": 4,
+     "price": "$99.95"
+    },
+    {
+     "rank": 16,
+     "brand": "HOKA",
+     "name": "Solimar 2",
+     "productId": "10026947",
+     "reviews": 86,
+     "rating": 4,
+     "price": "$125.00"
+    },
+    {
+     "rank": 17,
+     "brand": "HOKA",
+     "name": "Clifton 11 GTX",
+     "productId": "10047377",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 18,
+     "brand": "HOKA",
+     "name": "Challenger 8",
+     "productId": "10004291",
+     "reviews": 160,
+     "rating": 4,
+     "price": "$124.00"
+    },
+    {
+     "rank": 19,
+     "brand": "On",
+     "name": "Cloudmonster 3",
+     "productId": "10025087",
+     "reviews": 29,
+     "rating": 4,
+     "price": "$123.50"
+    },
+    {
+     "rank": 20,
+     "brand": "Brooks",
+     "name": "Adrenaline GTS 26",
+     "productId": "10062347",
+     "reviews": 9,
+     "rating": 3,
+     "price": "$154.95"
+    },
+    {
+     "rank": 21,
+     "brand": "ASICS",
+     "name": "GEL-Excite 11",
+     "productId": "10023994",
+     "reviews": 158,
+     "rating": 4,
+     "price": "$64.95"
+    },
+    {
+     "rank": 22,
+     "brand": "Brooks",
+     "name": "Glycerin Max 2",
+     "productId": "10023548",
+     "reviews": 189,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 23,
+     "brand": "HOKA",
+     "name": "Arahi 9",
+     "productId": "10047372",
+     "reviews": 14,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 24,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 28",
+     "productId": "10046853",
+     "reviews": 107,
+     "rating": 4,
+     "price": "$129.95"
+    },
+    {
+     "rank": 25,
+     "brand": "Nike",
+     "name": "Air Zoom Pegasus 42",
+     "productId": "10043204",
+     "reviews": 41,
+     "rating": 5,
+     "price": "$84.10"
+    },
+    {
+     "rank": 26,
+     "brand": "HOKA",
+     "name": "Transport 2 GTX",
+     "productId": "10047366",
+     "reviews": 6,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 27,
+     "brand": "Brooks",
+     "name": "Addiction GTS 15",
+     "productId": "9515325",
+     "reviews": 1175,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 28,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 33",
+     "productId": "10072325",
+     "reviews": 50,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 29,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi v4",
+     "productId": "9726015",
+     "reviews": 731,
+     "rating": 4,
+     "price": "$56.24"
+    },
+    {
+     "rank": 30,
+     "brand": "On",
+     "name": "Cloudsurfer Next",
+     "productId": "9956723",
+     "reviews": 133,
+     "rating": 4,
+     "price": "$97.50"
+    },
+    {
+     "rank": 31,
+     "brand": "Brooks",
+     "name": "Ghost Max 4",
+     "productId": "10048623",
+     "reviews": 39,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 32,
+     "brand": "HOKA",
+     "name": "Challenger 8 GTX",
+     "productId": "10026960",
+     "reviews": 23,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 33,
+     "brand": "Brooks",
+     "name": "Ghost Trail",
+     "productId": "10023732",
+     "reviews": 112,
+     "rating": 5,
+     "price": "$119.95"
+    },
+    {
+     "rank": 34,
+     "brand": "Brooks",
+     "name": "Ariel GTS 26",
+     "productId": "10023545",
+     "reviews": 70,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 35,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Cruz v3",
+     "productId": "9887696",
+     "reviews": 201,
+     "rating": 4,
+     "price": "$74.95"
+    },
+    {
+     "rank": 36,
+     "brand": "HOKA",
+     "name": "Rincon 5",
+     "productId": "10047367",
+     "reviews": 2,
+     "rating": 2,
+     "price": "$124.95"
+    },
+    {
+     "rank": 37,
+     "brand": "ASICS",
+     "name": "GEL-Cumulus 28",
+     "productId": "10061873",
+     "reviews": 30,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 38,
+     "brand": "Brooks",
+     "name": "Launch 12",
+     "productId": "10023734",
+     "reviews": 64,
+     "rating": 4,
+     "price": "$99.95"
+    },
+    {
+     "rank": 39,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 860 v15",
+     "productId": "10025782",
+     "reviews": 89,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 40,
+     "brand": "Nike",
+     "name": "Structure 26",
+     "productId": "10020727",
+     "reviews": 52,
+     "rating": 4,
+     "price": "$58.00"
+    },
+    {
+     "rank": 41,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 880 v15",
+     "productId": "9982257",
+     "reviews": 351,
+     "rating": 4,
+     "price": "$114.99"
+    },
+    {
+     "rank": 42,
+     "brand": "On",
+     "name": "Cloudsurfer Max",
+     "productId": "10002536",
+     "reviews": 55,
+     "rating": 4,
+     "price": "$179.96"
+    },
+    {
+     "rank": 43,
+     "brand": "Brooks",
+     "name": "Ghost Max Slip Resistant",
+     "productId": "10050393",
+     "reviews": 9,
+     "rating": 5,
+     "price": "$174.95"
+    },
+    {
+     "rank": 44,
+     "brand": "Altra",
+     "name": "Lone Peak 9",
+     "productId": "9982977",
+     "reviews": 36,
+     "rating": 4,
+     "price": "$106.82"
+    },
+    {
+     "rank": 45,
+     "brand": "Brooks",
+     "name": "Ghost Amp",
+     "productId": "10048622",
+     "reviews": 61,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 46,
+     "brand": "Brooks",
+     "name": "Glycerin Max 3",
+     "productId": "10073424",
+     "reviews": 0,
+     "rating": null,
+     "price": "$199.95"
+    },
+    {
+     "rank": 47,
+     "brand": "New Balance",
+     "name": "Fresh Foam 680 V9",
+     "productId": "10025784",
+     "reviews": 110,
+     "rating": 4,
+     "price": "$65.68"
+    },
+    {
+     "rank": 48,
+     "brand": "ASICS",
+     "name": "GT-1000 15",
+     "productId": "10072327",
+     "reviews": 11,
+     "rating": 5,
+     "price": "$99.95"
+    },
+    {
+     "rank": 49,
+     "brand": "ASICS",
+     "name": "GT-1000 14",
+     "productId": "10023716",
+     "reviews": 39,
+     "rating": 5,
+     "price": "$67.45"
+    },
+    {
+     "rank": 50,
+     "brand": "Topo Athletic",
+     "name": "Atmos 2",
+     "productId": "10034440",
+     "reviews": 54,
+     "rating": 4,
+     "price": "$104.90"
+    },
+    {
+     "rank": 51,
+     "brand": "Brooks",
+     "name": "Ghost Trail 2",
+     "productId": "10073436",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 52,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Kaiha Road V2",
+     "productId": "10025781",
+     "reviews": 15,
+     "rating": 4,
+     "price": "$83.97"
+    },
+    {
+     "rank": 53,
+     "brand": "Brooks",
+     "name": "Anthem 8",
+     "productId": "10022312",
+     "reviews": 40,
+     "rating": 4,
+     "price": "$89.95"
+    },
+    {
+     "rank": 54,
+     "brand": "ASICS",
+     "name": "GEL-Contend 10",
+     "productId": "10072332",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$69.95"
+    },
+    {
+     "rank": 55,
+     "brand": "ASICS",
+     "name": "GEL-Venture 11",
+     "productId": "10056646",
+     "reviews": 77,
+     "rating": 4,
+     "price": "$59.95"
+    },
+    {
+     "rank": 56,
+     "brand": "adidas",
+     "name": "adiZero Evo SL Running Shoes",
+     "productId": "10046272",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$104.99"
+    },
+    {
+     "rank": 57,
+     "brand": "Nike",
+     "name": "Run Swift 3",
+     "productId": "10025052",
+     "reviews": 21,
+     "rating": 4,
+     "price": "$67.96"
+    },
+    {
+     "rank": 58,
+     "brand": "Topo Athletic",
+     "name": "Phantom 4 WP",
+     "productId": "10012855",
+     "reviews": 43,
+     "rating": 5,
+     "price": "$164.95"
+    },
+    {
+     "rank": 59,
+     "brand": "New Balance",
+     "name": "1080v15",
+     "productId": "10025777",
+     "reviews": 312,
+     "rating": 4,
+     "price": "$134.95"
+    },
+    {
+     "rank": 60,
+     "brand": "New Balance",
+     "name": "FuelCell Rebel v5",
+     "productId": "10004206",
+     "reviews": 167,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 61,
+     "brand": "Brooks",
+     "name": "Glycerin Flex",
+     "productId": "10023552",
+     "reviews": 194,
+     "rating": 5,
+     "price": "$118.62"
+    },
+    {
+     "rank": 62,
+     "brand": "On",
+     "name": "Cloudvista 3 Waterproof",
+     "productId": "10048055",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 63,
+     "brand": "Altra",
+     "name": "Torin ST",
+     "productId": "10059524",
+     "reviews": 6,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 64,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi V4 Utility",
+     "productId": "10048752",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$78.16"
+    },
+    {
+     "rank": 65,
+     "brand": "Nike",
+     "name": "Pegasus 41",
+     "productId": "10020722",
+     "reviews": 116,
+     "rating": 5,
+     "price": "$87.00"
+    },
+    {
+     "rank": 66,
+     "brand": "Brooks",
+     "name": "Ghost 18 GTX",
+     "productId": "10048624",
+     "reviews": 9,
+     "rating": 5,
+     "price": "$179.95"
+    },
+    {
+     "rank": 67,
+     "brand": "Altra",
+     "name": "Escalante 5",
+     "productId": "10059525",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 68,
+     "brand": "Salomon",
+     "name": "XA Pro 3D V9 GORE-TEX",
+     "productId": "9883368",
+     "reviews": 125,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 69,
+     "brand": "Topo Athletic",
+     "name": "Phantom 4",
+     "productId": "10012854",
+     "reviews": 146,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 70,
+     "brand": "Brooks",
+     "name": "Revel Max",
+     "productId": "10023736",
+     "reviews": 43,
+     "rating": 5,
+     "price": "$99.95"
+    },
+    {
+     "rank": 71,
+     "brand": "ASICS",
+     "name": "GT-2000 15",
+     "productId": "10083155",
+     "reviews": 12,
+     "rating": 3,
+     "price": "$149.95"
+    },
+    {
+     "rank": 72,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 1440",
+     "productId": "9917158",
+     "reviews": 128,
+     "rating": 4,
+     "price": "$59.97"
+    },
+    {
+     "rank": 73,
+     "brand": "On",
+     "name": "Cloudrunner 3 Max",
+     "productId": "10047767",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 74,
+     "brand": "Topo Athletic",
+     "name": "Terraventure 5",
+     "productId": "10034450",
+     "reviews": 36,
+     "rating": 5,
+     "price": "$144.95"
+    },
+    {
+     "rank": 75,
+     "brand": "ASICS",
+     "name": "GT-4000 4",
+     "productId": "10024022",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 76,
+     "brand": "Brooks",
+     "name": "Cascadia 20",
+     "productId": "10050300",
+     "reviews": 14,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 77,
+     "brand": "Topo Athletic",
+     "name": "Ultrafly 6",
+     "productId": "10034444",
+     "reviews": 34,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 78,
+     "brand": "New Balance",
+     "name": "Ellipse V1",
+     "productId": "10041342",
+     "reviews": 131,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 79,
+     "brand": "adidas",
+     "name": "Hyperboost Edge Running Shoes",
+     "productId": "10047190",
+     "reviews": 0,
+     "rating": null,
+     "price": "$90.00"
+    },
+    {
+     "rank": 80,
+     "brand": "HOKA",
+     "name": "Skyward X 2",
+     "productId": "10026966",
+     "reviews": 9,
+     "rating": 4,
+     "price": "$224.95"
+    },
+    {
+     "rank": 81,
+     "brand": "ASICS",
+     "name": "Novablast 5",
+     "productId": "9981813",
+     "reviews": 292,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 82,
+     "brand": "ASICS",
+     "name": "Gel-Nimbus 28 ATC",
+     "productId": "10056654",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 83,
+     "brand": "ASICS",
+     "name": "Novablast 6",
+     "productId": "10079584",
+     "reviews": 39,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 84,
+     "brand": "Topo Athletic",
+     "name": "Ultraventure 5",
+     "productId": "10056135",
+     "reviews": 10,
+     "rating": 5,
+     "price": "$154.95"
+    },
+    {
+     "rank": 85,
+     "brand": "Nike",
+     "name": "Pegasus Easy On",
+     "productId": "10020741",
+     "reviews": 14,
+     "rating": 4,
+     "price": "$87.00"
+    },
+    {
+     "rank": 86,
+     "brand": "HOKA",
+     "name": "Speedgoat 7",
+     "productId": "10026941",
+     "reviews": 21,
+     "rating": 4,
+     "price": "$132.00"
+    },
+    {
+     "rank": 87,
+     "brand": "Altra",
+     "name": "Lone Peak 9+",
+     "productId": "10029326",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 88,
+     "brand": "Saucony",
+     "name": "Endorphin Pro 5",
+     "productId": "10028253",
+     "reviews": 11,
+     "rating": 4,
+     "price": "$149.07"
+    },
+    {
+     "rank": 89,
+     "brand": "New Balance",
+     "name": "Fresh Foam X More v6",
+     "productId": "10004207",
+     "reviews": 86,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 90,
+     "brand": "On",
+     "name": "Cloudvista 3",
+     "productId": "10048054",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 91,
+     "brand": "Nike",
+     "name": "Vomero 18 GORE-TEX",
+     "productId": "10037165",
+     "reviews": 15,
+     "rating": 4,
+     "price": "$122.50"
+    },
+    {
+     "rank": 92,
+     "brand": "adidas",
+     "name": "Swift Run 1.0",
+     "productId": "9984371",
+     "reviews": 3,
+     "rating": 2,
+     "price": "$64.00"
+    },
+    {
+     "rank": 93,
+     "brand": "Saucony",
+     "name": "Endorphin Speed 5",
+     "productId": "10001336",
+     "reviews": 98,
+     "rating": 5,
+     "price": "$105.81"
+    },
+    {
+     "rank": 94,
+     "brand": "ASICS",
+     "name": "Gt-2000 14",
+     "productId": "10024029",
+     "reviews": 80,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 95,
+     "brand": "Nike",
+     "name": "Structure Plus",
+     "productId": "10054370",
+     "reviews": 3,
+     "rating": 5,
+     "price": "$110.50"
+    },
+    {
+     "rank": 96,
+     "brand": "Nike",
+     "name": "Air Winflo 12",
+     "productId": "10043208",
+     "reviews": 26,
+     "rating": 5,
+     "price": "$82.50"
+    },
+    {
+     "rank": 97,
+     "brand": "Salomon",
+     "name": "Aero Blaze GRVL",
+     "productId": "10003323",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$70.00"
+    },
+    {
+     "rank": 98,
+     "brand": "On",
+     "name": "Cloudsurfer Trail 2",
+     "productId": "10002550",
+     "reviews": 7,
+     "rating": 3,
+     "price": "$124.95"
+    },
+    {
+     "rank": 99,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 880 v15 GORE-TEX",
+     "productId": "10004203",
+     "reviews": 16,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 100,
+     "brand": "Topo Athletic",
+     "name": "Terraventure 4 WP",
+     "productId": "9902943",
+     "reviews": 122,
+     "rating": 4,
+     "price": "$99.20"
+    },
+    {
+     "rank": 101,
+     "brand": "adidas",
+     "name": "adiZero EVO SL EXO Running Shoes",
+     "productId": "10047193",
+     "reviews": 0,
+     "rating": null,
+     "price": "$90.00"
+    },
+    {
+     "rank": 102,
+     "brand": "Nike",
+     "name": "Revolution 8",
+     "productId": "10020731",
+     "reviews": 89,
+     "rating": 4,
+     "price": "$59.97"
+    },
+    {
+     "rank": 103,
+     "brand": "Salomon",
+     "name": "Speedcross 6",
+     "productId": "9721367",
+     "reviews": 484,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 104,
+     "brand": "On",
+     "name": "Cloudvista 2 Waterproof",
+     "productId": "9956716",
+     "reviews": 20,
+     "rating": 4,
+     "price": "$125.00"
+    },
+    {
+     "rank": 105,
+     "brand": "HOKA",
+     "name": "Stinson 8",
+     "productId": "10047375",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$179.95"
+    },
+    {
+     "rank": 106,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Canova",
+     "productId": "9977438",
+     "reviews": 118,
+     "rating": 5,
+     "price": "$66.50"
+    },
+    {
+     "rank": 107,
+     "brand": "Nike",
+     "name": "Journey Run",
+     "productId": "10025053",
+     "reviews": 47,
+     "rating": 4,
+     "price": "$70.00"
+    },
+    {
+     "rank": 108,
+     "brand": "Brooks",
+     "name": "Ghost Max SE (Suede)",
+     "productId": "9981729",
+     "reviews": 88,
+     "rating": 4,
+     "price": "$127.50"
+    },
+    {
+     "rank": 109,
+     "brand": "Brooks",
+     "name": "Cascadia 20 Gtx",
+     "productId": "10050301",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$189.95"
+    },
+    {
+     "rank": 110,
+     "brand": "ASICS",
+     "name": "Trabuco 14 GTX",
+     "productId": "10072335",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$121.92"
+    },
+    {
+     "rank": 111,
+     "brand": "ASICS",
+     "name": "Bloomstride",
+     "productId": "10083160",
+     "reviews": 6,
+     "rating": 4,
+     "price": "$105.00"
+    },
+    {
+     "rank": 112,
+     "brand": "adidas",
+     "name": "Supernova Rise 3 Running Shoes",
+     "productId": "10023331",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$63.00"
+    },
+    {
+     "rank": 113,
+     "brand": "HOKA",
+     "name": "Speedgoat 7 GTX",
+     "productId": "10047370",
+     "reviews": 3,
+     "rating": 3,
+     "price": "$179.95"
+    },
+    {
+     "rank": 114,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 27",
+     "productId": "9982608",
+     "reviews": 262,
+     "rating": 4,
+     "price": "$93.62"
+    },
+    {
+     "rank": 115,
+     "brand": "adidas",
+     "name": "Adidas By Stella Mccartney Adizero Evo Sl",
+     "productId": "10046501",
+     "reviews": 0,
+     "rating": null,
+     "price": "$220.00"
+    },
+    {
+     "rank": 116,
+     "brand": "Salomon",
+     "name": "Aero Blaze 4 Gravel GTX",
+     "productId": "10054938",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 117,
+     "brand": "New Balance",
+     "name": "Ellipsev1 Pykrete Pack",
+     "productId": "10048749",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 118,
+     "brand": "ASICS",
+     "name": "Trabuco 14",
+     "productId": "10072333",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 119,
+     "brand": "Salomon",
+     "name": "XA Pro 3D V9",
+     "productId": "9883367",
+     "reviews": 127,
+     "rating": 4,
+     "price": "$150.00"
+    },
+    {
+     "rank": 120,
+     "brand": "ASICS",
+     "name": "Novablast 6 GTX",
+     "productId": "10083154",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$174.95"
+    },
+    {
+     "rank": 121,
+     "brand": "adidas",
+     "name": "Ultraboost 5x Running Shoes",
+     "productId": "10000115",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$147.50"
+    },
+    {
+     "rank": 122,
+     "brand": "HOKA",
+     "name": "Mafate 5",
+     "productId": "10004293",
+     "reviews": 21,
+     "rating": 3,
+     "price": "$184.95"
+    },
+    {
+     "rank": 123,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi v4 Tiralux",
+     "productId": "10004204",
+     "reviews": 10,
+     "rating": 3,
+     "price": "$63.96"
+    },
+    {
+     "rank": 124,
+     "brand": "HOKA",
+     "name": "Clifton 10",
+     "productId": "9984297",
+     "reviews": 1645,
+     "rating": 4,
+     "price": "$108.50"
+    },
+    {
+     "rank": 125,
+     "brand": "Topo Athletic",
+     "name": "Aura",
+     "productId": "9987414",
+     "reviews": 94,
+     "rating": 5,
+     "price": "$86.70"
+    },
+    {
+     "rank": 126,
+     "brand": "Brooks",
+     "name": "Revel Max 2",
+     "productId": "10073434",
+     "reviews": 0,
+     "rating": null,
+     "price": "$119.95"
+    },
+    {
+     "rank": 127,
+     "brand": "ASICS",
+     "name": "Novablast 6 Lite-Show",
+     "productId": "10088157",
+     "reviews": 0,
+     "rating": null,
+     "price": "$164.95"
+    },
+    {
+     "rank": 128,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 33 Lite-Show",
+     "productId": "10088161",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 129,
+     "brand": "Saucony",
+     "name": "Ride 19",
+     "productId": "10028250",
+     "reviews": 57,
+     "rating": 4,
+     "price": "$116.95"
+    },
+    {
+     "rank": 130,
+     "brand": "Topo Athletic",
+     "name": "Aura 2",
+     "productId": "10056134",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 131,
+     "brand": "Nike",
+     "name": "Winflo 11",
+     "productId": "10020728",
+     "reviews": 20,
+     "rating": 4,
+     "price": "$110.00"
+    },
+    {
+     "rank": 132,
+     "brand": "ASICS",
+     "name": "Gel-Pulse 17",
+     "productId": "10056652",
+     "reviews": 18,
+     "rating": 5,
+     "price": "$89.95"
+    },
+    {
+     "rank": 133,
+     "brand": "Salomon",
+     "name": "Speedcross 6 GTX",
+     "productId": "9721354",
+     "reviews": 368,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 134,
+     "brand": "Xero Shoes",
+     "name": "Prio",
+     "productId": "9989634",
+     "reviews": 233,
+     "rating": 4,
+     "price": "$89.27"
+    },
+    {
+     "rank": 135,
+     "brand": "Altra",
+     "name": "Torin 9",
+     "productId": "10059521",
+     "reviews": 7,
+     "rating": 2,
+     "price": "$159.95"
+    },
+    {
+     "rank": 136,
+     "brand": "Altra",
+     "name": "Paradigm 8",
+     "productId": "10013671",
+     "reviews": 17,
+     "rating": 3,
+     "price": "$110.47"
+    },
+    {
+     "rank": 137,
+     "brand": "Topo Athletic",
+     "name": "St-6",
+     "productId": "10034445",
+     "reviews": 18,
+     "rating": 5,
+     "price": "$124.95"
+    },
+    {
+     "rank": 138,
+     "brand": "ASICS",
+     "name": "Fuji Lite 6",
+     "productId": "10024002",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$91.00"
+    },
+    {
+     "rank": 139,
+     "brand": "Altra",
+     "name": "FWD VIA 2",
+     "productId": "10029317",
+     "reviews": 19,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 140,
+     "brand": "Saucony",
+     "name": "Guide 19",
+     "productId": "10028244",
+     "reviews": 53,
+     "rating": 4,
+     "price": "$149.95"
+    },
+    {
+     "rank": 141,
+     "brand": "ASICS",
+     "name": "GT-2000 15 GTX",
+     "productId": "10086063",
+     "reviews": 0,
+     "rating": null,
+     "price": "$169.95"
+    },
+    {
+     "rank": 142,
+     "brand": "Nike",
+     "name": "Air Zoom Pegasus 42 GORE-TEX",
+     "productId": "10066989",
+     "reviews": 1,
+     "rating": 2,
+     "price": "$115.50"
+    },
+    {
+     "rank": 143,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Cruz Artisan v3",
+     "productId": "9917159",
+     "reviews": 64,
+     "rating": 3,
+     "price": "$69.95"
+    },
+    {
+     "rank": 144,
+     "brand": "La Sportiva",
+     "name": "Bushido III",
+     "productId": "9929567",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 145,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 28 TR",
+     "productId": "10046854",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$139.95"
+    },
+    {
+     "rank": 146,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Smooth Pace",
+     "productId": "10068153",
+     "reviews": 0,
+     "rating": null,
+     "price": "$74.23"
+    },
+    {
+     "rank": 147,
+     "brand": "Saucony",
+     "name": "Cohesion 19",
+     "productId": "10049241",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$69.95"
+    },
+    {
+     "rank": 148,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Hierro Mid v1",
+     "productId": "9982270",
+     "reviews": 0,
+     "rating": null,
+     "price": "$158.22"
+    },
+    {
+     "rank": 149,
+     "brand": "Altra",
+     "name": "Experience Flow 3",
+     "productId": "10030906",
+     "reviews": 13,
+     "rating": 4,
+     "price": "$144.95"
+    },
+    {
+     "rank": 150,
+     "brand": "Saucony",
+     "name": "Hurricane 25",
+     "productId": "10001349",
+     "reviews": 62,
+     "rating": 4,
+     "price": "$135.74"
+    },
+    {
+     "rank": 151,
+     "brand": "Saucony",
+     "name": "Endorphin Speed 6",
+     "productId": "10072044",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 152,
+     "brand": "Nike",
+     "name": "Pegasus 41 Special Edition",
+     "productId": "10020752",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$82.15"
+    },
+    {
+     "rank": 153,
+     "brand": "Topo Athletic",
+     "name": "Magnifly 6",
+     "productId": "10034442",
+     "reviews": 11,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 154,
+     "brand": "HOKA",
+     "name": "Mach X 3",
+     "productId": "10004304",
+     "reviews": 20,
+     "rating": 4,
+     "price": "$189.95"
+    },
+    {
+     "rank": 155,
+     "brand": "New Balance",
+     "name": "Tektrel",
+     "productId": "9918426",
+     "reviews": 129,
+     "rating": 4,
+     "price": "$84.75"
+    },
+    {
+     "rank": 156,
+     "brand": "New Balance",
+     "name": "Fuelcell Rebel Trail",
+     "productId": "10025787",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$97.46"
+    },
+    {
+     "rank": 157,
+     "brand": "Saucony",
+     "name": "Peregrine 16",
+     "productId": "10028247",
+     "reviews": 17,
+     "rating": 5,
+     "price": "$119.95"
+    },
+    {
+     "rank": 158,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Hierro v9",
+     "productId": "9982269",
+     "reviews": 142,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 159,
+     "brand": "Saucony",
+     "name": "Kinvara 16",
+     "productId": "10001337",
+     "reviews": 45,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 160,
+     "brand": "Mizuno",
+     "name": "Wave Rider 30 Uni Tsukiakari",
+     "productId": "10049567",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 161,
+     "brand": "Under Armour",
+     "name": "Charged Assert 11",
+     "productId": "10013989",
+     "reviews": 92,
+     "rating": 5,
+     "price": "$64.99"
+    },
+    {
+     "rank": 162,
+     "brand": "adidas",
+     "name": "Run Falcon 6",
+     "productId": "10047184",
+     "reviews": 0,
+     "rating": null,
+     "price": "$52.24"
+    },
+    {
+     "rank": 163,
+     "brand": "Altra",
+     "name": "Lone Peak 9 GTX",
+     "productId": "10029336",
+     "reviews": 7,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 164,
+     "brand": "ASICS",
+     "name": "Noosa Tri 16",
+     "productId": "9955457",
+     "reviews": 128,
+     "rating": 3,
+     "price": "$99.95"
+    },
+    {
+     "rank": 165,
+     "brand": "Topo Athletic",
+     "name": "Ultraventure 5 GTX",
+     "productId": "10056153",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 166,
+     "brand": "New Balance",
+     "name": "FuelCell Propel v5",
+     "productId": "9957240",
+     "reviews": 65,
+     "rating": 4,
+     "price": "$89.97"
+    },
+    {
+     "rank": 167,
+     "brand": "Salomon",
+     "name": "Speedcross 6 GORE-TEX",
+     "productId": "10034935",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$155.00"
+    },
+    {
+     "rank": 168,
+     "brand": "Salomon",
+     "name": "Aero Blaze 4 Gravel",
+     "productId": "10054935",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 169,
+     "brand": "Salomon",
+     "name": "XA Pro 3D",
+     "productId": "10003315",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$150.00"
+    },
+    {
+     "rank": 170,
+     "brand": "Brooks",
+     "name": "Ghost Max SE",
+     "productId": "10028621",
+     "reviews": 127,
+     "rating": 4,
+     "price": "$111.14"
+    },
+    {
+     "rank": 171,
+     "brand": "Saucony",
+     "name": "Cohesion 18",
+     "productId": "10001340",
+     "reviews": 40,
+     "rating": 4,
+     "price": "$80.00"
+    },
+    {
+     "rank": 172,
+     "brand": "Saucony",
+     "name": "Xodus Ultra 4",
+     "productId": "10001339",
+     "reviews": 17,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 173,
+     "brand": "ASICS",
+     "name": "Trabuco Max 5",
+     "productId": "10056656",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$119.95"
+    },
+    {
+     "rank": 174,
+     "brand": "ASICS",
+     "name": "GEL-Nimbus 28 Platinum",
+     "productId": "10079586",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$139.95"
+    },
+    {
+     "rank": 175,
+     "brand": "Mizuno",
+     "name": "Wave Rider 30",
+     "productId": "10049633",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 176,
+     "brand": "adidas",
+     "name": "Run Falcon 5",
+     "productId": "9953677",
+     "reviews": 3260,
+     "rating": 5,
+     "price": "$45.50"
+    },
+    {
+     "rank": 177,
+     "brand": "Teva",
+     "name": "Hurricane Trailsetter",
+     "productId": "10028492",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$54.00"
+    },
+    {
+     "rank": 178,
+     "brand": "SKECHERS",
+     "name": "Glide Step Vortex Avalin",
+     "productId": "10021724",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$51.00"
+    },
+    {
+     "rank": 179,
+     "brand": "Salomon",
+     "name": "Aero Glide 4",
+     "productId": "10034911",
+     "reviews": 23,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 180,
+     "brand": "Topo Athletic",
+     "name": "Traverse 2",
+     "productId": "10056137",
+     "reviews": 0,
+     "rating": null,
+     "price": "$153.09"
+    },
+    {
+     "rank": 181,
+     "brand": "Nike",
+     "name": "Downshifter 14",
+     "productId": "10043218",
+     "reviews": 12,
+     "rating": 4,
+     "price": "$61.43"
+    },
+    {
+     "rank": 182,
+     "brand": "Saucony",
+     "name": "Ride TR3 GORE-TEX",
+     "productId": "10049234",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$179.95"
+    },
+    {
+     "rank": 183,
+     "brand": "ASICS",
+     "name": "GT-2000 15 Lite-Show",
+     "productId": "10088155",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 184,
+     "brand": "ASICS",
+     "name": "Novablast 6 Tenka",
+     "productId": "10088156",
+     "reviews": 0,
+     "rating": null,
+     "price": "$164.95"
+    },
+    {
+     "rank": 185,
+     "brand": "Saucony",
+     "name": "Triumph 23",
+     "productId": "10001338",
+     "reviews": 60,
+     "rating": 4,
+     "price": "$140.46"
+    },
+    {
+     "rank": 186,
+     "brand": "Mizuno",
+     "name": "Neo Zen 2 Tsukiakari",
+     "productId": "10049568",
+     "reviews": 0,
+     "rating": null,
+     "price": "$112.00"
+    },
+    {
+     "rank": 187,
+     "brand": "Arc'teryx",
+     "name": "Norvan LD 4",
+     "productId": "9985943",
+     "reviews": 17,
+     "rating": 4,
+     "price": "$119.00"
+    },
+    {
+     "rank": 188,
+     "brand": "Under Armour",
+     "name": "Surge 5 Running Shoes",
+     "productId": "10048745",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$51.30"
+    },
+    {
+     "rank": 189,
+     "brand": "Brooks",
+     "name": "Hyperion Max 4",
+     "productId": "10049849",
+     "reviews": 14,
+     "rating": 4,
+     "price": "$199.95"
+    },
+    {
+     "rank": 190,
+     "brand": "Salomon",
+     "name": "Speedcross 6",
+     "productId": "10003556",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$170.00"
+    },
+    {
+     "rank": 191,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Elite 3",
+     "productId": "10051823",
+     "reviews": 16,
+     "rating": 5,
+     "price": "$69.97"
+    },
+    {
+     "rank": 192,
+     "brand": "Saucony",
+     "name": "Omni St 23",
+     "productId": "10028245",
+     "reviews": 16,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 193,
+     "brand": "Salomon",
+     "name": "Ultra Glide 4",
+     "productId": "10034922",
+     "reviews": 25,
+     "rating": 5,
+     "price": "$160.00"
+    },
+    {
+     "rank": 194,
+     "brand": "Salomon",
+     "name": "Aero Blaze 3 GRVL",
+     "productId": "10003327",
+     "reviews": 0,
+     "rating": null,
+     "price": "$91.00"
+    },
+    {
+     "rank": 195,
+     "brand": "Salomon",
+     "name": "Aero Blaze 4",
+     "productId": "10054936",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$140.00"
+    },
+    {
+     "rank": 196,
+     "brand": "Salomon",
+     "name": "Genesis 2 Gtx Woman",
+     "productId": "10054934",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 197,
+     "brand": "Salomon",
+     "name": "Aero Blaze",
+     "productId": "10003316",
+     "reviews": 33,
+     "rating": 5,
+     "price": "$91.00"
+    },
+    {
+     "rank": 198,
+     "brand": "Saucony",
+     "name": "Integrity Metro",
+     "productId": "10001342",
+     "reviews": 27,
+     "rating": 4,
+     "price": "$100.00"
+    },
+    {
+     "rank": 199,
+     "brand": "Topo Athletic",
+     "name": "Vista",
+     "productId": "10012852",
+     "reviews": 23,
+     "rating": 4,
+     "price": "$174.95"
+    },
+    {
+     "rank": 200,
+     "brand": "adidas",
+     "name": "adiZero EVO SL All Terrain Running Shoes",
+     "productId": "10047192",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$159.95"
+    },
+    {
+     "rank": 201,
+     "brand": "Mizuno",
+     "name": "Sky Prime",
+     "productId": "10049635",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 202,
+     "brand": "adidas",
+     "name": "Adizero SL2 Running Shoes",
+     "productId": "9953674",
+     "reviews": 490,
+     "rating": 5,
+     "price": "$78.00"
+    },
+    {
+     "rank": 203,
+     "brand": "New Balance",
+     "name": "Ellipse V1 Breathe",
+     "productId": "10041343",
+     "reviews": 3,
+     "rating": 3,
+     "price": "$98.39"
+    },
+    {
+     "rank": 204,
+     "brand": "Saucony",
+     "name": "Triumph 24",
+     "productId": "10049244",
+     "reviews": 30,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 205,
+     "brand": "HOKA",
+     "name": "Mafate Speed 2",
+     "productId": "9984398",
+     "reviews": 57,
+     "rating": 5,
+     "price": "$169.95"
+    },
+    {
+     "rank": 206,
+     "brand": "adidas",
+     "name": "Swift Run",
+     "productId": "9869451",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$50.00"
+    },
+    {
+     "rank": 207,
+     "brand": "Nike",
+     "name": "Quest 6",
+     "productId": "10020748",
+     "reviews": 38,
+     "rating": 5,
+     "price": "$80.00"
+    },
+    {
+     "rank": 208,
+     "brand": "Nike",
+     "name": "Pegasus 42 Easyon",
+     "productId": "10054025",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$101.50"
+    },
+    {
+     "rank": 209,
+     "brand": "KEEN",
+     "name": "Wander Trail Running Shoes",
+     "productId": "10050436",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$139.99"
+    },
+    {
+     "rank": 210,
+     "brand": "PUMA",
+     "name": "Velocity Nitro 4 Running Shoes",
+     "productId": "10044731",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$84.00"
+    },
+    {
+     "rank": 211,
+     "brand": "Craft",
+     "name": "Nordlite Ultra 2 Running Shoes",
+     "productId": "10032749",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$63.00"
+    },
+    {
+     "rank": 212,
+     "brand": "Vibram FiveFingers",
+     "name": "V-Run",
+     "productId": "8639196",
+     "reviews": 19,
+     "rating": 3,
+     "price": "$170.00"
+    },
+    {
+     "rank": 213,
+     "brand": "adidas",
+     "name": "Terrex Rockadia Trail Running",
+     "productId": "10046289",
+     "reviews": 0,
+     "rating": null,
+     "price": "$70.00"
+    },
+    {
+     "rank": 214,
+     "brand": "Altra",
+     "name": "Superior 7",
+     "productId": "9982954",
+     "reviews": 6,
+     "rating": 3,
+     "price": "$139.95"
+    },
+    {
+     "rank": 215,
+     "brand": "ASICS",
+     "name": "Women's Glideride Max",
+     "productId": "9955469",
+     "reviews": 26,
+     "rating": 4,
+     "price": "$119.00"
+    },
+    {
+     "rank": 216,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 2.0 Duval",
+     "productId": "9997498",
+     "reviews": 15,
+     "rating": 4,
+     "price": "$64.38"
+    },
+    {
+     "rank": 217,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Hallandale Hands Free Slip-Ins",
+     "productId": "9977436",
+     "reviews": 114,
+     "rating": 5,
+     "price": "$90.00"
+    },
+    {
+     "rank": 218,
+     "brand": "Merrell",
+     "name": "Promorph Opulent",
+     "productId": "10056035",
+     "reviews": 0,
+     "rating": null,
+     "price": "$152.95"
+    },
+    {
+     "rank": 219,
+     "brand": "Saucony",
+     "name": "Xodus Ultra 4 GTX",
+     "productId": "10089663",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$199.95"
+    },
+    {
+     "rank": 220,
+     "brand": "Topo Athletic",
+     "name": "Terraventure 5 GTX",
+     "productId": "10056133",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$174.95"
+    },
+    {
+     "rank": 221,
+     "brand": "Saucony",
+     "name": "Hurricane 26",
+     "productId": "10049238",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 222,
+     "brand": "New Balance",
+     "name": "Fresh Foam Arishi v4 GTX",
+     "productId": "9826564",
+     "reviews": 50,
+     "rating": 4,
+     "price": "$84.95"
+    },
+    {
+     "rank": 223,
+     "brand": "Arc'teryx",
+     "name": "Norvan LD 4 GTX",
+     "productId": "9985944",
+     "reviews": 13,
+     "rating": 4,
+     "price": "$200.00"
+    },
+    {
+     "rank": 224,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 2.0 Lockhart Hands Free Slip-ins",
+     "productId": "10013595",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$69.98"
+    },
+    {
+     "rank": 225,
+     "brand": "SKECHERS",
+     "name": "Go Run Trail Altitude 2.0",
+     "productId": "10047324",
+     "reviews": 28,
+     "rating": 4,
+     "price": "$53.20"
+    },
+    {
+     "rank": 226,
+     "brand": "adidas",
+     "name": "Technochaos 2000 Shoes",
+     "productId": "10023030",
+     "reviews": 0,
+     "rating": null,
+     "price": "$58.58"
+    },
+    {
+     "rank": 227,
+     "brand": "Under Armour",
+     "name": "Charged Rogue 6",
+     "productId": "10022468",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$46.18"
+    },
+    {
+     "rank": 228,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Glide Step Caledonia Hands Free Slip-Ins",
+     "productId": "9977439",
+     "reviews": 76,
+     "rating": 5,
+     "price": "$90.00"
+    },
+    {
+     "rank": 229,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 860v14",
+     "productId": "9917394",
+     "reviews": 519,
+     "rating": 4,
+     "price": "$139.95"
+    },
+    {
+     "rank": 230,
+     "brand": "On",
+     "name": "Cloudhorizon 2",
+     "productId": "10025092",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$179.95"
+    },
+    {
+     "rank": 231,
+     "brand": "ASICS",
+     "name": "Women's GT-4000 4",
+     "productId": "9955453",
+     "reviews": 27,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 232,
+     "brand": "Salomon",
+     "name": "Aero Glide",
+     "productId": "10003548",
+     "reviews": 0,
+     "rating": null,
+     "price": "$104.00"
+    },
+    {
+     "rank": 233,
+     "brand": "Columbia",
+     "name": "Crestwood Waterproof",
+     "productId": "8927018",
+     "reviews": 275,
+     "rating": 4,
+     "price": "$90.00"
+    },
+    {
+     "rank": 234,
+     "brand": "INOV8",
+     "name": "TrailFly Zero V2",
+     "productId": "10008594",
+     "reviews": 0,
+     "rating": null,
+     "price": "$34.99"
+    },
+    {
+     "rank": 235,
+     "brand": "Salomon",
+     "name": "Aero Glide 4 Grvl",
+     "productId": "10034913",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$159.95"
+    },
+    {
+     "rank": 236,
+     "brand": "Under Armour",
+     "name": "Aurora 3",
+     "productId": "9997430",
+     "reviews": 53,
+     "rating": 5,
+     "price": "$63.00"
+    },
+    {
+     "rank": 237,
+     "brand": "Salomon",
+     "name": "Solamphibian",
+     "productId": "10034937",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$91.00"
+    },
+    {
+     "rank": 238,
+     "brand": "Saucony",
+     "name": "Ride TR3",
+     "productId": "10049231",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 239,
+     "brand": "Saucony",
+     "name": "Guide TR GORE-TEX",
+     "productId": "10049233",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$184.95"
+    },
+    {
+     "rank": 240,
+     "brand": "Nike",
+     "name": "Aura Edge",
+     "productId": "10054012",
+     "reviews": 3,
+     "rating": 5,
+     "price": "$61.75"
+    },
+    {
+     "rank": 241,
+     "brand": "Merrell",
+     "name": "Crosslander 4",
+     "productId": "10073642",
+     "reviews": 0,
+     "rating": null,
+     "price": "$89.95"
+    },
+    {
+     "rank": 242,
+     "brand": "adidas",
+     "name": "Terrex Agravic GTX 2 Trail Running Shoes",
+     "productId": "10046455",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 243,
+     "brand": "Vibram FiveFingers",
+     "name": "Spidrwalk",
+     "productId": "10036966",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 244,
+     "brand": "Topo Athletic",
+     "name": "Connect",
+     "productId": "10034448",
+     "reviews": 9,
+     "rating": 4,
+     "price": "$128.78"
+    },
+    {
+     "rank": 245,
+     "brand": "Merrell",
+     "name": "Promorph",
+     "productId": "10013707",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$71.98"
+    },
+    {
+     "rank": 246,
+     "brand": "Vibram FiveFingers",
+     "name": "Breezandal",
+     "productId": "10003589",
+     "reviews": 2,
+     "rating": 1,
+     "price": "$105.00"
+    },
+    {
+     "rank": 247,
+     "brand": "Xero Shoes",
+     "name": "HFS II",
+     "productId": "9984693",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$129.99"
+    },
+    {
+     "rank": 248,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Rushline",
+     "productId": "10051832",
+     "reviews": 10,
+     "rating": 5,
+     "price": "$66.00"
+    },
+    {
+     "rank": 249,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Elite 3 Lenara Slip-Ins",
+     "productId": "10051830",
+     "reviews": 10,
+     "rating": 5,
+     "price": "$120.00"
+    },
+    {
+     "rank": 250,
+     "brand": "adidas",
+     "name": "Lightblaze",
+     "productId": "10000109",
+     "reviews": 1,
+     "rating": 2,
+     "price": "$70.76"
+    },
+    {
+     "rank": 251,
+     "brand": "New Balance",
+     "name": "FuelCell SuperComp Elite v5",
+     "productId": "10004212",
+     "reviews": 60,
+     "rating": 5,
+     "price": "$158.97"
+    },
+    {
+     "rank": 252,
+     "brand": "Saucony",
+     "name": "Endorphin Azura",
+     "productId": "10028254",
+     "reviews": 42,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 253,
+     "brand": "Saucony",
+     "name": "Excursion TR17",
+     "productId": "9961672",
+     "reviews": 37,
+     "rating": 3,
+     "price": "$75.36"
+    },
+    {
+     "rank": 254,
+     "brand": "New Balance",
+     "name": "Fresh Foam X Vongo v6",
+     "productId": "9887280",
+     "reviews": 55,
+     "rating": 4,
+     "price": "$107.21"
+    },
+    {
+     "rank": 255,
+     "brand": "Merrell",
+     "name": "Agility Peak 6 Opulent",
+     "productId": "10056016",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$152.95"
+    },
+    {
+     "rank": 256,
+     "brand": "Mizuno",
+     "name": "Wave Rider 29 Hanabi",
+     "productId": "10002711",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$149.95"
+    },
+    {
+     "rank": 257,
+     "brand": "The North Face",
+     "name": "VECTIV Enduris 4",
+     "productId": "9984412",
+     "reviews": 49,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 258,
+     "brand": "Ryka",
+     "name": "Windswift LX",
+     "productId": "10069695",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$99.99"
+    },
+    {
+     "rank": 259,
+     "brand": "INOV8",
+     "name": "Roadfly Zero",
+     "productId": "10008582",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$108.50"
+    },
+    {
+     "rank": 260,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Vivid Rush",
+     "productId": "10068154",
+     "reviews": 0,
+     "rating": null,
+     "price": "$66.00"
+    },
+    {
+     "rank": 261,
+     "brand": "Saucony",
+     "name": "Guide TR",
+     "productId": "10049230",
+     "reviews": 3,
+     "rating": 5,
+     "price": "$154.95"
+    },
+    {
+     "rank": 262,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Vista 2 Uni Origami",
+     "productId": "10027254",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 263,
+     "brand": "Salomon",
+     "name": "Genesis 2 W",
+     "productId": "10054940",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 264,
+     "brand": "Reebok",
+     "name": "Swiftstrike",
+     "productId": "10088226",
+     "reviews": 0,
+     "rating": null,
+     "price": "$58.50"
+    },
+    {
+     "rank": 265,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Kauska",
+     "productId": "10013597",
+     "reviews": 15,
+     "rating": 5,
+     "price": "$59.97"
+    },
+    {
+     "rank": 266,
+     "brand": "Ryka",
+     "name": "Distance LX Running Sneakers",
+     "productId": "10049402",
+     "reviews": 2,
+     "rating": 2,
+     "price": "$69.99"
+    },
+    {
+     "rank": 267,
+     "brand": "Arc'teryx",
+     "name": "Sylan 2",
+     "productId": "10029178",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$220.00"
+    },
+    {
+     "rank": 268,
+     "brand": "Merrell",
+     "name": "Antora 4",
+     "productId": "9991740",
+     "reviews": 32,
+     "rating": 4,
+     "price": "$104.50"
+    },
+    {
+     "rank": 269,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "Techloom Bliss",
+     "productId": "9105343",
+     "reviews": 78,
+     "rating": 4,
+     "price": "$245.00"
+    },
+    {
+     "rank": 270,
+     "brand": "Topo Athletic",
+     "name": "MTN Racer 4",
+     "productId": "10012851",
+     "reviews": 26,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 271,
+     "brand": "ASICS",
+     "name": "Blazeblast",
+     "productId": "10083158",
+     "reviews": 0,
+     "rating": null,
+     "price": "$154.95"
+    },
+    {
+     "rank": 272,
+     "brand": "Saucony",
+     "name": "Lancer Run",
+     "productId": "10001341",
+     "reviews": 9,
+     "rating": 4,
+     "price": "$89.95"
+    },
+    {
+     "rank": 273,
+     "brand": "Merrell",
+     "name": "Morphlite",
+     "productId": "9918615",
+     "reviews": 108,
+     "rating": 4,
+     "price": "$90.55"
+    },
+    {
+     "rank": 274,
+     "brand": "Merrell",
+     "name": "Agility Peak 6",
+     "productId": "10036810",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 275,
+     "brand": "The North Face",
+     "name": "Altamesa 300 V2",
+     "productId": "10029644",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 276,
+     "brand": "PUMA",
+     "name": "Electrify Nitro 5 Running Shoes",
+     "productId": "10064009",
+     "reviews": 0,
+     "rating": null,
+     "price": "$75.00"
+    },
+    {
+     "rank": 277,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Pace Rhythm",
+     "productId": "10062664",
+     "reviews": 3,
+     "rating": 5,
+     "price": "$97.33"
+    },
+    {
+     "rank": 278,
+     "brand": "INOV8",
+     "name": "F-Fly Max",
+     "productId": "9985954",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$106.84"
+    },
+    {
+     "rank": 279,
+     "brand": "La Sportiva",
+     "name": "Prodigio 2",
+     "productId": "10031569",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$169.95"
+    },
+    {
+     "rank": 280,
+     "brand": "Topo Athletic",
+     "name": "Cyclone 3",
+     "productId": "9987417",
+     "reviews": 25,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 281,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Slip-Ins",
+     "productId": "10051833",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$74.51"
+    },
+    {
+     "rank": 282,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Streamhaven Waterproof",
+     "productId": "10051835",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$87.30"
+    },
+    {
+     "rank": 283,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "Veil",
+     "productId": "10061268",
+     "reviews": 0,
+     "rating": null,
+     "price": "$262.50"
+    },
+    {
+     "rank": 284,
+     "brand": "Altra",
+     "name": "Experience Wild 3",
+     "productId": "10029331",
+     "reviews": 8,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 285,
+     "brand": "Diadora",
+     "name": "Nucleo 2 W",
+     "productId": "10075791",
+     "reviews": 0,
+     "rating": null,
+     "price": "$144.50"
+    },
+    {
+     "rank": 286,
+     "brand": "Salomon",
+     "name": "Aero Blaze 3 GRVL GTX",
+     "productId": "10041294",
+     "reviews": 0,
+     "rating": null,
+     "price": "$112.00"
+    },
+    {
+     "rank": 287,
+     "brand": "Under Armour",
+     "name": "Infinite",
+     "productId": "9955172",
+     "reviews": 50,
+     "rating": 5,
+     "price": "$53.98"
+    },
+    {
+     "rank": 288,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Glide-Step Arch Fit Premium Pace",
+     "productId": "10068152",
+     "reviews": 0,
+     "rating": null,
+     "price": "$78.40"
+    },
+    {
+     "rank": 289,
+     "brand": "SKECHERS",
+     "name": "Hands Free Slip-Ins Max Cushioning Endeavour Daisy Burst",
+     "productId": "10068150",
+     "reviews": 12,
+     "rating": 5,
+     "price": "$70.00"
+    },
+    {
+     "rank": 290,
+     "brand": "ASICS",
+     "name": "GEL-Trabuco MT GTX",
+     "productId": "10023999",
+     "reviews": 6,
+     "rating": 4,
+     "price": "$199.95"
+    },
+    {
+     "rank": 291,
+     "brand": "Mizuno",
+     "name": "Wave Inspire 22",
+     "productId": "10027239",
+     "reviews": 5,
+     "rating": 3,
+     "price": "$150.00"
+    },
+    {
+     "rank": 292,
+     "brand": "Salomon",
+     "name": "Genesis Mid Gore Tex",
+     "productId": "10054939",
+     "reviews": 0,
+     "rating": null,
+     "price": "$210.00"
+    },
+    {
+     "rank": 293,
+     "brand": "Salomon",
+     "name": "Aero Glide 3",
+     "productId": "9992960",
+     "reviews": 31,
+     "rating": 5,
+     "price": "$160.00"
+    },
+    {
+     "rank": 294,
+     "brand": "Saucony",
+     "name": "Kilkenny XC 10 - Flats",
+     "productId": "10001355",
+     "reviews": 5,
+     "rating": 4,
+     "price": "$84.95"
+    },
+    {
+     "rank": 295,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 2.0 Captiva Hands Free Slip-Ins",
+     "productId": "9990277",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$84.00"
+    },
+    {
+     "rank": 296,
+     "brand": "adidas",
+     "name": "Response 2 Running Shoes",
+     "productId": "10023328",
+     "reviews": 0,
+     "rating": null,
+     "price": "$59.81"
+    },
+    {
+     "rank": 297,
+     "brand": "New Balance",
+     "name": "Fuelcell Flite-S",
+     "productId": "10025832",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$56.25"
+    },
+    {
+     "rank": 298,
+     "brand": "ASICS",
+     "name": "Dynablast 6",
+     "productId": "10083163",
+     "reviews": 0,
+     "rating": null,
+     "price": "$99.95"
+    },
+    {
+     "rank": 299,
+     "brand": "adidas",
+     "name": "Ultraboost DNA",
+     "productId": "9957564",
+     "reviews": 111,
+     "rating": 4,
+     "price": "$161.00"
+    },
+    {
+     "rank": 300,
+     "brand": "SKECHERS",
+     "name": "Arch Fit 2.0 Easy Chic Hands Free Slip-Ins",
+     "productId": "9951647",
+     "reviews": 474,
+     "rating": 5,
+     "price": "$105.92"
+    },
+    {
+     "rank": 301,
+     "brand": "Topo Athletic",
+     "name": "Pursuit 3",
+     "productId": "10034456",
+     "reviews": 13,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 302,
+     "brand": "La Sportiva",
+     "name": "Wildcat 2.0 GTX",
+     "productId": "8074668",
+     "reviews": 27,
+     "rating": 4,
+     "price": "$185.00"
+    },
+    {
+     "rank": 303,
+     "brand": "PUMA",
+     "name": "Velocity Nitro 5 Running Shoes",
+     "productId": "10064039",
+     "reviews": 0,
+     "rating": null,
+     "price": "$139.95"
+    },
+    {
+     "rank": 304,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 33 Platinum",
+     "productId": "10079591",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$184.95"
+    },
+    {
+     "rank": 305,
+     "brand": "adidas",
+     "name": "Terrex Agravic SL Trail Running Shoes",
+     "productId": "10046308",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 306,
+     "brand": "INOV8",
+     "name": "Trailtalon",
+     "productId": "9963498",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$95.96"
+    },
+    {
+     "rank": 307,
+     "brand": "adidas",
+     "name": "Duramo Speed 2 Running",
+     "productId": "10027519",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$76.19"
+    },
+    {
+     "rank": 308,
+     "brand": "New Balance",
+     "name": "FuelCell Rebel v4",
+     "productId": "9917399",
+     "reviews": 207,
+     "rating": 4,
+     "price": "$123.33"
+    },
+    {
+     "rank": 309,
+     "brand": "Altra",
+     "name": "Olympus 7",
+     "productId": "10059526",
+     "reviews": 1,
+     "rating": 2,
+     "price": "$194.95"
+    },
+    {
+     "rank": 310,
+     "brand": "SKECHERS",
+     "name": "Go Run Ascend Spike",
+     "productId": "10074173",
+     "reviews": 0,
+     "rating": null,
+     "price": "$80.00"
+    },
+    {
+     "rank": 311,
+     "brand": "Under Armour",
+     "name": "Charged Bandit Trail 3",
+     "productId": "9955174",
+     "reviews": 45,
+     "rating": 5,
+     "price": "$77.22"
+    },
+    {
+     "rank": 312,
+     "brand": "SKECHERS",
+     "name": "Glide Step Vortex Hands Free Slip-Ins",
+     "productId": "10021722",
+     "reviews": 12,
+     "rating": 5,
+     "price": "$76.65"
+    },
+    {
+     "rank": 313,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent Mapleton",
+     "productId": "10021723",
+     "reviews": 29,
+     "rating": 4,
+     "price": "$59.37"
+    },
+    {
+     "rank": 314,
+     "brand": "Saucony",
+     "name": "Xodus Ultra 4 GTX",
+     "productId": "10089664",
+     "reviews": 14,
+     "rating": 5,
+     "price": "$199.95"
+    },
+    {
+     "rank": 315,
+     "brand": "TYR",
+     "name": "Valkyrie Elite Carbon Runner",
+     "productId": "10017649",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$250.00"
+    },
+    {
+     "rank": 316,
+     "brand": "Arc'teryx",
+     "name": "Sylan 2",
+     "productId": "10034786",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$110.00"
+    },
+    {
+     "rank": 317,
+     "brand": "The North Face",
+     "name": "Altamesa 500 V2 GORE-TEX",
+     "productId": "10057619",
+     "reviews": 0,
+     "rating": null,
+     "price": "$190.00"
+    },
+    {
+     "rank": 318,
+     "brand": "adidas",
+     "name": "Adizero Boston 13 Running Shoes",
+     "productId": "10015215",
+     "reviews": 3,
+     "rating": 2,
+     "price": "$96.00"
+    },
+    {
+     "rank": 319,
+     "brand": "Craft",
+     "name": "Pure Trail X Running Shoes",
+     "productId": "9968520",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$95.00"
+    },
+    {
+     "rank": 320,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Endeavour Ardena",
+     "productId": "10039357",
+     "reviews": 24,
+     "rating": 5,
+     "price": "$68.00"
+    },
+    {
+     "rank": 321,
+     "brand": "Brooks",
+     "name": "Trace 4",
+     "productId": "9981759",
+     "reviews": 140,
+     "rating": 4,
+     "price": "$84.95"
+    },
+    {
+     "rank": 322,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen 2",
+     "productId": "10027251",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$160.00"
+    },
+    {
+     "rank": 323,
+     "brand": "Saucony",
+     "name": "Xodus Ultra 4",
+     "productId": "10001353",
+     "reviews": 17,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 324,
+     "brand": "Teva",
+     "name": "Aventrail R2T Shoes",
+     "productId": "10049349",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 325,
+     "brand": "Teva",
+     "name": "Hurricane Trailsetter GTX",
+     "productId": "10049352",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 326,
+     "brand": "PUMA",
+     "name": "Darter Pro 2 Fade Running Shoes",
+     "productId": "10044714",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$66.09"
+    },
+    {
+     "rank": 327,
+     "brand": "INOV8",
+     "name": "Bare-XF Pro",
+     "productId": "9985955",
+     "reviews": 6,
+     "rating": 4,
+     "price": "$159.95"
+    },
+    {
+     "rank": 328,
+     "brand": "Reebok",
+     "name": "Zig Dynamica 5",
+     "productId": "9918690",
+     "reviews": 61,
+     "rating": 4,
+     "price": "$68.39"
+    },
+    {
+     "rank": 329,
+     "brand": "Columbia",
+     "name": "Tellurix Titanium Outdry",
+     "productId": "10028805",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$160.00"
+    },
+    {
+     "rank": 330,
+     "brand": "Under Armour",
+     "name": "Charged Surge 4",
+     "productId": "9919015",
+     "reviews": 377,
+     "rating": 5,
+     "price": "$54.86"
+    },
+    {
+     "rank": 331,
+     "brand": "adidas",
+     "name": "Supernova Ease Running Shoes",
+     "productId": "9982031",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$76.27"
+    },
+    {
+     "rank": 332,
+     "brand": "TYR",
+     "name": "Maverick Running Shoes",
+     "productId": "10035323",
+     "reviews": 21,
+     "rating": 5,
+     "price": "$105.00"
+    },
+    {
+     "rank": 333,
+     "brand": "Under Armour",
+     "name": "Ascend Running Shoes",
+     "productId": "10022471",
+     "reviews": 19,
+     "rating": 5,
+     "price": "$67.50"
+    },
+    {
+     "rank": 334,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Dream",
+     "productId": "9997169",
+     "reviews": 0,
+     "rating": null,
+     "price": "$137.50"
+    },
+    {
+     "rank": 335,
+     "brand": "INOV8",
+     "name": "RocLite GTX",
+     "productId": "9963497",
+     "reviews": 2,
+     "rating": 2,
+     "price": "$68.00"
+    },
+    {
+     "rank": 336,
+     "brand": "KEEN",
+     "name": "Seek Trail Running Shoes",
+     "productId": "10025646",
+     "reviews": 20,
+     "rating": 5,
+     "price": "$120.25"
+    },
+    {
+     "rank": 337,
+     "brand": "PUMA",
+     "name": "Darter Pro 2 Chrome Running Shoes",
+     "productId": "10064031",
+     "reviews": 0,
+     "rating": null,
+     "price": "$58.40"
+    },
+    {
+     "rank": 338,
+     "brand": "Brooks",
+     "name": "Hyperion Max 3",
+     "productId": "10002916",
+     "reviews": 80,
+     "rating": 5,
+     "price": "$124.40"
+    },
+    {
+     "rank": 339,
+     "brand": "Brooks",
+     "name": "Ghost Max 3",
+     "productId": "10002911",
+     "reviews": 685,
+     "rating": 5,
+     "price": "$105.89"
+    },
+    {
+     "rank": 340,
+     "brand": "SKECHERS",
+     "name": "Max Flex Slip-ins",
+     "productId": "10051827",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$72.99"
+    },
+    {
+     "rank": 341,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Core Track",
+     "productId": "10051828",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$52.70"
+    },
+    {
+     "rank": 342,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 3 Flowen Slip-ins",
+     "productId": "10051829",
+     "reviews": 0,
+     "rating": null,
+     "price": "$68.00"
+    },
+    {
+     "rank": 343,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent 2.0 Maywood Slip-ins",
+     "productId": "10051825",
+     "reviews": 1,
+     "rating": 2,
+     "price": "$84.00"
+    },
+    {
+     "rank": 344,
+     "brand": "HOKA",
+     "name": "Cielo X1 3.0",
+     "productId": "10026959",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$274.95"
+    },
+    {
+     "rank": 345,
+     "brand": "Diadora",
+     "name": "Mythos Blushield Vigore V W",
+     "productId": "10075790",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 346,
+     "brand": "Ryka",
+     "name": "Dedicate LX",
+     "productId": "10024116",
+     "reviews": 6,
+     "rating": 3,
+     "price": "$90.99"
+    },
+    {
+     "rank": 347,
+     "brand": "Altra",
+     "name": "Timp 6 GTX",
+     "productId": "10029324",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$184.95"
+    },
+    {
+     "rank": 348,
+     "brand": "Brooks",
+     "name": "Hyperion Elite 5",
+     "productId": "10003601",
+     "reviews": 65,
+     "rating": 5,
+     "price": "$179.95"
+    },
+    {
+     "rank": 349,
+     "brand": "Vibram FiveFingers",
+     "name": "Trailope WP",
+     "productId": "10050015",
+     "reviews": 0,
+     "rating": null,
+     "price": "$220.00"
+    },
+    {
+     "rank": 350,
+     "brand": "KIZIK",
+     "name": "Freedom Run Hands-Free",
+     "productId": "10034709",
+     "reviews": 104,
+     "rating": 5,
+     "price": "$149.95"
+    },
+    {
+     "rank": 351,
+     "brand": "HOKA",
+     "name": "Tecton X 3",
+     "productId": "9958311",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$178.75"
+    },
+    {
+     "rank": 352,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Elite 2.0 Eternal Hands Free Slip-Ins",
+     "productId": "9917598",
+     "reviews": 211,
+     "rating": 4,
+     "price": "$115.00"
+    },
+    {
+     "rank": 353,
+     "brand": "Mizuno",
+     "name": "Wave Creation 25 SSW",
+     "productId": "9948967",
+     "reviews": 17,
+     "rating": 4,
+     "price": "$170.00"
+    },
+    {
+     "rank": 354,
+     "brand": "Mizuno",
+     "name": "Wave Sky 9",
+     "productId": "10002701",
+     "reviews": 4,
+     "rating": 4,
+     "price": "$179.99"
+    },
+    {
+     "rank": 355,
+     "brand": "SKECHERS",
+     "name": "Hands-Free Slip-Ins: Go Run Ascend Viro",
+     "productId": "10074176",
+     "reviews": 0,
+     "rating": null,
+     "price": "$95.00"
+    },
+    {
+     "rank": 356,
+     "brand": "New Balance",
+     "name": "FuelCell 2190",
+     "productId": "9827347",
+     "reviews": 17,
+     "rating": 3,
+     "price": "$139.95"
+    },
+    {
+     "rank": 357,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Elite 2.0",
+     "productId": "9875004",
+     "reviews": 462,
+     "rating": 5,
+     "price": "$99.89"
+    },
+    {
+     "rank": 358,
+     "brand": "Merrell",
+     "name": "Trail Glove 8",
+     "productId": "10032301",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$129.95"
+    },
+    {
+     "rank": 359,
+     "brand": "Merrell",
+     "name": "Vapor Glove 7",
+     "productId": "10032302",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 360,
+     "brand": "New Balance",
+     "name": "FuelCell SuperComp Trainer v3",
+     "productId": "9957243",
+     "reviews": 45,
+     "rating": 4,
+     "price": "$189.95"
+    },
+    {
+     "rank": 361,
+     "brand": "Saucony",
+     "name": "Excursion TR18 GORE-TEX",
+     "productId": "10049232",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$119.95"
+    },
+    {
+     "rank": 362,
+     "brand": "Saucony",
+     "name": "Echelon 11",
+     "productId": "10049242",
+     "reviews": 0,
+     "rating": null,
+     "price": "$154.95"
+    },
+    {
+     "rank": 363,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen 2",
+     "productId": "10027240",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$160.00"
+    },
+    {
+     "rank": 364,
+     "brand": "Mizuno",
+     "name": "Wave Horizon 9",
+     "productId": "10027243",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 365,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Accera",
+     "productId": "10027238",
+     "reviews": 0,
+     "rating": null,
+     "price": "$200.00"
+    },
+    {
+     "rank": 366,
+     "brand": "HOKA",
+     "name": "Mafate X",
+     "productId": "9984392",
+     "reviews": 29,
+     "rating": 5,
+     "price": "$224.95"
+    },
+    {
+     "rank": 367,
+     "brand": "KEEN",
+     "name": "Roam",
+     "productId": "10031285",
+     "reviews": 13,
+     "rating": 4,
+     "price": "$164.99"
+    },
+    {
+     "rank": 368,
+     "brand": "ASICS",
+     "name": "Versablast 4",
+     "productId": "9982836",
+     "reviews": 34,
+     "rating": 4,
+     "price": "$69.95"
+    },
+    {
+     "rank": 369,
+     "brand": "Saucony",
+     "name": "Endorphin LD",
+     "productId": "10001356",
+     "reviews": 0,
+     "rating": null,
+     "price": "$123.50"
+    },
+    {
+     "rank": 370,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Pro 3",
+     "productId": "10065122",
+     "reviews": 0,
+     "rating": null,
+     "price": "$125.00"
+    },
+    {
+     "rank": 371,
+     "brand": "Columbia",
+     "name": "Vertisol Trail",
+     "productId": "9923996",
+     "reviews": 15,
+     "rating": 4,
+     "price": "$69.99"
+    },
+    {
+     "rank": 372,
+     "brand": "Columbia",
+     "name": "PFG Whipray",
+     "productId": "10028822",
+     "reviews": 0,
+     "rating": null,
+     "price": "$140.00"
+    },
+    {
+     "rank": 373,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Glide Step Hartford Hands Free Slip-Ins",
+     "productId": "9990278",
+     "reviews": 35,
+     "rating": 5,
+     "price": "$84.77"
+    },
+    {
+     "rank": 374,
+     "brand": "Teva",
+     "name": "Aventrail Shoe",
+     "productId": "10019643",
+     "reviews": 3,
+     "rating": 3,
+     "price": "$72.00"
+    },
+    {
+     "rank": 375,
+     "brand": "Under Armour",
+     "name": "Charged Pursuit 4",
+     "productId": "9978769",
+     "reviews": 62,
+     "rating": 5,
+     "price": "$56.31"
+    },
+    {
+     "rank": 376,
+     "brand": "Vibram FiveFingers",
+     "name": "Trailope",
+     "productId": "10049586",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 377,
+     "brand": "KEEN",
+     "name": "Roam Waterproof Trail Running Shoes",
+     "productId": "10050440",
+     "reviews": 6,
+     "rating": 4,
+     "price": "$180.00"
+    },
+    {
+     "rank": 378,
+     "brand": "KEEN",
+     "name": "Roam Trail Running Shoes",
+     "productId": "10050447",
+     "reviews": 0,
+     "rating": null,
+     "price": "$164.95"
+    },
+    {
+     "rank": 379,
+     "brand": "Mizuno",
+     "name": "M.neo Vista 3 Uni Tsukiakari",
+     "productId": "10049560",
+     "reviews": 0,
+     "rating": null,
+     "price": "$199.95"
+    },
+    {
+     "rank": 380,
+     "brand": "SKECHERS",
+     "name": "Go Run Supersonic Max",
+     "productId": "9948227",
+     "reviews": 62,
+     "rating": 4,
+     "price": "$80.69"
+    },
+    {
+     "rank": 381,
+     "brand": "Helly Hansen",
+     "name": "Buzzard Trail Runner",
+     "productId": "10012556",
+     "reviews": 0,
+     "rating": null,
+     "price": "$130.00"
+    },
+    {
+     "rank": 382,
+     "brand": "INOV8",
+     "name": "Trailfly V2",
+     "productId": "10025890",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 383,
+     "brand": "Lowa",
+     "name": "Skyterra",
+     "productId": "10037966",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$189.95"
+    },
+    {
+     "rank": 384,
+     "brand": "adidas",
+     "name": "Ultraboost 5",
+     "productId": "9988462",
+     "reviews": 143,
+     "rating": 4,
+     "price": "$250.00"
+    },
+    {
+     "rank": 385,
+     "brand": "Mizuno",
+     "name": "Wave Rider 10 Cordura",
+     "productId": "10055771",
+     "reviews": 0,
+     "rating": null,
+     "price": "$136.00"
+    },
+    {
+     "rank": 386,
+     "brand": "SKECHERS",
+     "name": "Tennis Shoe Hands Free Slip-ins Skechers State Champ Sneaker",
+     "productId": "9994322",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$89.18"
+    },
+    {
+     "rank": 387,
+     "brand": "Under Armour",
+     "name": "Charged Speed Swift",
+     "productId": "9957385",
+     "reviews": 18,
+     "rating": 5,
+     "price": "$75.00"
+    },
+    {
+     "rank": 388,
+     "brand": "Mizuno",
+     "name": "Wave Horizon 8",
+     "productId": "9983268",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$85.00"
+    },
+    {
+     "rank": 389,
+     "brand": "ASICS",
+     "name": "GT-2000 14 ATC",
+     "productId": "10056650",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 390,
+     "brand": "adidas",
+     "name": "Duramo SL 2.0",
+     "productId": "10046271",
+     "reviews": 368,
+     "rating": 4,
+     "price": "$53.00"
+    },
+    {
+     "rank": 391,
+     "brand": "PUMA",
+     "name": "Foreverrun Nitro 3 Running Shoes",
+     "productId": "10064028",
+     "reviews": 0,
+     "rating": null,
+     "price": "$149.95"
+    },
+    {
+     "rank": 392,
+     "brand": "Craft",
+     "name": "Nordlite Ultra",
+     "productId": "9932109",
+     "reviews": 4,
+     "rating": 3,
+     "price": "$72.00"
+    },
+    {
+     "rank": 393,
+     "brand": "Columbia",
+     "name": "Konos Featherweight",
+     "productId": "9989618",
+     "reviews": 16,
+     "rating": 5,
+     "price": "$115.00"
+    },
+    {
+     "rank": 394,
+     "brand": "adidas",
+     "name": "Terrex Agravic Tt Trail Running Shoes",
+     "productId": "10046300",
+     "reviews": 0,
+     "rating": null,
+     "price": "$184.99"
+    },
+    {
+     "rank": 395,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Breeze",
+     "productId": "9105399",
+     "reviews": 43,
+     "rating": 4,
+     "price": "$245.00"
+    },
+    {
+     "rank": 396,
+     "brand": "Mizuno",
+     "name": "Neo Vista 3",
+     "productId": "10049634",
+     "reviews": 0,
+     "rating": null,
+     "price": "$199.95"
+    },
+    {
+     "rank": 397,
+     "brand": "ASICS",
+     "name": "Gt-2000 14 Gtx",
+     "productId": "10024040",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$109.95"
+    },
+    {
+     "rank": 398,
+     "brand": "The North Face",
+     "name": "Altamesa 500 V2",
+     "productId": "10029650",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$170.00"
+    },
+    {
+     "rank": 399,
+     "brand": "Ryka",
+     "name": "Uplift LX Running Sneaker",
+     "productId": "10024111",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$103.05"
+    },
+    {
+     "rank": 400,
+     "brand": "New Balance",
+     "name": "FuelCell XC7 v5",
+     "productId": "9956254",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$74.95"
+    },
+    {
+     "rank": 401,
+     "brand": "Reebok",
+     "name": "Energen Run 4",
+     "productId": "9985699",
+     "reviews": 0,
+     "rating": null,
+     "price": "$54.99"
+    },
+    {
+     "rank": 402,
+     "brand": "adidas",
+     "name": "Run Falcon 6",
+     "productId": "10053206",
+     "reviews": 0,
+     "rating": null,
+     "price": "$65.00"
+    },
+    {
+     "rank": 403,
+     "brand": "ASICS",
+     "name": "GEL-Kayano 32",
+     "productId": "10023554",
+     "reviews": 213,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 404,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Elite 2.0 Prevail Hands Free Slip-Ins",
+     "productId": "9917599",
+     "reviews": 48,
+     "rating": 4,
+     "price": "$89.22"
+    },
+    {
+     "rank": 405,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Pro 2",
+     "productId": "9948959",
+     "reviews": 0,
+     "rating": null,
+     "price": "$85.00"
+    },
+    {
+     "rank": 406,
+     "brand": "Mizuno",
+     "name": "Wave Inspire 21",
+     "productId": "10002696",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$109.95"
+    },
+    {
+     "rank": 407,
+     "brand": "ASICS",
+     "name": "Novablast 5 ATC",
+     "productId": "10024014",
+     "reviews": 5,
+     "rating": 5,
+     "price": "$129.95"
+    },
+    {
+     "rank": 408,
+     "brand": "HOKA",
+     "name": "Rocket X 3",
+     "productId": "10004351",
+     "reviews": 23,
+     "rating": 5,
+     "price": "$249.95"
+    },
+    {
+     "rank": 409,
+     "brand": "Altra",
+     "name": "Experience Wild 3+",
+     "productId": "10029316",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$164.95"
+    },
+    {
+     "rank": 410,
+     "brand": "Altra",
+     "name": "Motiv Flex",
+     "productId": "10059518",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$124.95"
+    },
+    {
+     "rank": 411,
+     "brand": "Merrell",
+     "name": "Agility Peak 6 Boa",
+     "productId": "10056005",
+     "reviews": 0,
+     "rating": null,
+     "price": "$179.95"
+    },
+    {
+     "rank": 412,
+     "brand": "SKECHERS",
+     "name": "Glide-Step Vortex Purr Stride",
+     "productId": "10068151",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$57.97"
+    },
+    {
+     "rank": 413,
+     "brand": "TYR",
+     "name": "Valkyrie Speedworks Runner",
+     "productId": "10017648",
+     "reviews": 47,
+     "rating": 5,
+     "price": "$180.00"
+    },
+    {
+     "rank": 414,
+     "brand": "PUMA",
+     "name": "Foreverrun Nitro 2 Saysky Running Shoes",
+     "productId": "10003069",
+     "reviews": 0,
+     "rating": null,
+     "price": "$64.00"
+    },
+    {
+     "rank": 415,
+     "brand": "New Balance",
+     "name": "Fresh Foam X More v5",
+     "productId": "9957239",
+     "reviews": 93,
+     "rating": 4,
+     "price": "$154.95"
+    },
+    {
+     "rank": 416,
+     "brand": "New Balance",
+     "name": "Minimus Trail v1",
+     "productId": "9982267",
+     "reviews": 15,
+     "rating": 4,
+     "price": "$121.27"
+    },
+    {
+     "rank": 417,
+     "brand": "Saucony",
+     "name": "Procyon Max",
+     "productId": "10049245",
+     "reviews": 0,
+     "rating": null,
+     "price": "$119.95"
+    },
+    {
+     "rank": 418,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Pro",
+     "productId": "8902768",
+     "reviews": 62,
+     "rating": 4,
+     "price": "$180.00"
+    },
+    {
+     "rank": 419,
+     "brand": "SKECHERS",
+     "name": "Aero Burst",
+     "productId": "10069563",
+     "reviews": 116,
+     "rating": 5,
+     "price": "$165.00"
+    },
+    {
+     "rank": 420,
+     "brand": "SKECHERS",
+     "name": "Aero Spark",
+     "productId": "10069562",
+     "reviews": 41,
+     "rating": 5,
+     "price": "$145.00"
+    },
+    {
+     "rank": 421,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Vista 2",
+     "productId": "10027241",
+     "reviews": 59,
+     "rating": 5,
+     "price": "$169.99"
+    },
+    {
+     "rank": 422,
+     "brand": "Mizuno",
+     "name": "Wave Prophecy 15",
+     "productId": "10027244",
+     "reviews": 0,
+     "rating": null,
+     "price": "$250.00"
+    },
+    {
+     "rank": 423,
+     "brand": "Salomon",
+     "name": "Pulsar",
+     "productId": "10003317",
+     "reviews": 12,
+     "rating": 3,
+     "price": "$140.00"
+    },
+    {
+     "rank": 424,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen 2 Uni Origami",
+     "productId": "10027253",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 425,
+     "brand": "Scarpa",
+     "name": "Spin Planet Wmn",
+     "productId": "9836107",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$169.00"
+    },
+    {
+     "rank": 426,
+     "brand": "Mizuno",
+     "name": "Rebellion Pro 3",
+     "productId": "10065123",
+     "reviews": 0,
+     "rating": null,
+     "price": "$156.00"
+    },
+    {
+     "rank": 427,
+     "brand": "ASICS",
+     "name": "Magic Speed 4",
+     "productId": "9982377",
+     "reviews": 16,
+     "rating": 4,
+     "price": "$99.95"
+    },
+    {
+     "rank": 428,
+     "brand": "Mizuno",
+     "name": "Wave Rider 10",
+     "productId": "10055772",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 429,
+     "brand": "Columbia",
+     "name": "Konos Speed Trail ATR",
+     "productId": "10028807",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 430,
+     "brand": "Diadora",
+     "name": "Nucleo 3 W",
+     "productId": "10077971",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 431,
+     "brand": "New Balance",
+     "name": "Fuel Cell Propel v4 Permafrost",
+     "productId": "9887708",
+     "reviews": 17,
+     "rating": 3,
+     "price": "$100.65"
+    },
+    {
+     "rank": 432,
+     "brand": "Ryka",
+     "name": "Devotion Swift Running Sneakers",
+     "productId": "10049407",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$88.81"
+    },
+    {
+     "rank": 433,
+     "brand": "PUMA",
+     "name": "Magnify Nitro 3 Running Shoes",
+     "productId": "10044736",
+     "reviews": 0,
+     "rating": null,
+     "price": "$159.95"
+    },
+    {
+     "rank": 434,
+     "brand": "Nike",
+     "name": "Defy",
+     "productId": "10020738",
+     "reviews": 58,
+     "rating": 5,
+     "price": "$65.00"
+    },
+    {
+     "rank": 435,
+     "brand": "Nike",
+     "name": "Structure 26 Special Edition",
+     "productId": "10020754",
+     "reviews": 0,
+     "rating": null,
+     "price": "$69.75"
+    },
+    {
+     "rank": 436,
+     "brand": "La Sportiva",
+     "name": "Akasha II",
+     "productId": "9604974",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$195.00"
+    },
+    {
+     "rank": 437,
+     "brand": "Craft",
+     "name": "Xplor Pro",
+     "productId": "10032752",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 438,
+     "brand": "Craft",
+     "name": "Xplor 2",
+     "productId": "10032747",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 439,
+     "brand": "ASICS",
+     "name": "GT-2000 15 TR",
+     "productId": "10083161",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$159.95"
+    },
+    {
+     "rank": 440,
+     "brand": "Columbia",
+     "name": "Konos Rush",
+     "productId": "9987226",
+     "reviews": 2,
+     "rating": 5,
+     "price": "$99.03"
+    },
+    {
+     "rank": 441,
+     "brand": "ASICS",
+     "name": "GEL-Preleus",
+     "productId": "10000574",
+     "reviews": 0,
+     "rating": null,
+     "price": "$109.95"
+    },
+    {
+     "rank": 442,
+     "brand": "New Balance",
+     "name": "Fuelcell Supercomp LD-X V3",
+     "productId": "10025835",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$127.50"
+    },
+    {
+     "rank": 443,
+     "brand": "INOV8",
+     "name": "Roadfly Max",
+     "productId": "10025891",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$127.96"
+    },
+    {
+     "rank": 444,
+     "brand": "Cole Haan",
+     "name": "Grandpro Eleeana Runners",
+     "productId": "9989309",
+     "reviews": 3,
+     "rating": 4,
+     "price": "$103.11"
+    },
+    {
+     "rank": 445,
+     "brand": "ASICS",
+     "name": "GEL-Trabuco 13",
+     "productId": "9982376",
+     "reviews": 16,
+     "rating": 4,
+     "price": "$140.00"
+    },
+    {
+     "rank": 446,
+     "brand": "ASICS",
+     "name": "Metafuji Trail",
+     "productId": "9982381",
+     "reviews": 16,
+     "rating": 4,
+     "price": "$249.95"
+    },
+    {
+     "rank": 447,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Flash 3 Hanabi",
+     "productId": "10065125",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 448,
+     "brand": "Mizuno",
+     "name": "Wave Sky 8 Womens",
+     "productId": "9983257",
+     "reviews": 1,
+     "rating": 1,
+     "price": "$102.00"
+    },
+    {
+     "rank": 449,
+     "brand": "Scarpa",
+     "name": "Golden Gate 2",
+     "productId": "10029470",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$179.00"
+    },
+    {
+     "rank": 450,
+     "brand": "Helly Hansen",
+     "name": "Kestrel Trail Runner",
+     "productId": "9988621",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 451,
+     "brand": "Helly Hansen",
+     "name": "Skyhawk Trail Runner",
+     "productId": "9988632",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$160.00"
+    },
+    {
+     "rank": 452,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "Euphoria",
+     "productId": "10022299",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$320.00"
+    },
+    {
+     "rank": 453,
+     "brand": "Mizuno",
+     "name": "Hyperwarp Pacer",
+     "productId": "10076024",
+     "reviews": 0,
+     "rating": null,
+     "price": "$160.00"
+    },
+    {
+     "rank": 454,
+     "brand": "Mizuno",
+     "name": "Hyperwarp Elite 2",
+     "productId": "10076025",
+     "reviews": 0,
+     "rating": null,
+     "price": "$250.00"
+    },
+    {
+     "rank": 455,
+     "brand": "SKECHERS",
+     "name": "Max Run Hands Free Slip-Ins",
+     "productId": "10002564",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$92.14"
+    },
+    {
+     "rank": 456,
+     "brand": "INOV8",
+     "name": "RoadFly",
+     "productId": "9963496",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$144.95"
+    },
+    {
+     "rank": 457,
+     "brand": "adidas",
+     "name": "Runfalcon 6 Wide",
+     "productId": "10061380",
+     "reviews": 0,
+     "rating": null,
+     "price": "$58.50"
+    },
+    {
+     "rank": 458,
+     "brand": "adidas",
+     "name": "Terrex Agravic 4 W",
+     "productId": "10027571",
+     "reviews": 0,
+     "rating": null,
+     "price": "$145.00"
+    },
+    {
+     "rank": 459,
+     "brand": "PUMA",
+     "name": "Foreverrun Nitro",
+     "productId": "9890545",
+     "reviews": 1,
+     "rating": 4,
+     "price": "$91.49"
+    },
+    {
+     "rank": 460,
+     "brand": "ASICS",
+     "name": "Novablast 6 Platinum",
+     "productId": "10079589",
+     "reviews": 0,
+     "rating": null,
+     "price": "$170.00"
+    },
+    {
+     "rank": 461,
+     "brand": "SKECHERS",
+     "name": "Glide Step Vortex Rapid Edge Slip-Ins",
+     "productId": "10051822",
+     "reviews": 0,
+     "rating": null,
+     "price": "$76.20"
+    },
+    {
+     "rank": 462,
+     "brand": "SKECHERS",
+     "name": "Go Run Consistent Pro Corus",
+     "productId": "10051824",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$86.00"
+    },
+    {
+     "rank": 463,
+     "brand": "Lowa",
+     "name": "Fortux",
+     "productId": "10000430",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 464,
+     "brand": "ASICS",
+     "name": "Women's Glideride Max",
+     "productId": "10072275",
+     "reviews": 19,
+     "rating": 3,
+     "price": "$170.00"
+    },
+    {
+     "rank": 465,
+     "brand": "Altra",
+     "name": "Timp 6",
+     "productId": "10029334",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$164.95"
+    },
+    {
+     "rank": 466,
+     "brand": "Mizuno",
+     "name": "Mizuno Neo Zen Hanabi",
+     "productId": "10002717",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$150.00"
+    },
+    {
+     "rank": 467,
+     "brand": "Diadora",
+     "name": "Cellula 2 W",
+     "productId": "10075792",
+     "reviews": 0,
+     "rating": null,
+     "price": "$185.00"
+    },
+    {
+     "rank": 468,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 880v14",
+     "productId": "9917395",
+     "reviews": 316,
+     "rating": 4,
+     "price": "$137.39"
+    },
+    {
+     "rank": 469,
+     "brand": "Saucony",
+     "name": "Kilkenny XC 10 Spike",
+     "productId": "10049085",
+     "reviews": 0,
+     "rating": null,
+     "price": "$85.00"
+    },
+    {
+     "rank": 470,
+     "brand": "Saucony",
+     "name": "Xodus Ultra 3",
+     "productId": "9961677",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$142.79"
+    },
+    {
+     "rank": 471,
+     "brand": "adidas",
+     "name": "By Stella Mccartney Ultraboost Dna",
+     "productId": "10027508",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$229.95"
+    },
+    {
+     "rank": 472,
+     "brand": "adidas",
+     "name": "By Stella Mccartney Adistar",
+     "productId": "10027504",
+     "reviews": 2,
+     "rating": 4,
+     "price": "$180.00"
+    },
+    {
+     "rank": 473,
+     "brand": "Saucony",
+     "name": "Guide TR",
+     "productId": "10049084",
+     "reviews": 1,
+     "rating": 3,
+     "price": "$150.00"
+    },
+    {
+     "rank": 474,
+     "brand": "VEJA",
+     "name": "Condor 3 Advanced",
+     "productId": "10059979",
+     "reviews": 1,
+     "rating": 5,
+     "price": "$210.00"
+    },
+    {
+     "rank": 475,
+     "brand": "Merrell",
+     "name": "Mtl Long Sky 2 Matryx",
+     "productId": "10056042",
+     "reviews": 0,
+     "rating": null,
+     "price": "$127.46"
+    },
+    {
+     "rank": 476,
+     "brand": "Reebok",
+     "name": "Floatzig 1",
+     "productId": "9960011",
+     "reviews": 109,
+     "rating": 5,
+     "price": "$93.20"
+    },
+    {
+     "rank": 477,
+     "brand": "New Balance",
+     "name": "Ellipse",
+     "productId": "10072516",
+     "reviews": 0,
+     "rating": null,
+     "price": "$144.95"
+    },
+    {
+     "rank": 478,
+     "brand": "Mizuno",
+     "name": "Neo Zen",
+     "productId": "9985726",
+     "reviews": 39,
+     "rating": 5,
+     "price": "$160.00"
+    },
+    {
+     "rank": 479,
+     "brand": "Mizuno",
+     "name": "Wave Sky 9",
+     "productId": "10049632",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 480,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Flash 2",
+     "productId": "9948960",
+     "reviews": 0,
+     "rating": null,
+     "price": "$153.00"
+    },
+    {
+     "rank": 481,
+     "brand": "SKECHERS",
+     "name": "Max Cushioning Elite 2.0 Vanish Hands Free Slip-Ins",
+     "productId": "9917597",
+     "reviews": 69,
+     "rating": 4,
+     "price": "$116.79"
+    },
+    {
+     "rank": 482,
+     "brand": "HOKA",
+     "name": "Gaviota 5",
+     "productId": "9875543",
+     "reviews": 2857,
+     "rating": 4,
+     "price": "$116.55"
+    },
+    {
+     "rank": 483,
+     "brand": "Craft",
+     "name": "Nordlite Tempo Running Shoes",
+     "productId": "9987039",
+     "reviews": 0,
+     "rating": null,
+     "price": "$180.00"
+    },
+    {
+     "rank": 484,
+     "brand": "Mizuno",
+     "name": "Wave Daichi 9",
+     "productId": "10002700",
+     "reviews": 3,
+     "rating": 2,
+     "price": "$126.00"
+    },
+    {
+     "rank": 485,
+     "brand": "Mizuno",
+     "name": "Wave Rider 29",
+     "productId": "10002706",
+     "reviews": 23,
+     "rating": 4,
+     "price": "$146.11"
+    },
+    {
+     "rank": 486,
+     "brand": "CHARLY",
+     "name": "Mikado",
+     "productId": "9721001",
+     "reviews": 10,
+     "rating": 4,
+     "price": "$60.00"
+    },
+    {
+     "rank": 487,
+     "brand": "Lowa",
+     "name": "Amplux 2",
+     "productId": "10000423",
+     "reviews": 0,
+     "rating": null,
+     "price": "$175.00"
+    },
+    {
+     "rank": 488,
+     "brand": "Craft",
+     "name": "Pacer 2",
+     "productId": "10096902",
+     "reviews": 0,
+     "rating": null,
+     "price": "$150.00"
+    },
+    {
+     "rank": 489,
+     "brand": "ASICS",
+     "name": "Sonicblast",
+     "productId": "10045696",
+     "reviews": 18,
+     "rating": 4,
+     "price": "$106.50"
+    },
+    {
+     "rank": 490,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "TechLoom Wave",
+     "productId": "9321287",
+     "reviews": 32,
+     "rating": 4,
+     "price": "$220.00"
+    },
+    {
+     "rank": 491,
+     "brand": "L.L.Bean",
+     "name": "Elevation Trail Runner Vent",
+     "productId": "9828711",
+     "reviews": 73,
+     "rating": 4,
+     "price": "$119.00"
+    },
+    {
+     "rank": 492,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "Streamline",
+     "productId": "9605337",
+     "reviews": 9,
+     "rating": 4,
+     "price": "$300.00"
+    },
+    {
+     "rank": 493,
+     "brand": "INOV8",
+     "name": "Mudtalon Speed V2",
+     "productId": "10008579",
+     "reviews": 0,
+     "rating": null,
+     "price": "$79.97"
+    },
+    {
+     "rank": 494,
+     "brand": "Topo Athletic",
+     "name": "Specter 3",
+     "productId": "10056140",
+     "reviews": 7,
+     "rating": 5,
+     "price": "$163.58"
+    },
+    {
+     "rank": 495,
+     "brand": "La Sportiva",
+     "name": "Prodigio Max",
+     "productId": "10006200",
+     "reviews": 4,
+     "rating": 5,
+     "price": "$185.00"
+    },
+    {
+     "rank": 496,
+     "brand": "New Balance",
+     "name": "Fresh Foam X 1080v14",
+     "productId": "9957245",
+     "reviews": 637,
+     "rating": 5,
+     "price": "$148.56"
+    },
+    {
+     "rank": 497,
+     "brand": "SKECHERS",
+     "name": "Aero Razor",
+     "productId": "10069565",
+     "reviews": 2,
+     "rating": 3,
+     "price": "$140.00"
+    },
+    {
+     "rank": 498,
+     "brand": "Saucony",
+     "name": "Guide 18",
+     "productId": "9984887",
+     "reviews": 66,
+     "rating": 4,
+     "price": "$135.34"
+    },
+    {
+     "rank": 499,
+     "brand": "Athletic Propulsion Labs (APL)",
+     "name": "Techloom Phantom",
+     "productId": "8902769",
+     "reviews": 58,
+     "rating": 4,
+     "price": "$185.00"
+    },
+    {
+     "rank": 500,
+     "brand": "Mizuno",
+     "name": "Wave Rebellion Flash 3",
+     "productId": "10027242",
+     "reviews": 13,
+     "rating": 5,
+     "price": "$126.00"
+    },
+    {
+     "rank": 501,
+     "brand": "Saucony",
+     "name": "Women's Kinvara 14",
+     "productId": "9824755",
+     "reviews": 207,
+     "rating": 4,
+     "price": "$78.00"
+    },
+    {
+     "rank": 502,
+     "brand": "ASICS",
+     "name": "Novablast 5 TR",
+     "productId": "10023997",
+     "reviews": 8,
+     "rating": 4,
+     "price": "$129.95"
+    }
+   ]
+  }
+ }
+}

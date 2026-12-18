@@ -29,11 +29,11 @@ export default async function ShoeIndexPage({
             Every road shoe. <span className="hi">{shoes.length}</span> of them.
           </h1>
           <p className="page-hero-sub">
-            Sorted by{" "}
+            Most popular first, measured by{" "}
             <Link className="text-link" href="/methodology#popularity">
-              our popularity score
+              what runners buy and search for
             </Link>
-            , an estimate. Search, tap a filter, or let the{" "}
+            . Search, tap a filter, or let the{" "}
             <Link className="text-link" href="/tools/shoe-selector">
               Shoe Finder
             </Link>{" "}

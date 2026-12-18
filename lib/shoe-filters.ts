@@ -40,7 +40,7 @@ export const SUPPORTS = [
 export const PRICES = [120, 160, 200];
 
 export const SORTS = [
-  { id: "popular", label: "Popularity score" },
+  { id: "popular", label: "Most popular" },
   { id: "newest", label: "Newest" },
   { id: "price", label: "Price: low to high" },
   { id: "weight", label: "Lightest" }

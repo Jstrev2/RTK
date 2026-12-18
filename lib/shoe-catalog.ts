@@ -104,7 +104,7 @@ export const loadShoeCards = unstable_cache(async (): Promise<ShoeCard[]> => {
     .limit(2000);
   if (error) throw new Error(`Failed to load shoes: ${error.message}`);
   return markSuperseded(((data ?? []) as Row[]).map(toShoeCard));
-}, ["shoe-cards-v5"], { revalidate: 1800, tags: ["shoes"] });
+}, ["shoe-cards-v6"], { revalidate: 1800, tags: ["shoes"] });
 
 /** Model name without the brand in front ("Ghost 18" for "Brooks Ghost 18"). */
 export const modelName = (shoe: { name: string; brand: string }) =>

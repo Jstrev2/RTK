@@ -152,10 +152,11 @@ export default async function HomePage() {
       <section className="container home-block">
         <div className="section-head">
           <div>
-            <span className="eyebrow">Our popularity ranking</span>
-            <h2>The shoes everyone's running in</h2>
+            <span className="eyebrow">Popularity ranking</span>
+            <h2>The shoes runners buy most</h2>
             <p className="section-note">
-              Ranked by our own popularity score, an estimate we set for each shoe. It isn&apos;t sales data.{" "}
+              Ranked by where each shoe sits in Zappos&apos; and Running Warehouse&apos;s best-seller rankings, its
+              reviews and how often it&apos;s searched for, measured December 2026.{" "}
               <Link href="/methodology#popularity">How we rank</Link>
             </p>
           </div>

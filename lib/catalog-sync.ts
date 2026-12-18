@@ -68,6 +68,13 @@ export type CatalogSyncResult = {
   updated: string[];
   reactivated: string[];
   deactivated: string[];
+  /**
+   * Rows where only the popularity score changed (POPULARITY.md). Written
+   * without touching updated_at: the shoe's own page says the same thing, so
+   * the sitemap shouldn't claim it changed. Lists that sort by it still need
+   * a refresh.
+   */
+  reranked: string[];
 };
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
@@ -102,7 +109,8 @@ export async function syncShoeCatalog(
     added: [],
     updated: [],
     reactivated: [],
-    deactivated: []
+    deactivated: [],
+    reranked: []
   };
   const fail = (error: string) => ({ ...result, error });
 
@@ -138,13 +146,19 @@ export async function syncShoeCatalog(
   result.activeBefore = dbRows.filter((row) => row.is_active).length;
 
   const toWrite: Row[] = [];
+  const toRerank: Row[] = [];
   for (const row of file) {
     const key = row.item_key as string;
     const existing = db.get(key);
-    const changed = !existing || CATALOG_FIELDS.some((field) => !same(row[field], existing[field]));
+    const differs = existing ? CATALOG_FIELDS.filter((field) => !same(row[field], existing[field])) : [];
+    if (existing && existing.is_active && differs.length === 1 && differs[0] === "popularity") {
+      result.reranked.push(key);
+      toRerank.push({ item_key: key, popularity: row.popularity ?? 0 });
+      continue;
+    }
     if (!existing) result.added.push(key);
     else if (!existing.is_active) result.reactivated.push(key);
-    else if (changed) result.updated.push(key);
+    else if (differs.length) result.updated.push(key);
     else continue;
 
     const write: Row = { item_key: key, is_active: true, updated_at: new Date().toISOString() };
@@ -169,6 +183,16 @@ export async function syncShoeCatalog(
       .from("shoe_models")
       .upsert(toWrite.slice(i, i + 100), { onConflict: "item_key" });
     if (upsertError) return fail(`upsert failed: ${upsertError.message}`);
+  }
+  // One update per distinct score: popularity only, updated_at untouched.
+  const byScore = new Map<number, string[]>();
+  for (const row of toRerank) {
+    const score = Number(row.popularity);
+    byScore.set(score, [...(byScore.get(score) ?? []), row.item_key as string]);
+  }
+  for (const [score, keys] of byScore) {
+    const { error: rerankError } = await supabase.from("shoe_models").update({ popularity: score }).in("item_key", keys);
+    if (rerankError) return fail(`popularity update failed: ${rerankError.message}`);
   }
   if (result.deactivated.length) {
     const { error: deactivateError } = await supabase

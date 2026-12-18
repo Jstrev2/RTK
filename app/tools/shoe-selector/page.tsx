@@ -33,7 +33,8 @@ export default async function ShoeFinderPage({
           <span className="eyebrow">Shoe Finder</span>
           <h1>Running shoe finder</h1>
           <p className="page-hero-sub">
-            Choose your run, feel and fit. Get up to three matches from {shoes.length} road shoes, within the budget you set.{" "}
+            Choose your run, feel and fit. Get up to three matches from {shoes.length} road shoes, the ones runners buy most
+            first, within the budget you set.{" "}
             <Link className="text-link" href="/shoes">
               See every shoe
             </Link>
@@ -47,9 +48,15 @@ export default async function ShoeFinderPage({
           <summary>How this works</summary>
           <p>
             Your answers filter the shoe database by run type, cushion, support, toe box and price. The rest are ranked by{" "}
-            <Link className="text-link" href="/methodology#popularity">our popularity score</Link>, an estimate and not sales
-            data, with newer versions first. We show one version per model. If you ask for support, true stability shoes
-            come before neutral shoes that are only steadier than most.
+            <Link className="text-link" href="/methodology#popularity">popularity</Link>: where each shoe sits in Zappos&apos;
+            and Running Warehouse&apos;s best-seller rankings, its Zappos reviews and how often it is searched for. We show
+            one version per model, and an older version loses 15 points, so the current one usually leads.
+          </p>
+          <p>
+            A few answers come before popularity. For race day or speed work, shoes made first for that run come first. If
+            you ask for support, true stability shoes come before neutral shoes that are only steadier than most. With no
+            support needs, full stability shoes come last. Ask for fast, and shoes made for speed work or racing, or 8.5 oz
+            and under, come first.
           </p>
           <p>
             More room includes roomy toe boxes and models with a separate Wide version. When the result says Wide,

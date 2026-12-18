@@ -4,8 +4,9 @@ import { versionFamily } from "./shoe-utils";
 
 /**
  * The Shoe Finder's three taps (and an optional budget) turned into a pool of
- * shoes, the same pool the grid shows for "see all matches", ranked so the
- * top three are popular, fit the feel asked for, and are different models.
+ * shoes, the same pool the grid shows for "see all matches", ranked by
+ * popularity so the top three are the most bought and searched shoes that fit
+ * the answers, and are different models.
  */
 
 export type FinderAnswers = {
@@ -61,22 +62,32 @@ export function finderFilters(answers: FinderAnswers): GridFilters {
 /** "Ghost 18" and "Ghost 17" are one family; only the best of them is picked. */
 const family = versionFamily;
 
-function score(shoe: ShoeCard, answers: FinderAnswers) {
-  let total = rankPopularity(shoe) * 0.6;
-  if (answers.run && shoe.uses[0] === answers.run) total += 10;
-  if (answers.feel === "fast") {
-    if (shoe.cushion !== "maximum" || shoe.uses.includes("race_day")) total += 12;
-    if (shoe.weight) total += Math.min(12, Math.max(0, 11 - shoe.weight) * 2.5);
-  }
-  if (answers.feel === "soft" && shoe.stack) total += Math.min(10, Math.max(0, shoe.stack - 34));
-  if ((answers.feet === "none" || !answers.feet) && shoe.support === "neutral") total += 6;
-  // Asked for support, a true stability shoe goes ahead of a neutral shoe
-  // that is only steadier than most, however popular that one is.
-  if (answers.feet === "support" && (shoe.support === "moderate" || shoe.support === "motion_control")) total += 14;
-  // Newer versions edge out older ones at equal popularity.
-  if (shoe.released) total += Math.min(6, Math.max(0, Number(shoe.released.slice(0, 4)) - 2022) * 1.5);
-  return total;
+/**
+ * Which group a shoe falls in for these answers; lower goes first. Inside a
+ * group the order is popularity (POPULARITY.md). Each step is one the page
+ * states: for race day or speed work, shoes made first for that run; asked
+ * for support, true stability shoes before ones only steadier than most; no
+ * support needs, full stability shoes last; asked for fast, shoes made for
+ * speed work or racing, or 8.5 oz and under, first.
+ */
+export const FAST_OZ = 8.5;
+// Runs where a shoe made for something else is a stand-in at best.
+const SPECIALIST_RUNS = new Set(["race_day", "speed_work"]);
+const builtForSpeed = (shoe: ShoeCard) =>
+  shoe.uses.includes("speed_work") || shoe.uses.includes("race_day") || (shoe.weight !== null && shoe.weight > 0 && shoe.weight <= FAST_OZ);
+
+function answerTier(shoe: ShoeCard, answers: FinderAnswers) {
+  const trueStability = shoe.support === "moderate" || shoe.support === "motion_control";
+  let tier = 0;
+  if (SPECIALIST_RUNS.has(answers.run) && shoe.uses[0] !== answers.run) tier += 4;
+  if (answers.feet === "support" && !trueStability) tier += 2;
+  if ((answers.feet === "none" || !answers.feet) && trueStability) tier += 2;
+  if (answers.feel === "fast" && !builtForSpeed(shoe)) tier += 1;
+  return tier;
 }
+
+const byPopularity = (a: ShoeCard, b: ShoeCard) =>
+  rankPopularity(b) - rankPopularity(a) || (b.released ?? "").localeCompare(a.released ?? "") || a.id.localeCompare(b.id);
 
 function reasonFor(shoe: ShoeCard, answers: FinderAnswers): string {
   const ride =
@@ -95,7 +106,7 @@ function topPicks(pool: ShoeCard[], answers: FinderAnswers): FinderPick[] {
   // for soft, a balanced shoe goes ahead of a firm one however popular.
   const want = FEEL_CUSHION[answers.feel];
   const feelGap = (shoe: ShoeCard) => (!want || shoe.cushion === want ? 0 : want === "moderate" || shoe.cushion === "moderate" ? 1 : 2);
-  const ranked = [...pool].sort((a, b) => feelGap(a) - feelGap(b) || score(b, answers) - score(a, answers));
+  const ranked = [...pool].sort((a, b) => feelGap(a) - feelGap(b) || answerTier(a, answers) - answerTier(b, answers) || byPopularity(a, b));
   const seen = new Set<string>();
   const top: ShoeCard[] = [];
   for (const shoe of ranked) {
