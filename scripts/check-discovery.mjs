@@ -39,7 +39,17 @@ const paths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, value]) => {
 const known = new Set(paths);
 assert.equal(known.size, paths.length, "Duplicate sitemap URL");
 const previous = (await readFile(new URL("../content/site-paths.txt", import.meta.url), "utf8")).trim().split(/\r?\n/);
-assert.deepEqual(previous.filter((p) => !known.has(p)), [], "Review any dropped URLs");
+// A URL that leaves the sitemap must still land somewhere: a redirect to a live page, never an error.
+const dropped = previous.filter((p) => !known.has(p));
+const deadDrops = [];
+for (const path of dropped) {
+  const res = await fetch(new URL(path, origin), { redirect: "manual", headers: checkHeaders, signal: AbortSignal.timeout(60000) });
+  const target = res.headers.get("location") ? new URL(res.headers.get("location"), origin) : null;
+  const landed = target && (known.has(target.pathname) || (await fetch(target, { headers: checkHeaders, signal: AbortSignal.timeout(60000) })).status === 200);
+  if (res.status !== 200 && !(res.status >= 300 && res.status < 400 && landed)) deadDrops.push(path + " returned " + res.status);
+}
+if (dropped.length) console.log("  · " + dropped.length + " URLs left the sitemap since content/site-paths.txt; " + (dropped.length - deadDrops.length) + " redirect to live pages");
+assert.deepEqual(deadDrops, [], "URLs that left the sitemap now return errors");
 const links = new Map();
 const inbound = new Map(paths.map((p) => [p, 0]));
 const unlisted = new Set();

@@ -13,7 +13,7 @@ registerHooks({
     return next(specifier === "./reach" ? "./reach.ts" : specifier, context);
   }
 });
-const { buildPlaylist, stepsFor, CADENCE_MIN, CADENCE_MAX, unpackSong } = await import("../lib/music/shared.ts");
+const { buildPlaylist, CADENCE_MIN, CADENCE_MAX, unpackSong } = await import("../lib/music/shared.ts");
 const { parse } = createRequire(import.meta.url)("next/dist/compiled/node-html-parser");
 
 const origin = process.argv[2] ?? "https://runnertoolkit.com";
@@ -147,8 +147,9 @@ if (lib.status !== 200 || library.length < 1000) fail("Music", `library API retu
 const thinBpm = [], badBpmPage = [], thinPlaylist = [];
 const bpms = Array.from({ length: CADENCE_MAX - CADENCE_MIN + 1 }, (_, i) => CADENCE_MIN + i);
 for (const bpm of bpms) {
-  const exact = library.filter((s) => stepsFor(s.b)?.steps === bpm).length;
-  if (library.length && exact < 5) thinBpm.push(`${bpm} (${exact})`);
+  // The /music/bpm pages' rule (lib/content/music.ts songsForBpm): the beat, or a half-time beat within a step.
+  const onBeat = library.filter((s) => s.b === bpm || Math.abs(s.b * 2 - bpm) <= 1).length;
+  if (library.length && onBeat < 10) thinBpm.push(`${bpm} (${onBeat})`);
   if (library.length) {
     const phases = buildPlaylist(library, { steps: bpm, energy: 2, minutes: 45, genres: [], runType: "easy", seed: 1 });
     const tracks = phases.flatMap((p) => p.tracks);
@@ -160,7 +161,7 @@ await pool(bpms, 4, async (bpm) => {
   const songs = (page.text.match(/aria-label="Play a preview of /g) ?? []).length;
   if (page.status !== 200 || songs < 10) badBpmPage.push(`/music/bpm/${bpm} (${page.status}, ${songs} songs)`);
 });
-report(thinBpm, "Music", "BPMs with fewer than 5 songs in the library", `library: ${library.length} songs, at least 5 at every BPM from ${CADENCE_MIN} to ${CADENCE_MAX}`);
+report(thinBpm, "Music", "BPMs with fewer than 10 songs in the library", `library: ${library.length} songs, at least 10 on the beat at every BPM from ${CADENCE_MIN} to ${CADENCE_MAX}`);
 report(thinPlaylist, "Music", "cadences where the Music Finder builds a short playlist", `Music Finder builds a 45-minute playlist at every cadence from ${CADENCE_MIN} to ${CADENCE_MAX}`);
 report(badBpmPage, "Music", "BPM pages with problems", `/music/bpm/${CADENCE_MIN} to /music/bpm/${CADENCE_MAX} all list songs`);
 
