@@ -87,7 +87,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] nike-vomero-18-vs-vomero-plus: Nike Vomero 18 vs Vomero Plus | shoes | what the extra $30 buys in our data; link /shoes/compare/nike-vomero-18-vs-nike-vomero-plus | 4,250/mo across wordings
 - [x] hoka-bondi-vs-clifton: Hoka Bondi vs Clifton | shoes | max cushion against the daily trainer: weight, stack, price; link the compare page | 3,800/mo across wordings
 - [x] brooks-ghost-vs-glycerin: Brooks Ghost vs Glycerin | shoes | what the step up in price and cushion buys; link the compare page | 2,900/mo
-- [ ] Brooks Adrenaline vs Glycerin | shoes | the stability trainer against the neutral max cushion shoe | 1,600/mo
+- [x] brooks-adrenaline-vs-glycerin: Brooks Adrenaline vs Glycerin | shoes | the stability trainer against the neutral max cushion shoe | 1,600/mo
 - [ ] New Balance 880 vs 1080 | shoes | daily trainer against the softer, pricier one | 1,360/mo across wordings
 - [ ] Brooks Ghost vs Adrenaline | shoes | the neutral and stability versions of one shoe: what the guide rails change | 1,300/mo
 - [ ] Hoka Clifton vs Arahi | shoes | neutral against stability with the same feel | 1,250/mo across wordings
@@ -132,11 +132,13 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] how-to-build-a-running-playlist-with-the-music-finder: How to build a running playlist with the Music Finder | music, beginners | pace in, songs out, step by step | 30/mo
 - [x] running-cadence-by-pace-chart (variation of the cadence and half-time guides, no confirmed source, skipped): Why your watch cadence doesn't match the song BPM | music, gear | strides vs steps and half-time songs | 20/mo
 - [x] finish-kick-songs-last-mile: Finish kick songs: what to play for the last mile | music, race-day | energy over BPM and when to start the kick | under 10/mo
-- [ ] Warm-up playlist: how long and how slow | music, training | ten minutes, rising BPM | under 10/mo
+- [x] warm-up-playlist-how-long-and-how-slow: Warm-up playlist: how long and how slow | music, training | ten minutes, rising BPM | under 10/mo
 - [ ] Running playlist length: how many songs for a 5K, 10K and half marathon | music, race-day | pace, distance and song length | under 10/mo
 - [ ] Songs about running | music | titles that mention running, sorted by tempo so each fits a pace; link the Music Finder | 2,900/mo
 - [ ] 140 BPM songs: what pace they suit | music, training | 140 BPM as a cadence or as a half-time 70 beat; which runners it fits | 1,300/mo
 - [ ] 130 BPM songs for running | music | warm-up and walk-run tempo, or half-time 65 | 1,000/mo
+- [ ] 110 BPM songs: when they fit a run | music, beginners | walk-to-jog tempo, or half-time 55 for slow jogs; link /music/bpm pages where they exist | 2,900/mo
+- [ ] 100 BPM songs for walk breaks and cool-downs | music, training | slow tempos for walking, cool-down jogs and recovery | 1,000/mo
 
 ## Fuel
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans
