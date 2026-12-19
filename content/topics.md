@@ -137,6 +137,8 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] Songs about running | music | titles that mention running, sorted by tempo so each fits a pace; link the Music Finder | 2,900/mo
 - [ ] 140 BPM songs: what pace they suit | music, training | 140 BPM as a cadence or as a half-time 70 beat; which runners it fits | 1,300/mo
 - [ ] 130 BPM songs for running | music | warm-up and walk-run tempo, or half-time 65 | 1,000/mo
+- [ ] 110 BPM songs: when they fit a run | music, beginners | walk-to-jog tempo, or half-time 55 for slow jogs; link /music/bpm pages where they exist | 2,900/mo
+- [ ] 100 BPM songs for walk breaks and cool-downs | music, training | slow tempos for walking, cool-down jogs and recovery | 1,000/mo
 
 ## Fuel
 - [x] how-many-gels-for-a-marathon: How many gels for a marathon? The math by finish time | fueling, race-day | carbs per hour times hours; link fuel plans
