@@ -212,11 +212,13 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] cheapest-gels-per-25-grams-of-carbs: Cheapest gels per 25 g of carbs | fueling | price per packet and carbs from our gel data; link /fuel/best/cheapest-gels | 50/mo
 - [x] how-to-carry-gels-while-running: How to carry gels while running | fueling, gear | belts, shorts pockets and vest flasks; link the gel table for packet sizes | 700/mo
 - [x] what-to-drink-during-a-half-marathon: What to drink during a half marathon | fueling, race-day | water, drink mix or both, with carbs per bottle from our drink-mix data | 600/mo
-- [ ] How long does a gel take to work | fueling | absorption time from named studies and what that means for timing; link the gel timing guide | 450/mo
-- [ ] Do energy gels expire | fueling | what the date on the packet means and when to throw one out | 300/mo
+- [x] how-long-before-a-run-to-take-a-gel (variation of covered guide, skipped): How long does a gel take to work | fueling | absorption time from named studies and what that means for timing; link the gel timing guide | 450/mo
+- [x] do-energy-gels-expire: Do energy gels expire | fueling | what the date on the packet means and when to throw one out | 300/mo
 - [ ] Real food vs gels on a long run | fueling, nutrition | carbs per serving of bananas, dates and bagels against our gel data | 250/mo
 - [ ] How many carbs do you need on a run under two hours | fueling | 30 to 60 g an hour by duration, named research only; link the carbs-per-hour guide | 
 - [ ] Gel flavors: how to pick one you can stomach late in a race | fueling | flavor and concentration from our gel data; no taste claims beyond the label | 
+- [ ] How many gels for a 20-mile long run | fueling, training | carbs per gel from our gel data against run time at 9:00 to 12:00 pace; link the marathon and half marathon gel guides | 
+- [ ] Should you keep gels in the fridge or freezer | fueling | storage temperatures from maker guidance, what cold does to texture; link the gel expiry guide | 
 
 
 ## Training and race day
@@ -224,7 +226,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] how-many-miles-is-a-5k: How many miles is a 5K, and how long it takes to run one | beginners, race-day | 3.1 miles; finish times by pace from /pace-chart/5k | 137,400/mo (135,000 plus 2,400 for "how long does it take to run a 5k")
 - [x] how-to-start-running: How to start running | beginners, training | the first two weeks, run-walk, how often, the shoes question; link the Shoe Finder | 74,000/mo
 - [x] how-many-miles-is-a-10k: How many miles is a 10K, and how long it takes | beginners, race-day | 6.2 miles; finish times by pace from /pace-chart/10k | 50,400/mo across wordings
-- [ ] Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions | 27,100/mo for "couch to 5k plan"
+- [x] couch-to-5k-the-first-eight-weeks: Couch to 5K: what the first eight weeks really look like | training, beginners | run-walk progressions | 27,100/mo for "couch to 5k plan"
 - [ ] Average mile time, and what counts as a good one | beginners, training | from named sources; by age, sex and fitness; answers "is a 10 minute mile good" too | 23,700/mo across wordings (average mile time 9,900, average time to run a mile 6,600, average mile time for men 2,900, good mile time 3,800)
 - [x] boston-qualifying-times-and-the-pace-each-one-takes: Boston qualifying times and the pace each one takes | race-day | the BAA standards by age from the BAA's own page, and the per-mile pace for each; link the marathon goal pages such as /pace-chart/marathon/3-30 | 22,200/mo for "boston marathon qualifying times"
 - [ ] Average race times: 5K, 10K, half marathon and marathon | race-day, beginners | from named race-result studies only; by age and sex where the source gives it | 20,900/mo across distances
