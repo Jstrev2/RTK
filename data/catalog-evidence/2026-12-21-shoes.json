@@ -1,0 +1,17 @@
+{
+  "note": "Road shoes added on December 21, 2026 from the retail-snapshot of December 18, 2026 (Runner's Plus and Holabird Sports). Price is Mizuno's US list price; offset, stack and weights come from the Holabird product spec table; release_date is the first of the month the first retailer listing appeared (retailer pages show a January 30, 2026 release; no brand date found).",
+  "shoes": {
+    "mizuno-wave-prophecy-15": {
+      "evidence": "https://www.holabirdsports.com/products/mizuno-wave-prophecy-15-mens-reflecting-pond-black-glass",
+      "price_source": "https://usa.mizuno.com/running-wave-prophecy-15-unisex",
+      "listed": "2026-01-30",
+      "offset_mm": 12,
+      "stack": 42,
+      "weight_oz": {
+        "men": 13.2,
+        "women": 11.3
+      },
+      "carried_over": "none"
+    }
+  }
+}

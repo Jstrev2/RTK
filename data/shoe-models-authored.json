@@ -8868,6 +8868,48 @@
     "product_url": null
   },
   {
+    "item_key": "mizuno-wave-prophecy-15",
+    "name": "Mizuno Wave Prophecy 15",
+    "brand": "Mizuno",
+    "price": 300,
+    "usage_types": [
+      "daily_trainer",
+      "long_run"
+    ],
+    "foot_strike": [
+      "heel",
+      "midfoot"
+    ],
+    "cadence": [
+      "low",
+      "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "motion_control",
+    "surfaces": [
+      "road"
+    ],
+    "weight_range": "heavyweight",
+    "stack": 42,
+    "drop": 12,
+    "weight_mens": 13.2,
+    "weight_womens": 11.3,
+    "description": "The Prophecy 15 is the first full redesign of Mizuno's most structured shoe in five years, with the fifth-generation Infinity Wave plate, a 42 mm heel and a 12 mm drop. It weighs 13.2 oz in men's size 9 and costs $300. It suits heavier runners and overpronators who want stability above all.",
+    "pros": [
+      "Very stable platform",
+      "Deep heel cushioning"
+    ],
+    "cons": [
+      "13.2 oz is heavy",
+      "$300 price"
+    ],
+    "popularity": 1,
+    "release_year": 2026,
+    "release_date": "2026-01-01",
+    "product_url": null
+  },
+  {
     "item_key": "mizuno-wave-prophecy-16",
     "name": "Mizuno Wave Prophecy 16",
     "brand": "Mizuno",
