@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18",
+ "built": "2026-12-21",
  "method": "POPULARITY.md",
  "weights": {
   "zappos": 0.25,
@@ -1350,7 +1350,7 @@
    "item_key": "nike-run-swift-3",
    "name": "Nike Run Swift 3",
    "popularity": 52,
-   "previous": 40,
+   "previous": 52,
    "zappos": {
     "menRank": 20,
     "womenRank": 57,
@@ -1640,7 +1640,7 @@
    "item_key": "new-balance-fresh-foam-arishi-v4",
    "name": "New Balance Fresh Foam Arishi v4",
    "popularity": 49,
-   "previous": 66,
+   "previous": 49,
    "zappos": {
     "menRank": 34,
     "womenRank": 29,
@@ -2397,7 +2397,7 @@
    "item_key": "asics-versablast-4",
    "name": "ASICS Versablast 4",
    "popularity": 40,
-   "previous": 49,
+   "previous": 40,
    "zappos": {
     "menRank": 111,
     "womenRank": 368,
@@ -3259,7 +3259,7 @@
    "item_key": "brooks-anthem-8",
    "name": "Brooks Anthem 8",
    "popularity": 35,
-   "previous": 45,
+   "previous": 35,
    "zappos": {
     "menRank": 53,
     "womenRank": 53,
@@ -3963,7 +3963,7 @@
    "item_key": "brooks-trace-4",
    "name": "Brooks Trace 4",
    "popularity": 32,
-   "previous": 22,
+   "previous": 32,
    "zappos": {
     "menRank": null,
     "womenRank": 321,
@@ -4230,7 +4230,7 @@
    "item_key": "new-balance-fresh-foam-x-kaiha-road-v2",
    "name": "New Balance Fresh Foam X Kaiha Road v2",
    "popularity": 29,
-   "previous": 43,
+   "previous": 29,
    "zappos": {
     "menRank": 57,
     "womenRank": 52,
@@ -4359,7 +4359,7 @@
    "item_key": "saucony-cohesion-19",
    "name": "Saucony Cohesion 19",
    "popularity": 29,
-   "previous": 25,
+   "previous": 29,
    "zappos": {
     "menRank": 113,
     "womenRank": 147,
@@ -6572,7 +6572,7 @@
    "item_key": "adidas-response-2",
    "name": "Adidas Response 2",
    "popularity": 16,
-   "previous": 12,
+   "previous": 16,
    "zappos": {
     "menRank": 217,
     "womenRank": 296,
@@ -7337,7 +7337,7 @@
    "item_key": "nike-flex-experience-run-12",
    "name": "Nike Flex Experience Run 12",
    "popularity": 13,
-   "previous": 10,
+   "previous": 13,
    "zappos": null,
    "runningWarehouse": null,
    "searches": {
@@ -7502,7 +7502,7 @@
    "item_key": "mizuno-wave-creation-25-ssw",
    "name": "Mizuno Wave Creation 25 SSW",
    "popularity": 12,
-   "previous": 14,
+   "previous": 12,
    "zappos": {
     "menRank": 359,
     "womenRank": 353,
@@ -8466,7 +8466,7 @@
    "item_key": "nike-run-defy",
    "name": "Nike Run Defy",
    "popularity": 6,
-   "previous": 15,
+   "previous": 6,
    "zappos": null,
    "runningWarehouse": null,
    "searches": {
@@ -9324,6 +9324,29 @@
    }
   },
   {
+   "item_key": "mizuno-wave-prophecy-15",
+   "name": "Mizuno Wave Prophecy 15",
+   "popularity": 1,
+   "previous": 0,
+   "zappos": {
+    "menRank": 410,
+    "womenRank": 422,
+    "reviews": 0,
+    "listings": [
+     "men #410 \"Mizuno Wave Prophecy 15\" (0 reviews, id 10027248)",
+     "women #422 \"Mizuno Wave Prophecy 15\" (0 reviews, id 10027244)"
+    ]
+   },
+   "runningWarehouse": null,
+   "searches": null,
+   "scores": {
+    "zappos": 4.4,
+    "runningWarehouse": 0,
+    "search": 0,
+    "reviews": 0
+   }
+  },
+  {
    "item_key": "mizuno-wave-rebellion-flash-2",
    "name": "Mizuno Wave Rebellion Flash 2",
    "popularity": 1,
@@ -9442,7 +9465,7 @@
    "item_key": "adidas-galaxy-8",
    "name": "Adidas Galaxy 8",
    "popularity": 0,
-   "previous": 10,
+   "previous": 0,
    "zappos": null,
    "runningWarehouse": null,
    "searches": null,
@@ -9517,7 +9540,7 @@
    "item_key": "adidas-zenboost",
    "name": "Adidas Zenboost",
    "popularity": 0,
-   "previous": 20,
+   "previous": 0,
    "zappos": null,
    "runningWarehouse": null,
    "searches": null,
@@ -9901,7 +9924,7 @@
    "item_key": "nike-quest-7",
    "name": "Nike Quest 7",
    "popularity": 0,
-   "previous": 30,
+   "previous": 0,
    "zappos": null,
    "runningWarehouse": null,
    "searches": null,
@@ -9979,7 +10002,7 @@
    "item_key": "on-cloudspark",
    "name": "On Cloudspark",
    "popularity": 0,
-   "previous": 5,
+   "previous": 0,
    "zappos": null,
    "runningWarehouse": null,
    "searches": null,
