@@ -66,12 +66,19 @@ for (const answers of FINDER) {
   const label = `${answers.run} / ${answers.feel} / ${answers.feet} / ${answers.budget}`;
   await run("Shoe Finder", async () => {
     await open("/tools/shoe-selector");
+    // Match the button's label exactly: "Soft" is also in the Easy days hint, "Fast" in Fast workouts.
+    // A tap that lands before the page hydrates does nothing, so tap until the button reads as pressed.
     for (const text of [answers.run, answers.feel, answers.feet]) {
-      await page.locator(".finder-tap", { hasText: text }).first().click();
+      const tap = page.locator(".finder-tap", { has: page.locator("strong", { hasText: new RegExp(`^${text}$`) }) }).first();
+      for (let i = 0; i < 20 && (await tap.getAttribute("aria-pressed")) !== "true"; i++) {
+        await tap.click();
+        await page.waitForTimeout(250);
+      }
+      if ((await tap.getAttribute("aria-pressed")) !== "true") throw new Error(`${label}: "${text}" never took`);
     }
     await page.locator(".chips .chip", { hasText: answers.budget }).first().click();
     const picks = page.locator(".finder-results .bib-grid a[href^='/shoes/']");
-    await picks.first().waitFor();
+    await picks.first().waitFor().catch(() => { throw new Error(`${label}: no picks appeared (${page.url()})`); });
     const ids = [...new Set((await picks.evaluateAll((as) => as.map((a) => a.getAttribute("href")))).map((h) => h.split("/")[2]))];
     if (ids.length < 1 || ids.length > 3) throw new Error(`${label}: ${ids.length} picks`);
     for (const id of ids) {
@@ -87,7 +94,7 @@ for (const answers of FINDER) {
     await picks.first().click();
     await page.waitForURL(/\/shoes\/[a-z0-9-]+$/);
     const photo = page.locator("img[alt$='running shoe, side view']").first();
-    await photo.waitFor();
+    await photo.waitFor().catch(() => { throw new Error(`${label}: no shoe photo on ${page.url()}`); });
     await page.waitForFunction((img) => img.complete && img.naturalWidth > 0, await photo.elementHandle());
     ok(`Shoe Finder ${label} → ${ids.join(", ")}; ${ids[0]} page shows its photo`);
   });
@@ -140,7 +147,11 @@ await run("Pace bands", async () => {
   await page.locator("select#race").selectOption("half-marathon");
   await page.locator("input#time").fill("2:00:00");
   const rows = page.locator(".results-table tbody tr");
-  await page.waitForFunction(() => document.querySelectorAll(".results-table tbody tr").length >= 13);
+  // The default 1:55:00 table is already on the page: wait for the 2:00:00 one.
+  await page.waitForFunction(() => {
+    const rows = document.querySelectorAll(".results-table tbody tr");
+    return rows.length >= 13 && rows[rows.length - 1].querySelectorAll("td")[2]?.innerText.trim() === "2:00:00";
+  }, null, { timeout: 15000 }).catch(() => {});
   const last = await rows.last().locator("td").allInnerTexts();
   const count = await rows.count();
   if (!/^Finish/.test(last[0]) || last[2] !== "2:00:00") throw new Error(`last split row reads ${last.join(" | ")}`);
@@ -151,8 +162,13 @@ await run("Pace bands", async () => {
 await run("Clothing", async () => {
   await open("/tools/attire-guide");
   const outfit = async (degrees) => {
-    await page.locator("input[type='range'][aria-label='Temperature']").fill(String(degrees));
-    await page.waitForFunction((d) => document.body.innerText.includes(`${d}°F`), degrees);
+    // A change that lands before the page hydrates is lost, so set it again until the page shows it.
+    let shown = false;
+    for (let i = 0; i < 10 && !shown; i++) {
+      await page.locator("input[type='range'][aria-label='Temperature']").fill(String(degrees));
+      shown = await page.waitForFunction((d) => document.body.innerText.includes(`${d}°F`), degrees, { timeout: 2000 }).then(() => true, () => false);
+    }
+    if (!shown) throw new Error(`the page never showed ${degrees}°F`);
     return page.locator("dl dd").allInnerTexts();
   };
   const cold = await outfit(25), hot = await outfit(85);
