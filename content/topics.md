@@ -219,6 +219,9 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] gel-flavors-how-to-pick-one-for-race-day: Gel flavors: how to pick one you can stomach late in a race | fueling | flavor and concentration from our gel data; no taste claims beyond the label | 
 - [ ] How many gels for a 20-mile long run | fueling, training | carbs per gel from our gel data against run time at 9:00 to 12:00 pace; link the marathon and half marathon gel guides | 
 - [ ] Should you keep gels in the fridge or freezer | fueling | storage temperatures from maker guidance, what cold does to texture; link the gel expiry guide | 
+- [ ] How to fuel a 10-mile race | fueling, race-day | carbs per hour by finish time and the gel count from our gel data; link the pace chart and the half marathon gel guide | 
+- [ ] How much sodium your gels supply per hour on a long run | fueling | mg of sodium per hour at 2 to 4 gels an hour from our gel data; link the sodium gel pages and the electrolytes guide | 
+- [ ] Gels with the best carbs per gram of packet weight | fueling, gear | grams of carbs per 10 g carried, from our gel data; link the carry-gels guide | 
 
 
 ## Training and race day
