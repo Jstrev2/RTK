@@ -214,11 +214,14 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] what-to-drink-during-a-half-marathon: What to drink during a half marathon | fueling, race-day | water, drink mix or both, with carbs per bottle from our drink-mix data | 600/mo
 - [x] how-long-before-a-run-to-take-a-gel (variation of covered guide, skipped): How long does a gel take to work | fueling | absorption time from named studies and what that means for timing; link the gel timing guide | 450/mo
 - [x] do-energy-gels-expire: Do energy gels expire | fueling | what the date on the packet means and when to throw one out | 300/mo
-- [ ] Real food vs gels on a long run | fueling, nutrition | carbs per serving of bananas, dates and bagels against our gel data | 250/mo
+- [x] real-food-vs-gels-on-long-runs (already covered, skipped): Real food vs gels on a long run | fueling, nutrition | carbs per serving of bananas, dates and bagels against our gel data | 250/mo
 - [ ] How many carbs do you need on a run under two hours | fueling | 30 to 60 g an hour by duration, named research only; link the carbs-per-hour guide | 
-- [ ] Gel flavors: how to pick one you can stomach late in a race | fueling | flavor and concentration from our gel data; no taste claims beyond the label | 
+- [x] gel-flavors-how-to-pick-one-for-race-day: Gel flavors: how to pick one you can stomach late in a race | fueling | flavor and concentration from our gel data; no taste claims beyond the label | 
 - [ ] How many gels for a 20-mile long run | fueling, training | carbs per gel from our gel data against run time at 9:00 to 12:00 pace; link the marathon and half marathon gel guides | 
 - [ ] Should you keep gels in the fridge or freezer | fueling | storage temperatures from maker guidance, what cold does to texture; link the gel expiry guide | 
+- [ ] How to fuel a 10-mile race | fueling, race-day | carbs per hour by finish time and the gel count from our gel data; link the pace chart and the half marathon gel guide | 
+- [ ] How much sodium your gels supply per hour on a long run | fueling | mg of sodium per hour at 2 to 4 gels an hour from our gel data; link the sodium gel pages and the electrolytes guide | 
+- [ ] Gels with the best carbs per gram of packet weight | fueling, gear | grams of carbs per 10 g carried, from our gel data; link the carry-gels guide | 
 
 
 ## Training and race day
@@ -239,7 +242,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [ ] How to breathe while running | training, beginners | nose or mouth, rhythm, side stitches | 5,400/mo
 - [ ] How to run your first half marathon | training, beginners | 12 weeks, long run build, gear checklist | 3,600/mo for "half marathon training plan for beginners"
 - [ ] Marathon training for beginners: the weeks and the long runs | training, beginners | 16 to 20 weeks, weekly miles, the longest run; link the weekly-miles guide | 3,600/mo
-- [ ] How many laps around a track is a mile | beginners, training | four laps of lane 1 is 1,600 m, about 9 m short of a mile; outer lanes run longer | 3,200/mo across wordings
+- [x] how-many-laps-is-a-mile-on-a-track: How many laps around a track is a mile | beginners, training | four laps of lane 1 is 1,600 m, about 9 m short of a mile; outer lanes run longer | 3,200/mo across wordings
 - [ ] Running form: what to change and what to leave alone | training | cadence, posture, foot strike: what the research supports | 2,900/mo
 - [ ] Running warm-up: what to do in ten minutes | training | easy running, drills, strides before fast days | 2,510/mo across wordings
 - [ ] Running in the cold: layers and what to skip | gear | the 20-degree rule | 1,300/mo
