@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Guess the Shoe render</title>
+<link rel="icon" href="data:,">
+<!--
+  One Guess the Shoe video, drawn frame by frame. render.mjs serves the repo,
+  opens this page at 1080x1920 with ?data=/content/social/guess/<key>.json,
+  then calls window.renderAt(seconds) for each frame and screenshots it.
+  The shoe is a generic shape built from the catalog's stack and drop, with no
+  brand features. Open it in a browser with &t=12 to see one moment.
+-->
+<style>
+  @font-face { font-family: "Archivo"; src: url("/app/fonts/archivo-latin-wdth-normal.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: "JetBrains Mono"; src: url("/app/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2"); font-weight: 100 800; }
+  :root {
+    --bg: #111a16; --bg-2: #17211d; --bone: #f4f0e7; --mist: #b9c4be; --sea: #67d7c0; --volt: #ddea3f; --sun: #ff6a35;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+  body { position: relative; font-family: "Archivo", sans-serif; color: var(--bone); }
+  canvas { position: absolute; inset: 0; }
+  .vignette { position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(120% 70% at 50% 38%, transparent 55%, rgba(5, 9, 7, 0.75) 100%); }
+  .mono { font-family: "JetBrains Mono", monospace; letter-spacing: 0.14em; text-transform: uppercase; }
+
+  header { position: absolute; left: 72px; right: 72px; top: 150px; }
+  header .eyebrow { font-size: 24px; color: var(--sea); font-weight: 600; }
+  header h1 { font-size: 92px; line-height: 0.95; font-weight: 850; font-stretch: 112%; margin-top: 12px; letter-spacing: -0.01em; white-space: nowrap; }
+  header p { font-size: 32px; color: var(--mist); margin-top: 14px; font-weight: 500; }
+  .scale-note { position: absolute; right: 72px; top: 362px; font-size: 20px; color: rgba(185, 196, 190, 0.7); }
+
+  svg.callouts { position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none; overflow: visible; }
+
+  .sheet { position: absolute; left: 60px; width: 860px; top: 860px; border-radius: 28px;
+    background: rgba(23, 33, 29, 0.88); border: 2px solid rgba(103, 215, 192, 0.22); padding: 22px 34px 10px; }
+  .sheet-top { position: relative; height: 128px; display: flex; align-items: flex-end; justify-content: space-between; padding-bottom: 16px; border-bottom: 2px solid rgba(103, 215, 192, 0.16); }
+  .sheet-top .label { font-size: 22px; color: var(--mist); }
+  .sheet-top .of { font-size: 26px; color: var(--mist); margin-top: 8px; font-weight: 500; }
+  .count { font-size: 120px; line-height: 0.85; font-weight: 850; font-stretch: 112%; color: var(--volt); font-variant-numeric: tabular-nums; }
+  .rows { margin-top: 8px; }
+  .row { display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 18px; padding: 9px 0; border-bottom: 1px solid rgba(185, 196, 190, 0.1); }
+  .row:last-child { border-bottom: 0; }
+  .num { width: 46px; height: 46px; border-radius: 50%; border: 2px solid rgba(103, 215, 192, 0.5); display: grid; place-items: center;
+    font-family: "JetBrains Mono", monospace; font-size: 22px; color: var(--sea); font-weight: 700; }
+  .row .k { font-size: 18px; color: var(--mist); }
+  .row .v { font-size: 36px; font-weight: 750; font-stretch: 104%; line-height: 1.1; margin-top: 2px; }
+  .row .left { font-family: "JetBrains Mono", monospace; font-size: 22px; color: var(--mist); text-align: right; white-space: nowrap; }
+  .row.hidden .v { color: rgba(185, 196, 190, 0.28); }
+  .row.hidden .num { border-color: rgba(185, 196, 190, 0.2); color: rgba(185, 196, 190, 0.35); }
+  .row.current .num { background: var(--sea); color: var(--bg); border-color: var(--sea); }
+  .row.hint .v { font-size: 30px; font-weight: 650; }
+
+  .center { position: absolute; left: 0; right: 0; text-align: center; }
+  .countdown { top: 380px; }
+  .countdown .lock { font-size: 30px; color: var(--sea); }
+  .countdown .n { font-size: 260px; font-weight: 900; font-stretch: 120%; color: var(--sun); line-height: 1; margin-top: 10px; }
+  .reveal { position: absolute; left: 0; right: 0; bottom: 16px; background: rgba(23, 33, 29, 1); }
+  .reveal .brand { font-size: 24px; color: var(--volt); }
+  .reveal .name { font-size: 76px; font-weight: 900; font-stretch: 110%; line-height: 1; margin-top: 8px; color: var(--bone); white-space: nowrap; }
+</style>
+<script type="importmap">
+  { "imports": { "three": "./vendor/three.module.min.js" } }
+</script>
+</head>
+<body>
+<div class="vignette"></div>
+<svg class="callouts" id="callouts"></svg>
+<header>
+  <div class="eyebrow mono">Runner Toolkit · Guess the shoe</div>
+  <h1>Guess the shoe</h1>
+  <p id="sub"></p>
+</header>
+<div class="scale-note mono">Illustrative · not to scale</div>
+<div class="sheet" id="sheet">
+  <div class="sheet-top">
+    <div>
+      <div class="label mono" id="count-label">Shoes that fit</div>
+      <div class="of" id="count-of"></div>
+    </div>
+    <div class="count" id="count"></div>
+    <div class="reveal" id="reveal"><div class="brand mono" id="rv-brand"></div><div class="name" id="rv-name"></div></div>
+  </div>
+  <div class="rows" id="rows"></div>
+</div>
+<div class="center countdown" id="countdown"><div class="lock mono">Lock in your guess</div><div class="n" id="cd-n"></div></div>
+
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "./vendor/RoomEnvironment.js";
+
+const W = 1080, H = 1920, L = 290; // shoe length in mm
+const params = new URLSearchParams(location.search);
+const data = await (await fetch(params.get("data"))).json();
+
+// ---------- timeline ----------
+const T_INTRO = 1.8, T_STEP = 2.7;
+const clues = [...data.clues, ...(data.hint ? [{ ...data.hint, id: "hint", still_possible: null }] : [])];
+const clueAt = clues.map((_, i) => T_INTRO + i * T_STEP);
+const T_COUNT = T_INTRO + clues.length * T_STEP;
+const T_REVEAL = T_COUNT + 2.4;
+const DURATION = T_REVEAL + 4.2;
+window.DURATION = DURATION;
+window.COVER_T = clueAt[Math.min(2, clueAt.length - 1)] + 1.6; // mid-game frame, answer not shown
+
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = (v) => { v = clamp(v); return v < 0.5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2; };
+const smooth = (a, b, v) => { const x = clamp((v - a) / (b - a)); return x * x * (3 - 2 * x); };
+const lerp = (a, b, v) => a + (b - a) * v;
+
+// ---------- renderer and scene ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+const BG = new THREE.Color("#111a16");
+scene.background = BG;
+scene.fog = new THREE.Fog(BG, 1700, 3400);
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.55;
+
+const key = new THREE.DirectionalLight("#ffffff", 2.2); key.position.set(-300, 700, 500); scene.add(key);
+const rim = new THREE.DirectionalLight("#67d7c0", 1.6); rim.position.set(400, 300, -700); scene.add(rim);
+const fill = new THREE.HemisphereLight("#dfe8e3", "#0b120f", 0.5); scene.add(fill);
+
+// Floor grid that fades out with distance.
+const grid = new THREE.GridHelper(4000, 100, "#67d7c0", "#67d7c0");
+grid.material.transparent = true; grid.material.opacity = 0.16; grid.material.fog = true;
+scene.add(grid);
+const grid2 = new THREE.GridHelper(4000, 20, "#67d7c0", "#67d7c0");
+grid2.material.transparent = true; grid2.material.opacity = 0.28; grid2.position.y = 0.2;
+scene.add(grid2);
+
+// Soft contact shadow.
+const shadowTex = (() => {
+  const c = document.createElement("canvas"); c.width = c.height = 256;
+  const g = c.getContext("2d"); const r = g.createRadialGradient(128, 128, 10, 128, 128, 128);
+  r.addColorStop(0, "rgba(0,0,0,0.75)"); r.addColorStop(1, "rgba(0,0,0,0)");
+  g.fillStyle = r; g.fillRect(0, 0, 256, 256); return new THREE.CanvasTexture(c);
+})();
+const shadow = new THREE.Mesh(new THREE.PlaneGeometry(L * 1.35, 190), new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false }));
+shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.5;
+scene.add(shadow);
+
+const shoe = new THREE.Group();
+shoe.position.x = -L / 2;
+scene.add(shoe);
+
+// ---------- the generic shoe ----------
+const m = data.model;
+const wideToe = m.toe_box === "wide" ? 5 : m.toe_box === "narrow" ? -3 : 0;
+const flare = m.cushion === "maximum" ? 1.07 : 1;
+const support = m.stability === "moderate" || m.stability === "motion_control";
+
+// Half-width of the sole from heel (u=0) to toe (u=1), with rounded ends.
+const HALF = [[0, 37], [0.14, 39], [0.45, 32], [0.7, 49], [0.88, 44], [1, 30]];
+function halfWidth(u) {
+  let i = 0; while (i < HALF.length - 2 && u > HALF[i + 1][0]) i++;
+  const [u0, w0] = HALF[i], [u1, w1] = HALF[i + 1];
+  let w = lerp(w0, w1, smooth(u0, u1, u));
+  if (u > 0.55) w += wideToe * smooth(0.55, 0.75, u);
+  const x = u * L, rh = 30, rt = 52;
+  if (x < rh) w *= Math.sqrt(clamp(1 - ((rh - x) / rh) ** 2));
+  if (L - x < rt) w *= Math.sqrt(clamp(1 - ((rt - (L - x)) / rt) ** 2));
+  return w;
+}
+const toeSpring = m.race ? 24 : m.cushion === "maximum" ? 21 : 16;
+const bottom = (u) => toeSpring * Math.pow(smooth(0.6, 1, u), 1.6) + 9 * Math.pow(1 - smooth(0, 0.13, u), 2);
+const thick = (u, heel, drop) => lerp(heel, heel - drop, smooth(0.16, 0.74, u)) * (1 - 0.55 * smooth(0.82, 1, u)) * (1 - 0.25 * (1 - smooth(0, 0.07, u)));
+const upperH = (u) => {
+  const pts = [[0, 30], [0.08, 58], [0.28, 58], [0.46, 45], [0.66, 36], [0.84, 26], [0.95, 15], [1, 3]];
+  let i = 0; while (i < pts.length - 2 && u > pts[i + 1][0]) i++;
+  return lerp(pts[i][1], pts[i + 1][1], smooth(pts[i][0], pts[i + 1][0], u));
+};
+
+const N = 140, M = 56;
+const us = Array.from({ length: N }, (_, i) => 0.5 - 0.5 * Math.cos(Math.PI * i / (N - 1)));
+function ringIndex() {
+  const idx = [];
+  for (let i = 0; i < N - 1; i++) for (let j = 0; j < M; j++) {
+    const a = i * M + j, b = i * M + (j + 1) % M, c = (i + 1) * M + j, d = (i + 1) * M + (j + 1) % M;
+    idx.push(a, c, b, b, c, d);
+  }
+  return idx;
+}
+const sgnPow = (v, p) => Math.sign(v) * Math.pow(Math.abs(v), p);
+
+function makeLoft(material) {
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.Float32BufferAttribute(new Float32Array(N * M * 3), 3));
+  g.setAttribute("color", new THREE.Float32BufferAttribute(new Float32Array(N * M * 3), 3));
+  g.setIndex(ringIndex());
+  const mesh = new THREE.Mesh(g, material);
+  shoe.add(mesh);
+  return mesh;
+}
+const midsole = makeLoft(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.62, metalness: 0.02 }));
+const upper = makeLoft(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.82, metalness: 0.0 }));
+const outsole = makeLoft(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0.0 }));
+const wire = new THREE.LineSegments(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: "#67d7c0", transparent: true, opacity: 0.32 }));
+shoe.add(wire);
+
+const C_MID = new THREE.Color("#f1ece2"), C_OUT = new THREE.Color("#2a3430"), C_SUP = new THREE.Color("#67d7c0"), C_UP = new THREE.Color("#b4c2bc");
+
+// Collar (the opening) and laces.
+const opening = new THREE.Group(); shoe.add(opening);
+const collar = new THREE.Mesh(new THREE.TorusGeometry(1, 0.16, 16, 48), new THREE.MeshStandardMaterial({ color: "#93a29b", roughness: 0.75 }));
+collar.rotation.x = Math.PI / 2; opening.add(collar);
+const hole = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshStandardMaterial({ color: "#0d1411", roughness: 1 }));
+hole.rotation.x = -Math.PI / 2; opening.add(hole);
+opening.rotation.z = -0.05;
+const laces = Array.from({ length: 5 }, () => {
+  const lace = new THREE.Mesh(new THREE.CapsuleGeometry(2.2, 1, 4, 10), new THREE.MeshStandardMaterial({ color: "#e7ece9", roughness: 0.5 }));
+  lace.rotation.x = Math.PI / 2; shoe.add(lace); return lace;
+});
+
+function buildShoe(heel, drop, grow) {
+  // grow: 0..1, the build-up at the start of the video.
+  const mp = midsole.geometry.attributes.position.array, mc = midsole.geometry.attributes.color.array;
+  const up = upper.geometry.attributes.position.array, uc = upper.geometry.attributes.color.array;
+  const op = outsole.geometry.attributes.position.array, oc = outsole.geometry.attributes.color.array;
+  const tops = [];
+  for (let i = 0; i < N; i++) {
+    const u = us[i], x = u * L;
+    const b = bottom(u), t = b + thick(u, heel, drop) * ease(grow);
+    const hw = halfWidth(u) * lerp(1, flare, 1 - smooth(0.05, 0.4, u) * 0.6);
+    tops.push(t);
+    const yc = (b + t) / 2, hh = (t - b) / 2;
+    const uh = upperH(u) * ease(clamp((grow - 0.35) / 0.65)), uw = hw * lerp(0.9, 0.78, smooth(0.8, 1, u));
+    for (let j = 0; j < M; j++) {
+      const th = (j / M) * Math.PI * 2, c = Math.cos(th), s = Math.sin(th);
+      const k = (i * M + j) * 3;
+      // Midsole: rounded box section.
+      const z = hw * sgnPow(c, 0.4), y = yc + hh * sgnPow(s, 0.4);
+      mp[k] = x; mp[k + 1] = y; mp[k + 2] = z;
+      const col = (support && u > 0.06 && u < 0.52 && y > b + 7) ? C_MID.clone().lerp(C_SUP, 0.55) : C_MID;
+      mc[k] = col.r; mc[k + 1] = col.g; mc[k + 2] = col.b;
+      // Outsole: a thin dark band wrapping the bottom of the foam.
+      op[k] = x; op[k + 1] = b + 2.4 + 2.9 * sgnPow(s, 0.4); op[k + 2] = hw * 1.012 * sgnPow(c, 0.4);
+      oc[k] = C_OUT.r; oc[k + 1] = C_OUT.g; oc[k + 2] = C_OUT.b;
+      // Upper: a dome over the midsole that narrows as it rises; its flat underside hides in the foam.
+      const top = s > 0 ? s : 0;
+      const uy = (t - 2) + (s > 0 ? uh * Math.pow(s, 0.62) : 3 * sgnPow(s, 0.5));
+      up[k] = x; up[k + 1] = uy; up[k + 2] = uw * sgnPow(c, 0.72) * (1 - 0.18 * top);
+      uc[k] = C_UP.r; uc[k + 1] = C_UP.g; uc[k + 2] = C_UP.b;
+    }
+  }
+  for (const mesh of [midsole, upper, outsole]) {
+    mesh.geometry.attributes.position.needsUpdate = true; mesh.geometry.attributes.color.needsUpdate = true;
+    mesh.geometry.computeVertexNormals();
+  }
+  // Wireframe over the upper: every 7th ring and 8 lines along the shoe.
+  const seg = [];
+  for (let i = 0; i < N; i += 7) for (let j = 0; j < M / 2; j++) {
+    const a = (i * M + j) * 3, b2 = (i * M + j + 1) * 3; seg.push(up[a], up[a + 1], up[a + 2], up[b2], up[b2 + 1], up[b2 + 2]);
+  }
+  for (let j = 2; j < M / 2; j += 3) for (let i = 0; i < N - 1; i++) {
+    const a = (i * M + j) * 3, b2 = ((i + 1) * M + j) * 3; seg.push(up[a], up[a + 1], up[a + 2], up[b2], up[b2 + 1], up[b2 + 2]);
+  }
+  wire.geometry.setAttribute("position", new THREE.Float32BufferAttribute(seg, 3));
+  wire.material.opacity = 0.42 * ease(clamp((grow - 0.5) / 0.5));
+  // Collar sits on the upper's top behind the instep.
+  const topAt = (u) => { let i = 0; while (i < N - 1 && us[i] < u) i++; return tops[i] - 2 + upperH(u) * ease(clamp((grow - 0.35) / 0.65)); };
+  const cy = topAt(0.2);
+  opening.position.set(0.2 * L, cy - 2, 0);
+  collar.scale.set(30, 21, 24); hole.scale.set(26, 17, 1); hole.position.y = 5;
+  opening.visible = grow > 0.7;
+  laces.forEach((lace, n) => {
+    // The capsule runs along its local y; lying flat (rotation x) that becomes z, across the shoe.
+    const u = 0.42 + n * 0.055;
+    lace.position.set(u * L, topAt(u) + 1.2, 0);
+    lace.scale.set(1, halfWidth(u) * 0.55 / 3.2, 1);
+    lace.visible = grow > 0.85;
+  });
+  return { tops };
+}
+
+// ---------- camera ----------
+const camera = new THREE.PerspectiveCamera(26, W / H, 10, 5000);
+// Aim at the shoe, then slide the frame so the shoe sits at y=600 of 1920, between the title and the sheet.
+camera.setViewOffset(W, H, 0, 960 - 600, W, H);
+function placeCamera(t) {
+  const a = lerp(0.62, 0.12, ease(t / DURATION)); // slow orbit from the toe side toward the side view
+  const r = 1460;
+  camera.position.set(Math.sin(a) * r, 40 + 0.43 * r, Math.cos(a) * r);
+  camera.lookAt(0, 40, 0);
+}
+
+// ---------- overlays ----------
+const $ = (id) => document.getElementById(id);
+$("sub").textContent = `${data.catalog_size} shoes. ${clues.length} clues. When do you know?`;
+$("count-of").textContent = `of ${data.catalog_size} in our catalog`;
+$("rv-brand").textContent = "The answer";
+$("rv-name").textContent = data.answer.name;
+const rows = clues.map((c, i) => {
+  const row = document.createElement("div");
+  row.className = "row hidden" + (c.id === "hint" ? " hint" : "");
+  row.innerHTML = `<div class="num">${i + 1}</div><div><div class="k mono"></div><div class="v"></div></div><div class="left"></div>`;
+  row.querySelector(".k").textContent = c.label;
+  $("rows").append(row);
+  return row;
+});
+const svg = $("callouts");
+const measure = document.createElement("canvas").getContext("2d");
+const project = (x, y, z) => {
+  const v = new THREE.Vector3(x - L / 2, y, z).project(camera);
+  return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H];
+};
+
+// Generic shape until the stack or drop clue lands: the median trainer.
+const BASE_HEEL = 37, BASE_DROP = 8;
+
+window.renderAt = (t) => {
+  // Which clues are showing, and the current one.
+  const shown = clueAt.filter((a) => t >= a).length;
+  const stackClue = clues.findIndex((c) => c.id === "stack");
+  const dropClue = clues.findIndex((c) => c.id === "drop");
+  // A spec that isn't a clue takes its true value at the reveal.
+  const tween = (i) => ease((t - (i < 0 ? T_REVEAL : clueAt[i])) / 0.9);
+  const heel = lerp(BASE_HEEL, m.stack, tween(stackClue));
+  const drop = lerp(BASE_DROP, m.drop, tween(dropClue));
+  const grow = clamp(t / T_INTRO * 1.1);
+  const { tops } = buildShoe(heel, drop, grow);
+  shadow.material.opacity = ease(grow);
+  shoe.position.y = 0;
+  placeCamera(t);
+
+  // Spec sheet rows.
+  rows.forEach((row, i) => {
+    const c = clues[i];
+    const on = i < shown;
+    row.classList.toggle("hidden", !on);
+    row.classList.toggle("current", on && i === shown - 1 && t < T_COUNT);
+    const v = row.querySelector(".v");
+    v.textContent = on ? c.value : "?";
+    const p = on ? ease((t - clueAt[i]) / 0.35) : 1;
+    v.style.opacity = on ? p : 1; v.style.transform = `translateY(${(1 - p) * 14}px)`;
+    row.querySelector(".left").textContent = on && c.still_possible != null ? `${c.still_possible} left` : "";
+  });
+  // Big counter rolls down to the newest count.
+  const counts = [data.catalog_size, ...clues.filter((c) => c.still_possible != null).map((c) => c.still_possible)];
+  const specShown = Math.min(shown, data.clues.length);
+  const from = counts[Math.max(0, specShown - 1)], to = counts[specShown];
+  const roll = specShown ? ease((t - clueAt[specShown - 1]) / 0.8) : 1;
+  const n = t >= T_REVEAL ? 1 : Math.round(lerp(from, to, roll));
+  $("count").textContent = n;
+  $("count").style.opacity = t >= T_REVEAL ? 0 : 1;
+  $("sub").textContent = t >= T_REVEAL ? "Specs and compares: runnertoolkit.com" : `${data.catalog_size} shoes. ${clues.length} clues. When do you know?`;
+
+  // Countdown and reveal.
+  const cd = $("countdown");
+  cd.style.opacity = t >= T_COUNT && t < T_REVEAL ? 1 : 0;
+  $("cd-n").textContent = String(3 - Math.min(2, Math.floor((t - T_COUNT) / 0.8)));
+  const rv = $("reveal"); const rp = ease((t - T_REVEAL) / 0.5);
+  rv.style.opacity = t >= T_REVEAL ? rp : 0; rv.style.transform = `translateY(${(1 - rp) * 20}px)`;
+  rim.color.set(t >= T_REVEAL ? "#ddea3f" : "#67d7c0"); rim.intensity = t >= T_REVEAL ? lerp(1.6, 3.2, rp) : 1.6;
+  shoe.visible = true;
+  document.querySelector("header").style.opacity = t >= T_COUNT && t < T_REVEAL ? 0.35 : 1;
+  document.querySelector(".scale-note").style.opacity = t >= T_COUNT && t < T_REVEAL ? 0 : 1;
+
+  // Callouts: a dimension line at the heel (stack) and the forefoot (drop).
+  renderer.render(scene, camera);
+  const lines = [];
+  const zSide = 52;
+  const mark = (ci, u, label, color) => {
+    if (ci < 0 || t < clueAt[ci]) return;
+    const p = ease((t - clueAt[ci]) / 0.5) * (t >= T_COUNT && t < T_REVEAL ? 0.4 : 1);
+    let i = 0; while (i < N - 1 && us[i] < u) i++;
+    const b = bottom(u), top = tops[i];
+    const [x1, y1] = project(u * L, b, zSide), [x2, y2] = project(u * L, top, zSide);
+    measure.font = "700 26px Archivo";
+    const tw = measure.measureText(label).width;
+    const lx = x2 - 10, ly = y2 - 70;
+    lines.push(`<g opacity="${p}">
+      <line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="4"/>
+      <line x1="${x1 - 12}" y1="${y1}" x2="${x1 + 12}" y2="${y1}" stroke="${color}" stroke-width="4"/>
+      <line x1="${x2 - 12}" y1="${y2}" x2="${x2 + 12}" y2="${y2}" stroke="${color}" stroke-width="4"/>
+      <line x1="${x2}" y1="${y2}" x2="${lx}" y2="${ly + 22}" stroke="${color}" stroke-width="2" stroke-dasharray="6 6"/>
+      <rect x="${lx - 8}" y="${ly - 26}" rx="22" width="${tw + 62}" height="48" fill="rgba(17,26,22,0.92)" stroke="${color}" stroke-width="2"/>
+      <circle cx="${lx + 16}" cy="${ly - 2}" r="13" fill="${color}"/>
+      <text x="${lx + 16}" y="${ly + 5}" font-family="JetBrains Mono" font-size="17" font-weight="700" text-anchor="middle" fill="#111a16">${ci + 1}</text>
+      <text x="${lx + 38}" y="${ly + 7}" font-family="Archivo" font-size="26" font-weight="700" fill="#f4f0e7">${label}</text>
+    </g>`);
+  };
+  mark(stackClue, 0.12, `${fmt(m.stack)} mm heel`, "#ddea3f");
+  mark(dropClue, 0.72, `${fmt(m.drop)} mm drop`, "#67d7c0");
+  svg.innerHTML = lines.join("");
+};
+const fmt = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(1));
+
+await document.fonts.ready;
+// Long names ("Brooks Adrenaline GTS 25") shrink to fit the card.
+{
+  const el = $("rv-name"), room = el.parentElement.clientWidth;
+  for (let size = 76; size >= 40 && el.scrollWidth > room; size -= 2) el.style.fontSize = `${size}px`;
+}
+window.renderAt(Number(params.get("t") ?? 0));
+window.READY = true;
+</script>
+</body>
+</html>

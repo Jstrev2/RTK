@@ -7,6 +7,11 @@ videos that ask runners about their favorite shoes and running music. Four of
 the X posts are polls. Three of the 16 posts mention Runner Toolkit (x07, x09,
 tt06); the limit is 1 in 4.
 
+**New, Dec 23: Guess the Shoe.** `TIKTOK_PLAN.md` is the TikTok plan: a 3D
+guessing game built from the catalog, three a week. Two sample videos are in
+`guess/` (rebuild them with `node scripts/social/guess/render.mjs <item_key>`).
+The six slideshows below become fillers, and their dates need moving.
+
 ## What to look at
 
 - `schedule.md`: every post in posting order, with its date, time and full caption.

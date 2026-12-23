@@ -1,0 +1,11 @@
+{
+  "_about": "The last clue of each Guess the Shoe video: one plain line about the shoe's build, with no brand, model or foam trade names. Every hint must be backed by the shoe's catalog description. check-guess.mjs rejects a hint that names the brand or the model.",
+  "nike-vomero-18": {
+    "hint": "Two foams: a soft race-shoe foam stacked on a firmer base",
+    "source": "Catalog description: ZoomX over a firmer ReactX base."
+  },
+  "brooks-adrenaline-gts-25": {
+    "hint": "Support comes from rails along both sides of the heel, not a post",
+    "source": "Catalog description: GuideRails support system."
+  }
+}

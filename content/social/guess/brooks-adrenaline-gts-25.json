@@ -1,0 +1,59 @@
+{
+  "item_key": "brooks-adrenaline-gts-25",
+  "answer": {
+    "name": "Brooks Adrenaline GTS 25",
+    "brand": "Brooks"
+  },
+  "catalog_size": 390,
+  "model": {
+    "stack": 37,
+    "drop": 12,
+    "cushion": "moderate",
+    "stability": "moderate",
+    "toe_box": "standard",
+    "race": false
+  },
+  "clues": [
+    {
+      "id": "cushion",
+      "label": "Cushion",
+      "value": "Medium cushion",
+      "still_possible": 193
+    },
+    {
+      "id": "price",
+      "label": "Full price",
+      "value": "$155",
+      "still_possible": 57
+    },
+    {
+      "id": "stability",
+      "label": "Support",
+      "value": "Stability shoe",
+      "still_possible": 19
+    },
+    {
+      "id": "weight",
+      "label": "Weight",
+      "value": "10.1 oz (men's 10)",
+      "still_possible": 6
+    },
+    {
+      "id": "drop",
+      "label": "Heel-to-toe drop",
+      "value": "12 mm",
+      "still_possible": 2
+    }
+  ],
+  "hint": {
+    "label": "One more thing",
+    "value": "Support comes from rails along both sides of the heel, not a post",
+    "source": "Catalog description: GuideRails support system."
+  },
+  "look_alikes_after_specs": [
+    "Mizuno Wave Inspire 22"
+  ],
+  "solved_by_specs": false,
+  "caption": "Guess the shoe. 390 shoes in our catalog, 6 clues. Comment your guess and the clue number where you knew. #runningshoes #runtok #guesstheshoe #running #shoegeek",
+  "built_at": "2026-12-23"
+}

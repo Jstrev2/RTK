@@ -1,0 +1,57 @@
+{
+  "item_key": "nike-vomero-18",
+  "answer": {
+    "name": "Nike Vomero 18",
+    "brand": "Nike"
+  },
+  "catalog_size": 390,
+  "model": {
+    "stack": 46,
+    "drop": 10,
+    "cushion": "maximum",
+    "stability": "neutral",
+    "toe_box": "standard",
+    "race": false
+  },
+  "clues": [
+    {
+      "id": "use",
+      "label": "Built for",
+      "value": "daily miles and long runs",
+      "still_possible": 289
+    },
+    {
+      "id": "drop",
+      "label": "Heel-to-toe drop",
+      "value": "10 mm",
+      "still_possible": 59
+    },
+    {
+      "id": "cushion",
+      "label": "Cushion",
+      "value": "Max cushion",
+      "still_possible": 21
+    },
+    {
+      "id": "stack",
+      "label": "Heel stack",
+      "value": "46 mm",
+      "still_possible": 4
+    },
+    {
+      "id": "price",
+      "label": "Full price",
+      "value": "$155",
+      "still_possible": 1
+    }
+  ],
+  "hint": {
+    "label": "One more thing",
+    "value": "Two foams: a soft race-shoe foam stacked on a firmer base",
+    "source": "Catalog description: ZoomX over a firmer ReactX base."
+  },
+  "look_alikes_after_specs": [],
+  "solved_by_specs": true,
+  "caption": "Guess the shoe. 390 shoes in our catalog, 6 clues. Comment your guess and the clue number where you knew. #runningshoes #runtok #guesstheshoe #running #shoegeek",
+  "built_at": "2026-12-23"
+}
