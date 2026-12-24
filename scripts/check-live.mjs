@@ -97,7 +97,8 @@ await pool(shoes, 6, async (shoe) => {
   if (!doc.querySelector("h1")?.text.trim()) problems.push("no heading");
   const photo = doc.querySelector('img[alt$="running shoe, side view"]')?.getAttribute("src");
   if (shoe.image_url && !photo) problems.push("photo not on page");
-  const price = doc.querySelector(".shoe-detail-price .clock")?.text.trim();
+  // The label "list price" sits inside the same element.
+  const price = doc.querySelector(".shoe-detail-price .clock")?.text.replace("list price", "").trim();
   if (shoe.price > 0 && price !== `$${shoe.price}`) problems.push(`price shows ${price ?? "nothing"}, catalog $${shoe.price}`);
   if (problems.length) badPage.push(`${shoe.item_key} (${problems.join("; ")})`);
   const links = doc.querySelectorAll(".tag-grid a[href]").map((a) => {
