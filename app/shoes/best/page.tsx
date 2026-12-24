@@ -98,12 +98,12 @@ export default async function BestShoesHub() {
       <section className="page-hero collection-hero">
         <div className="container">
           <nav className="shoe-detail-crumbs" aria-label="Breadcrumb">
-            <Link href="/shoes">All shoes</Link>
+            <Link href="/shoes" prefetch={false}>All shoes</Link>
           </nav>
           <h1>Best running shoes</h1>
           <p className="page-hero-sub">
             Start with a pick for your run or budget. For a shortlist based on your fit and preferences, try the{" "}
-            <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link>.
+            <Link className="text-link" href="/tools/shoe-selector" prefetch={false}>Shoe Finder</Link>.
           </p>
           <div className="compare-links">
             <a className="chip" href="#lists">All {index.list.length} lists ↓</a>

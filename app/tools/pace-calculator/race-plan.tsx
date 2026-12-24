@@ -2,8 +2,9 @@ import { useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import Link from "next/link";
 import SavedPlans from "./saved-plans";
+import RaceDate from "./race-date";
 import RaceSheet from "./race-sheet";
-import { packingCost, type FuelPlan, type FuelProduct } from "@/lib/fueling";
+import { packingCost, partsText, type FuelPlan, type FuelProduct } from "@/lib/fueling";
 import { bandRows, clockTime, type RaceSplit, type SplitUnit } from "@/lib/pace-band";
 import s from "./race-plan.module.css";
 
@@ -19,11 +20,20 @@ type Props = {
   fuelHref: string;
   raceName: string;
   finish: string;
+  /** Per mile. */
   pace: string;
+  pacePerKm: string;
   seconds: number;
+  /** What's in the date box, and the same once it's a day we can count to. */
+  date: string;
+  raceDay: string;
+  setDate: (date: string) => void;
 };
 
-export default function RacePlan({ unit, setUnit, gels, gelKey, setGelKey, plan, splits, share, fuelHref, raceName, finish, pace, seconds }: Props) {
+const shortDate = (date: string) =>
+  new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+
+export default function RacePlan({ unit, setUnit, gels, gelKey, setGelKey, plan, splits, share, fuelHref, raceName, finish, pace, pacePerKm, seconds, date, raceDay, setDate }: Props) {
   const [copy, setCopy] = useState<{ url: string; ok: boolean }>();
   const rows = bandRows(splits);
   const minutes = Math.max(20, Math.min(120, Math.ceil(seconds / 60)));
@@ -59,7 +69,8 @@ export default function RacePlan({ unit, setUnit, gels, gelKey, setGelKey, plan,
           <a href="#calculator" className="text-link">Edit goal ↑</a>
         </div>
 
-        <SavedPlans href={share} title={`${raceName} · ${finish} · ${unit}${plan?.pack ? " · " + plan.product.display : ""}`} />
+        <SavedPlans href={share} title={`${raceName} · ${finish} · ${unit}${plan?.pack ? " · " + plan.product.display : ""}${raceDay ? ` · ${shortDate(raceDay)}` : ""}`} />
+        <RaceDate {...{ date, setDate, raceName, finish, pace, packing, share }} />
         <div className={s.columns}>
           <div className={`panel panel-dark ${s.bandPanel}`}>
             <h3>Printable pace band</h3>
@@ -95,7 +106,7 @@ export default function RacePlan({ unit, setUnit, gels, gelKey, setGelKey, plan,
                 </select>
               </label>
             )}
-            <p><strong>{packing}</strong>{plan?.pack && cost != null ? ` Estimated cost $${cost.toFixed(2)}.` : ""}</p>
+            <p><strong>{packing}</strong>{plan?.pack && cost != null ? ` Estimated cost $${cost.toFixed(2)}.` : ""}{plan && plan.parts > 1 ? ` ${partsText(plan)}` : ""}</p>
             {cues.length > 0 && <>
               <span>Gel times after the start (h:mm:ss or mm:ss)</span>
               <div className={s.cues}>{cues.map(t => <span key={t} className="clock">{t}</span>)}</div>
@@ -111,7 +122,7 @@ export default function RacePlan({ unit, setUnit, gels, gelKey, setGelKey, plan,
         </div>
       </div>
 
-      <RaceSheet {...{ unit, splits, plan, raceName, finish, pace }} />
+      <RaceSheet {...{ unit, splits, plan, raceName, finish }} pace={unit === "mi" ? pace : pacePerKm} />
     </section>
   );
 }

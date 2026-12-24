@@ -76,6 +76,8 @@ export async function GET(request: Request) {
     if (!dryRun && catalog.ok && catalog.reranked.length) {
       revalidateTag("shoes");
       revalidatePath("/shoes", "page");
+      revalidatePath("/tools/shoe-selector", "page");
+      revalidatePath("/shoes/compare", "page");
       revalidatePath("/", "page"); // "page": a bare "/" would purge every page
     }
     const touched = [...new Set([...synced, ...pictured])];
@@ -86,6 +88,8 @@ export async function GET(request: Request) {
       for (const key of touched) revalidatePath(`/shoes/${key}`);
       revalidateTag("shoes");
       revalidatePath("/shoes", "page"); // not every /shoes/* page: see VERCEL_COSTS.md
+      revalidatePath("/tools/shoe-selector", "page");
+      revalidatePath("/shoes/compare", "page");
       revalidatePath("/sitemap.xml");
       indexNow = await submitToIndexNow([
         `${SITE_URL}/shoes`,
@@ -115,6 +119,7 @@ export async function GET(request: Request) {
       revalidatePath("/fuel/plan/[race]/[finish]", "page");
       revalidatePath("/fuel/best/[slug]", "page");
       revalidatePath("/fuel/compare/[pair]", "page");
+      revalidatePath("/fuel/compare", "page");
       revalidatePath("/sitemap.xml");
     }
 

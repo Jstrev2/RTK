@@ -17,7 +17,7 @@ const EVENT = "rtk-my-stride";
 export const readStride = (): MyStride | null => {
   try {
     const value = JSON.parse(localStorage.getItem(KEY) ?? "null") as MyStride | null;
-    return value && value.steps >= 130 && value.steps <= 210 ? value : null;
+    return value && Number.isInteger(value.steps) && value.steps >= 130 && value.steps <= 210 && ["watch", "tap", "pace"].includes(value.source) ? value : null;
   } catch {
     return null;
   }

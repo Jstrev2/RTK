@@ -5,12 +5,9 @@
  * the inline gate and the login page behave the same way.
  */
 
-export type AccountResult = { ok: true } | { ok: false; message: string; exists?: boolean };
+import { lazySupabase as client } from "@/lib/lazy-supabase";
 
-async function client() {
-  const { getSupabaseClient } = await import("@/lib/supabase-client");
-  return getSupabaseClient();
-}
+export type AccountResult = { ok: true } | { ok: false; message: string; exists?: boolean };
 
 export async function signIn(email: string, password: string): Promise<AccountResult> {
   const supabase = await client();

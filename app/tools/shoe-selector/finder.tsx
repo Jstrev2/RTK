@@ -1,11 +1,12 @@
 "use client";
 
-import { SUPPORT_LABEL, CUSHION_LABEL, modelName, type ShoeCard } from "@/lib/shoe-catalog";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { SUPPORT_LABEL, CUSHION_LABEL, modelName, wideText, type ShoeCard } from "@/lib/shoe-card";
+import { useEffect, useMemo, useRef, type ReactNode } from "react";
 import Link from "next/link";
 import ShoeBib from "@/components/shoe-bib";
+import { useUrlState } from "@/components/url-state";
 import { trackEvent } from "@/lib/analytics";
-import { FINDER_BUDGETS, runFinder, type FinderAnswers } from "@/lib/shoe-finder";
+import { answersFromParams, answersToQuery, EMPTY_ANSWERS, FINDER_BUDGETS, runFinder, type FinderAnswers } from "@/lib/shoe-finder";
 
 const RUNS = [
   { id: "daily_trainer", label: "Everyday miles", hint: "One shoe for most runs" },
@@ -16,28 +17,34 @@ const RUNS = [
 ];
 
 const FEELS = [
-  { id: "soft", label: "Soft", hint: "Big cushion, sink in" },
+  { id: "soft", label: "Soft", hint: "Max cushion" },
   { id: "balanced", label: "Balanced", hint: "Cushioned, not mushy" },
-  { id: "fast", label: "Fast", hint: "Light and snappy" }
+  { id: "fast", label: "Fast", hint: "Light or built for speed" }
 ] as const;
 
 const FEET = [
   { id: "none", label: "Nothing special", hint: "Just comfy, please" },
   { id: "support", label: "Support", hint: "Feet roll in, flat feet" },
-  { id: "wide", label: "More room", hint: "Wide feet, bunions" }
+  { id: "wide", label: "Wide sizes", hint: "Wide feet, 2E or 4E" },
+  { id: "toes", label: "Toe room", hint: "Bunions, squeezed toes" }
 ] as const;
 
 const comparisonRows: [string, (shoe: ShoeCard) => string][] = [
   ["List price", s => s.price ? `$${s.price}` : "Varies"],
   ["Cushion", s => CUSHION_LABEL[s.cushion]],
   ["Support", s => SUPPORT_LABEL[s.support]],
-  ["Toe box", s => s.wideOption ? "Select Wide for more room" : s.toeBox === "extra_wide" ? "Extra wide" : s.toeBox.charAt(0).toUpperCase() + s.toeBox.slice(1)],
+  ["Toe box, our rating", s => s.toeBox === "extra_wide" ? "Extra wide" : s.toeBox.charAt(0).toUpperCase() + s.toeBox.slice(1)],
+  ["Wide sizes", s => s.wide ? wideText(s.wide) : "Not checked yet"],
   ["Drop", s => s.drop == null ? "Unknown" : s.drop + " mm"],
   ["Heel stack", s => s.stack ? s.stack + " mm" : "Unknown"],
   ["Men’s weight", s => s.weight ? s.weight + " oz" : "Unknown"]
 ];
 
 const BUDGETS = [0, ...FINDER_BUDGETS];
+
+// The answers whose results were last on screen. Coming back to them with the
+// Back button is not a new result: no event, and the browser keeps the place.
+let lastShown = "";
 
 function Tap({ on, label, hint, onClick }: { on: boolean; label: string; hint?: string; onClick: () => void }) {
   return (
@@ -48,8 +55,23 @@ function Tap({ on, label, hint, onClick }: { on: boolean; label: string; hint?: 
   );
 }
 
-export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial: FinderAnswers }) {
-  const [answers, setAnswers] = useState<FinderAnswers>(initial);
+/** One question. The heading names the group of buttons for screen readers. */
+function Step({ id, mark, title, children }: { id: string; mark: string; title: ReactNode; children: ReactNode }) {
+  return (
+    <div className="finder-step" role="group" aria-labelledby={`finder-${id}`}>
+      <h2 id={`finder-${id}`}>
+        <span className="clock" aria-hidden="true">
+          {mark}
+        </span>{" "}
+        {title}
+      </h2>
+      {children}
+    </div>
+  );
+}
+
+export default function Finder({ shoes }: { shoes: ShoeCard[] }) {
+  const { value: answers, change, watch } = useUrlState<FinderAnswers>(EMPTY_ANSWERS, answersFromParams, answersToQuery);
   const resultsRef = useRef<HTMLDivElement>(null);
   const ready = Boolean(answers.run && answers.feel && answers.feet);
   const result = useMemo(() => (ready ? runFinder(shoes, answers) : null), [shoes, answers, ready]);
@@ -57,21 +79,17 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
   const outcome = !result ? null : result.picks.length ? "shoe_finder_result" : "shoe_finder_empty";
 
   useEffect(() => {
-    const params = new URLSearchParams();
-    if (answers.run) params.set("run", answers.run);
-    if (answers.feel) params.set("feel", answers.feel);
-    if (answers.feet) params.set("feet", answers.feet);
-    if (answers.budget) params.set("budget", String(answers.budget));
-    const query = params.toString();
-    window.history.replaceState(window.history.state, "", `${window.location.pathname}${query ? `?${query}` : ""}`);
-    if (outcome && outcome !== lastOutcome.current) {
+    const query = answersToQuery(answers);
+    if (outcome && outcome !== lastOutcome.current && query !== lastShown) {
       trackEvent(outcome);
-      resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      resultsRef.current?.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
     }
+    if (outcome) lastShown = query;
     lastOutcome.current = outcome;
   }, [answers, outcome]);
 
-  const set = (patch: Partial<FinderAnswers>) => setAnswers((current) => ({ ...current, ...patch }));
+  const set = (patch: Partial<FinderAnswers>) => change({ ...answers, ...patch });
 
   // The budget is only ever raised by the runner, with this button.
   const raise = result?.raise ?? null;
@@ -89,46 +107,37 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
       </button>
     ) : null;
   const count = result?.picks.length ?? 0;
+  const checkedWide = useMemo(() => shoes.filter((shoe) => shoe.wide).length, [shoes]);
+  const rows = comparisonRows.filter(([label]) => label !== "Wide sizes" || result?.picks.some(({ shoe }) => shoe.wide));
 
   return (
     <div className="finder">
-      <div className="finder-step">
-        <h2>
-          <span className="clock">1</span> What are they for?
-        </h2>
+      {watch}
+      <Step id="run" mark="1" title="What are they for?">
         <div className="finder-taps">
           {RUNS.map((run) => (
             <Tap key={run.id} on={answers.run === run.id} label={run.label} hint={run.hint} onClick={() => set({ run: run.id })} />
           ))}
         </div>
-      </div>
+      </Step>
 
-      <div className="finder-step">
-        <h2>
-          <span className="clock">2</span> How should they feel?
-        </h2>
+      <Step id="feel" mark="2" title="How should they feel?">
         <div className="finder-taps">
           {FEELS.map((feel) => (
             <Tap key={feel.id} on={answers.feel === feel.id} label={feel.label} hint={feel.hint} onClick={() => set({ feel: feel.id })} />
           ))}
         </div>
-      </div>
+      </Step>
 
-      <div className="finder-step">
-        <h2>
-          <span className="clock">3</span> Anything your feet need?
-        </h2>
+      <Step id="feet" mark="3" title="Anything your feet need?">
         <div className="finder-taps">
           {FEET.map((feet) => (
             <Tap key={feet.id} on={answers.feet === feet.id} label={feet.label} hint={feet.hint} onClick={() => set({ feet: feet.id })} />
           ))}
         </div>
-      </div>
+      </Step>
 
-      <div className="finder-step">
-        <h2>
-          <span className="clock">$</span> Budget <small>optional</small>
-        </h2>
+      <Step id="budget" mark="$" title={<>Budget <small>optional</small></>}>
         <div className="chips">
           {BUDGETS.map((budget) => (
             <button
@@ -142,9 +151,12 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
             </button>
           ))}
         </div>
-      </div>
+      </Step>
 
-      <div ref={resultsRef} className="finder-results" aria-live="polite">
+      <p className="sr-only" role="status">
+        {result ? `${count} ${count === 1 ? "match" : "matches"}. ${result.loosened ?? ""}` : ""}
+      </p>
+      <div ref={resultsRef} className="finder-results url-gated">
         {result && result.picks.length ? (
           <>
             <div className="section-head">
@@ -159,8 +171,7 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
                 {raise ? (
                   <>
                     {" "}
-                    {raise.from ? `Shoes that fit every answer start at $${raise.from}.` : "Shoes that fit every answer cost more."}{" "}
-                    {raiseButton("text-button")}
+                    {raise.what} {raise.from ? `start at $${raise.from}` : "cost more"}. {raiseButton("text-button")}
                   </>
                 ) : null}
               </p>
@@ -182,7 +193,7 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
                       {result.picks.map(({shoe}) => <th scope="col" key={shoe.id}><Link className="text-link" href={`/shoes/${shoe.id}`}>{shoe.brand} {modelName(shoe)}</Link></th>)}
                     </tr></thead>
                     <tbody>
-                      {comparisonRows.map(([label, value]) => (
+                      {rows.map(([label, value]) => (
                         <tr key={label}>
                           <th scope="row">{label}</th>
                           {result.picks.map(({shoe}) => <td key={shoe.id}>{value(shoe)}</td>)}
@@ -193,14 +204,22 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
                 </div>
               </details>
             )}
+            {answers.feet === "wide" && result.picks.some(({ shoe }) => shoe.wide) ? (
+              <p className="brand-sub">
+                We&apos;ve checked wide sizes on {checkedWide} shoes so far. Others may come in wide too.{" "}
+                <button type="button" className="text-button" onClick={() => set({ feet: "toes" })}>
+                  Show roomy toe boxes instead
+                </button>
+              </p>
+            ) : null}
             <p className="brand-sub">US catalog prices. Check your size and width on the model page before buying.</p>
             <div className="finder-more">
-              {result.total > 3 ? (
-                <Link className="btn btn-flare" href={result.gridHref}>
+              {result.total > count ? (
+                <Link className="btn btn-flare" href={result.gridHref} prefetch={false}>
                   See all {result.total} matches
                 </Link>
               ) : null}
-              <button type="button" className="text-button" onClick={() => setAnswers({ run: "", feel: "", feet: "", budget: 0 })}>
+              <button type="button" className="text-button" onClick={() => change(EMPTY_ANSWERS)}>
                 Start over
               </button>
             </div>
@@ -209,7 +228,7 @@ export default function Finder({ shoes, initial }: { shoes: ShoeCard[]; initial:
           <div className="empty">
             <p>
               Nothing at ${answers.budget} or less fits those answers.
-              {raise.from ? ` The closest starts at $${raise.from}.` : ""}
+              {raise.from ? ` ${raise.what} start${raise.what === "The closest" ? "s" : ""} at $${raise.from}.` : ""}
             </p>
             {raiseButton("btn btn-flare")}
           </div>

@@ -72,8 +72,14 @@ export default async function RacePaceChartPage({ params }: Props) {
             {splitList(chart)}. A {goalName(chart, goal)}{" "}
             {lower(chart)} is {paceFor(chart, goal)}.
           </p>
+          {chart.race.slug === "5k" && (
+            <p><Link className="text-link" href="/pace-chart/average-5k-time">Average 5K times by age →</Link></p>
+          )}
           {chart.race.slug === "marathon" && (
-            <p><Link className="text-link" href="/pace-chart/boston-qualifying-times">Boston qualifying times and pace calculator →</Link></p>
+            <>
+              <p><Link className="text-link" href="/pace-chart/average-marathon-time">Average marathon times by age →</Link></p>
+              <p><Link className="text-link" href="/pace-chart/boston-qualifying-times">Boston qualifying times and pace calculator →</Link></p>
+            </>
           )}
           {chart.race.slug === "half-marathon" && (
             <p><Link className="text-link" href="/pace-chart/average-half-marathon-time">Average half marathon finish times by age →</Link></p>
@@ -83,8 +89,8 @@ export default async function RacePaceChartPage({ params }: Props) {
       </section>
 
       <section className="container">
-        <div className="table-wrap">
-          <table className={`results-table ${s.table}`}>
+        <div className={`table-wrap ${s.wrap}`}>
+          <table className={`results-table ${s.table} ${s.fit}`}>
             <caption className="sr-only">
               {chart.name} finish times with pace per mile, pace per kilometer and splits
             </caption>

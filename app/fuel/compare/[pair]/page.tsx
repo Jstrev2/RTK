@@ -1,9 +1,11 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { pageMetadata } from "@/lib/seo";
-import { TYPE_LABEL, findProduct, getFuelProducts, pairSlug, parsePairSlug, servingsFor } from "@/lib/content/fuel";
-import { isPlannable, type FuelProduct } from "@/lib/fueling";
+import { TYPE_LABEL, comparePairs, findProduct, getFuelProducts, pairSlug, pairsFor, parsePairSlug, servingsFor } from "@/lib/content/fuel";
+import { clearGaps, compareLead, costPer25 } from "@/lib/content/fuel-compare";
+import { CAFFEINE_MAX, isPlannable, unitFor, type FuelProduct } from "@/lib/fueling";
 import { Crumbs, FuelJsonLd } from "../../_ui/fuel-ui";
 import FuelPhoto from "../../_ui/fuel-photo";
 import s from "../../fuel.module.css";
@@ -23,57 +25,41 @@ const load = async (slug: string) => {
   const products = await getFuelProducts();
   const a = findProduct(products, parsed.a);
   const b = findProduct(products, parsed.b);
-  if (a && b) return { status: "ok" as const, a, b, canonical: pairSlug(a.key, b.key) };
+  if (a && b) return { status: "ok" as const, a, b, products, canonical: pairSlug(a.key, b.key) };
   // One side left the catalog: send the page to the one still sold.
   const survivor = a ?? b;
   return survivor ? { status: "moved" as const, to: `/fuel/gels/${survivor.key}` } : { status: "missing" as const };
-};
-
-const verdict = (a: FuelProduct, b: FuelProduct) => {
-  const parts: string[] = [];
-  if (a.carbs !== b.carbs) {
-    const [more, less] = a.carbs > b.carbs ? [a, b] : [b, a];
-    parts.push(`${more.display} has ${more.carbs - less.carbs}g more carbs`);
-  }
-  if (a.caffeineMg !== b.caffeineMg) {
-    const [more, less] = a.caffeineMg > b.caffeineMg ? [a, b] : [b, a];
-    parts.push(less.caffeineMg ? `${more.display} has ${more.caffeineMg - less.caffeineMg}mg more caffeine` : `only ${more.display} has caffeine`);
-  }
-  if (a.sodiumMg !== b.sodiumMg) {
-    const [more, less] = a.sodiumMg > b.sodiumMg ? [a, b] : [b, a];
-    parts.push(`${more.display} has ${more.sodiumMg - less.sodiumMg}mg more sodium`);
-  }
-  if (a.calories !== b.calories) {
-    const [more, less] = a.calories > b.calories ? [a, b] : [b, a];
-    parts.push(`${more.display} has ${more.calories - less.calories} more calories`);
-  }
-  if (!parts.length) return "Carbs, caffeine, sodium and calories match per serving. Check serving sizes and price below.";
-  const line = parts.slice(0, 2).map((text) => text.charAt(0).toUpperCase() + text.slice(1)).join(". ");
-  return `${line}.`;
 };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { pair } = await params;
   const found = await load(pair);
   if (found.status !== "ok") return { title: "Comparison not found" };
-  const { a, b, canonical } = found;
-  return pageMetadata({
-    title: `${a.display} vs ${b.display}: Carbs, Caffeine, Sodium`,
-    description: `${a.display} (${a.carbs}g carbs, ${a.caffeineMg}mg caffeine, ${a.sodiumMg}mg sodium) against ${b.display} (${b.carbs}g, ${b.caffeineMg}mg, ${b.sodiumMg}mg), with how many each takes for a marathon.`,
-    path: `/fuel/compare/${canonical}`
-  });
+  const { a, b, products, canonical } = found;
+  return {
+    ...pageMetadata({
+      title: `${a.display} vs ${b.display}: Carbs, Caffeine, Sodium`,
+      description: `${a.display} (${a.carbs}g carbs, ${a.caffeineMg}mg caffeine, ${a.sodiumMg}mg sodium) against ${b.display} (${b.carbs}g, ${b.caffeineMg}mg, ${b.sodiumMg}mg), with price per 25g of carbs and how many each takes for a marathon.`,
+      path: `/fuel/compare/${canonical}`
+    }),
+    // Any two products work here (the picker makes them), but only the
+    // published pairs belong in search.
+    ...(comparePairs(products).has(canonical) ? {} : { robots: { index: false, follow: true } })
+  };
 }
 
-type Stat = { label: string; get: (p: FuelProduct) => number | undefined; unit: string; better?: "high" | "low"; money?: boolean };
+const countText = (item: FuelProduct, n: number | null) => (n == null ? `Over ${CAFFEINE_MAX}mg caffeine` : `${n} ${unitFor(item.type, n)}`);
 
+type Stat = { label: string; get: (p: FuelProduct) => number | undefined; unit: string; gap?: "cheaper" | "bigger"; money?: boolean };
+
+// What decides it comes first.
 const STATS: Stat[] = [
-  { label: "Carbs", get: (p) => p.carbs, unit: "g", better: "high" },
-  { label: "Sodium", get: (p) => p.sodiumMg, unit: "mg" },
+  { label: "Cost per 25g carbs", get: costPer25, unit: "", gap: "cheaper", money: true },
+  { label: "Carbs", get: (p) => p.carbs, unit: "g", gap: "bigger" },
   { label: "Caffeine", get: (p) => p.caffeineMg, unit: "mg" },
+  { label: "Sodium", get: (p) => p.sodiumMg, unit: "mg" },
   { label: "Calories", get: (p) => p.calories, unit: "kcal" },
-  { label: "Price each", get: (p) => p.priceUsd, unit: "", better: "low", money: true },
-  { label: "Cost per 25g carbs", get: (p) => p.priceUsd != null && p.carbs > 0
-    ? Math.round(p.priceUsd * 2500 / p.carbs) / 100 : undefined, unit: "", better: "low", money: true }
+  { label: "Price each", get: (p) => p.priceUsd, unit: "", money: true }
 ];
 
 export default async function ComparePage({ params }: Params) {
@@ -81,18 +67,25 @@ export default async function ComparePage({ params }: Params) {
   const found = await load(pair);
   if (found.status === "moved") permanentRedirect(found.to);
   if (found.status !== "ok") notFound();
-  const { a, b, canonical } = found;
+  const { a, b, products, canonical } = found;
   if (canonical !== pair) permanentRedirect(`/fuel/compare/${canonical}`);
 
   const crumbs = [
     { name: "Home", path: "/" },
     { name: "Race fuel", path: "/fuel" },
+    { name: "Compare", path: "/fuel/compare" },
     { name: `${a.display} vs ${b.display}`, path: `/fuel/compare/${canonical}` }
   ];
   const races = [
     { slug: "half-marathon", minutes: 120, label: "Half 2:00" },
     { slug: "marathon", minutes: 240, label: "Marathon 4:00" }
   ];
+  const gaps = clearGaps(a, b);
+  const overLimit =
+    isPlannable(a) && isPlannable(b) && races.some(({ slug, minutes }) => [a, b].some((p) => servingsFor(p, slug, minutes) === null));
+  const siblings = [a, b]
+    .map((p) => ({ product: p, pairs: pairsFor(p, products).filter(({ slug }) => slug !== canonical) }))
+    .filter(({ pairs }) => pairs.length);
 
   return (
     <>
@@ -103,7 +96,7 @@ export default async function ComparePage({ params }: Params) {
           <h1 className={s.compareTitle}>
             {a.display} <span className={s.vs}>vs</span> {b.display}
           </h1>
-          <p className="page-hero-sub">{verdict(a, b)}</p>
+          <p className="page-hero-sub">{compareLead(a, b)}</p>
         </div>
       </section>
 
@@ -123,12 +116,7 @@ export default async function ComparePage({ params }: Params) {
           {STATS.map((stat) => {
             const [va, vb] = [stat.get(a), stat.get(b)];
             if (va == null && vb == null) return null;
-            const winner =
-              stat.better && va != null && vb != null && va !== vb
-                ? (stat.better === "high" ? va > vb : va < vb)
-                  ? "a"
-                  : "b"
-                : null;
+            const winner = stat.gap ? gaps[stat.gap] : null;
             const cell = (v: number | undefined, side: "a" | "b") => (
               <span className={`split ${s.compareCell} ${winner === side ? s.win : ""}`}>
                 <b>{v == null ? "-" : stat.money ? `$${v.toFixed(2)}` : v}</b>
@@ -148,10 +136,10 @@ export default async function ComparePage({ params }: Params) {
                 const [na, nb] = [servingsFor(a, race.slug, race.minutes), servingsFor(b, race.slug, race.minutes)];
                 const countLink = (item: FuelProduct, n: number | null) => (
                   <Link prefetch={false}
-                    className={`split ${s.compareCell} ${n != null && na != null && nb != null && n < Math.max(na, nb) ? s.win : ""}`}
+                    className={`split ${s.compareCell}`}
                     href={`/tools/fueling?race=${race.slug}&t=${race.minutes}&p=${item.key}`}
-                    aria-label={`${item.display}, ${race.label}. ${n == null ? "Change fuel" : n + " servings"}. Open plan`}>
-                    {n == null ? <strong>Change fuel</strong> : <><b>{n}</b>servings</>}
+                    aria-label={`${countText(item, n)}: ${item.display}, ${race.label}. Open plan`}>
+                    {n == null ? <strong>{countText(item, n)}</strong> : <><b>{n}</b> {unitFor(item.type, n)}</>}
                   </Link>
                 );
                 return (
@@ -173,18 +161,39 @@ export default async function ComparePage({ params }: Params) {
             It’s a price comparison, not a serving suggestion.
           </p>
           {isPlannable(a) && isPlannable(b) && (
-            <p>Choose a serving count to see the full schedule with that product. The packing list adds a spare for plans with three or more servings.</p>
+            <p>Tap a race count for the full schedule with that product. Packing lists add a spare from three up.</p>
           )}
           {(a.caffeineMg > 0 || b.caffeineMg > 0) && (
-            <p>Check the caffeine in your specific flavor. “Change fuel” means that repeating the same product would exceed the planner’s caffeine limit.</p>
+            <p>
+              Check the caffeine in your specific flavor.
+              {overLimit
+                ? ` “Over ${CAFFEINE_MAX}mg caffeine” means that using only this product adds up to more than our planning limit, so mix in one without caffeine.`
+                : ""}
+            </p>
           )}
         </div>
         <details className="fineprint">
           <summary>How this is worked out</summary>
           <p>
-            Label numbers per serving from each brand&apos;s page. Counts use the standard Fuel Finder setting and exclude spares. Highlights show more carbs, fewer servings or lower cost.
+            Label numbers per serving from each brand&apos;s page. Counts use the standard Fuel Finder setting and exclude
+            spares. A highlight marks a clear gap: at least 20% on cost per 25g, or at least 5g and 15% on carbs a serving.
           </p>
         </details>
+        <div className={s.lists}>
+          {siblings.map(({ product, pairs }) => (
+            <Fragment key={product.key}>
+              <span className="eyebrow">{product.display} against</span>
+              <div className="chips">
+                {pairs.map(({ slug, other }) => (
+                  <Link key={slug} className="chip" prefetch={false} href={`/fuel/compare/${slug}`}>
+                    {other.display}
+                  </Link>
+                ))}
+              </div>
+            </Fragment>
+          ))}
+          <Link className="text-link" href="/fuel/compare">Compare any two products</Link>
+        </div>
       </section>
     </>
   );

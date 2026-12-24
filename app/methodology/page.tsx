@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { pageMetadata } from "@/lib/seo";
+import { CONTACT_EMAIL, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "How Runner Toolkit Recommendations Work",
@@ -11,12 +11,12 @@ const methods = [
   {
     number: "01",
     title: "Shoes",
-    copy: "We match your run, ride, support or toe room and budget to the catalog. You get up to three models. A listed price helps compare shoes, but the store sets the price at checkout. Published weights can use different sample sizes. We include the size where we can verify it. Retailer relationships do not affect the ranking."
+    copy: "We match your run, ride, support, width or toe room, and budget to the catalog. You get up to three models. A listed price helps compare shoes, but the store sets the price at checkout. Published weights can use different sample sizes. We include the size where we can verify it. Retailer relationships do not affect the ranking."
   },
   {
     number: "02",
     title: "Music",
-    copy: "Songs come from what US and UK listeners actually play (Spotify's charts, Billboard's year-end lists) plus the running classics. A song fits when its beat lands on your steps a minute, best taken from your watch or by tapping along: a pace only gives a starting range, because runners at the same pace can be 15 or more steps apart. Matching your stride is optional, not a rule; popular songs off the beat are marked as such. A song's BPM comes from Deezer or GetSongBPM where they have one, and otherwise from our own reading of its preview, which is usually right but not always."
+    copy: "Songs come from what US and UK listeners actually play (Spotify's charts, Billboard's year-end lists) plus the running classics. A song fits when its beat lands on your steps a minute, best taken from your watch or by tapping along: a pace only gives a starting range, because runners at the same pace can be 15 or more steps apart. Matching your stride is optional, not a rule; popular songs off the beat are marked as such. Most BPMs are our own reading of the song's preview, and the rest come from Deezer or GetSongBPM. A reading we're less sure of says About."
   },
   {
     number: "03",
@@ -94,9 +94,32 @@ export default function MethodologyPage() {
           The default order of the shoe catalog, the numbered list on the
           homepage, the Shoe Finder&apos;s picks and every best-of list come from
           this score. When a newer version of a shoe is in the catalog, the older
-          one drops 15 points in the catalog, homepage and Finder order, so current
-          models lead. Best-of lists show only the newest version. No brand or
-          retailer can pay to move a shoe up.
+          one drops 15 points in every order, so current models usually lead. A
+          best-of list shows only the newest version that fits it, and says so
+          when a newer one is out. No brand or retailer can pay to move a shoe up.
+        </p>
+      </section>
+
+      <section className="section container prose-block" id="ratings" style={{ scrollMarginTop: 86 }}>
+        <span className="eyebrow">Shoe specs and ratings</span>
+        <h2 className="section-title">What we look up, and what we judge.</h2>
+        <p>
+          We don&apos;t test shoes. Price, weight, heel stack and drop come from
+          brands, stores and published reviews. They can differ by a few tenths
+          of an ounce or a millimeter. Weights are for a men&apos;s US 9 and a
+          women&apos;s US 8. When a brand only weighs another size, we convert it.
+        </p>
+        <p>
+          Cushion, support, toe box, how a shoe suits your foot strike and
+          whether it suits heavier runners are our own ratings. We set them from
+          each shoe&apos;s specs and published descriptions. They help you make a
+          shortlist. They are not lab results, and a shoe we call standard can
+          still feel narrow on your foot.
+        </p>
+        <p>
+          See a number that looks wrong?{" "}
+          <a className="text-link" href={`mailto:${CONTACT_EMAIL}`}>Tell us</a> and we&apos;ll
+          check it.
         </p>
       </section>
 
@@ -117,7 +140,7 @@ export default function MethodologyPage() {
           persistent pain or individual nutrition needs.
         </p>
         <div className="button-row">
-          <Link className="btn btn-primary" href="/#tools">Choose a tool</Link>
+          <Link className="btn btn-primary" href="/tools">Choose a tool</Link>
           <Link className="btn btn-secondary" href="/about">About Runner Toolkit</Link>
         </div>
       </section>

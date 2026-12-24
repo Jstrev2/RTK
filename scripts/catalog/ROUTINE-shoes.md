@@ -86,8 +86,27 @@ Decide every candidate yourself; nobody else will. Fill gaps by these rules
 and record which rule you used in the evidence file:
 
 - Numbers: the snapshot's retailer figures first. Where the two retailers
-  or a search result disagree, use the retailer spec table. A weight quoted
-  for another sample size is used as given.
+  or a search result disagree, use the retailer spec table.
+- Weights: one basis for the whole file, men's US 9 and women's US 8 (US 7
+  where the brand states that one). Nike states men's weights in US 10, and
+  some stores do too. Convert any other size to it at 2.6% per half size, a
+  figure RunRepeat got by weighing shoes in many sizes
+  (https://runrepeat.com/guides/how-much-does-the-weight-vary-across-different-running-shoe-sizes):
+  US 10 to US 9 is divide by 1.053, US 8.5 to US 9 is multiply by 1.026.
+  Write the original figure and its size in the evidence file.
+  - The brand names no size (On often doesn't): use the figure as given, and
+    take both versions of a line from the same place.
+  - Two scales that weighed a US 9 agree with each other and are more than
+    0.3 oz from the converted figure: use what they weighed.
+  - Never compare a new version's weight with the old one's until both are on
+    this basis. "Lighter than the last one" in a description must hold for the
+    two numbers in the file.
+- Stack: use one kind of figure for both versions of a line. Some brands have
+  changed how they count (On's newer figures include more of the shoe), and
+  that alone can look like a taller shoe.
+- Stability: `mild` needs a named support part (a frame, rails, a post, a
+  raised sidewall sold as guidance) or a brand that files the shoe under
+  support. A wide or steady base alone is `neutral`.
 - Unisex shoes (often racers): men's weight from the size 9 figure; women's
   weight the way the same brand's earlier unisex rows in the file do it.
 - `release_date`: the US date from the brand or a dated review if search
@@ -105,7 +124,8 @@ of: `item_key` (lowercase brand + model, hyphens, e.g. `brooks-beast-gts-26`),
 already spells it: `Hoka`, `On`, `Puma`, `ASICS`, `New Balance`...), `price`
 (US MSRP, integer), `usage_types`, `foot_strike`, `cadence`, `toe_box`,
 `cushion`, `stability`, `surfaces` (`["road"]`), `weight_range`, `stack` (heel,
-mm), `drop` (mm), `weight_mens` and `weight_womens` (oz, US 9 / US 7),
+mm), `drop` (mm), `weight_mens` and `weight_womens` (oz, men's US 9 and
+women's US 8, see Weights above),
 `description`, `pros` (2 or 3), `cons` (2 or 3), `popularity` (write 0;
 the last bullet below sets it), `release_year`, `release_date` (YYYY-MM-DD, the
 US release), `product_url` (null).
@@ -133,6 +153,35 @@ Record where every new shoe came from in
 `data/catalog-evidence/<today>-shoes.json` (same shape as
 `data/catalog-evidence/2026-11-23-shoes.json`): the product page URL, the date
 it was first listed, and which numbers were carried over.
+
+A number that was already in the file and turns out wrong goes in
+`data/catalog-evidence/<today>-corrections.json` (same shape as
+`2026-12-23-corrections.json`): old value, new value, and the pages behind it.
+Change it only when two sources agree, or when the brand states it. A wrong
+correction is worse than the old number. Read the shoe's description, pros and
+cons again afterwards, and the ones of the version before and after it.
+
+### What changed since the last version
+
+`data/shoe-facts.json` holds what the catalog has no column for: per new
+version, what changed from the version right before it (upper, midsole,
+outsole, support, fit, geometry), and the name of its waterproof version. Our
+version pages print it with a link to the source. When you add a new version
+of a shoe we already have, add its entry if a page or search result states the
+change plainly:
+
+- One fact per line in your own words, under 140 characters. Never copy a
+  sentence. No weight, drop, stack or price: the page works those out.
+- Only what a source says, with that page's address. How a shoe feels is an
+  opinion: leave it out, or say whose it is.
+- No entry is fine. A page with no entry says nothing about it.
+- Run `node scripts/catalog/check-facts.mjs` before you commit.
+
+Sites that ask robots to stay out, or whose terms forbid automated reading,
+are not sources to open: Fleet Feet, Road Runner Sports, Zappos, Saucony's US
+site, nike.com product pages, Runner's World, RTINGS, Road Trail Run, Doctors
+of Running and Believe in the Run. Brand newsrooms, store blogs and RunRepeat
+answer normally. Use a RunRepeat figure one shoe at a time and name it.
 
 ## 3. Check, open the PR, merge
 

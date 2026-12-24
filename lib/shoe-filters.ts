@@ -1,22 +1,32 @@
-import { rankPopularity, type ShoeCard } from "./shoe-catalog";
+import { rankPopularity, type ShoeCard } from "./shoe-card";
+import { hasRoomyToes, isFast, searchShoes } from "./shoe-search";
+
+export { matchesShoe, shoeWords } from "./shoe-search";
 
 /**
- * Filters shared by the shoe grid (/shoes), the Shoe Finder's "see all
- * matches" link and the server page that reads them from the query string.
+ * Filters shared by the shoe grid (/shoes) and the Shoe Finder's "see all
+ * matches" link, and how both read and write them in the address.
  */
+
+/** Wide sizes we have checked, a toe box we rate wide, or either one. */
+export type Room = "" | "sizes" | "toes" | "either";
 
 export type GridFilters = {
   q: string;
   use: string;
   cushion: string;
   support: string;
-  wide: boolean;
+  /** Made for speed work or racing, or light. */
+  fast: boolean;
+  wide: Room;
   max: number;
   brand: string;
+  /** Only the shoes this runner saved (lib/saved-shoes.ts). The grid applies it, because only the browser knows them. */
+  saved: boolean;
   sort: string;
 };
 
-export const EMPTY_FILTERS: GridFilters = { q: "", use: "", cushion: "", support: "", wide: false, max: 0, brand: "", sort: "popular" };
+export const EMPTY_FILTERS: GridFilters = { q: "", use: "", cushion: "", support: "", fast: false, wide: "", max: 0, brand: "", saved: false, sort: "popular" };
 
 export const USES = [
   { id: "daily_trainer", label: "Daily miles" },
@@ -46,7 +56,10 @@ export const SORTS = [
   { id: "weight", label: "Lightest" }
 ];
 
-/** Reads filters from a query string (also used by the server page). */
+// wide=1 is the older, still linked form: either kind of room.
+const ROOM: Record<string, Room> = { "1": "either", sizes: "sizes", toes: "toes" };
+
+/** Reads filters from a query string. */
 export function filtersFromParams(params: Record<string, string | string[] | undefined>): GridFilters {
   const one = (key: string) => {
     const value = params[key];
@@ -58,9 +71,11 @@ export function filtersFromParams(params: Record<string, string | string[] | und
     use: USES.some((u) => u.id === one("use")) ? one("use") : "",
     cushion: CUSHIONS.some((c) => c.id === one("cushion")) ? one("cushion") : "",
     support: SUPPORTS.some((s) => s.id === one("support")) ? one("support") : "",
-    wide: one("wide") === "1",
+    fast: one("fast") === "1",
+    wide: Object.hasOwn(ROOM, one("wide")) ? ROOM[one("wide")] : "",
     max: Number.isFinite(max) && max > 0 ? max : 0,
     brand: one("brand").slice(0, 40),
+    saved: one("saved") === "1",
     sort: SORTS.some((s) => s.id === one("sort")) ? one("sort") : "popular"
   };
 }
@@ -71,38 +86,30 @@ export function toQuery(filters: GridFilters) {
   if (filters.use) params.set("use", filters.use);
   if (filters.cushion) params.set("cushion", filters.cushion);
   if (filters.support) params.set("support", filters.support);
-  if (filters.wide) params.set("wide", "1");
+  if (filters.fast) params.set("fast", "1");
+  if (filters.wide) params.set("wide", filters.wide === "either" ? "1" : filters.wide);
   if (filters.max) params.set("max", String(filters.max));
   if (filters.brand) params.set("brand", filters.brand);
+  if (filters.saved) params.set("saved", "1");
   if (filters.sort !== "popular") params.set("sort", filters.sort);
   const query = params.toString();
   return query ? `?${query}` : "";
 }
 
-// Model searches often arrive as "alphafly4", "880v15" or "Fast R".
-export const shoeWords = (text: string) => text.toLowerCase()
-  .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-  .replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/).filter(Boolean);
-
-export function matchesShoe(shoe: ShoeCard, words: string[]) {
-  const tokens = shoeWords(`${shoe.brand} ${shoe.name}`);
-  const compact = tokens.join("");
-  return words.every((word) => /^\d+$/.test(word)
-    ? tokens.some((token) => token === word || token === `v${word}`)
-    : compact.includes(word));
-}
-
-export function applyFilters(shoes: ShoeCard[], filters: GridFilters): ShoeCard[] {
-  const words = shoeWords(filters.q);
-  const list = shoes.filter((shoe) => {
-    if (words.length && !matchesShoe(shoe, words)) return false;
+/** The shoes that pass, in order, and what the search box made of the words. */
+export function filterShoes(shoes: ShoeCard[], filters: GridFilters): { shoes: ShoeCard[]; notes: string[] } {
+  const search = searchShoes(shoes, filters.q);
+  const list = search.shoes.filter((shoe) => {
     if (filters.use && !shoe.uses.includes(filters.use)) return false;
     if (filters.cushion && shoe.cushion !== filters.cushion) return false;
     if (filters.support === "neutral" && shoe.support !== "neutral") return false;
     if (filters.support === "support" && shoe.support === "neutral") return false;
-    if (filters.wide && !shoe.wideOption && !["wide", "extra_wide"].includes(shoe.toeBox)) return false;
+    if (filters.fast && !isFast(shoe)) return false;
+    if (filters.wide === "sizes" && !shoe.wideOption) return false;
+    if (filters.wide === "toes" && !hasRoomyToes(shoe)) return false;
+    if (filters.wide === "either" && !shoe.wideOption && !hasRoomyToes(shoe)) return false;
     if (filters.max && (!shoe.price || shoe.price > filters.max)) return false;
-    if (filters.brand && shoe.brand !== filters.brand) return false;
+    if (filters.brand && shoe.brand.toLowerCase() !== filters.brand.toLowerCase()) return false;
     return true;
   });
   const by = {
@@ -111,5 +118,8 @@ export function applyFilters(shoes: ShoeCard[], filters: GridFilters): ShoeCard[
     price: (a: ShoeCard, b: ShoeCard) => (a.price || 9999) - (b.price || 9999) || b.popularity - a.popularity,
     weight: (a: ShoeCard, b: ShoeCard) => (a.weight || 99) - (b.weight || 99) || b.popularity - a.popularity
   }[filters.sort] ?? (() => 0);
-  return [...list].sort(by);
+  const first = (shoe: ShoeCard) => Number(filters.sort === "popular" && shoe.id === search.lead);
+  return { shoes: list.sort((a, b) => first(b) - first(a) || by(a, b)), notes: search.notes };
 }
+
+export const applyFilters = (shoes: ShoeCard[], filters: GridFilters): ShoeCard[] => filterShoes(shoes, filters).shoes;

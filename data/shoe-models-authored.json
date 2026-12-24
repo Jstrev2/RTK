@@ -68,9 +68,9 @@
     ],
     "weight_range": "lightweight",
     "stack": 27,
-    "drop": 8,
-    "weight_mens": 7.1,
-    "weight_womens": 6.1,
+    "drop": 7,
+    "weight_mens": 6.2,
+    "weight_womens": 5.1,
     "description": "A traditional low-profile speed shoe with Lightstrike Pro under the forefoot and a firm, connected ride. It is a throwback flat that shines for track sessions, tempo runs, and shorter races without a plate. Suits runners who want ground feel rather than a tall super-shoe stack.",
     "pros": [
       "Nimble, close-to-the-ground ride",
@@ -111,8 +111,8 @@
     "weight_range": "lightweight",
     "stack": 39,
     "drop": 6,
-    "weight_mens": 7.7,
-    "weight_womens": 6.7,
+    "weight_mens": 7.1,
+    "weight_womens": 6.1,
     "description": "Adidas's flagship marathon racer with a full Lightstrike Pro midsole and Energyrods 2.0 glass-fiber-infused carbon rods. The ride is bouncy and aggressive, rewarding runners who can hold marathon pace or faster. One of the top-tier super shoes for half marathon and marathon race day.",
     "pros": [
       "Highly propulsive rocker at race pace",
@@ -155,9 +155,9 @@
     "drop": 4,
     "weight_mens": 6.2,
     "weight_womens": 5.3,
-    "description": "The next iteration of Adidas's Lightstrike Pro and Energyrods marathon super shoe, refining the Adios Pro 4 formula. Built for full-effort half marathons and marathons with an aggressive forward-rolling ride. Best for efficient midfoot and forefoot strikers chasing PRs.",
+    "description": "The Adios Pro 5 drops the carbon rods of the Pro 4 for a carbon structure called ENERGYRIM, which runs around the Lightstrike Pro midsole. The drop is 4 mm and the shoe is about 12% lighter. Built for full-effort half marathons and marathons with an aggressive forward-rolling ride. Best for efficient midfoot and forefoot strikers chasing PRs.",
     "pros": [
-      "Race-proven Energyrods platform",
+      "About an ounce lighter than the Adios Pro 4",
       "Light and aggressive at fast paces",
       "Top-tier energy return"
     ],
@@ -167,7 +167,7 @@
     ],
     "popularity": 24,
     "release_year": 2026,
-    "release_date": "2026-09-01",
+    "release_date": "2026-09-22",
     "product_url": null
   },
   {
@@ -280,10 +280,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 37,
+    "stack": 36,
     "drop": 6,
     "weight_mens": 9,
-    "weight_womens": 8,
+    "weight_womens": 7.6,
     "description": "A plated training workhorse that pairs Lightstrike Pro with Energyrods for uptempo daily miles. The 13 borrows heavily from the Evo SL's geometry, making it smoother and less harsh than earlier Bostons. It works as a one-shoe solution for runners who mix easy miles with workouts.",
     "pros": [
       "Versatile from easy pace to tempo",
@@ -328,7 +328,7 @@
     "stack": 39,
     "drop": 6.5,
     "weight_mens": 7.9,
-    "weight_womens": 6.9,
+    "weight_womens": 6.6,
     "description": "A plateless super trainer with a full slab of Lightstrike Pro foam in the Adios Pro Evo silhouette. It delivers a bouncy, fast ride at a low 7.9 oz and a $150 price. Great for everything from easy days to workouts and even racing on a budget.",
     "pros": [
       "Outstanding foam for the price",
@@ -372,17 +372,17 @@
     "weight_range": "all",
     "stack": 39,
     "drop": 6,
-    "weight_mens": 8.5,
-    "weight_womens": 7.2,
-    "description": "The second Evo SL keeps the plateless Lightstrike Pro formula with a 39 mm heel and a 6 mm drop. Adidas reworked the foam, added a woven upper with a gusseted tongue and put more Continental rubber under the forefoot. It is heavier and more planted than the original and suits daily miles through tempo runs.",
+    "weight_mens": 7.8,
+    "weight_womens": 6.5,
+    "description": "The second Evo SL keeps the plateless Lightstrike Pro formula with a 39 mm heel and a 6 mm drop. Adidas reworked the foam, added a woven upper with a gusseted tongue and put more Continental rubber under the forefoot. It weighs about the same as the original and suits daily miles through tempo runs.",
     "pros": [
       "More stable base than the first version",
       "More outsole rubber and grip",
       "Price stays at $150"
     ],
     "cons": [
-      "Heavier than the original Evo SL",
-      "Firmer, less lively ride than the first version"
+      "Heel platform is still narrow",
+      "A small update if you own the first version"
     ],
     "popularity": 24,
     "release_year": 2026,
@@ -593,10 +593,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 37,
+    "stack": 36,
     "drop": 10,
-    "weight_mens": 8.8,
-    "weight_womens": 7.8,
+    "weight_mens": 8.4,
+    "weight_womens": 7.2,
     "description": "The budget-friendly entry point to the Adizero line, pairing Lightstrike 2.0 foam with a Lightstrike Pro insert under the forefoot. It is a no-frills, slightly firm daily trainer that can pick up the pace when needed. A solid value pick for new runners or as a mileage shoe in a rotation.",
     "pros": [
       "Strong value at the price",
@@ -1900,23 +1900,23 @@
     ],
     "toe_box": "wide",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 35,
+    "stack": 37,
     "drop": 4,
-    "weight_mens": 10.5,
-    "weight_womens": 9.4,
-    "description": "The FWD Via is Altra's plush high-stack cruiser with a 4mm drop, a big rockered slab of Ego Max foam, and a wide, stable base. It brings max cushioning and the signature roomy toe box to runners who found the Via Olympus's zero drop too demanding.",
+    "weight_mens": 9.5,
+    "weight_womens": 8.3,
+    "description": "The FWD Via is Altra's first high-stack cruiser with a 4mm drop, a big rockered slab of EGO FLO foam, and a wide, stable base. It brings a tall stack and the signature roomy toe box to runners who found the Via Olympus's zero drop too demanding.",
     "pros": [
-      "Plush cushioning with a roomy toe box",
+      "Tall stack with a roomy toe box",
       "Stable wide platform",
       "Gentle drop eases the transition from conventional shoes"
     ],
     "cons": [
-      "Heavy",
+      "Firmer than the tall stack suggests",
       "Rocker feels clunky at quicker paces"
     ],
     "popularity": 14,
@@ -1957,7 +1957,7 @@
     "pros": [
       "Softer midsole than the first FWD VIA",
       "Rocker helps heel-to-toe roll",
-      "Lighter than the original"
+      "Roomy toe box"
     ],
     "cons": [
       "Not zero drop",
@@ -2084,7 +2084,7 @@
     "stack": 30,
     "drop": 0,
     "weight_mens": 10.2,
-    "weight_womens": 9.1,
+    "weight_womens": 8.4,
     "description": "Altra's flagship cushioned daily trainer runs a 30mm slab of soft Ego Max foam under the whole foot with the brand's Standard footshape fit. It's the most conventional-feeling entry point to zero drop, comfortable for everything from recovery jogs to long runs.",
     "pros": [
       "Best all-rounder in Altra's road line",
@@ -2127,8 +2127,8 @@
     "weight_range": "all",
     "stack": 28,
     "drop": 0,
-    "weight_mens": 10.1,
-    "weight_womens": 9,
+    "weight_mens": 9.8,
+    "weight_womens": 8.1,
     "description": "The Torin 9 carries forward Altra's balanced zero-drop daily trainer with Ego Max cushioning and a foot-shaped toe box. It stays the safest recommendation for runners moving into low-drop shoes who still want real cushioning underfoot.",
     "pros": [
       "Balanced cushioning for daily miles",
@@ -2605,8 +2605,8 @@
     "weight_range": "all",
     "stack": 38,
     "drop": 8,
-    "weight_mens": 9.2,
-    "weight_womens": 8.1,
+    "weight_mens": 9.1,
+    "weight_womens": 7.9,
     "description": "The 2026 Cumulus keeps the formula of its predecessor: a moderate stack of FF Blast Plus Eco foam in a light, accommodating package for daily training. It stays the sensible middle option in the ASICS lineup for runners who find the Nimbus too much shoe.",
     "pros": [
       "Versatile daily cushioning",
@@ -2619,7 +2619,7 @@
     ],
     "popularity": 59,
     "release_year": 2026,
-    "release_date": "2026-05-01",
+    "release_date": "2026-02-01",
     "product_url": null
   },
   {
@@ -2688,8 +2688,8 @@
     "weight_range": "all",
     "stack": 40,
     "drop": 10,
-    "weight_mens": 10.7,
-    "weight_womens": 9.4,
+    "weight_mens": 11,
+    "weight_womens": 9.2,
     "description": "Big, soft stability flagship using ASICS' 4D Guidance System instead of a hard medial post. Excellent for overpronators and heavier runners logging easy miles who want plush, planted support. At nearly 11 oz it is one of the heaviest trainers in its class, so anyone wanting a nimble or fast-feeling shoe should look elsewhere.",
     "pros": [
       "Supportive without harsh posting",
@@ -2907,10 +2907,10 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 43,
+    "stack": 43.5,
     "drop": 8,
-    "weight_mens": 10.7,
-    "weight_womens": 9.4,
+    "weight_mens": 10.8,
+    "weight_womens": 9.3,
     "description": "ASICS's flagship max-cushion cruiser, built on a tall slab of FF Blast Plus Eco foam with a plush knit collar. It is a soft, protective shoe for easy miles and recovery days rather than anything fast. Heavier runners and heel strikers who want maximum protection are the target audience.",
     "pros": [
       "Very plush, protective ride",
@@ -2951,18 +2951,18 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 43,
+    "stack": 43.5,
     "drop": 8,
-    "weight_mens": 10.6,
-    "weight_womens": 9.3,
-    "description": "The 2026 update to ASICS's max-cushion flagship keeps the tall FF Blast Plus Eco midsole and plush upper while trimming a little weight. It remains a soft, high-protection shoe for easy days, long slow runs, and runners who prioritize comfort over speed.",
+    "weight_mens": 9.9,
+    "weight_womens": 8.5,
+    "description": "The 2026 update to ASICS's max-cushion flagship keeps the tall FF Blast Plus midsole, adds a new knit upper and cuts almost an ounce from the 27. It remains a soft, high-protection shoe for easy days, long slow runs, and runners who prioritize comfort over speed.",
     "pros": [
       "Extremely comfortable for easy miles",
-      "Slightly lighter than the 27",
+      "Almost an ounce lighter than the 27",
       "Proven high-mileage durability"
     ],
     "cons": [
-      "Still a heavy shoe",
+      "Premium price",
       "Not versatile for faster paces"
     ],
     "popularity": 62,
@@ -2995,14 +2995,14 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 43,
+    "stack": 43.5,
     "drop": 8,
     "weight_mens": 9.8,
     "weight_womens": 8.4,
-    "description": "The newest Nimbus, with a softer, livelier FF LUXE midsole, a padded knit tongue and a hybrid ASICSGRIP outsole. Lighter than the Nimbus 28 and still one of the plushest daily trainers.",
+    "description": "The newest Nimbus has an FF LUXE PLUS midsole in place of FF Blast Plus, a mesh upper with a knit tongue, and a hybrid ASICSGRIP outsole that covers more of the sole. Height, drop and weight are close to the Nimbus 28. It suits easy days and long runs.",
     "pros": [
-      "Plush, more responsive FF LUXE foam",
-      "Lighter than the 28",
+      "New FF LUXE PLUS midsole foam",
+      "More outsole rubber than the 28",
       "Grippy hybrid outsole"
     ],
     "cons": [
@@ -3687,7 +3687,7 @@
     "stack": 33,
     "drop": 6,
     "weight_mens": 7.8,
-    "weight_womens": 5.6,
+    "weight_womens": null,
     "description": "The 2026 entry in ASICS's budget racing line keeps the recipe simple: a light, plateless FlyteFoam package for fast workouts and races at a fraction of super-shoe cost. It remains a workhorse flat for speed sessions and shorter race distances.",
     "pros": [
       "Cheapest true speed shoe in the lineup",
@@ -3728,11 +3728,11 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 39,
+    "stack": 43.5,
     "drop": 8,
-    "weight_mens": 8.1,
-    "weight_womens": 7.1,
-    "description": "A budget-friendly carbon-plated speed shoe with a full-length plate sandwiched between FF Turbo Plus and FF Blast Plus foam. It delivers much of the snap of a super shoe at nearly half the price, making it a smart workout companion and an honest race option for runners who don't want to burn a Metaspeed. The ride is firmer and less forgiving than true top-tier racers.",
+    "weight_mens": 8.5,
+    "weight_womens": 7.3,
+    "description": "A budget-friendly carbon-plated speed shoe with a full-length plate in FF Blast Plus foam and an FF Turbo insert under the forefoot. It delivers much of the snap of a super shoe at nearly half the price, making it a smart workout companion and an honest race option for runners who don't want to burn a Metaspeed. The ride is firmer and less forgiving than true top-tier racers.",
     "pros": [
       "Carbon-plate propulsion at a fair price",
       "Durable enough for regular workouts",
@@ -3776,7 +3776,7 @@
     "drop": 7,
     "weight_mens": 6.9,
     "weight_womens": 6.2,
-    "description": "The 2026 Magic Speed continues the value super-shoe formula: a full carbon plate between layers of FF Turbo Plus and FF Blast Plus foam. It stays the workout-day plated shoe in the ASICS range and a legitimate racer for runners who want plate benefits without Metaspeed pricing.",
+    "description": "The 2026 Magic Speed continues the value super-shoe formula: a full carbon plate between layers of FF Leap and FF Blast Plus foam. It stays the workout-day plated shoe in the ASICS range and a legitimate racer for runners who want plate benefits without Metaspeed pricing.",
     "pros": [
       "Strong plated performance per dollar",
       "Tough enough for repeated tempo sessions",
@@ -4211,7 +4211,7 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 41,
+    "stack": 41.5,
     "drop": 8,
     "weight_mens": 9.1,
     "weight_womens": 8,
@@ -4256,10 +4256,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 41,
+    "stack": 41.5,
     "drop": 8,
-    "weight_mens": 9,
-    "weight_womens": 7.9,
+    "weight_mens": 8.8,
+    "weight_womens": 7.7,
     "description": "The Novablast 6 keeps ASICS's tall FF Blast Max midsole and adds an FF Turbo Squared insert in the forefoot, with no plate. It also gets a woven upper, AsicsGrip rubber in the forefoot with AHAR LO at the heel, and reworked midsole geometry. It suits runners who want one bouncy neutral shoe for daily miles and long runs.",
     "pros": [
       "Fun, versatile ride",
@@ -4454,7 +4454,7 @@
     "item_key": "asics-superblast-3",
     "name": "ASICS Superblast 3",
     "brand": "ASICS",
-    "price": 200,
+    "price": 210,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -4476,13 +4476,13 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 45,
+    "stack": 46.5,
     "drop": 8,
-    "weight_mens": 8.8,
-    "weight_womens": 7.8,
-    "description": "The third generation of ASICS's cult-favorite super-trainer keeps the massive dual-layer FF Turbo Plus and FF Blast Plus Eco midsole in a light, plateless package. It carries on as the premium everything-shoe for runners who want race-day foam feel in their daily training.",
+    "weight_mens": 8.4,
+    "weight_womens": 7.6,
+    "description": "The third Superblast swaps the FF Turbo Plus layer for FF Leap foam, keeps FF Blast Plus underneath and gets a new woven upper. There is still no plate, and it is about half an ounce lighter than the Superblast 2. It suits runners who want race foam in a shoe for long runs and daily training.",
     "pros": [
-      "Race-foam bounce for training miles",
+      "Soft FF Leap foam on top",
       "Light and smooth despite the huge stack",
       "Handles a wide range of paces"
     ],
@@ -4492,7 +4492,7 @@
     ],
     "popularity": 23,
     "release_year": 2026,
-    "release_date": "2026-04-01",
+    "release_date": "2026-03-01",
     "product_url": null
   },
   {
@@ -4693,17 +4693,17 @@
     ],
     "weight_range": "all",
     "stack": 37,
-    "drop": 12,
-    "weight_mens": 10.1,
-    "weight_womens": 9,
-    "description": "The Adrenaline GTS 25 is Brooks's iconic stability trainer, now with nitrogen-infused DNA Loft v3 and the GuideRails support system that checks excess ankle roll only when needed. It is the safe pick for overpronators logging daily miles who want support without a harsh medial post.",
+    "drop": 10,
+    "weight_mens": 10.6,
+    "weight_womens": 9.5,
+    "description": "The Adrenaline GTS 25 is Brooks's iconic stability trainer, with nitrogen-infused DNA Loft v3 and the GuideRails support system that checks excess ankle roll only when needed. It is the safe pick for overpronators logging daily miles who want support without a harsh medial post.",
     "pros": [
       "Proven GuideRails support",
       "Softer than earlier Adrenalines",
       "Reliable fit with wide options"
     ],
     "cons": [
-      "High drop and structure feel dull at pace",
+      "Structured ride feels dull at pace",
       "Heavier than modern neutral rivals"
     ],
     "popularity": 93,
@@ -4823,9 +4823,9 @@
     "weight_range": "heavyweight",
     "stack": 38,
     "drop": 12,
-    "weight_mens": 12,
-    "weight_womens": 10.6,
-    "description": "The Ariel GTS 24 is the women's counterpart to the Beast, delivering Brooks's maximum motion-control support with extended GuideRails on a wide DNA Loft v2 platform. It serves women who severely overpronate or need a stout, roomy trainer for high-support daily miles.",
+    "weight_mens": 12.4,
+    "weight_womens": 11.1,
+    "description": "The Ariel GTS 24 is the women's counterpart to the Beast, delivering Brooks's maximum motion-control support with extended GuideRails on a wide DNA Loft v3 platform. It serves women who severely overpronate or need a stout, roomy trainer for high-support daily miles.",
     "pros": [
       "Maximum stability for severe overpronation",
       "Wide, accommodating fit options",
@@ -4865,9 +4865,9 @@
     ],
     "weight_range": "heavyweight",
     "stack": 38,
-    "drop": 10,
-    "weight_mens": 12.4,
-    "weight_womens": 11.1,
+    "drop": 12,
+    "weight_mens": 12.5,
+    "weight_womens": 11.2,
     "description": "The women's version of the Beast GTS 26: GuideRails support, a wide base and soft DNA LOFT v3 foam. Made for runners who need the most support Brooks offers.",
     "pros": [
       "Maximum support with a soft ride",
@@ -4909,9 +4909,9 @@
     "weight_range": "heavyweight",
     "stack": 38,
     "drop": 12,
-    "weight_mens": 12,
-    "weight_womens": 10.8,
-    "description": "The Beast GTS 24 is Brooks's maximum-support motion-control trainer, combining extended GuideRails with a wide, DNA Loft v2 cushioned platform. It is built for severe overpronators and bigger runners who need the most structure a road shoe can offer.",
+    "weight_mens": 12.4,
+    "weight_womens": 11.1,
+    "description": "The Beast GTS 24 is Brooks's maximum-support motion-control trainer, combining extended GuideRails with a wide, DNA Loft v3 cushioned platform. It is built for severe overpronators and bigger runners who need the most structure a road shoe can offer.",
     "pros": [
       "Strongest support in the Brooks lineup",
       "Roomy fit with multiple wide widths",
@@ -4951,10 +4951,10 @@
     ],
     "weight_range": "heavyweight",
     "stack": 38,
-    "drop": 10,
-    "weight_mens": 12.4,
-    "weight_womens": 11.1,
-    "description": "Brooks's maximum support shoe, with GuideRails, a wide base and soft DNA LOFT v3 cushioning. The drop falls to 10 mm and a heel pull tab makes it easier to get on.",
+    "drop": 12,
+    "weight_mens": 12.5,
+    "weight_womens": 11.2,
+    "description": "Brooks's maximum support shoe, with GuideRails, a wide base and soft DNA LOFT v3 cushioning. It keeps the foam and the 12 mm drop of the Beast 24 and adds a new RoadTack outsole and a heel pull tab.",
     "pros": [
       "Most support Brooks makes",
       "Soft, stable DNA LOFT v3",
@@ -5164,7 +5164,7 @@
     ],
     "toe_box": "wide",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -5210,15 +5210,15 @@
     ],
     "toe_box": "standard",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
     "weight_range": "heavyweight",
     "stack": 39,
     "drop": 6,
-    "weight_mens": 10.4,
-    "weight_womens": 9.3,
+    "weight_mens": 10.8,
+    "weight_womens": 9.7,
     "description": "The Ghost Max 3 stacks a tall slab of nitrogen-infused DNA Loft v3 on a wide base with Brooks's GlideRoll rocker for an easy, protective roll-through. The low 6mm drop plus rocker geometry makes it gentle on calves and joints, and the broad platform gives it a stable-neutral feel bigger runners appreciate.",
     "pros": [
       "Very protective, joint-friendly ride",
@@ -5256,7 +5256,7 @@
     ],
     "toe_box": "standard",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -5353,8 +5353,8 @@
     "weight_range": "all",
     "stack": 38,
     "drop": 10,
-    "weight_mens": 10.5,
-    "weight_womens": 9.4,
+    "weight_mens": 10.7,
+    "weight_womens": 9.5,
     "description": "The Glycerin 22 GTS adds Brooks's GuideRails support system to the plush DNA Tuned platform of the Glycerin 22. It gives overpronators premium max cushioning with unobtrusive guidance that only engages when the ankle rolls inward.",
     "pros": [
       "Plush cushioning with real support",
@@ -5397,10 +5397,10 @@
     ],
     "weight_range": "all",
     "stack": 38,
-    "drop": 10,
-    "weight_mens": 10.1,
-    "weight_womens": 9,
-    "description": "The Glycerin 23 carries forward the DNA Tuned dual-cell midsole with a lightly refined upper and outsole. It remains Brooks's flagship plush neutral trainer for runners who prioritize step-in comfort and protection across daily and long-run mileage.",
+    "drop": 8,
+    "weight_mens": 10.6,
+    "weight_womens": 9.5,
+    "description": "The Glycerin 23 keeps the DNA Tuned midsole of the 22 and adds 2 mm of foam under the forefoot, which lowers the drop from 10 to 8 mm. It remains Brooks's flagship plush neutral trainer for runners who prioritize step-in comfort and protection across daily and long-run mileage.",
     "pros": [
       "Plush, premium ride",
       "Comfortable, secure upper",
@@ -5443,8 +5443,8 @@
     "weight_range": "all",
     "stack": 38,
     "drop": 8,
-    "weight_mens": 10.4,
-    "weight_womens": 9.3,
+    "weight_mens": 11,
+    "weight_womens": 9.8,
     "description": "The Glycerin 23 GTS pairs the plush DNA Tuned midsole with GuideRails holistic support for runners who need pronation control in a premium cushioned trainer. It is one of the most comfortable stability options on the market for easy and long-run days.",
     "pros": [
       "Top-tier comfort in a stability shoe",
@@ -5488,9 +5488,9 @@
     "weight_range": "all",
     "stack": 36,
     "drop": 6,
-    "weight_mens": 9.4,
-    "weight_womens": 8.4,
-    "description": "The Glycerin Flex is a more flexible take on the Glycerin, with a DNA Tuned midsole (two densities in one slab) cut with deep flex grooves, no plate and a 6 mm drop. It is about 12% lighter than the Glycerin 23, with a narrower toe box. It suits runners who want Glycerin cushioning with a more natural, flexible ride.",
+    "weight_mens": 8.8,
+    "weight_womens": 8,
+    "description": "The Glycerin Flex is a more flexible take on the Glycerin, with a DNA Tuned midsole (two densities in one slab) cut with deep flex grooves, no plate and a 6 mm drop. It is clearly lighter than the Glycerin 23, with a narrower toe box. It suits runners who want Glycerin cushioning with a more natural, flexible ride.",
     "pros": [
       "Natural-feeling flexible forefoot",
       "Plush Glycerin-family cushioning",
@@ -5502,7 +5502,7 @@
     ],
     "popularity": 51,
     "release_year": 2026,
-    "release_date": "2026-01-01",
+    "release_date": "2026-02-01",
     "product_url": null
   },
   {
@@ -5533,8 +5533,8 @@
     "weight_range": "heavyweight",
     "stack": 45,
     "drop": 6,
-    "weight_mens": 11.2,
-    "weight_womens": 10,
+    "weight_mens": 10.9,
+    "weight_womens": 9.5,
     "description": "The Glycerin Max was Brooks's first super-stacked trainer, with roughly 45mm of DNA Tuned foam under the heel and an aggressive GlideRoll rocker. It is a big, soft cruiser built for long runs and recovery days when you want maximum protection underfoot.",
     "pros": [
       "Huge, protective cushioning",
@@ -5581,10 +5581,10 @@
     "drop": 6,
     "weight_mens": 11,
     "weight_womens": 9.9,
-    "description": "The Glycerin Max 2 keeps the towering DNA Tuned midsole and GlideRoll rocker of the original while trimming a little weight and cleaning up the upper. It remains Brooks's plushest shoe, aimed at long, easy miles rather than anything fast.",
+    "description": "The Glycerin Max 2 keeps the tall DNA Tuned midsole and GlideRoll rocker of the original and changes the upper to a triple jacquard mesh. It weighs about the same. It remains Brooks's plushest shoe, aimed at long, easy miles rather than anything fast.",
     "pros": [
       "Class-leading cushioning depth",
-      "Smoother, slightly lighter than version one",
+      "Plush padding at the collar and tongue",
       "Great for recovery and long easy runs"
     ],
     "cons": [
@@ -7107,10 +7107,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 34,
+    "stack": 37,
     "drop": 5,
-    "weight_mens": 9.6,
-    "weight_womens": 8.3,
+    "weight_mens": 9.9,
+    "weight_womens": 8.1,
     "description": "A light J-Frame stability trainer with a firm, traditional low-drop Hoka ride. Good for overpronators who want unobtrusive guidance for easy daily miles without a heavy motion-control feel. Runners wanting softer, bouncier foam or a higher drop should go to the Arahi 8, which replaced it in mid-2025.",
     "pros": [
       "Light for a stability shoe",
@@ -7150,18 +7150,18 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 37,
-    "drop": 5,
-    "weight_mens": 10.2,
-    "weight_womens": 9,
-    "description": "The Arahi 8 is Hoka's everyday stability trainer, using the firm J-Frame EVA rail along the medial side to guide overpronation without a rigid post. It rides softer and taller than most stability shoes thanks to the Hoka platform. A sensible pick for runners who need support but hate the feel of traditional motion-control shoes.",
+    "stack": 39,
+    "drop": 8,
+    "weight_mens": 9.8,
+    "weight_womens": 7.7,
+    "description": "The Arahi 8 is Hoka's everyday stability trainer. It replaces the J-Frame of the 7 with an H-Frame, firmer foam along both sides of the shoe, and raises the drop from 5 to 8 mm. It suits runners who want support without a hard post under the arch.",
     "pros": [
-      "J-Frame guidance without a harsh medial post",
+      "H-Frame support without a hard medial post",
       "Cushioned for a stability shoe",
       "Stable, wide platform"
     ],
     "cons": [
-      "On the heavy side",
+      "Taller and higher in the drop than the 7",
       "Ride is unexciting for faster days"
     ],
     "popularity": 58,
@@ -7195,11 +7195,11 @@
     "weight_range": "all",
     "stack": 39,
     "drop": 8,
-    "weight_mens": 9.7,
+    "weight_mens": 10.1,
     "weight_womens": 8.2,
-    "description": "The Arahi 9 keeps Hoka's J-Frame midsole guide for light stability while trimming weight from the 8. It rides like Hoka's neutral trainers with just enough structure to check overpronation on easy-to-moderate days. The toe box is tapered and suits normal to narrow feet best (wider feet should take the wide version), and it is not for anyone chasing a fast, snappy ride.",
+    "description": "The Arahi 9 keeps the H-Frame of the 8, firmer foam along both sides of the shoe, under a new mesh upper with more give in the toe box. It is made for easy and moderate days with some support. The toe box is tapered and suits normal to narrow feet best (wider feet should take the wide version), and it is not for anyone chasing a fast, snappy ride.",
     "pros": [
-      "Lighter than the Arahi 8",
+      "More give in the toe box than the 8",
       "Subtle stability without a harsh post",
       "Wide version available"
     ],
@@ -7210,7 +7210,7 @@
     ],
     "popularity": 67,
     "release_year": 2026,
-    "release_date": "2026-10-01",
+    "release_date": "2026-07-01",
     "product_url": null
   },
   {
@@ -7232,7 +7232,7 @@
     ],
     "toe_box": "standard",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -7501,16 +7501,16 @@
     "weight_range": "all",
     "stack": 42,
     "drop": 8,
-    "weight_mens": 10.4,
+    "weight_mens": 9.9,
     "weight_womens": 8.5,
-    "description": "A premium, unplated take on the Clifton built on ProGlide+ supercritical EVA with a more aggressive MetaRocker, giving smoother and noticeably bouncier transitions than the standard Clifton 11 for $10 more. Best as a plush daily cruiser and easy long-run shoe. It is heavier than the Clifton 11 and has no place in speed work.",
+    "description": "A premium, unplated take on the Clifton built on ProGlide+ supercritical EVA with a more aggressive MetaRocker, giving smoother and noticeably bouncier transitions than the standard Clifton 11 for $10 more. Best as a plush daily cruiser and easy long-run shoe. It is no lighter than the Clifton 11 and is not made for speed work.",
     "pros": [
       "Bouncier supercritical foam than standard Clifton",
       "Smooth, propulsive rocker",
       "Plush daily and long-run comfort"
     ],
     "cons": [
-      "Heavier than Clifton 11",
+      "No lighter than the Clifton 11",
       "No versatility for uptempo days"
     ],
     "popularity": 22,
@@ -7544,8 +7544,8 @@
     "weight_range": "heavyweight",
     "stack": 39,
     "drop": 6,
-    "weight_mens": 10.9,
-    "weight_womens": 9.7,
+    "weight_mens": 10.3,
+    "weight_womens": 8.6,
     "description": "The Gaviota 6 is Hoka's max-cushion stability shoe, combining a broad platform, H-Frame support structure, and deep, soft foam. It targets overpronators and heavier runners who need more shoe than the Arahi offers. Think of it as a Bondi with guidance built in: very protective, not remotely fast.",
     "pros": [
       "Maximum cushion plus real stability",
@@ -7763,9 +7763,9 @@
     "weight_range": "all",
     "stack": 44,
     "drop": 5,
-    "weight_mens": 9.5,
-    "weight_womens": 8.3,
-    "description": "The Mach X 2 is Hoka's plated super-trainer: a tall PEBA midsole over a Pebax plate that gives it real pop for workouts and uptempo long runs while staying durable enough for training. It is the shoe for runners who want race-day feel without burning through a $275 racer. At nearly 9.5 ounces it is more trainer than racer.",
+    "weight_mens": 8.9,
+    "weight_womens": 7.7,
+    "description": "The Mach X 2 is Hoka's plated super-trainer: a tall PEBA midsole over a Pebax plate that gives it real pop for workouts and uptempo long runs while staying durable enough for training. It is the shoe for runners who want race-day feel without burning through a $275 racer. At about 8.9 ounces it is more trainer than racer.",
     "pros": [
       "PEBA foam plus Pebax plate at a trainer price",
       "Great for tempos and marathon-pace long runs",
@@ -7853,8 +7853,8 @@
     "weight_range": "all",
     "stack": 38,
     "drop": 5,
-    "weight_mens": 7.7,
-    "weight_womens": 6.5,
+    "weight_mens": 8,
+    "weight_womens": 6.8,
     "description": "The Rincon 4 is Hoka's budget lightweight trainer: a simple EVA midsole, a minimal upper, and very little weight. It is a good value pick for runners who like a light, rockered shoe for daily miles and do not need premium foam. As always with the Rincon, the sparse outsole rubber wears faster than heavier trainers.",
     "pros": [
       "Very light for the price",
@@ -7895,8 +7895,8 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 36,
-    "drop": 5,
+    "stack": 38,
+    "drop": 8,
     "weight_mens": 9.7,
     "weight_womens": 7.7,
     "description": "Hoka's affordable lightweight trainer gets an overhauled upper and a more durable outsole after the Rincon 4's lateral heel wore out quickly, while keeping the simple EVA midsole and easy-rolling MetaRocker. It remains a good value pick for daily miles and up-tempo days for runners who do not need premium foam. It picked up some weight over the 4, so it is less of a featherweight than before.",
@@ -8029,8 +8029,8 @@
     "weight_range": "heavyweight",
     "stack": 48,
     "drop": 5,
-    "weight_mens": 11.2,
-    "weight_womens": 9.9,
+    "weight_mens": 10.8,
+    "weight_womens": 9.2,
     "description": "The Skyward X is Hoka's biggest road shoe: a 48mm stack of supercritical EVA and PEBA with a convex carbon plate sandwiched in between. The plate here is for smoothing the rocker, not for racing. This is a plush, bouncy cruiser for long easy runs. It is heavy and expensive, but nothing else in the lineup feels this cushioned.",
     "pros": [
       "Enormous, bouncy cushioning",
@@ -8038,7 +8038,7 @@
       "Surprisingly stable for the stack height"
     ],
     "cons": [
-      "Over 11 ounces",
+      "Close to 11 ounces",
       "$225 for an easy-day shoe"
     ],
     "popularity": 38,
@@ -8070,13 +8070,13 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 48,
+    "stack": 44,
     "drop": 5,
-    "weight_mens": 11,
-    "weight_womens": 9.8,
-    "description": "The Skyward X 2 refines Hoka's super-stacked cruiser, keeping the dual-foam midsole and rocker-shaping carbon plate while trimming a little weight. It remains a max-max-cushion shoe for long, easy miles rather than a racer. Runners who love the original's marshmallow ride get more of the same.",
+    "weight_mens": 10,
+    "weight_womens": 9.1,
+    "description": "The Skyward X 2 refines Hoka's super-stacked cruiser, keeping the dual-foam midsole and rocker-shaping carbon plate while trimming weight and 4 mm of height. It remains a max-max-cushion shoe for long, easy miles rather than a racer. Runners who love the original's marshmallow ride get more of the same.",
     "pros": [
-      "Deepest cushioning in Hoka's road line",
+      "PEBA top layer over a tall, soft midsole",
       "Plate-driven rocker keeps the heavy shoe rolling",
       "Protective over very long runs"
     ],
@@ -8409,10 +8409,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 45,
-    "drop": 10,
-    "weight_mens": 9.1,
-    "weight_womens": 7.7,
+    "stack": 44.5,
+    "drop": 8,
+    "weight_mens": 9.4,
+    "weight_womens": 7.8,
     "description": "Mizuno's original super trainer: a huge nitrogen-infused Enerzy NXT midsole with a fabric plate and a bootie knit upper. Plush, bouncy and fun for easy miles and long runs, but the tall soft stack wobbles for some and the knit upper runs warm. Skip it if you want a firm, stable traditional trainer.",
     "pros": [
       "Very plush, bouncy max-stack ride",
@@ -8433,7 +8433,7 @@
     "item_key": "mizuno-neo-vista-2",
     "name": "Mizuno Neo Vista 2",
     "brand": "Mizuno",
-    "price": 185,
+    "price": 200,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -8455,10 +8455,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 42,
-    "drop": 4,
-    "weight_mens": 9.5,
-    "weight_womens": 8.4,
+    "stack": 44.5,
+    "drop": 8,
+    "weight_mens": 9.4,
+    "weight_womens": 7.9,
     "description": "Mizuno's super-trainer stacks a huge slab of bouncy Enerzy NXT foam around a flexible nylon Wave plate, topped with a stretchy knit bootie upper. It's a fun, highly cushioned option that can handle everything from easy days to uptempo long runs.",
     "pros": [
       "Bouncy, energetic max-stack ride",
@@ -8805,8 +8805,8 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 38,
-    "drop": 12,
+    "stack": 38.5,
+    "drop": 10,
     "weight_mens": 10.3,
     "weight_womens": 9.1,
     "description": "The latest Inspire continues Mizuno's plate-based approach to stability, steering the foot with a fan-shaped Wave plate and Enerzy foam rather than a rigid post. A sensible pick for heel-striking overpronators who want traditional structure in a daily trainer.",
@@ -9233,10 +9233,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 38,
+    "stack": 39,
     "drop": 10,
-    "weight_mens": 9.9,
-    "weight_womens": 8.8,
+    "weight_mens": 9.3,
+    "weight_womens": 8,
     "description": "Mizuno's long-running neutral daily trainer pairs Enerzy NXT foam with the signature Wave plate for a smooth, slightly firm heel-to-toe ride. The 10 mm drop and stable rearfoot make it a natural fit for heel strikers logging everyday miles.",
     "pros": [
       "Dependable everyday workhorse",
@@ -9892,7 +9892,7 @@
     "stack": 38,
     "drop": 6,
     "weight_mens": 10.4,
-    "weight_womens": 9.3,
+    "weight_womens": 8.3,
     "description": "New Balance's flagship cruiser, built on a full slab of soft Fresh Foam X with a gentle rocker. The v14 got a touch heavier and softer than the v13, making it best for easy miles, long runs, and recovery days rather than anything fast. A roomy, plush knit upper makes it an easy shoe to live in every day.",
     "pros": [
       "Plush, protective ride for easy days",
@@ -9935,15 +9935,15 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 38,
+    "stack": 40,
     "drop": 6,
-    "weight_mens": 10.1,
-    "weight_womens": 9,
-    "description": "The latest version of New Balance's premium max-cushion daily trainer, still centered on a thick, soft Fresh Foam X midsole and rockered ride. The v15 trims a bit of weight from the v14 while keeping the same plush, easy-mile character. It remains a comfort-first shoe for daily miles, long runs, and recovery days.",
+    "weight_mens": 9.2,
+    "weight_womens": 7.3,
+    "description": "The v15 of New Balance's max-cushion daily trainer changes the foam: Infinion replaces the Fresh Foam X of the v14. It is about an ounce lighter, with a 40 mm heel and the same 6 mm drop. A comfort-first shoe for daily miles, long runs, and recovery days.",
     "pros": [
-      "Soft, plush cushioning",
-      "Slightly lighter than the v14",
-      "Accommodating fit with wide sizes available"
+      "New Infinion midsole foam",
+      "About an ounce lighter than the v14",
+      "Wide sizes available"
     ],
     "cons": [
       "Premium price",
@@ -9978,10 +9978,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 34,
+    "stack": 38,
     "drop": 8,
-    "weight_mens": 10.6,
-    "weight_womens": 9.5,
+    "weight_mens": 10.8,
+    "weight_womens": 8.7,
     "description": "The 860 is New Balance's traditional stability workhorse, and the v14 modernizes it with a taller Fresh Foam X midsole and a broad, guided platform. It gives overpronators dependable daily support with a firmer, more traditional ride than the Vongo. Durable and secure, it is built for steady mileage rather than speed.",
     "pros": [
       "Reliable structured support",
@@ -10025,15 +10025,15 @@
     "drop": 6,
     "weight_mens": 11.6,
     "weight_womens": 9.4,
-    "description": "The newest 860 continues as New Balance's structured daily trainer for runners who need medial support. It carries forward the v14's Fresh Foam X platform and guidance geometry with a refreshed upper and minor weight savings. A steady, durable pick for overpronators logging everyday miles.",
+    "description": "The newest 860 continues as New Balance's structured daily trainer for runners who need medial support. It has more foam than the v14, a wider base with higher sidewalls and a lower 6 mm drop, and it is heavier. A steady, durable pick for overpronators logging everyday miles.",
     "pros": [
       "Consistent stability for overpronators",
-      "Built to last",
+      "Wide base with raised sidewalls",
       "Multiple width options"
     ],
     "cons": [
-      "Not a lively or fast ride",
-      "Firmer than plush stability alternatives"
+      "Heavy, at over 11 ounces for men",
+      "Runs a little short"
     ],
     "popularity": 57,
     "release_year": 2026,
@@ -10111,7 +10111,7 @@
     "weight_range": "all",
     "stack": 40.5,
     "drop": 6,
-    "weight_mens": 10.4,
+    "weight_mens": 10.5,
     "weight_womens": 8.3,
     "description": "The 880 is New Balance's no-drama neutral workhorse, with a balanced Fresh Foam X midsole that is neither mushy nor harsh. The v15 keeps the formula: durable outsole, secure mesh upper, and a predictable ride that handles daily miles for years of versions. It is the sensible pick for runners who want one reliable shoe for most of their running.",
     "pros": [
@@ -10237,7 +10237,7 @@
     ],
     "toe_box": "standard",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -10282,7 +10282,7 @@
     ],
     "toe_box": "standard",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -10310,7 +10310,7 @@
     "item_key": "new-balance-fresh-foam-x-vongo-v6",
     "name": "New Balance Fresh Foam X Vongo v6",
     "brand": "New Balance",
-    "price": 155,
+    "price": 165,
     "usage_types": [
       "daily_trainer",
       "recovery_runs"
@@ -10331,9 +10331,9 @@
     ],
     "weight_range": "all",
     "stack": 37,
-    "drop": 8,
+    "drop": 6,
     "weight_mens": 10.5,
-    "weight_womens": 9.4,
+    "weight_womens": 8.5,
     "description": "The Vongo v6 is New Balance's plush stability trainer, pairing a generous Fresh Foam X midsole with a very wide base and raised medial sidewalls instead of a hard post. Guidance comes from geometry, so it supports overpronators without feeling intrusive. A good choice for runners who want real support with modern, soft cushioning.",
     "pros": [
       "Supportive without a harsh medial post",
@@ -10511,9 +10511,9 @@
     "weight_range": "lightweight",
     "stack": 40,
     "drop": 8,
-    "weight_mens": 6.7,
+    "weight_mens": 6.5,
     "weight_womens": 5.5,
-    "description": "New Balance's marathon racer, sold as the SuperComp Elite v6: Infinion foam (New Balance calls it its lightest Infinion foam) around a redesigned carbon-fiber plate, with a 40 mm heel, an 8 mm drop and a weight of 6.7 oz in a men's 9.5. New Balance says the new foam platform, plate and ultra-lightweight upper make it lighter and more marathon-focused than the v5. It is a race-day shoe built above all for the marathon.",
+    "description": "New Balance's marathon racer, sold as the SuperComp Elite v6: Infinion foam (New Balance calls it its lightest Infinion foam) around a redesigned carbon-fiber plate, with a 40 mm heel and an 8 mm drop. New Balance says the new foam platform, plate and ultra-lightweight upper make it lighter and more marathon-focused than the v5. It is a race-day shoe built above all for the marathon.",
     "pros": [
       "Top-end race-day propulsion",
       "Light, aggressive platform",
@@ -10595,18 +10595,18 @@
     ],
     "weight_range": "lightweight",
     "stack": 40,
-    "drop": 4,
-    "weight_mens": 7.2,
-    "weight_womens": 6.2,
-    "description": "New Balance's top marathon racer pairs a full PEBA FuelCell midsole with the brand's Energy Arc carbon plate and a 40mm stack. The v5 softened the ride and improved the turnover compared with the v4, making it a legitimate contender for marathon and half-marathon race day. It rewards a smooth midfoot strike and rested, faster legs.",
+    "drop": 8,
+    "weight_mens": 7.3,
+    "weight_womens": 5.8,
+    "description": "New Balance's top marathon racer pairs a full PEBA FuelCell midsole with the brand's Energy Arc carbon plate and a 40mm stack. The v5 raises the drop from 4 to 8 mm, sits on a narrower base and weighs less than the v4. It rewards a smooth midfoot strike and rested, faster legs.",
     "pros": [
       "Bouncy PEBA foam with carbon Energy Arc plate",
       "Light and smooth at race pace",
-      "More forgiving than many super shoes"
+      "Lighter than the v4"
     ],
     "cons": [
       "Expensive",
-      "Low 4mm drop and soft stack are less friendly to heavy heel strikers"
+      "Narrower base than the v4"
     ],
     "popularity": 56,
     "release_year": 2025,
@@ -10729,7 +10729,7 @@
     "stack": 40,
     "drop": 6,
     "weight_mens": 9.8,
-    "weight_womens": 8.8,
+    "weight_womens": 8.2,
     "description": "The SC Trainer v3 is the training partner to the SC Elite: a high-stack FuelCell shoe with an Energy Arc carbon plate built to survive daily mileage. It trades some of the racer's aggression for a more stable platform and a durable outsole. Best for long runs and uptempo days when you want plated assistance without burning race shoes.",
     "pros": [
       "Plated super-trainer ride at trainer durability",
@@ -10771,7 +10771,7 @@
     "stack": 40,
     "drop": 8,
     "weight_mens": 7.3,
-    "weight_womens": 6.3,
+    "weight_womens": 6.1,
     "description": "The Alphafly 3 is Nike's flagship marathon racer, combining a full carbon Flyplate, ZoomX foam, and dual forefoot Air Zoom pods on a continuous single-piece midsole. It was the shoe under Kelvin Kiptum's world record and remains one of the most propulsive long-distance racers available. The tall, springy platform rewards rhythmical midfoot striking and is strictly a race-day tool.",
     "pros": [
       "Elite marathon performance",
@@ -10813,8 +10813,8 @@
     "weight_range": "lightweight",
     "stack": 40,
     "drop": 8,
-    "weight_mens": 7.4,
-    "weight_womens": 6.4,
+    "weight_mens": 6.8,
+    "weight_womens": 6,
     "description": "Nike's marathon racer: new ZoomX LT foam layered with standard ZoomX above and below a carbon-fiber Flyplate, dual forefoot Air Zoom units, a seamless Atomknit upper and a Fast Shot outsole, at $280. Nike says it is 5 percent lighter than the Alphafly 3 in a men's 8.5 and returns 10 percent more energy. It exists for one job: racing 10K to the marathon as fast as possible.",
     "pros": [
       "Top-tier race-day propulsion",
@@ -10897,15 +10897,15 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 30,
+    "stack": 34,
     "drop": 10,
-    "weight_mens": 9.4,
-    "weight_womens": 8.1,
+    "weight_mens": 11.1,
+    "weight_womens": 9.7,
     "description": "The Downshifter 14 updates Nike's budget staple with a refreshed upper over the same simple EVA midsole formula. It remains a starter shoe for casual runners, walkers, and gym-goers who want the swoosh under $100. Serious mileage calls for a Winflo or Pegasus instead.",
     "pros": [
       "Low price",
       "Versatile for gym and casual use",
-      "Light for a budget shoe"
+      "Very good wet grip in RunRepeat's lab test"
     ],
     "cons": [
       "Firm basic foam",
@@ -11074,7 +11074,7 @@
     "weight_range": "all",
     "stack": 37,
     "drop": 10,
-    "weight_mens": 9.9,
+    "weight_mens": 10,
     "weight_womens": 8.6,
     "description": "Nike's flagship daily trainer moved to full-length ReactX foam with dual Air Zoom units in the 41, giving a snappier, slightly softer ride than the 40. It remains the do-everything workhorse for easy miles, tempo days, and long runs alike. Not the plushest or the fastest shoe in the lineup, but it fits most feet and rarely misses.",
     "pros": [
@@ -11120,8 +11120,8 @@
     "weight_range": "all",
     "stack": 37,
     "drop": 10,
-    "weight_mens": 9.8,
-    "weight_womens": 8.7,
+    "weight_mens": 10.1,
+    "weight_womens": 8.6,
     "description": "The Pegasus 42 pairs a ReactX midsole with one curved, full-length Air Zoom unit running heel to toe, replacing the separate heel and forefoot units of the 41, with no plate and a Waffle outsole. It adds more toe spring, a little extra room at the toes and forefoot, and a softer mesh upper. It stays a durable, moderately cushioned daily trainer for easy days through steady long runs.",
     "pros": [
       "Proven all-rounder formula",
@@ -11129,12 +11129,12 @@
       "Accommodating fit"
     ],
     "cons": [
-      "Slightly heavier than the 41",
+      "No lighter than the 41",
       "Not plush enough for runners who want maximum softness"
     ],
     "popularity": 76,
     "release_year": 2026,
-    "release_date": "2026-05-01",
+    "release_date": "2026-04-09",
     "product_url": null
   },
   {
@@ -11164,7 +11164,7 @@
     "weight_range": "all",
     "stack": 36,
     "drop": 10,
-    "weight_mens": 8.9,
+    "weight_mens": 8.2,
     "weight_womens": 7.7,
     "description": "The Pegasus Plus pairs a full-length ZoomX midsole with a stripped-down Flyknit upper. It is a light, energetic trainer that livens up uptempo days and shorter races without a plate. The thin upper and price put it in enthusiast territory rather than everyday-value territory.",
     "pros": [
@@ -11208,7 +11208,7 @@
     "weight_range": "all",
     "stack": 36,
     "drop": 10,
-    "weight_mens": 8.8,
+    "weight_mens": 8.9,
     "weight_womens": 7.6,
     "description": "The second Pegasus Plus is a light, plate-free trainer with a ZoomX midsole and, new for this version, an exposed, curved forefoot Air Zoom unit. It swaps the original's Flyknit upper for engineered mesh with a midfoot containment band, adds more toe spring and a reshaped forefoot, and costs $10 less at $170. It sits between the standard Pegasus and Nike's plated speed shoes in feel and price.",
     "pros": [
@@ -11251,8 +11251,8 @@
     "weight_range": "all",
     "stack": 45,
     "drop": 10,
-    "weight_mens": 11.1,
-    "weight_womens": 9.8,
+    "weight_mens": 10.9,
+    "weight_womens": 9.7,
     "description": "The Pegasus Premium stacks ZoomX, a full-length sculpted Air Zoom unit, and ReactX into the tallest, bounciest Pegasus ever made. The ride is fun and highly cushioned for long cruisy miles, but all that tech makes it noticeably heavy. It is a max-stack experience shoe, not a racer, and the price reflects the tech rather than pure performance.",
     "pros": [
       "Visible full-length Air Zoom gives a lively ride",
@@ -11380,13 +11380,13 @@
     "weight_range": "all",
     "stack": 30,
     "drop": 10,
-    "weight_mens": 8.8,
-    "weight_womens": 7.5,
+    "weight_mens": 10,
+    "weight_womens": 8.6,
     "description": "The Revolution 7 is one of Nike's cheapest running shoes, a soft-ish EVA cruiser aimed at beginners, walkers, and everyday wear. It is comfortable enough for short easy runs, but there is no advanced foam or structure here, and it shows on longer or faster efforts.",
     "pros": [
       "Bargain price",
       "Comfortable for walking and short runs",
-      "Light and flexible"
+      "Flexible"
     ],
     "cons": [
       "Minimal support and cushioning depth",
@@ -11552,7 +11552,7 @@
     "weight_range": "lightweight",
     "stack": 27,
     "drop": 4,
-    "weight_mens": 5.1,
+    "weight_mens": 4.9,
     "weight_womens": 4.1,
     "description": "The Streakfly 2 is Nike's short-distance road racer, a featherweight ZoomX shoe built for the 5K and 10K where ground feel and turnover beat max stack. A midfoot plate adds some snap without the stiffness of a full carbon racer. It is a specialist: suited to short races and intervals, undercushioned for most runners beyond 10K.",
     "pros": [
@@ -11595,8 +11595,8 @@
     "weight_range": "all",
     "stack": 37,
     "drop": 10,
-    "weight_mens": 10.4,
-    "weight_womens": 9.1,
+    "weight_mens": 10.8,
+    "weight_womens": 9.2,
     "description": "The Structure 26 is Nike's traditional stability trainer, using a firmer medial midsole and a wide, guided platform to keep overpronators tracking straight. Updated foam softens the ride compared with older Structures while keeping the supportive character. It is the Nike answer to the Adrenaline GTS and GT-2000 for runners who need real medial support.",
     "pros": [
       "Genuine medial support",
@@ -11616,7 +11616,7 @@
     "item_key": "nike-structure-plus",
     "name": "Nike Structure Plus",
     "brand": "Nike",
-    "price": 180,
+    "price": 170,
     "usage_types": [
       "daily_trainer",
       "long_run",
@@ -11639,9 +11639,9 @@
     "weight_range": "heavyweight",
     "stack": 40,
     "drop": 10,
-    "weight_mens": 10.6,
+    "weight_mens": 10.4,
     "weight_womens": 9.4,
-    "description": "The Structure Plus brings Nike's premium-foam treatment to its stability line, pairing a taller, softer midsole with a wide guided base and medial support. It targets overpronators who want max-cushion comfort for long and easy miles instead of the firmer standard Structure. As a Plus-tier shoe it carries extra weight and a higher price.",
+    "description": "The Structure Plus brings Nike's premium-foam treatment to its stability line, pairing a taller, softer midsole with a wide guided base and medial support. It targets overpronators who want max-cushion comfort for long and easy miles instead of the firmer standard Structure. It costs $25 more than the standard Structure 26.",
     "pros": [
       "Plush cushioning with real support",
       "Stable wide platform",
@@ -11726,9 +11726,9 @@
     "weight_range": "heavyweight",
     "stack": 46,
     "drop": 10,
-    "weight_mens": 11.5,
-    "weight_womens": 9.3,
-    "description": "The Vomero 18 stacks ZoomX over a firmer ReactX base. Its 46 mm heel makes it a cushioned option for easy miles, long runs and recovery days. At 11.5 oz in a men’s US 10 it can feel heavy when the pace picks up.",
+    "weight_mens": 10.9,
+    "weight_womens": 9.2,
+    "description": "The Vomero 18 stacks ZoomX over a firmer ReactX base. Its 46 mm heel makes it a cushioned option for easy miles, long runs and recovery days. At about 10.9 oz in a men’s US 9 it can feel heavy when the pace picks up.",
     "pros": [
       "Excellent cushioning for the price",
       "ZoomX over ReactX is soft yet stable",
@@ -11770,9 +11770,9 @@
     "weight_range": "all",
     "stack": 46,
     "drop": 10,
-    "weight_mens": 10.3,
+    "weight_mens": 9.8,
     "weight_womens": 8.5,
-    "description": "The Vomero Plus swaps the standard model's dual-foam stack for full-length ZoomX, making it the softest and bounciest shoe in the Vomero family. It is a plush cruiser for long runs and easy days that still feels lively thanks to the all-ZoomX midsole. Softness comes at the cost of some inherent stability, so runners who need a steadier platform may prefer the Vomero 18 or 19.",
+    "description": "The Vomero Plus swaps the standard model's dual-foam stack for full-length ZoomX, making it the softest and bounciest shoe in the Vomero family. It is a plush cruiser for long runs and easy days that still feels lively thanks to the all-ZoomX midsole. Softness comes at the cost of some inherent stability, so runners who need a steadier platform may prefer the Vomero 18.",
     "pros": [
       "Full ZoomX midsole is soft and bouncy",
       "Lighter than the standard Vomero",
@@ -11814,7 +11814,7 @@
     "weight_range": "heavyweight",
     "stack": 55,
     "drop": 10,
-    "weight_mens": 11.6,
+    "weight_mens": 11.8,
     "weight_womens": 10.3,
     "description": "Nike's tallest trainer, the Vomero Premium piles ZoomX and large Zoom Air units into a towering max-stack platform built for long-run comfort. The ride is enormous, soft, and surprisingly bouncy, but the shoe is heavy and the price is steep. It is for runners who want the most cushioning Nike sells and do not care about the scale.",
     "pros": [
@@ -11859,7 +11859,7 @@
     "weight_range": "all",
     "stack": 36,
     "drop": 10,
-    "weight_mens": 9.8,
+    "weight_mens": 10.9,
     "weight_womens": 9.2,
     "description": "The Winflo 11 is Nike's mid-budget daily trainer, combining Cushlon foam with a full-length Air Zoom unit for a firm but smooth ride. It covers easy miles reliably and holds up well for the price. The foam is basic compared with ReactX or ZoomX, so it suits newer runners and value shoppers more than performance seekers.",
     "pros": [
@@ -11904,7 +11904,7 @@
     "weight_range": "all",
     "stack": 41,
     "drop": 10,
-    "weight_mens": 11.4,
+    "weight_mens": 10.8,
     "weight_womens": 9.2,
     "description": "Nike pairs a tall Cushlon 3.0 midsole with an Air unit in the Winflo 12. The broad base works for easy days and steady long runs. Choose the separate Wide fit if the standard upper feels tight.",
     "pros": [
@@ -11949,8 +11949,8 @@
     "weight_range": "all",
     "stack": 42,
     "drop": 8,
-    "weight_mens": 9.4,
-    "weight_womens": 8.2,
+    "weight_mens": 8.9,
+    "weight_womens": 7.5,
     "description": "The Zoom Fly 6 is Nike's super trainer: a ZoomX core wrapped in a firmer SR-02 carrier with a full carbon Flyplate. It gives much of the plated race-day feel in a more durable, more stable package for tempo runs, marathon-pace work, and even racing on a budget. Heavier than a true super shoe, it is the training partner to the Vaporfly rather than a replacement.",
     "pros": [
       "Carbon-plated ride at a trainer price",
@@ -12245,7 +12245,7 @@
     ],
     "toe_box": "standard",
     "cushion": "maximum",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
@@ -12338,9 +12338,9 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 34,
+    "stack": 35,
     "drop": 6,
-    "weight_mens": 10.8,
+    "weight_mens": 10.4,
     "weight_womens": 8.1,
     "description": "On's biggest CloudTec trainer, with oversized Helion-foam pods and a pronounced rocker for easy and long miles. It rides softer and smoother than the original but stays on the heavy side for a daily shoe. Best for runners who want a protective cruiser rather than anything fast.",
     "pros": [
@@ -12383,14 +12383,13 @@
       "road"
     ],
     "weight_range": "heavyweight",
-    "stack": 34,
+    "stack": 35,
     "drop": 6,
-    "weight_mens": 10.5,
-    "weight_womens": 9.2,
-    "description": "The third generation of On's max-pod cruiser keeps the big CloudTec elements and rocker geometry while trimming a little weight. It remains a protective, smooth daily and long-run shoe rather than a fast one. A safe update for Cloudmonster fans.",
+    "weight_mens": 10.4,
+    "weight_womens": 8.5,
+    "description": "The third generation of On's max-pod cruiser keeps the Speedboard, the Helion foam and the rocker, with reshaped CloudTec pods. The weight is the same as the Cloudmonster 2. It remains a protective, smooth daily and long-run shoe rather than a fast one. A safe update for Cloudmonster fans.",
     "pros": [
       "Smooth, protective rocker ride",
-      "Slightly lighter than version 2",
       "Durable build"
     ],
     "cons": [
@@ -12781,13 +12780,12 @@
     ],
     "weight_range": "all",
     "stack": 32,
-    "drop": 10,
-    "weight_mens": 8.6,
-    "weight_womens": 7.4,
-    "description": "On's softest everyday trainer, built on collapsing CloudTec Phase pods and Helion foam rather than firm rubber-feeling pods of older Ons. The ride is smooth and gentle, better for cruising and recovery days than picking up the pace. Light for how cushioned it feels.",
+    "drop": 9,
+    "weight_mens": 9.2,
+    "weight_womens": 7.9,
+    "description": "An everyday trainer from On, built on CloudTec Phase pods that fold as you land and Helion foam. The ride is smooth and gentle, better for cruising and recovery days than for picking up the pace.",
     "pros": [
       "Soft, smooth CloudTec Phase ride",
-      "Light for a cushioned daily",
       "Comfortable upper"
     ],
     "cons": [
@@ -12825,11 +12823,11 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 45,
+    "stack": 38,
     "drop": 8,
     "weight_mens": 10.1,
     "weight_womens": 8.6,
-    "description": "The third Cloudsurfer becomes a max-cushion daily trainer, with On's new Surreal foam (an EVA-based supercritical foam) shaped in CloudTec Phase geometry, a 45 mm heel and an 8 mm drop. The ride is softer than the firm Cloudsurfer 2, the collar and tongue are more padded, and the shoe is about an ounce heavier. It suits easy miles and recovery days.",
+    "description": "The third Cloudsurfer becomes a max-cushion daily trainer, with On's new Surreal foam (an EVA-based supercritical foam) shaped in CloudTec Phase geometry, a heel about 6 mm taller than the Cloudsurfer 2 and an 8 mm drop. The collar and tongue are more padded, and the shoe is about an ounce heavier. It suits easy miles and recovery days.",
     "pros": [
       "Smooth, soft everyday ride",
       "Padded collar and tongue",
@@ -12915,13 +12913,13 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 31,
-    "drop": 10,
-    "weight_mens": 8.2,
-    "weight_womens": 7.2,
-    "description": "A slightly cheaper, lighter spin-off of the Cloudsurfer with the same CloudTec Phase midsole concept. It is a comfortable, unfussy daily trainer that leans soft and smooth over energetic. A good entry point to On's running line.",
+    "stack": 30,
+    "drop": 6,
+    "weight_mens": 9.4,
+    "weight_womens": 8.1,
+    "description": "A slightly cheaper spin-off of the Cloudsurfer with the same CloudTec Phase midsole idea and a low 6 mm drop. It is a comfortable, unfussy daily trainer that leans soft and smooth over energetic. A good entry point to On's running line.",
     "pros": [
-      "Light and comfortable",
+      "Low 6 mm drop",
       "Smooth heel-to-toe transition",
       "Cheaper than the mainline Cloudsurfer"
     ],
@@ -12957,9 +12955,9 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 33,
+    "stack": 31,
     "drop": 8,
-    "weight_mens": 9.9,
+    "weight_mens": 9.8,
     "weight_womens": 8.1,
     "description": "On's city running shoe, with dual-density Helion foam over a nylon-blend Speedboard and a knit upper. It is a cushioned daily trainer that also looks right off the run.",
     "pros": [
@@ -13135,7 +13133,7 @@
     "weight_range": "lightweight",
     "stack": 40,
     "drop": 8,
-    "weight_mens": 6.9,
+    "weight_mens": 6,
     "weight_womens": 5,
     "description": "The fourth Deviate Nitro Elite is Puma's carbon racer, with a NITROFOAM Elite midsole (an updated A-TPU compound), a carbon fiber PWRPLATE, an ULTRAWEAVE upper and a PUMAGRIP outsole. The new foam is softer, lighter and bouncier, stack and drop are unchanged, and the price rose from $230 to $250. It targets racers who want super-shoe speed without the instability of more extreme designs.",
     "pros": [
@@ -13261,11 +13259,11 @@
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 38,
+    "stack": 40,
     "drop": 8,
-    "weight_mens": 8.2,
+    "weight_mens": 9.3,
     "weight_womens": 7.2,
-    "description": "Puma's split-sole marathon racer with an exposed carbon PWRPLATE and Nitro Elite foam in a decoupled two-part midsole. The aggressive geometry drives strong forward roll for efficient racers. At 8.2 oz it is heavier than most carbon racers.",
+    "description": "Puma's split-sole marathon racer with an exposed carbon PWRPLATE and Nitro Elite foam in a decoupled two-part midsole. The aggressive geometry drives strong forward roll for efficient racers. At 9.3 oz it is heavier than most carbon racers.",
     "pros": [
       "Aggressive propulsive geometry",
       "High-energy Nitro Elite foam",
@@ -13305,9 +13303,9 @@
     "weight_range": "lightweight",
     "stack": 40,
     "drop": 8,
-    "weight_mens": 6.2,
+    "weight_mens": 6,
     "weight_womens": 5.5,
-    "description": "A computationally redesigned version of the Fast-R that stripped roughly two ounces from its predecessor while keeping the exposed carbon plate and Nitro Elite foam. Lab and race results made it one of the most talked-about marathon shoes of 2025. Very expensive and unapologetically race-only.",
+    "description": "A computationally redesigned version of the Fast-R that stripped about three ounces from its predecessor while keeping the exposed carbon plate and Nitro Elite foam. Lab and race results made it one of the most talked-about marathon shoes of 2025. Very expensive and unapologetically race-only.",
     "pros": [
       "Dramatic weight drop from version 2",
       "Strong measured running-economy gains",
@@ -13702,10 +13700,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 37,
+    "stack": 36,
     "drop": 10,
-    "weight_mens": 9.5,
-    "weight_womens": 8.3,
+    "weight_mens": 8.6,
+    "weight_womens": 7.2,
     "description": "The fourth Velocity Nitro adds a touch more foam while keeping the line's honest daily-trainer character and excellent PumaGrip traction. It stays one of the strongest value picks in running shoes. A do-everything trainer for runners who don't want to overthink it.",
     "pros": [
       "Strong value",
@@ -14273,7 +14271,7 @@
     "drop": 6,
     "weight_mens": 6.3,
     "weight_womens": 5.4,
-    "description": "Salomon's elite marathon super shoe, 38 g lighter than the Phantasm 2, with soft optiFOAM+ PEBA, an energyBLADE carbon plate, and an aero gaiter upper. Fast, bouncy and surprisingly stable, but it only comes alive at genuinely quick paces. Narrow Salomon fit and a fiddly step-in make it a poor pick for casual racers.",
+    "description": "Salomon's elite marathon super shoe, lighter than the Phantasm 2, with soft optiFOAM+ PEBA, an energyBLADE carbon plate, and an aero gaiter upper. Fast, bouncy and surprisingly stable, but it only comes alive at genuinely quick paces. Narrow Salomon fit and a fiddly step-in make it a poor pick for casual racers.",
     "pros": [
       "Exceptionally light at 6.3 oz",
       "Soft, bouncy PEBA with real stability",
@@ -14695,7 +14693,7 @@
       "average",
       "high"
     ],
-    "toe_box": "narrow",
+    "toe_box": "standard",
     "cushion": "maximum",
     "stability": "neutral",
     "surfaces": [
@@ -14706,15 +14704,15 @@
     "drop": 8,
     "weight_mens": 7.3,
     "weight_womens": 6.4,
-    "description": "The 2026 update to Saucony's carbon racer pushes the stack toward the legal limit and softens the PWRRUN PB and PWRRUN HG combination for more bounce. It keeps the carbon plate and SPEEDROLL rocker that make the Pro line efficient over the full marathon. A more forgiving, modern super shoe than the Pro 4.",
+    "description": "The 2026 update to Saucony's carbon racer pushes the stack toward the legal limit and pairs PWRRUN HG with a firmer PWRRUN PB base layer. It keeps the carbon plate and SPEEDROLL rocker that make the Pro line efficient over the full marathon. It also has more room than the Pro 4.",
     "pros": [
-      "Bouncier, taller ride than the Pro 4",
+      "More room than the Pro 4",
       "Efficient rocker for marathon pace",
       "Race-day weight"
     ],
     "cons": [
       "Expensive",
-      "Narrow fit and tall stack demand a settled stride"
+      "Tall stack demands a settled stride"
     ],
     "popularity": 56,
     "release_year": 2026,
@@ -14749,8 +14747,8 @@
     "weight_range": "lightweight",
     "stack": 36,
     "drop": 8,
-    "weight_mens": 8.4,
-    "weight_womens": 7.4,
+    "weight_mens": 8.2,
+    "weight_womens": 7.2,
     "description": "The benchmark plated super-trainer: a PWRRUN PB midsole with a flexible winged nylon plate and SPEEDROLL rocker. It's fast enough to race, forgiving enough for daily training, and remains one of the most versatile shoes in running. If you own one fast shoe that isn't a carbon racer, this is the default answer.",
     "pros": [
       "Outstanding versatility from tempo to race day",
@@ -14794,12 +14792,12 @@
     "weight_range": "lightweight",
     "stack": 36,
     "drop": 8,
-    "weight_mens": 8.1,
-    "weight_womens": 7.1,
-    "description": "The current Endorphin Speed sticks with PWRRUN PB and the winged nylon plate while trimming weight and dialing in the fit. It remains the do-it-all workout shoe for runners who want super-shoe feel without super-shoe fragility or price. Handles tempos, intervals, long runs, and racing when you don't want a stiff carbon plate.",
+    "weight_mens": 8.4,
+    "weight_womens": 7.5,
+    "description": "The Endorphin Speed 5 keeps PWRRUN PB foam and a winged nylon plate, with a thinner upper, a roomier fit and more rubber under the outer heel. It weighs a little more than the Speed 4. Handles tempos, intervals, long runs, and racing when you don't want a stiff carbon plate.",
     "pros": [
       "Class-leading versatility",
-      "Lighter and better-fitting than the Speed 4",
+      "Roomier than the Speed 4",
       "Durable enough for regular training"
     ],
     "cons": [
@@ -14841,14 +14839,14 @@
     "drop": 8,
     "weight_mens": 8.2,
     "weight_womens": 7,
-    "description": "The sixth Endorphin Speed keeps the PWRRUN PB and nylon-plate platform that made the line famous, adding a touch more stack and a retuned plate for a bouncier push-off. It remains the versatile workhorse for runners who want race-shoe snap for tempos, intervals, and long runs without carbon-plate stiffness or fragility. Best for existing Speed fans; runners chasing a true max-stack racer should look at the Endorphin Pro or Elite instead.",
+    "description": "The sixth Endorphin Speed changes the foam for the first time: PWRRUN PBX replaces the PWRRUN PB of the first five. It keeps a nylon plate and stands 2 mm taller than the 5. It remains the versatile workhorse for runners who want race-shoe snap for tempos, intervals, and long runs without carbon-plate stiffness or fragility. Best for existing Speed fans; runners chasing a true max-stack racer should look at the Endorphin Pro or Elite instead.",
     "pros": [
-      "Lighter, bouncier PWRRUN PB than the 5",
+      "New PWRRUN PBX foam, slightly lighter than the 5",
       "Versatile across tempo, speed work, and race pace",
       "Durable enough for regular training"
     ],
     "cons": [
-      "Price keeps climbing",
+      "Narrower toe box than the 5",
       "Fit runs slightly short, consider sizing up"
     ],
     "popularity": 47,
@@ -15017,7 +15015,7 @@
     "drop": 6,
     "weight_mens": 9.7,
     "weight_womens": 8.9,
-    "description": "Saucony's long-running stability trainer, now with a softer PWRRUN midsole and CenterPath guidance, which uses a wide base and raised sidewalls instead of a medial post. Against the Guide 18 it has slightly more stack, a steeper rocker and more outsole rubber, and it is a little heavier. It's built for overpronators and heel strikers who want structured daily mileage.",
+    "description": "Saucony's long-running stability trainer, now with a softer PWRRUN midsole and CenterPath guidance, which uses a wide base and raised sidewalls instead of a medial post. Against the Guide 18 it has a steeper rocker and more rubber under the forefoot, and it is a little heavier. It's built for overpronators and heel strikers who want structured daily mileage.",
     "pros": [
       "Proven guidance system for overpronators",
       "Stable, planted ride",
@@ -15103,8 +15101,8 @@
     "weight_range": "heavyweight",
     "stack": 38,
     "drop": 6,
-    "weight_mens": 10.7,
-    "weight_womens": 9.7,
+    "weight_mens": 10,
+    "weight_womens": 8.8,
     "description": "Saucony's premium max-cushion stability shoe, pairing a PWRRUN PB core with a firmer PWRRUN frame and CenterPath geometry for real guidance without a rigid post. It gives overpronators a plush, planted platform for daily and long miles. A strong pick for bigger runners who need both cushion and support.",
     "pros": [
       "Plush cushioning with genuine support",
@@ -15112,7 +15110,7 @@
       "Durable enough for heavier runners"
     ],
     "cons": [
-      "Heavy",
+      "Premium price",
       "Feels ponderous at anything faster than easy pace"
     ],
     "popularity": 45,
@@ -15188,10 +15186,10 @@
       "road"
     ],
     "weight_range": "lightweight",
-    "stack": 31,
+    "stack": 30,
     "drop": 4,
-    "weight_mens": 7.2,
-    "weight_womens": 6.3,
+    "weight_mens": 6.7,
+    "weight_womens": 6,
     "description": "The long-running lightweight trainer that keeps things simple: PWRRUN foam, a 4mm drop, and very little else. It rewards efficient midfoot strikers who want a light, flexible shoe for daily miles and up-tempo days without plates or gimmicks. Minimal outsole rubber keeps weight down but limits durability.",
     "pros": [
       "Very light and flexible",
@@ -15499,7 +15497,7 @@
     "stack": 35,
     "drop": 8,
     "weight_mens": 9.4,
-    "weight_womens": 8.4,
+    "weight_womens": 8.1,
     "description": "Saucony's core neutral daily trainer, running a full PWRRUN+ TPU-bead midsole that is softer and bouncier than the old Ride formula. It handles easy miles, moderate long runs, and everyday training without drama. A safe, versatile first shoe for most runners.",
     "pros": [
       "Comfortable, do-everything daily trainer",
@@ -15541,10 +15539,10 @@
       "road"
     ],
     "weight_range": "all",
-    "stack": 35,
+    "stack": 36,
     "drop": 8,
-    "weight_mens": 9.3,
-    "weight_womens": 8.3,
+    "weight_mens": 8.9,
+    "weight_womens": 7.7,
     "description": "The 2026 update to Saucony's workhorse neutral trainer, keeping the PWRRUN+ midsole and balanced 8mm-drop platform with a refined upper. It stays true to the Ride formula: one shoe that covers most of a training week. Nothing flashy, just dependable daily mileage.",
     "pros": [
       "Reliable everyday workhorse",
@@ -15677,8 +15675,8 @@
     "weight_range": "all",
     "stack": 37,
     "drop": 10,
-    "weight_mens": 9.8,
-    "weight_womens": 8.7,
+    "weight_mens": 9.3,
+    "weight_womens": 8.4,
     "description": "Saucony's premium max-cushion neutral trainer, notable for moving to a full PEBA-based PWRRUN PB midsole, putting race-shoe foam in a plush daily package. It delivers a soft, bouncy ride for long runs and recovery days while staying reasonably light for its stack. One of the more energetic plush trainers on the market.",
     "pros": [
       "PEBA-based foam is soft and springy",
@@ -15723,9 +15721,9 @@
     "drop": 10,
     "weight_mens": 8.8,
     "weight_womens": 7.6,
-    "description": "The 2026 Triumph keeps the full PWRRUN PB midsole that transformed the line, with a 43 mm heel, a 10 mm drop and a weight of 8.8 oz. It remains Saucony's plushest neutral trainer, aimed at long runs, high mileage, and runners who want a soft but lively ride.",
+    "description": "The 2026 Triumph replaces PWRRUN PB with a new foam called incrediLUX. It has a 43 mm heel, a 10 mm drop and a weight of 8.8 oz, about half an ounce less than the 23. It remains Saucony's plushest neutral trainer, aimed at long runs, high mileage, and runners who want a soft but lively ride.",
     "pros": [
-      "Plush, energetic PEBA cushioning",
+      "Soft incrediLUX foam",
       "Excellent for long easy miles",
       "Premium, comfortable upper"
     ],
@@ -16327,15 +16325,15 @@
     ],
     "toe_box": "wide",
     "cushion": "moderate",
-    "stability": "mild",
+    "stability": "neutral",
     "surfaces": [
       "road"
     ],
     "weight_range": "all",
     "stack": 37,
     "drop": 5,
-    "weight_mens": 9.2,
-    "weight_womens": 8.2,
+    "weight_mens": 8.1,
+    "weight_womens": 6.9,
     "description": "Topo's plateless super-trainer runs a full Pebax midsole under an anatomical wide toe box and a low 5mm drop. It's a bouncy, versatile shoe that handles daily miles and uptempo work for runners who want performance foam without a cramped racing fit.",
     "pros": [
       "Energetic Pebax midsole",

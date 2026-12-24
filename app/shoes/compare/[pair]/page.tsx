@@ -1,13 +1,16 @@
-import BrooksComparisons, { BrooksChanges, isBrooksUpgrade } from "@/components/brooks-comparisons";
+import BrooksComparisons from "@/components/brooks-comparisons";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
+import { Fragment } from "react";
 import { shoeSource } from "@/lib/shoe-sources";
-import BuyLinks from "@/components/buy-links";
+import BuyLinks, { COMMISSION_NOTE } from "@/components/buy-links";
 import FinderNudge from "@/components/finder-nudge";
+import SourceNote from "@/components/source-note";
 import JsonLd from "@/components/json-ld";
 import ShoeBib from "@/components/shoe-bib";
-import { shoeToCard, shortParagraphs } from "@/lib/shoe-catalog";
+import WhatChanged from "@/components/what-changed";
+import { modelName, shoeToCard, shortParagraphs } from "@/lib/shoe-catalog";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import {
   capitalize,
@@ -20,15 +23,16 @@ import {
   mm,
   money,
   monthYear,
+  newerVersions,
   otherComparisons,
   oz,
   resolvePair,
   sharedCollections,
+  shortAnswer,
   shoeName,
   supportLabel,
   toeBoxLabel,
   usageWords,
-  whoSuits,
   type ContentShoe
 } from "@/lib/content/shoes";
 import "@/components/shoes.css";
@@ -53,28 +57,29 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (found.kind !== "found") return { title: "Comparison not found" };
   const { a, b } = found.pair;
   const lead = comparisonLead(a, b);
-  return pageMetadata({
+  const metadata = pageMetadata({
     title: `${shoeName(a)} vs ${shoeName(b)}`,
     description: `${shoeName(a)} vs ${shoeName(b)}, compared on price, weight, stack, drop and support. ${lead}`,
     path: `/shoes/compare/${found.pair.slug}`
   });
+  // Any two shoes can be compared, about 76,000 pairs. Search engines get the ones we list.
+  return found.published ? metadata : { ...metadata, robots: { index: false, follow: true } };
 }
 
-const specRows: { label: string; value: (shoe: ContentShoe) => string; better?: (shoe: ContentShoe) => number }[] = [
-  { label: "Price", value: (s) => (s.price ? money(s.price) : "n/a"), better: (s) => (s.price ? -s.price : -Infinity) },
-  { label: "Weight (M)", value: (s) => (s.weightMens ? oz(s.weightMens) : "n/a"), better: (s) => (s.weightMens ? -s.weightMens : -Infinity) },
-  { label: "Weight (W)", value: (s) => (s.weightWomens ? oz(s.weightWomens) : "n/a"), better: (s) => (s.weightWomens ? -s.weightWomens : -Infinity) },
+const specRows: { label: string; value: (shoe: ContentShoe) => string; better?: (shoe: ContentShoe) => number; /** Smaller gaps are not marked. */ least?: number }[] = [
+  { label: "List price", value: (s) => (s.price ? money(s.price) : "n/a"), better: (s) => (s.price ? -s.price : -Infinity) },
+  { label: "Weight (M)", value: (s) => (s.weightMens ? oz(s.weightMens) : "n/a"), better: (s) => (s.weightMens ? -s.weightMens : -Infinity), least: 0.2 },
+  { label: "Weight (W)", value: (s) => (s.weightWomens ? oz(s.weightWomens) : "n/a"), better: (s) => (s.weightWomens ? -s.weightWomens : -Infinity), least: 0.2 },
   { label: "Heel stack", value: (s) => mm(s.stack) },
   { label: "Drop", value: (s) => mm(s.drop) },
   { label: "Cushion", value: (s) => cushionLabel(s.cushion) },
   { label: "Support", value: (s) => supportLabel(s.stability) },
-  { label: "Toe box", value: (s) => toeBoxLabel(s.toeBox) + (shoeSource(s.id)?.wideOption ? " · Wide version available" : "") },
+  { label: "Toe box, our rating", value: (s) => toeBoxLabel(s.toeBox) + (shoeSource(s.id)?.wideOption ? " · Wide version available" : "") },
   { label: "Best for", value: (s) => capitalize(joinWords(s.usageTypes.map(usageWords))) },
   { label: "Released", value: (s) => monthYear(s) }
 ];
 
 function GoodBad({ shoe }: { shoe: ContentShoe }) {
-  const source = shoeSource(shoe.id);
   return (
     <div className="panel">
       <h3>
@@ -98,9 +103,6 @@ function GoodBad({ shoe }: { shoe: ContentShoe }) {
           </ul>
         </div>
       ) : null}
-      <div style={{ marginTop: 14 }}>
-        <BuyLinks name={shoeName(shoe)} brand={shoe.brand} brandUrl={source?.source} womenUrl={source?.womenUrl} shopLabel={source?.shopLabel} wideOption={source?.wideOption} compact />
-      </div>
     </div>
   );
 }
@@ -118,11 +120,16 @@ export default async function ComparisonPage({ params }: Props) {
   const nameB = shoeName(b);
   const title = `${nameA} vs ${nameB}`;
   const path = `/shoes/compare/${slug}`;
-  const upgrade = isBrooksUpgrade(slug);
-  const rows = upgrade ? specRows.filter(row => !["Released", "Price", "Drop", "Weight (M)", "Weight (W)"].includes(row.label)) : specRows;
+  // One shoe replaced the other.
+  const [older, next] = a.nextId === b.id ? [a, b] : b.nextId === a.id ? [b, a] : [];
+  const specPages = [a, b].flatMap((shoe) => {
+    const url = shoeSource(shoe.id)?.source;
+    return url ? [{ shoe, url }] : [];
+  });
   const rocketPair = "hoka-rocket-x-3-vs-new-balance-sc-elite-";
   const nextVersion = slug === rocketPair + "v4" ? "v5" : slug === rocketPair + "v5" ? "v4" : null;
   const verdicts = comparisonVerdicts(a, b);
+  const newer = newerVersions(comparisons, a, b);
   const shared = sharedCollections(collections, a, b);
   const others = (shoe: ContentShoe) => otherComparisons(comparisons, shoe.id, slug).slice(0, OTHER_LINKS);
   const lead = shortParagraphs([comparisonLead(a, b)], 2)[0];
@@ -147,7 +154,8 @@ export default async function ComparisonPage({ params }: Props) {
               itemListElement: [
                 { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
                 { "@type": "ListItem", position: 2, name: "Shoe Database", item: `${SITE_URL}/shoes` },
-                { "@type": "ListItem", position: 3, name: title, item: `${SITE_URL}${path}` }
+                { "@type": "ListItem", position: 3, name: "Compare running shoes", item: `${SITE_URL}/shoes/compare` },
+                { "@type": "ListItem", position: 4, name: title, item: `${SITE_URL}${path}` }
               ]
             },
             {
@@ -163,11 +171,32 @@ export default async function ComparisonPage({ params }: Props) {
       <section className="page-hero collection-hero">
         <div className="container">
           <nav className="shoe-detail-crumbs" aria-label="Breadcrumb">
-            <Link href="/shoes">All shoes</Link>
-            <span>Head to head</span>
+            <Link href="/shoes" prefetch={false}>All shoes</Link>
+            <Link href="/shoes/compare">Compare</Link>
           </nav>
           <h1>{title}</h1>
           <p className="page-hero-sub">{lead}</p>
+          {newer.notes.length ? (
+            <p className="version-note">
+              {a.line === b.line
+                ? "There is a newer one still: the "
+                : newer.notes.length === 1
+                  ? `A newer version of the ${shoeName(newer.notes[0].shoe)} is out: the `
+                  : "Newer versions of both are out: the "}
+              {newer.notes.map(({ current }, i) => (
+                <Fragment key={current.id}>
+                  {i ? " and the " : ""}
+                  <Link className="text-link" href={`/shoes/${current.id}`}>{shoeName(current)}</Link>
+                </Fragment>
+              ))}
+              .{" "}
+              {newer.slug ? (
+                <Link className="text-link" href={`/shoes/compare/${newer.slug}`} rel={newer.published ? undefined : "nofollow"} prefetch={false}>
+                  {a.line === b.line ? `Compare it with the ${modelName(a.releasedAt > b.releasedAt ? a : b)}` : newer.notes.length === 2 ? "Compare those two" : "Compare it instead"} →
+                </Link>
+              ) : null}
+            </p>
+          ) : null}
           {nextVersion && comparisons.bySlug.has(rocketPair + nextVersion) && (
             <Link className="text-link" href={`/shoes/compare/${rocketPair}${nextVersion}`}>
               Compare the Rocket X 3 with the SC Elite {nextVersion} →
@@ -177,7 +206,25 @@ export default async function ComparisonPage({ params }: Props) {
       </section>
 
       <section className="container">
-        <div className="versus">
+        <div className="short-answer">
+          <h2 className="eyebrow">Short answer</h2>
+          {shortAnswer(a, b).map((line) => (
+            <p key={line}>
+              {/* "Pick the Brooks Ghost 18 if ...": the name in bold. */}
+              {line.split(/(?<=Pick the )(.+?)(?= if )/).map((part, i) => (i === 1 ? <strong key={part}>{part}</strong> : part))}
+            </p>
+          ))}
+          <div className="short-answer-shop">
+            {[a, b].map((shoe) => (
+              <div key={shoe.id}>
+                <strong>Shop the {modelName(shoe)}</strong>
+                <BuyLinks id={shoe.id} name={shoeName(shoe)} brand={shoe.brand} from="compare" compact={3} />
+              </div>
+            ))}
+          </div>
+          <small>{COMMISSION_NOTE}</small>
+        </div>
+        <div className="versus" data-block="compare_cards">
           <ShoeBib shoe={shoeToCard(a)} eager />
           <span className="versus-vs" aria-hidden="true">
             VS
@@ -186,11 +233,11 @@ export default async function ComparisonPage({ params }: Props) {
         </div>
       </section>
 
-      <BrooksChanges pair={found.pair} />
+      {older && next ? <WhatChanged older={older} newer={next} /> : null}
 
       <section className="container shoe-section">
-        <h2>{upgrade ? "Fit and ride" : "Side by side"}</h2>
-        <p className="brand-sub">Prices are US catalog references. Check the listings below for your size, width and current price.</p>
+        <h2>Side by side</h2>
+        <p className="brand-sub">US list prices. Stores often charge less, most of all for older versions.</p>
         {(shoeSource(a.id)?.sample || shoeSource(b.id)?.sample) && (
           <p>Weights vary with sample size. {[a, b].map((shoe) => {
             const sample = shoeSource(shoe.id)?.sample;
@@ -209,68 +256,42 @@ export default async function ComparisonPage({ params }: Props) {
               </tr>
             </thead>
             <tbody>
-              {rows.map((row) => {
+              {specRows.map((row) => {
                 const [va, vb] = row.better ? [row.better(a), row.better(b)] : [0, 0];
+                // A number never beats a missing one.
+                const counts = Number.isFinite(va) && Number.isFinite(vb) && Math.abs(va - vb) > (row.least ?? 0) - 0.01;
                 return (
                   <tr key={row.label}>
                     <th scope="row">{row.label}</th>
-                    <td className={row.better && va > vb ? "win" : undefined}>{row.value(a)}</td>
-                    <td className={row.better && vb > va ? "win" : undefined}>{row.value(b)}</td>
+                    <td className={row.better && counts && va > vb ? "win" : undefined}>{row.value(a)}</td>
+                    <td className={row.better && counts && vb > va ? "win" : undefined}>{row.value(b)}</td>
                   </tr>
                 );
               })}
             </tbody>
           </table>
         </div>
-      </section>
-
-      {verdicts.some((v) => v.edge) ? (
-        <section className="container shoe-section">
-          <h2>Who wins what</h2>
-          <div className="table-wrap">
-            <table className="vs-table">
-              <tbody>
-                {verdicts.map((v) => (
-                  <tr key={v.dimension}>
-                    <th scope="row">{v.dimension}</th>
-                    <td className={v.edge ? "win" : undefined}>{v.edge ?? v.even ?? "Tie"}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <details className="fineprint">
-            <summary>Why</summary>
-            {verdicts.map((v) => (
-              <p key={v.dimension}>
-                <strong>{v.dimension}.</strong> {v.text}
-              </p>
-            ))}
-          </details>
-        </section>
-      ) : null}
-
-      <section className="container shoe-section">
-        <h2>Pick it if...</h2>
-        <div className="verdict-pair">
-          {[
-            [a, b],
-            [b, a]
-          ].map(([x, y]) => (
-            <div key={x.id} className="panel">
-              {shortParagraphs([whoSuits(x, y)]).map((paragraph) => (
-                <p key={paragraph} style={{ margin: "0 0 8px" }}>
-                  {paragraph}
-                </p>
-              ))}
-            </div>
+        <details className="fineprint">
+          <summary>The same differences in words</summary>
+          {verdicts.map((v) => (
+            <p key={v.dimension}>
+              <strong>{v.dimension}.</strong> {v.text}
+            </p>
           ))}
-        </div>
+        </details>
+        {specPages.length ? (
+          <p className="brand-sub">
+            Product pages:{" "}
+            {specPages.map(({ shoe, url }, i) => (
+              <Fragment key={shoe.id}>
+                {i ? ", " : ""}
+                <a className="text-link" href={url}>{shoeName(shoe)}</a>
+              </Fragment>
+            ))}
+            .
+          </p>
+        ) : null}
       </section>
-
-      <FinderNudge heading="Neither one quite right?" run={a.usageTypes.find((use) => b.usageTypes.includes(use)) ?? a.usageTypes[0]} />
-
-      {a.brand === "Brooks" && b.brand === "Brooks" && <BrooksComparisons current={slug} />}
 
       <section className="container shoe-section">
         <h2>Good and not so good</h2>
@@ -280,7 +301,11 @@ export default async function ComparisonPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="container shoe-section">
+      <FinderNudge heading="Neither one quite right?" run={a.usageTypes.find((use) => b.usageTypes.includes(use)) ?? a.usageTypes[0]} />
+
+      {a.brand === "Brooks" && b.brand === "Brooks" && <BrooksComparisons current={slug} />}
+
+      <section className="container shoe-section" data-block="compare_more">
         {[a, b].map((shoe) => {
           const list = others(shoe);
           if (!list.length) return null;
@@ -293,6 +318,9 @@ export default async function ComparisonPage({ params }: Props) {
                     vs {shoeName(other)}
                   </Link>
                 ))}
+                <Link className="chip" href={`/shoes/compare?a=${shoe.id}`} rel="nofollow" prefetch={false}>
+                  Pick any shoe →
+                </Link>
               </div>
             </div>
           );
@@ -313,9 +341,7 @@ export default async function ComparisonPage({ params }: Props) {
             </div>
           </div>
         ) : null}
-        <p className="fineprint-inline">
-          Still a tie? The <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link> suggests up to three matches. Runner Toolkit may earn a commission from retailer links; that never changes how we compare shoes.
-        </p>
+        <SourceNote about={`${shoeName(a)} vs ${shoeName(b)}`} />
       </section>
     </div>
   );

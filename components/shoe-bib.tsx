@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { cardLine, modelName, type ShoeCard } from "@/lib/shoe-catalog";
+import { cardLine, modelName, type ShoeCard } from "@/lib/shoe-card";
 
 type Props = {
   shoe: ShoeCard;
@@ -34,7 +34,10 @@ export default function ShoeBib({ shoe, number, badge, reason, eager }: Props) {
           <span className="bib-photo-fallback">{shoe.brand}</span>
         )}
       </span>
-      <span className="bib-meta">{shoe.brand}</span>
+      <span className="bib-meta">
+        {shoe.brand}
+        {shoe.superseded ? " · Older version" : null}
+      </span>
       <span className="bib-title">{modelName(shoe)}</span>
       <span className="shoe-bib-line">{cardLine(shoe)}</span>
       <span className="bib-stats">
@@ -56,7 +59,10 @@ export default function ShoeBib({ shoe, number, badge, reason, eager }: Props) {
       </span>
       {reason ? <span className="shoe-bib-reason">{reason}</span> : null}
       <span className="bib-tear">
-        <span className="bib-price">{shoe.price ? `$${shoe.price}` : "See price"}</span>
+        <span className="bib-price">
+          {shoe.price ? `$${shoe.price}` : "See price"}
+          {shoe.price ? <small>list</small> : null}
+        </span>
         <span className="text-link">Details →</span>
       </span>
     </Link>

@@ -32,3 +32,6 @@ solereview.html
 
 # local working files (music backfill and others)
 .tmp/
+
+# Growth research and raw Search Console/GA4/Bing exports: this repo is public, so they stay local.
+docs/growth/

@@ -111,9 +111,10 @@ substance behind "a form that asks what a physio would ask."
    window — current routes are subscription-shaped). The $90/yr becomes a
    "season pass" later, only if rescues sell.
 2. **The Feed** affiliate now (8%, natural Fuel Planner fit). Verify Running
-   Warehouse/AvantLink before depending on it. **Do NOT sign Amazon Associates
-   yet** — the 3-sales-in-180-days closure rule burns the application at zero
-   traffic.
+   Warehouse/AvantLink before depending on it (checked Dec 23, 2026: it has
+   paused new applications). **Amazon Associates**: three sales in 180 days or
+   the account closes, but Amazon lets you apply again, so a miss costs time,
+   not the program.
 3. Marketplace listing only as a capped experiment, only with a named
    credentialed partner.
 

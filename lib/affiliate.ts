@@ -12,9 +12,14 @@ const AMAZON_TAG = process.env.NEXT_PUBLIC_AMAZON_TAG ?? "";
 const RW_WRAP = process.env.NEXT_PUBLIC_RUNNING_WAREHOUSE_LINK_PREFIX ?? "";
 const FLEET_FEET_WRAP = process.env.NEXT_PUBLIC_FLEET_FEET_LINK_PREFIX ?? "";
 const DICKS_WRAP = process.env.NEXT_PUBLIC_DICKS_LINK_PREFIX ?? "";
+const ZAPPOS_WRAP = process.env.NEXT_PUBLIC_ZAPPOS_LINK_PREFIX ?? "";
 
 const wrap = (prefix: string, url: string) =>
   prefix ? `${prefix}${encodeURIComponent(url)}` : url;
+
+/** For links to one product page: the address to use, and whether it can earn. */
+export const wrapFleetFeet = (url: string): [string, boolean] => [wrap(FLEET_FEET_WRAP, url), Boolean(FLEET_FEET_WRAP)];
+export const wrapZappos = (url: string): [string, boolean] => [wrap(ZAPPOS_WRAP, url), Boolean(ZAPPOS_WRAP)];
 
 // Running Warehouse retired /searchresults.html (it 404s, checked December
 // 7, 2026). search-mens.html is their live search; despite the name it
@@ -23,9 +28,8 @@ const runningWarehouseSearch = (query: string) =>
   `https://www.runningwarehouse.com/search-mens.html?searchtext=${query}`;
 
 /**
- * Build retailer search links for a shoe. Search URLs (rather than stored
- * product URLs) keep every shoe monetizable without per-shoe curation and
- * never 404 when retailers rename product pages.
+ * Store searches for a shoe: the fallback when lib/store-links.ts has no exact
+ * page. They never 404, but on a 2024 model they often show another shoe.
  */
 export const getRetailerLinks = (shoe: {
   name: string;
@@ -110,4 +114,4 @@ export const getFuelRetailerLinks = (product: {
 };
 
 export const hasAnyAffiliateProgram = () =>
-  Boolean(AMAZON_TAG || RW_WRAP || FLEET_FEET_WRAP || DICKS_WRAP);
+  Boolean(AMAZON_TAG || RW_WRAP || FLEET_FEET_WRAP || DICKS_WRAP || ZAPPOS_WRAP);

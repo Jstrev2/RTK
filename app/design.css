@@ -4,6 +4,64 @@
  * every page builds from.
  */
 
+/*
+ * Shown until Archivo and JetBrains Mono load. Each is a system font scaled to
+ * the width Archivo has at that weight and stretch (measured on our own
+ * headlines), so nothing moves when the real one swaps in.
+ */
+@font-face {
+  font-family: "Archivo Stand-in";
+  src: local("Arial"), local("ArialMT"), local("Roboto");
+  font-weight: 100 599;
+  font-stretch: 50% 104%;
+  size-adjust: 99%;
+  ascent-override: 88.7%;
+  descent-override: 21.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Archivo Stand-in";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold");
+  font-weight: 600 900;
+  font-stretch: 50% 104%;
+  size-adjust: 100%;
+  ascent-override: 87.8%;
+  descent-override: 21.0%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Archivo Stand-in";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold");
+  font-weight: 100 900;
+  font-stretch: 105% 115%;
+  size-adjust: 116%;
+  ascent-override: 75.7%;
+  descent-override: 18.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Archivo Stand-in";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold");
+  font-weight: 100 900;
+  font-stretch: 116% 200%;
+  size-adjust: 131%;
+  ascent-override: 67.0%;
+  descent-override: 16.0%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Mono Stand-in";
+  src: local("Courier New"), local("CourierNewPSMT"), local("Droid Sans Mono");
+  font-weight: 100 900;
+  ascent-override: 102%;
+  descent-override: 30%;
+  line-gap-override: 0%;
+}
+
 :root {
   --asphalt: #121212;
   --asphalt-2: #1e1e1e;
@@ -18,8 +76,9 @@
   --muted: #6b6b6b;
   --line: rgba(18, 18, 18, 0.12);
   --line-strong: rgba(18, 18, 18, 0.28);
+  --font-display: var(--font-archivo), "Archivo Stand-in", Arial, sans-serif;
   --font-body: var(--font-display);
-  --font-mono: var(--font-mono-face), ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-mono: var(--font-mono-face), "Mono Stand-in", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --r-lg: 22px;
   --r-md: 14px;
   --r-sm: 8px;
@@ -146,17 +205,18 @@ a.text-link,
   transform: translateY(1px);
 }
 
+/* Dark text: white on this orange is 3.3 to 1, too faint to read in sunlight. */
 .btn-primary,
 .btn-flare {
   background: var(--flare);
   border-color: var(--flare);
-  color: #fff;
+  color: var(--asphalt);
 }
 
 .btn-primary:hover,
 .btn-flare:hover {
-  background: var(--flare-deep);
-  border-color: var(--flare-deep);
+  background: #ff6a3d;
+  border-color: #ff6a3d;
 }
 
 .btn-secondary,
@@ -823,7 +883,6 @@ a.bib:hover {
   background: var(--volt);
 }
 
-.rt-nav-search,
 .rt-nav-auth {
   display: none;
 }
@@ -866,12 +925,25 @@ a.bib:hover {
   color: #9a9a9a;
 }
 
-.rt-burger {
+.rt-burger,
+.rt-search-toggle {
   display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.rt-burger {
   flex-direction: column;
   gap: 5px;
-  padding: 10px;
-  cursor: pointer;
+}
+
+.rt-search-toggle svg {
+  width: 24px;
+  height: 24px;
+  color: #fff;
 }
 
 .rt-burger span {
@@ -886,9 +958,34 @@ a.bib:hover {
     display: none;
   }
 
-  .rt-burger {
+  .rt-burger,
+  .rt-search-toggle {
     display: flex;
+  }
+
+  .rt-search-toggle {
     margin-left: auto;
+  }
+
+  .rt-burger {
+    margin-left: -14px;
+  }
+
+  .rt-header-search.is-open {
+    position: absolute;
+    top: 71px;
+    left: 0;
+    right: 0;
+    display: block;
+    max-width: none;
+    padding: 12px 16px 16px;
+    background: var(--asphalt);
+    border-bottom: 3px solid var(--volt);
+  }
+
+  /* Smaller text makes phones zoom in when the box gets focus. */
+  .rt-header .search-bar input {
+    font-size: 1rem;
   }
 
   .rt-nav {
@@ -904,6 +1001,10 @@ a.bib:hover {
     flex-direction: column;
     align-items: stretch;
     gap: 6px;
+    /* A phone on its side is shorter than the menu. */
+    max-height: calc(100vh - 71px);
+    max-height: calc(100dvh - 71px);
+    overflow-y: auto;
     padding: 16px;
     background: var(--asphalt);
     border-bottom: 3px solid var(--volt);
@@ -914,7 +1015,6 @@ a.bib:hover {
     font-size: 1.1rem;
   }
 
-  .rt-nav.is-open .rt-nav-search,
   .rt-nav.is-open .rt-nav-auth {
     display: block;
     margin-top: 8px;
@@ -933,8 +1033,7 @@ a.bib:hover {
   left: 0;
   right: 0;
   z-index: 60;
-  min-width: 320px;
-  max-height: 70vh;
+  max-height: min(70vh, 560px);
   overflow: auto;
   padding: 10px;
   border-radius: var(--r-md);
@@ -963,8 +1062,16 @@ a.bib:hover {
   text-decoration: none;
 }
 
-.site-search-hit:hover {
+.site-search-hit:hover,
+.site-search-hit.is-active,
+.site-search-all.is-active {
   background: var(--chalk);
+}
+
+.site-search-hit.is-active,
+.site-search-all.is-active {
+  outline: 3px solid var(--lane);
+  outline-offset: -3px;
 }
 
 .site-search-thumb {
@@ -982,7 +1089,8 @@ a.bib:hover {
 .site-search-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  background: #fff;
+  object-fit: contain;
 }
 
 .site-search-text {
@@ -1003,14 +1111,15 @@ a.bib:hover {
 
 .site-search-all {
   display: block;
-  padding: 10px 8px 4px;
+  padding: 10px 8px;
+  border-radius: var(--r-sm);
   font-weight: 800;
   color: var(--lane);
 }
 
-.site-search-empty {
-  margin: 6px 8px;
-  color: var(--muted);
+.site-search-note {
+  margin: 6px 8px 8px;
+  font-weight: 700;
 }
 
 /* ---------- Footer ---------- */
@@ -1513,4 +1622,11 @@ nav.shoe-detail-crumbs > * + *::before {
   .tool-page-pace .stat-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+/* The small last line on a data page (components/source-note.tsx). */
+.fineprint-inline {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
 }

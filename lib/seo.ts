@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const SITE_URL = "https://runnertoolkit.com";
+export const CONTACT_EMAIL = "hello@runnertoolkit.com";
 export const SITE_NAME = "Runner Toolkit";
 export const OG_IMAGE = "/og-race-day.jpg";
 

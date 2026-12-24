@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
-import { standards } from "@/lib/boston";
+import { cutoffs, standards } from "@/lib/boston";
 import { clockTime, raceMiles } from "@/lib/pace-band";
 import { ChartCrumbs } from "../pace-chart-ui";
 import s from "../pace-chart.module.css";
@@ -16,7 +16,7 @@ export const metadata = pageMetadata({
 });
 
 function time(minutes: number) {
-  return <Link prefetch={false} href={`/tools/pace-calculator?race=marathon&sec=${minutes * 60}#plan`}>{clockTime(minutes * 60)}</Link>;
+  return <Link className={s.finish} prefetch={false} href={`/tools/pace-calculator?race=marathon&sec=${minutes * 60}#plan`}>{clockTime(minutes * 60)}</Link>;
 }
 
 export default function BostonPage() {
@@ -40,8 +40,8 @@ export default function BostonPage() {
       <section className="container">
         <h2>2027 and 2028 standards by age</h2>
         <p>Pick a time for even splits on a course with no adjustment. Women and non-binary runners have the same times in both editions.</p>
-        <div className="table-wrap">
-          <table className={`results-table ${s.table}`}>
+        <div className={`table-wrap ${s.wrap}`}>
+          <table className={`results-table ${s.table} ${s.fit}`}>
             <caption className="sr-only">Boston marathon qualifying chip times and pace per mile by age group</caption>
             <thead><tr>
               <th scope="col">Age</th><th scope="col">Men</th><th scope="col">Per mile</th>
@@ -66,6 +66,29 @@ export default function BostonPage() {
           The 2028 cutoff depends on applications. Leave the buffer blank to use the standard alone.
           No buffer guarantees entry.
         </p>
+        <h3>Boston cutoff times, 2022 to 2027</h3>
+        <div className={`table-wrap ${s.wrap}`}>
+          <table className={`results-table ${s.table} ${s.fit}`}>
+            <caption className="sr-only">Boston Marathon cutoff times and qualifiers not accepted by year</caption>
+            <thead><tr>
+              <th scope="col">Race</th><th scope="col">Cutoff under the standard</th><th scope="col">Qualifiers turned away</th>
+            </tr></thead>
+            <tbody>
+              {cutoffs.map((row) => (
+                <tr key={row.year}>
+                  <th scope="row">{row.year}</th>
+                  <td>{row.cutoff ? clockTime(row.cutoff) : "None"}</td>
+                  <td>{row.missed.toLocaleString("en-US")}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The standards got five minutes faster for runners under 60 starting with the 2026 race, so the 4:34 and 5:17
+          cutoffs come on top of that. The B.A.A. says it will also pick about 1,000 at random from the qualifiers who
+          miss the cutoff.
+        </p>
         <h2>How a downhill race changes the math</h2>
         <p>
           Use the difference in elevation between start and finish. The B.A.A. adds five minutes for a net drop of
@@ -82,7 +105,7 @@ export default function BostonPage() {
           within the window. Indoor and virtual results are ineligible. Use your official net time.
         </p>
         <p>
-          Source checked December 11, 2026. Confirm course eligibility, dates and entry rules with the{" "}
+          Source checked December 23, 2026. Confirm course eligibility, dates and entry rules with the{" "}
           <a href={source}>Boston Athletic Association</a>. Runner Toolkit is independent of the B.A.A.
         </p>
         <p><Link href="/pace-chart/marathon">See the full marathon pace chart</Link></p>

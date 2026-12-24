@@ -15,13 +15,13 @@ type Props = {
 export default function FinderNudge({ heading, run }: Props) {
   const href = run && RUNS.includes(run) ? `/tools/shoe-selector?run=${run}` : "/tools/shoe-selector";
   return (
-    <section className="container shoe-section">
+    <section className="container shoe-section" data-block="finder_nudge">
       <div className="panel finder-nudge">
         <div>
           <h2>{heading}</h2>
           <p>Answer three quick questions. The Shoe Finder picks up to three shoes for how you run, within your budget.</p>
         </div>
-        <Link className="btn btn-primary" href={href}>
+        <Link className="btn btn-primary" href={href} prefetch={false}>
           Find my shoe
         </Link>
       </div>

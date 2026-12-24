@@ -82,7 +82,7 @@ export default function StridePicker({ pace, unit = "mi", heading = "Your steps 
             ["pace", "From my pace"]
           ] as const
         ).map(([id, label]) => (
-          <button key={id} type="button" role="tab" aria-selected={way === id} className="chip" aria-pressed={way === id} onClick={() => setWay(id)}>
+          <button key={id} type="button" role="tab" aria-selected={way === id} className={`chip ${way === id ? "is-on" : ""}`} onClick={() => setWay(id)}>
             {label}
           </button>
         ))}

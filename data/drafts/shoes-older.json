@@ -1,0 +1,431 @@
+{
+  "note": "Draft rows for older shoes people still search for. Not in the live catalog, and nothing reads this file. Each row follows data/shoe-models-authored.json. A null is a number no source settled. 'Search preview' means the figure was read in a search result, not on the page itself. Written December 23, 2026.",
+  "shoes": [
+    {
+      "row": {
+        "item_key": "asics-novablast-4",
+        "name": "ASICS Novablast 4",
+        "brand": "ASICS",
+        "price": 140,
+        "usage_types": [
+          "daily_trainer",
+          "long_run"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot",
+          "forefoot"
+        ],
+        "cadence": [
+          "low",
+          "average",
+          "high"
+        ],
+        "toe_box": "standard",
+        "cushion": "maximum",
+        "stability": "neutral",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "all",
+        "stack": 41.5,
+        "drop": 8,
+        "weight_mens": 9,
+        "weight_womens": 7.8,
+        "description": "The Novablast 4 is a neutral daily trainer with a 41.5 mm heel and FF Blast Plus Eco foam. ASICS changed the foam and thickened the mesh from version 3. The Novablast 5 replaced it with FF Blast Max foam.",
+        "pros": [
+          "Tall stack at a moderate weight",
+          "Thick, secure upper"
+        ],
+        "cons": [
+          "Outsole has no ASICSGRIP rubber",
+          "Two versions old"
+        ],
+        "popularity": 0,
+        "release_year": 2023,
+        "release_date": null,
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/asics-novablast-4 (brand 9.0/7.8 oz, 8 mm, $140; lab 9.1 oz, 39.2 mm)",
+        "REI and Fleet Feet: 41.5/33.5 mm (search preview)"
+      ],
+      "needs": [
+        "A photo we may use.",
+        "The US release date: only that it was out by late 2023 was found."
+      ]
+    },
+    {
+      "row": {
+        "item_key": "brooks-adrenaline-gts-23",
+        "name": "Brooks Adrenaline GTS 23",
+        "brand": "Brooks",
+        "price": 140,
+        "usage_types": [
+          "daily_trainer",
+          "recovery_runs"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot"
+        ],
+        "cadence": [
+          "low",
+          "average"
+        ],
+        "toe_box": "standard",
+        "cushion": "moderate",
+        "stability": "moderate",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "all",
+        "stack": 36,
+        "drop": 12,
+        "weight_mens": 10.1,
+        "weight_womens": 9.1,
+        "description": "The Adrenaline GTS 23 is a support shoe for daily miles, with GuideRails on both sides of the heel and DNA Loft v2 foam. The 12 mm drop suits heel strikers. The GTS 24 replaced it.",
+        "pros": [
+          "GuideRails for runners who roll in",
+          "High drop suits heel strikers"
+        ],
+        "cons": [
+          "Older DNA Loft v2 foam",
+          "Two versions behind the GTS 25"
+        ],
+        "popularity": 0,
+        "release_year": 2023,
+        "release_date": "2023-06-01",
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-adrenaline-gts-23 (brand 36 mm, 12 mm, $140, DNA Loft v2; lab 10.1 oz)",
+        "Running Warehouse: 10.1 oz men's size 9, 9.1 oz women's size 8 (search preview)",
+        "Launched June 2023 at $140 (search preview)"
+      ],
+      "needs": [
+        "A photo we may use.",
+        "The day in June 2023. The first of the month is a stand-in."
+      ]
+    },
+    {
+      "row": {
+        "item_key": "brooks-ghost-15",
+        "name": "Brooks Ghost 15",
+        "brand": "Brooks",
+        "price": 140,
+        "usage_types": [
+          "daily_trainer",
+          "recovery_runs"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot"
+        ],
+        "cadence": [
+          "low",
+          "average"
+        ],
+        "toe_box": "standard",
+        "cushion": "moderate",
+        "stability": "neutral",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "all",
+        "stack": 35,
+        "drop": 12,
+        "weight_mens": 10.1,
+        "weight_womens": 9.1,
+        "description": "The Ghost 15 is a neutral daily trainer with DNA Loft v2 foam and a 12 mm drop. It comes in four men's widths. The Ghost 16 replaced it and moved to DNA Loft v3.",
+        "pros": [
+          "Four men's widths",
+          "Wide, steady heel"
+        ],
+        "cons": [
+          "High drop won't suit forefoot strikers",
+          "Older foam than the Ghost 16"
+        ],
+        "popularity": 0,
+        "release_year": 2022,
+        "release_date": "2022-11-01",
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-ghost-15 (brand 10.1/9.1 oz, 35 mm, 12 mm, $140, released Nov 2022; lab 9.8 oz)"
+      ],
+      "needs": [
+        "A photo we may use.",
+        "The day in November 2022.",
+        "A second source for the weights."
+      ]
+    },
+    {
+      "row": {
+        "item_key": "brooks-glycerin-21",
+        "name": "Brooks Glycerin 21",
+        "brand": "Brooks",
+        "price": 160,
+        "usage_types": [
+          "daily_trainer",
+          "long_run",
+          "recovery_runs"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot"
+        ],
+        "cadence": [
+          "low",
+          "average",
+          "high"
+        ],
+        "toe_box": "standard",
+        "cushion": "maximum",
+        "stability": "neutral",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "all",
+        "stack": 38,
+        "drop": 10,
+        "weight_mens": 9.8,
+        "weight_womens": 8.8,
+        "description": "The Glycerin 21 is Brooks' cushioned neutral trainer from 2024, with DNA Loft v3 foam, a 38 mm heel and a 10 mm drop. The Glycerin 22 replaced it and moved to DNA Tuned foam.",
+        "pros": [
+          "Tall, soft daily cushioning",
+          "Lighter than the Glycerin 22"
+        ],
+        "cons": [
+          "Toe box runs a little narrow",
+          "Two versions old"
+        ],
+        "popularity": 0,
+        "release_year": 2024,
+        "release_date": "2024-02-01",
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-glycerin-21 (brand 9.8/8.8 oz, 38 mm, 10 mm, $160; lab 9.8 oz)",
+        "https://www.tomsguide.com/wellness/running/brooks-glycerin-21-review (February 1, 2024, $160; search preview)"
+      ],
+      "needs": [
+        "A photo we may use."
+      ]
+    },
+    {
+      "row": {
+        "item_key": "hoka-bondi-8",
+        "name": "Hoka Bondi 8",
+        "brand": "Hoka",
+        "price": 165,
+        "usage_types": [
+          "recovery_runs",
+          "daily_trainer"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot"
+        ],
+        "cadence": [
+          "low",
+          "average"
+        ],
+        "toe_box": "narrow",
+        "cushion": "maximum",
+        "stability": "neutral",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "heavyweight",
+        "stack": null,
+        "drop": 4,
+        "weight_mens": 10.8,
+        "weight_womens": 8.9,
+        "description": "The Bondi 8 is Hoka's max-cushion shoe from 2022, with a plain EVA midsole and a very wide base. The regular width is narrow at the toes, and it comes in wide and extra wide. The Bondi 9 replaced it with a lighter supercritical foam.",
+        "pros": [
+          "Very wide, steady base",
+          "Comes in wide and extra wide"
+        ],
+        "cons": [
+          "Narrow toe box in the regular width",
+          "Heavy"
+        ],
+        "popularity": 0,
+        "release_year": 2022,
+        "release_date": "2022-07-15",
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-bondi-8 ($165, 4 mm, released Jul 15, 2022; toe box 69.2 mm; lab 11.0 oz, 36.2 mm)",
+        "GearJunkie and Fleet Feet: 10.8/8.9 oz (search preview)"
+      ],
+      "needs": [
+        "A photo we may use.",
+        "Heel height: sources give 33, 39 and 41 mm. Pick the figure on the same basis as the Bondi 9.",
+        "The size behind the 10.8 oz."
+      ]
+    },
+    {
+      "row": {
+        "item_key": "hoka-clifton-9",
+        "name": "Hoka Clifton 9",
+        "brand": "Hoka",
+        "price": 145,
+        "usage_types": [
+          "daily_trainer",
+          "recovery_runs"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot",
+          "forefoot"
+        ],
+        "cadence": [
+          "low",
+          "average",
+          "high"
+        ],
+        "toe_box": "standard",
+        "cushion": "maximum",
+        "stability": "neutral",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "all",
+        "stack": null,
+        "drop": 5,
+        "weight_mens": 8.8,
+        "weight_womens": 7.3,
+        "description": "The Clifton 9 is a light, cushioned daily trainer with an EVA midsole and a 5 mm drop. The Clifton 10 replaced it with a taller, heavier shoe and an 8 mm drop.",
+        "pros": [
+          "About an ounce lighter than the Clifton 10",
+          "Wide forefoot base"
+        ],
+        "cons": [
+          "Basic EVA foam",
+          "Lower drop than the newer Cliftons"
+        ],
+        "popularity": 0,
+        "release_year": 2023,
+        "release_date": "2023-02-15",
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-clifton-9 (brand 8.8/7.3 oz, 5 mm, $145, released Feb 15, 2023; lab 8.8 oz, 32.7 mm)",
+        "https://www.gearpatrol.com/fitness/a42884501/hoka-clifton-9/ ($145; search preview)"
+      ],
+      "needs": [
+        "A photo we may use.",
+        "Hoka's heel height for this version. The lab figure is 32.7 mm against 44.4 mm for the Clifton 10."
+      ]
+    },
+    {
+      "row": {
+        "item_key": "hoka-gaviota-5",
+        "name": "Hoka Gaviota 5",
+        "brand": "Hoka",
+        "price": 175,
+        "usage_types": [
+          "daily_trainer",
+          "recovery_runs"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot"
+        ],
+        "cadence": [
+          "low",
+          "average"
+        ],
+        "toe_box": "standard",
+        "cushion": "maximum",
+        "stability": "moderate",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "heavyweight",
+        "stack": 36,
+        "drop": 6,
+        "weight_mens": 10.4,
+        "weight_womens": 8.9,
+        "description": "The Gaviota 5 is Hoka's most cushioned support shoe from 2023, and the first with the H-Frame in place of the older J-Frame. The Gaviota 6 replaced it.",
+        "pros": [
+          "H-Frame support with a wide base",
+          "Tall cushioning for a support shoe"
+        ],
+        "cons": [
+          "A lot of exposed foam underneath",
+          "Expensive for an older shoe"
+        ],
+        "popularity": 0,
+        "release_year": 2023,
+        "release_date": null,
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-gaviota-5 (brand 10.9/8.9 oz, 6 mm, $175; lab 10.5 oz, 34.9 mm)",
+        "Believe in the Run: 10.9 oz is a men's US 10, 36/30 mm (search preview); converted to US 9"
+      ],
+      "needs": [
+        "A photo we may use.",
+        "The US release date: reviews run from April to October 2023."
+      ]
+    },
+    {
+      "row": {
+        "item_key": "nike-invincible-3",
+        "name": "Nike Invincible 3",
+        "brand": "Nike",
+        "price": 180,
+        "usage_types": [
+          "recovery_runs",
+          "daily_trainer",
+          "long_run"
+        ],
+        "foot_strike": [
+          "heel",
+          "midfoot"
+        ],
+        "cadence": [
+          "low",
+          "average"
+        ],
+        "toe_box": "standard",
+        "cushion": "maximum",
+        "stability": "neutral",
+        "surfaces": [
+          "road"
+        ],
+        "weight_range": "all",
+        "stack": 40,
+        "drop": 9,
+        "weight_mens": 10.4,
+        "weight_womens": null,
+        "description": "The Invincible 3 is Nike's high-cushion trainer from 2023, with a full-length ZoomX midsole and a Flyknit upper. The midfoot is snugger than in the first two versions.",
+        "pros": [
+          "Full ZoomX foam midsole",
+          "Thick outsole rubber"
+        ],
+        "cons": [
+          "Snug through the midfoot for wide feet",
+          "Heavy for a ZoomX shoe"
+        ],
+        "popularity": 0,
+        "release_year": 2023,
+        "release_date": "2023-02-09",
+        "product_url": null
+      },
+      "sources": [
+        "https://runrepeat.com/nike-zoom-x-invincible-run-flyknit-3 ($180, 40 mm, 9 mm; lab 10.0 oz)",
+        "https://www.tomsguide.com/reviews/nike-invincible-3 (February 9, 2023, $180; search preview)",
+        "Nike: 309 g men's US 10 (search preview); converted to US 9"
+      ],
+      "needs": [
+        "A photo we may use.",
+        "The women's weight.",
+        "The release day: RunRepeat says February 2, 2023, Tom's Guide February 9."
+      ]
+    }
+  ]
+}

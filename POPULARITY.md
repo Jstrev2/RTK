@@ -101,10 +101,11 @@ and women's. "SuperComp" reads as "SC", "Next%" is dropped, "LS" reads as
   and under, first.
 - Best-of lists (`/shoes/best/...`) rank by it. Fit points for the list's
   criteria, then the newer release, only break ties.
-- In the catalog, homepage and Finder order, a shoe loses 15 points when a
-  newer version of the same model is in the catalog (`rankPopularity` in
-  `lib/shoe-catalog.ts`), so the current model usually leads. The stored score
-  is not changed. Best-of lists show only the newest version.
+- In every order (catalog, homepage, Finder and best-of lists), a shoe loses 15
+  points when a newer version of the same model is in the catalog
+  (`OLDER_VERSION_POINTS` in `lib/shoe-catalog.ts`), so the current model
+  usually leads. The stored score is not changed. A best-of list shows only the
+  newest version that fits it, labelled when a newer one doesn't fit.
 - Compare-page pairing and "similar shoes" use it only as a light tiebreak.
 
 ## Known limits

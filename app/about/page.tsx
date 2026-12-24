@@ -32,7 +32,7 @@ export default function AboutPage() {
           faster than they can get from review lists, forums, and spreadsheets.
         </p>
         <div className="button-row">
-          <Link className="btn btn-primary" href="/#tools">Use the free tools</Link>
+          <Link className="btn btn-primary" href="/tools">Use the free tools</Link>
           <a className="btn btn-secondary" href="mailto:hello@runnertoolkit.com">Contact us</a>
         </div>
       </section>

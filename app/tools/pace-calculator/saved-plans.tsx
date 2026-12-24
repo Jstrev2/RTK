@@ -81,10 +81,13 @@ export default function SavedPlans({ href, title }: Entry) {
   }, [user]);
 
   async function update(next: Entry[], changed: Entry, remove: boolean) {
+    // Gone from the account first: a removal it never heard about would undo itself.
+    if (user && remove && !(await dropSaved(user.id, "race-plan", changed.href).catch(() => false))) {
+      setError("We couldn’t reach your account, so nothing was removed. Try again in a moment.");
+      return false;
+    }
     const local = writeLocal(next);
-    const account = user
-      ? await (remove ? dropSaved(user.id, "race-plan", changed.href) : putSaved(user.id, "race-plan", changed.href, changed.title))
-      : null;
+    const account = user ? remove || (await putSaved(user.id, "race-plan", changed.href, changed.title)) : null;
     if (!local && !account) {
       setError(user ? "Your account didn’t update. Try again in a moment." : "This browser can’t keep plans. Copy your plan link to keep it.");
       return false;
@@ -100,7 +103,11 @@ export default function SavedPlans({ href, title }: Entry) {
     <div className={styles.saved}>
       <button type="button" className="btn btn-sm btn-ghost" disabled={saved}
         onClick={async () => {
-          if (await update([{ href, title }, ...plans], { href, title }, false)) trackEvent("race_plan_saved");
+          // Adding a date to a saved plan replaces the copy without one. Two dated races can share a goal.
+          const undated = plans.find(p => p.href !== href && p.href === href.replace(/&date=[\d-]+/, ""));
+          if (!(await update([{ href, title }, ...plans.filter(p => p !== undated)], { href, title }, false))) return;
+          trackEvent("race_plan_saved");
+          if (user && undated) void dropSaved(user.id, "race-plan", undated.href);
         }}>{saved ? `Saved ${where} ✓` : `Save ${where}`}</button>
       {!user && <Link href={`/login?redirect=${encodeURIComponent(href)}`} className="text-link">Sign in to keep plans on any device</Link>}
       {plans.length > 0 && (

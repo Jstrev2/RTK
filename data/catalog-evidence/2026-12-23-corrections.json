@@ -1,0 +1,1700 @@
+{
+  "note": "Corrections made on December 23, 2026 to rows already in the catalog. Every weight is a men's US 9 or a women's US 8 (US 7 where the brand states that). Nike's men's US 10 figures were converted at 2.6% per half size (https://runrepeat.com/guides/how-much-does-the-weight-vary-across-different-running-shoe-sizes). Each entry lists the old and new value and the pages behind it. 'Search preview' means the figure was read in a search result, not on the page itself.",
+  "shoes": {
+    "nike-pegasus-42": {
+      "changed": {
+        "weight_mens": [
+          9.8,
+          10.1
+        ],
+        "weight_womens": [
+          8.7,
+          8.6
+        ],
+        "release_date": [
+          "2026-05-01",
+          "2026-04-09"
+        ],
+        "cons": "reworded"
+      },
+      "sources": [
+        "Nike 300 g men's US 10, 243 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-pegasus-42 (lab 10.1 oz)",
+        "https://about.nike.com/newsroom/releases/nike-pegasus-42-official-images",
+        "https://www.si.com/fannation/sneakers/news/nike-unveils-pegasus-42-tech-specs-pricing-release-dates"
+      ]
+    },
+    "nike-pegasus-41": {
+      "changed": {
+        "weight_mens": [
+          9.9,
+          10
+        ]
+      },
+      "sources": [
+        "Nike 297 g men's US 10; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-pegasus-41 (lab 9.9 oz)"
+      ]
+    },
+    "nike-vomero-18": {
+      "changed": {
+        "weight_mens": [
+          11.5,
+          10.9
+        ],
+        "weight_womens": [
+          9.3,
+          9.2
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Nike 325 g men's US 10, 262 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-vomero-18 (lab 10.5 oz)"
+      ]
+    },
+    "nike-vomero-plus": {
+      "changed": {
+        "weight_mens": [
+          10.3,
+          9.8
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Nike 292 g men's US 10, 242 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-vomero-plus (lab 10.2 oz)",
+        "https://about.nike.com/en/newsroom/releases/nike-vomero-19-and-vaporfly-5-deliver-innovation-for-everday-miles-and-race-day-performance (Vomero 19 arrives March 2027)"
+      ]
+    },
+    "nike-vomero-premium": {
+      "changed": {
+        "weight_mens": [
+          11.6,
+          11.8
+        ]
+      },
+      "sources": [
+        "Nike 351 g men's US 10; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-vomero-premium (lab 11.5 oz)"
+      ]
+    },
+    "nike-pegasus-premium": {
+      "changed": {
+        "weight_mens": [
+          11.1,
+          10.9
+        ],
+        "weight_womens": [
+          9.8,
+          9.7
+        ]
+      },
+      "sources": [
+        "Nike 325 g men's US 10, 275 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-pegasus-premium (lab 10.9 oz)"
+      ]
+    },
+    "nike-structure-26": {
+      "changed": {
+        "weight_mens": [
+          10.4,
+          10.8
+        ],
+        "weight_womens": [
+          9.1,
+          9.2
+        ]
+      },
+      "sources": [
+        "Nike 321 g men's US 10; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-structure-26 (lab 10.4 oz)"
+      ]
+    },
+    "nike-structure-plus": {
+      "changed": {
+        "price": [
+          180,
+          170
+        ],
+        "weight_mens": [
+          10.6,
+          10.4
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Nike 309 g men's US 10; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-structure-plus ($170, lab 10.3 oz)",
+        "nike.com women's page $170 (search preview)"
+      ]
+    },
+    "nike-winflo-11": {
+      "changed": {
+        "weight_mens": [
+          9.8,
+          10.9
+        ]
+      },
+      "sources": [
+        "Nike 325 g men's US 10 (11.4 oz on nike.com, search preview); converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-winflo-11 (lab 10.4 oz)"
+      ]
+    },
+    "nike-winflo-12": {
+      "changed": {
+        "weight_mens": [
+          11.4,
+          10.8
+        ]
+      },
+      "sources": [
+        "Nike 322 g men's US 10, 261 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-winflo-12 (brand 10.8, lab 10.6 oz)"
+      ]
+    },
+    "nike-alphafly-3": {
+      "changed": {
+        "weight_womens": [
+          6.3,
+          6.1
+        ]
+      },
+      "sources": [
+        "Nike 218 g men's US 10, 174 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-alphafly-3 (brand 6.1 women's, lab 7.1 men's)"
+      ]
+    },
+    "nike-alphafly-4": {
+      "changed": {
+        "weight_mens": [
+          7.4,
+          6.8
+        ],
+        "weight_womens": [
+          6.4,
+          6
+        ]
+      },
+      "sources": [
+        "Nike 188 g in a men's US 8.5; converted to US 9 and women's US 8 at 2.6% per half size",
+        "https://runrepeat.com/nike-alphafly-4 (lab 6.7 oz men's, brand 5.9 women's)"
+      ]
+    },
+    "nike-streakfly-2": {
+      "changed": {
+        "weight_mens": [
+          5.1,
+          4.9
+        ]
+      },
+      "sources": [
+        "Nike 145 g men's US 10 (Runner's Plus snapshot); converted from Nike's men's US 10 figure to US 9 (2.6% per half size)"
+      ]
+    },
+    "nike-zoom-fly-6": {
+      "changed": {
+        "weight_mens": [
+          9.4,
+          8.9
+        ],
+        "weight_womens": [
+          8.2,
+          7.5
+        ]
+      },
+      "sources": [
+        "Nike 265 g men's US 10, 214 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-zoom-fly-6"
+      ]
+    },
+    "nike-pegasus-plus": {
+      "changed": {
+        "weight_mens": [
+          8.9,
+          8.2
+        ]
+      },
+      "sources": [
+        "Nike 245 g men's US 10; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)",
+        "https://runrepeat.com/nike-pegasus-plus"
+      ]
+    },
+    "nike-pegasus-plus-2": {
+      "changed": {
+        "weight_mens": [
+          8.8,
+          8.9
+        ]
+      },
+      "sources": [
+        "Nike 265 g men's US 10, 215 g women's US 8; converted from Nike's men's US 10 figure to US 9 (2.6% per half size)"
+      ]
+    },
+    "nike-downshifter-14": {
+      "changed": {
+        "weight_mens": [
+          9.4,
+          11.1
+        ],
+        "weight_womens": [
+          8.1,
+          9.7
+        ],
+        "stack": [
+          30,
+          34
+        ],
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/nike-downshifter-14 (brand 11.1 and 9.7, lab 11.1 oz; brand heel 34 mm)",
+        "Nike 276 g women's US 8 (search preview)",
+        "RTINGS weighed 10.7 oz and measured a 33.9 mm heel (search preview)"
+      ]
+    },
+    "on-cloudsurfer-2": {
+      "changed": {
+        "weight_mens": [
+          8.6,
+          9.2
+        ],
+        "weight_womens": [
+          7.4,
+          7.9
+        ],
+        "drop": [
+          10,
+          9
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-on-cloudsurfer-2 (261 g and 225 g, 32/23 mm)",
+        "https://runrepeat.com/on-cloudsurfer-2",
+        "https://www.marathonsports.com/blog/on-cloudsurfer-3-review-surreal-foam-for-a-surreal-ride"
+      ]
+    },
+    "on-cloudsurfer-3": {
+      "changed": {
+        "stack": [
+          45,
+          38
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Same basis as the Cloudsurfer 2 (32/23 mm): 38/29.4 mm in https://www.marathonsports.com/blog/on-cloudsurfer-3-review-surreal-foam-for-a-surreal-ride; On's newer 45 mm figure counts more of the shoe, and https://runrepeat.com/on-cloudsurfer-3 measured the new heel 5.6 mm taller, not 13"
+      ]
+    },
+    "on-cloudswift-4": {
+      "changed": {
+        "weight_mens": [
+          9.9,
+          9.8
+        ],
+        "stack": [
+          33,
+          31
+        ]
+      },
+      "sources": [
+        "On and REI list 31 mm",
+        "https://runrepeat.com/on-cloudswift-4 (brand 9.8/8.1, 31 mm)"
+      ]
+    },
+    "on-cloudmonster-3": {
+      "changed": {
+        "weight_mens": [
+          10.5,
+          10.4
+        ],
+        "weight_womens": [
+          9.2,
+          8.5
+        ],
+        "stack": [
+          34,
+          35
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "On 295 g and 240 g",
+        "https://runrepeat.com/on-cloudmonster-3 (brand 10.4 oz)"
+      ]
+    },
+    "on-cloudmonster-2": {
+      "changed": {
+        "weight_mens": [
+          10.8,
+          10.4
+        ],
+        "stack": [
+          34,
+          35
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/on-cloudmonster-2 (brand 10.4/8.1, 35/6; lab 10.3 oz)",
+        "On 295 g"
+      ]
+    },
+    "on-cloudsurfer-next": {
+      "changed": {
+        "weight_mens": [
+          8.2,
+          9.4
+        ],
+        "weight_womens": [
+          7.2,
+          8.1
+        ],
+        "drop": [
+          10,
+          6
+        ],
+        "stack": [
+          31,
+          30
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "REI 30/24 mm",
+        "https://runrepeat.com/on-cloudsurfer-next (brand 9.4/8.0, 6 mm drop; lab 9.3 oz)",
+        "https://www.on.com/en-us/products/cloudsurfer-next-3me3002/mens/honeydew-ivory-shoes-3ME30023209"
+      ]
+    },
+    "asics-gel-nimbus-28": {
+      "changed": {
+        "weight_mens": [
+          10.6,
+          9.9
+        ],
+        "weight_womens": [
+          9.3,
+          8.5
+        ],
+        "stack": [
+          43,
+          43.5
+        ],
+        "description": "reworded",
+        "pros": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "ASICS 280 g and 241 g",
+        "https://www.runningshoesguru.com/reviews/road/asics-gel-nimbus-28-review/",
+        "https://therunningwellstore.com/blogs/blogs/asics-gel-nimbus-29-vs-28",
+        "https://runrepeat.com/asics-gel-nimbus-28 (lab 9.8 oz)"
+      ]
+    },
+    "asics-gel-nimbus-27": {
+      "changed": {
+        "weight_mens": [
+          10.7,
+          10.8
+        ],
+        "weight_womens": [
+          9.4,
+          9.3
+        ],
+        "stack": [
+          43,
+          43.5
+        ]
+      },
+      "sources": [
+        "ASICS 305 g and 265 g, 43.5 mm heel",
+        "https://runrepeat.com/asics-gel-nimbus-27 (brand 10.8/9.3)"
+      ]
+    },
+    "asics-gel-nimbus-29": {
+      "changed": {
+        "stack": [
+          43,
+          43.5
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://therunningwellstore.com/blogs/blogs/asics-gel-nimbus-29-vs-28 (43.5 mm, same as the 28; 9.8 against 9.9 oz)",
+        "https://www.asics.com/au/en-au/blog/gel-nimbus-29-vs-gel-nimbus-28-comparison/"
+      ]
+    },
+    "asics-novablast-6": {
+      "changed": {
+        "weight_mens": [
+          9,
+          8.8
+        ],
+        "weight_womens": [
+          7.9,
+          7.7
+        ],
+        "stack": [
+          41,
+          41.5
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/asics-novablast-6 (lab 8.8 oz)",
+        "runnerscove.com 8.8 oz (search preview)",
+        "Fleet Feet 8.8/7.7 oz (docs/growth/research/data/catalog-errors.tsv)"
+      ]
+    },
+    "asics-novablast-5": {
+      "changed": {
+        "stack": [
+          41,
+          41.5
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/asics-novablast-5 (brand 41.5 mm); same basis as the Novablast 6"
+      ]
+    },
+    "asics-superblast-3": {
+      "changed": {
+        "price": [
+          200,
+          210
+        ],
+        "weight_mens": [
+          8.8,
+          8.4
+        ],
+        "weight_womens": [
+          7.8,
+          7.6
+        ],
+        "stack": [
+          45,
+          46.5
+        ],
+        "release_date": [
+          "2026-04-01",
+          "2026-03-01"
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://marathonhandbook.com/asics-superblast-3/ (239 g men's US 9, 46.5/38.5 mm)",
+        "https://runrepeat.com/asics-superblast-3 (release March 1, 2026; women 7.6; lab 8.3 oz)",
+        "Price: $210 at Running Warehouse and Tom's Guide (search previews); it launched at $200"
+      ]
+    },
+    "asics-gel-cumulus-28": {
+      "changed": {
+        "weight_mens": [
+          9.2,
+          9.1
+        ],
+        "weight_womens": [
+          8.1,
+          7.9
+        ],
+        "release_date": [
+          "2026-05-01",
+          "2026-02-01"
+        ]
+      },
+      "sources": [
+        "ASICS 259 g and 223 g; Gel-Cumulus page lists February 1, 2026",
+        "https://www.asics.com/us/en-us/gel-cumulus/c/aa50104000/"
+      ]
+    },
+    "hoka-gaviota-6": {
+      "changed": {
+        "weight_mens": [
+          10.9,
+          10.3
+        ],
+        "weight_womens": [
+          9.7,
+          8.6
+        ]
+      },
+      "sources": [
+        "https://www.marathonsports.com/blog/hoka-gaviota-6-review-max-cushion-meets-max-support (10.25/8.62 oz, 39/33 mm)",
+        "REI 10.25 oz (search preview)",
+        "https://runrepeat.com/hoka-gaviota-6 (10.0 oz)"
+      ]
+    },
+    "hoka-arahi-7": {
+      "changed": {
+        "weight_mens": [
+          9.6,
+          9.9
+        ],
+        "weight_womens": [
+          8.3,
+          8.1
+        ],
+        "stack": [
+          34,
+          37
+        ]
+      },
+      "sources": [
+        "Hoka's men's figures through REI and Fleet Feet (37/32 mm, search preview); the old 34 mm was the women's heel",
+        "Same basis as the Arahi 8 and 9, and the same order as RunRepeat's scale (9.4, 9.1, 9.8 oz)"
+      ]
+    },
+    "hoka-arahi-8": {
+      "changed": {
+        "weight_mens": [
+          10.2,
+          9.8
+        ],
+        "weight_womens": [
+          9,
+          7.7
+        ],
+        "stack": [
+          37,
+          39
+        ],
+        "drop": [
+          5,
+          8
+        ],
+        "description": "reworded",
+        "pros": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "https://www.marathonsports.com/blog/hoka-arahi-9-review-a-familiar-feel-with-minor-updates (9.8/7.7 oz)",
+        "https://runrepeat.com/hoka-arahi-8 (39 mm, 8 mm)",
+        "https://www.runningshoesguru.com/reviews/road/hoka-arahi-8-review/ (H-Frame)"
+      ]
+    },
+    "hoka-arahi-9": {
+      "changed": {
+        "weight_mens": [
+          9.7,
+          10.1
+        ],
+        "release_date": [
+          "2026-10-01",
+          "2026-07-01"
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "REI 10.06 oz",
+        "https://runrepeat.com/hoka-arahi-9 (release July 1, 2026; brand 10.0/8.2)",
+        "https://www.marathonsports.com/blog/hoka-arahi-9-review-a-familiar-feel-with-minor-updates"
+      ]
+    },
+    "hoka-rincon-5": {
+      "changed": {
+        "drop": [
+          5,
+          8
+        ],
+        "stack": [
+          36,
+          38
+        ]
+      },
+      "sources": [
+        "https://thetriathlete.co.uk/equipment/hoka-rincon-5-review-2026/ (8 mm, up from 5)",
+        "https://www.sunandski.com/blog/gear-reviews/hoka-rincon-5-review-featherlight-speed-meets-daily-comfort (8 mm)",
+        "REI 37.8/29.8 mm (search preview)"
+      ]
+    },
+    "hoka-bondi-9": {
+      "changed": {
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-bondi-9 (neutral)",
+        "Fleet Feet and Road Runner Sports list it as neutral"
+      ]
+    },
+    "hoka-skyward-x": {
+      "changed": {
+        "weight_mens": [
+          11.2,
+          10.8
+        ],
+        "weight_womens": [
+          9.9,
+          9.2
+        ],
+        "cons": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-skyward-x (brand 10.8/9.2; lab 11.1 oz)",
+        "Running Warehouse 10.8 oz in a men's US 9; Hoka's 320 g is a men's US 10 (search previews)"
+      ]
+    },
+    "hoka-skyward-x-2": {
+      "changed": {
+        "weight_mens": [
+          11,
+          10
+        ],
+        "weight_womens": [
+          9.8,
+          9.1
+        ],
+        "stack": [
+          48,
+          44
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-skyward-x-2 (brand 44/39 mm, lab 10.1 oz)",
+        "Doctors of Running 283 g and RTINGS 283.3 g in a men's US 9, 44/39 mm (search previews)",
+        "Hoka 312 g men's US 10 would convert to 10.4 oz; three scales agree on 10.0"
+      ]
+    },
+    "new-balance-fresh-foam-x-1080-v15": {
+      "changed": {
+        "weight_mens": [
+          10.1,
+          9.2
+        ],
+        "weight_womens": [
+          9,
+          7.3
+        ],
+        "stack": [
+          38,
+          40
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-new-balance-1080v15 (261 g, 40 mm, Infinion)",
+        "https://runrepeat.com/new-balance-1080-v-15"
+      ]
+    },
+    "new-balance-fresh-foam-x-1080-v14": {
+      "changed": {
+        "weight_womens": [
+          9.3,
+          8.3
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/new-balance-fresh-foam-x-1080-v-14 (women 8.3)",
+        "Fleet Feet women's page"
+      ]
+    },
+    "new-balance-sc-elite-v5": {
+      "changed": {
+        "drop": [
+          4,
+          8
+        ],
+        "weight_womens": [
+          6.2,
+          5.8
+        ],
+        "weight_mens": [
+          7.2,
+          7.3
+        ],
+        "description": "reworded",
+        "pros": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "https://www.runningmagazine.ca/sections/gear/shoes/shoe-review-new-balance-supercomp-elite-v5/ (40/32 mm, 8 mm)",
+        "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-new-balance-sc-elite-v5 (165 g women's)",
+        "https://runrepeat.com/new-balance-fuel-cell-super-comp-elite-v-5"
+      ]
+    },
+    "new-balance-sc-trainer-v3": {
+      "changed": {
+        "weight_womens": [
+          8.8,
+          8.2
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/new-balance-fuel-cell-super-comp-trainer-v-3",
+        "Running Warehouse 8.2 oz (search preview)"
+      ]
+    },
+    "new-balance-fresh-foam-x-860-v14": {
+      "changed": {
+        "weight_mens": [
+          10.6,
+          10.8
+        ],
+        "weight_womens": [
+          9.5,
+          8.7
+        ],
+        "stack": [
+          34,
+          38
+        ]
+      },
+      "sources": [
+        "New Balance 306.5 g and 245.4 g",
+        "https://runrepeat.com/new-balance-fresh-foam-x-860-v-14 (brand 38 mm, lab 36.8 against 39.7 mm for the v15)"
+      ]
+    },
+    "new-balance-fresh-foam-x-860-v15": {
+      "changed": {
+        "description": "reworded",
+        "pros": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "https://www.northernrunner.com/blog/new-balance-860v15-review/",
+        "https://runrepeat.com/new-balance-fresh-foam-x-860-v-15 (11.6 oz brand, 11.7 lab)"
+      ]
+    },
+    "new-balance-fresh-foam-x-880-v15": {
+      "changed": {
+        "weight_mens": [
+          10.4,
+          10.5
+        ]
+      },
+      "sources": [
+        "New Balance 299 g (the figure the page already shows)"
+      ]
+    },
+    "new-balance-fresh-foam-x-vongo-v6": {
+      "changed": {
+        "price": [
+          155,
+          165
+        ],
+        "drop": [
+          8,
+          6
+        ],
+        "weight_womens": [
+          9.4,
+          8.5
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/new-balance-fresh-foam-x-vongo-v-6 (6 mm, women 8.6)",
+        "$165 at two US stores"
+      ]
+    },
+    "new-balance-fresh-foam-x-more-v6": {
+      "changed": {
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/new-balance-fresh-foam-x-more-v6 (neutral)",
+        "Fleet Feet lists it as neutral"
+      ]
+    },
+    "new-balance-fresh-foam-x-more-v5": {
+      "changed": {
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/new-balance-fresh-foam-x-more-v5 (neutral); same as the More v6"
+      ]
+    },
+    "brooks-ghost-max-3": {
+      "changed": {
+        "weight_mens": [
+          10.4,
+          10.8
+        ],
+        "weight_womens": [
+          9.3,
+          9.7
+        ],
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-ghost-max-3 (10.8/9.7, neutral, lab 10.7 oz)",
+        "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-brooks-ghost-max-3"
+      ]
+    },
+    "brooks-ghost-max-4": {
+      "changed": {
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-ghost-max-4 (neutral)",
+        "Fleet Feet lists it as neutral"
+      ]
+    },
+    "brooks-glycerin-flex": {
+      "changed": {
+        "weight_mens": [
+          9.4,
+          8.8
+        ],
+        "weight_womens": [
+          8.4,
+          8
+        ],
+        "release_date": [
+          "2026-01-01",
+          "2026-02-01"
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Road Runner Sports 8.8 oz, Doctors of Running 8.0 oz women's (search previews)",
+        "Running Warehouse ship date February 1, 2026",
+        "https://runrepeat.com/brooks-glycerin-flex weighed 9.3 oz, so this one is less certain"
+      ]
+    },
+    "brooks-beast-gts-26": {
+      "changed": {
+        "weight_mens": [
+          12.4,
+          12.5
+        ],
+        "weight_womens": [
+          11.1,
+          11.2
+        ],
+        "drop": [
+          10,
+          12
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-beast-gts-26 (12.5/11.2, 12 mm)",
+        "Runner's Plus 12 mm, 354.4 g",
+        "https://findmyfootwear.com/?p=27588"
+      ]
+    },
+    "brooks-ariel-gts-26": {
+      "changed": {
+        "weight_mens": [
+          12.4,
+          12.5
+        ],
+        "weight_womens": [
+          11.1,
+          11.2
+        ],
+        "drop": [
+          10,
+          12
+        ]
+      },
+      "sources": [
+        "Runner's Plus 12 mm drop",
+        "https://runrepeat.com/brooks-beast-gts-26 (the women's Beast: 11.2 oz, 12 mm)",
+        "https://findmyfootwear.com/?p=27588"
+      ]
+    },
+    "brooks-beast-gts-24": {
+      "changed": {
+        "weight_mens": [
+          12,
+          12.4
+        ],
+        "weight_womens": [
+          10.8,
+          11.1
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Doctors of Running 12.4/11.1 oz (search preview)",
+        "https://runrepeat.com/brooks-beast-gts-24",
+        "https://findmyfootwear.com/?p=27588 (the 24 already had DNA Loft v3)"
+      ]
+    },
+    "brooks-ariel-gts-24": {
+      "changed": {
+        "weight_mens": [
+          12,
+          12.4
+        ],
+        "weight_womens": [
+          10.6,
+          11.1
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Doctors of Running 11.1 oz (search preview); the women's Beast GTS 24"
+      ]
+    },
+    "brooks-adrenaline-gts-25": {
+      "changed": {
+        "weight_mens": [
+          10.1,
+          10.6
+        ],
+        "weight_womens": [
+          9,
+          9.5
+        ],
+        "drop": [
+          12,
+          10
+        ],
+        "description": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "lib/brooks-specs.ts (brooksrunning.com product page); the page already shows it",
+        "https://runrepeat.com/brooks-adrenaline-gts-25 (lab drop 10.2 mm)"
+      ]
+    },
+    "brooks-glycerin-23": {
+      "changed": {
+        "weight_mens": [
+          10.1,
+          10.6
+        ],
+        "weight_womens": [
+          9,
+          9.5
+        ],
+        "drop": [
+          10,
+          8
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "lib/brooks-specs.ts (brooksrunning.com product page); the page already shows it"
+      ]
+    },
+    "brooks-glycerin-22-gts": {
+      "changed": {
+        "weight_mens": [
+          10.5,
+          10.7
+        ],
+        "weight_womens": [
+          9.4,
+          9.5
+        ]
+      },
+      "sources": [
+        "lib/brooks-specs.ts (brooksrunning.com product page); the page already shows it"
+      ]
+    },
+    "brooks-glycerin-23-gts": {
+      "changed": {
+        "weight_mens": [
+          10.4,
+          11
+        ],
+        "weight_womens": [
+          9.3,
+          9.8
+        ]
+      },
+      "sources": [
+        "lib/brooks-specs.ts (brooksrunning.com product page); the page already shows it"
+      ]
+    },
+    "saucony-endorphin-speed-4": {
+      "changed": {
+        "weight_mens": [
+          8.4,
+          8.2
+        ],
+        "weight_womens": [
+          7.4,
+          7.2
+        ]
+      },
+      "sources": [
+        "Running Warehouse 8.2/7.2 oz (search preview)",
+        "https://runrepeat.com/saucony-endorphin-speed-4 (brand 8.3/7.2)"
+      ]
+    },
+    "saucony-endorphin-speed-5": {
+      "changed": {
+        "weight_mens": [
+          8.1,
+          8.4
+        ],
+        "weight_womens": [
+          7.1,
+          7.5
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/saucony-endorphin-speed-5 (8.4/7.6)",
+        "https://www.runningshoesguru.com/comparison/saucony-endorphin-speed-5-vs-saucony-endorphin-speed-4/"
+      ]
+    },
+    "saucony-endorphin-speed-6": {
+      "changed": {
+        "description": "reworded",
+        "pros": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/saucony-endorphin-speed-6 (PWRRUN PBX, first new foam in the line; toe box 70.2 mm against 72.9)"
+      ]
+    },
+    "saucony-ride-19": {
+      "changed": {
+        "weight_mens": [
+          9.3,
+          8.9
+        ],
+        "weight_womens": [
+          8.3,
+          7.7
+        ],
+        "stack": [
+          35,
+          36
+        ]
+      },
+      "sources": [
+        "https://www.marathonsports.com/blog/saucony-ride-19-review (8.9/7.7 oz, 36/28 mm)",
+        "https://www.runningshoesguru.com/reviews/road/saucony-ride-19-review/ (8.9 oz)",
+        "https://runrepeat.com/saucony-ride-19"
+      ]
+    },
+    "saucony-hurricane-25": {
+      "changed": {
+        "weight_mens": [
+          10.7,
+          10
+        ],
+        "weight_womens": [
+          9.7,
+          8.8
+        ],
+        "cons": "reworded"
+      },
+      "sources": [
+        "Saucony 285 g and 252 g (Runner's Plus)",
+        "https://www.runningshoesguru.com/reviews/road/saucony-hurricane-25-review/ (10 oz in a US 9)",
+        "https://runrepeat.com/saucony-hurricane-25"
+      ]
+    },
+    "saucony-triumph-23": {
+      "changed": {
+        "weight_mens": [
+          9.8,
+          9.3
+        ],
+        "weight_womens": [
+          8.7,
+          8.4
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/saucony-triumph-23 (brand 9.3/8.4)",
+        "https://runnerscove.com/running-shoe-compare/saucony-triumph-23-vs-triumph-24/ (9.2/8.4)"
+      ]
+    },
+    "saucony-triumph-24": {
+      "changed": {
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/saucony-triumph-24 (incrediLUX replaces PWRRUN PB)",
+        "https://runnerscove.com/running-shoe-compare/saucony-triumph-23-vs-triumph-24/",
+        "https://www.alastairrunning.com/saucony-triumph-24-review/"
+      ]
+    },
+    "saucony-guide-19": {
+      "changed": {
+        "description": "reworded"
+      },
+      "sources": [
+        "Both shoes are 35 mm on Saucony's figures",
+        "https://runrepeat.com/saucony-guide-19 (rubber added to the central forefoot)"
+      ]
+    },
+    "brooks-ghost-max-2": {
+      "changed": {
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-ghost-max-2 (neutral); same as the Ghost Max 3 and 4"
+      ]
+    },
+    "brooks-glycerin-max": {
+      "changed": {
+        "weight_mens": [
+          11.2,
+          10.9
+        ],
+        "weight_womens": [
+          10,
+          9.5
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-glycerin-max (brand 10.9/9.5, lab 10.8 oz against 11.2 for the Max 2)",
+        "Tom's Guide weighed the Max 2 heavier than the first one (search preview)"
+      ]
+    },
+    "brooks-glycerin-max-2": {
+      "changed": {
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/brooks-glycerin-max-2 (lab 11.2 oz)",
+        "https://www.brooksrunning.com/en_us/blog/gear-stories/glycerin-max-evolution.html (search preview: triple jacquard air mesh)"
+      ]
+    },
+    "asics-gel-kayano-31": {
+      "changed": {
+        "weight_mens": [
+          10.7,
+          11
+        ],
+        "weight_womens": [
+          9.4,
+          9.2
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/asics-gel-kayano-31 (brand 11.0/9.2)",
+        "311 g against about 300 g for the Kayano 32 (search preview)"
+      ]
+    },
+    "saucony-ride-18": {
+      "changed": {
+        "weight_womens": [
+          8.4,
+          8.1
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/saucony-ride-18 (brand 8.1 women's)",
+        "Road Trail Run 8.1 oz in a women's US 8 (search preview)"
+      ]
+    },
+    "topo-athletic-specter-2": {
+      "changed": {
+        "weight_mens": [
+          9.2,
+          8.1
+        ],
+        "weight_womens": [
+          8.2,
+          6.9
+        ],
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/topo-athletic-specter-2 (8.2/6.9, neutral)",
+        "Topo 8.1 oz men's US 9; REI 7 oz women's (search previews)"
+      ]
+    },
+    "on-cloudeclipse": {
+      "changed": {
+        "stability": [
+          "mild",
+          "neutral"
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/on-cloudeclipse (neutral)",
+        "On's own page lists it as neutral"
+      ]
+    },
+    "adidas-adizero-boston-13": {
+      "changed": {
+        "weight_womens": [
+          8,
+          7.6
+        ],
+        "stack": [
+          37,
+          36
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/adidas-adizero-boston-13 (brand 7.6 women's, 36/6 mm)"
+      ]
+    },
+    "adidas-adizero-adios-pro-4": {
+      "changed": {
+        "weight_mens": [
+          7.7,
+          7.1
+        ],
+        "weight_womens": [
+          6.7,
+          6.1
+        ]
+      },
+      "sources": [
+        "Adidas 200 g in UK 8.5 (men's US 9) and 174 g in UK 5.5 (women's US 7), adidas.co.uk (search preview)",
+        "https://runrepeat.com/adidas-adizero-adios-pro-4 (brand 7.1, lab 7.1 oz)",
+        "https://www.t3.com/active/running/adidas-adizero-adios-pro-5-launch-0926 (the Pro 5 is 12.5% lighter at 175 g)"
+      ]
+    },
+    "adidas-adizero-adios-pro-5": {
+      "changed": {
+        "release_date": [
+          "2026-09-01",
+          "2026-09-22"
+        ],
+        "description": "reworded",
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://www.t3.com/active/running/adidas-adizero-adios-pro-5-launch-0926 (ENERGYRIM replaces EnergyRods; global launch September 22, 2026)",
+        "https://marathonhandbook.com/adidas-adizero-adios-pro-5-launch/"
+      ]
+    },
+    "adidas-adizero-sl2": {
+      "changed": {
+        "weight_mens": [
+          8.8,
+          8.4
+        ],
+        "weight_womens": [
+          7.8,
+          7.2
+        ],
+        "stack": [
+          37,
+          36
+        ]
+      },
+      "sources": [
+        "Adidas 238 g men's (search preview)",
+        "Running Warehouse 8.4 oz, REI and others 36/26 mm (search previews); adidas.co.uk prints 35/26",
+        "https://runrepeat.com/adidas-adizero-sl2 (brand 8.4/7.2)"
+      ]
+    },
+    "altra-torin-8": {
+      "changed": {
+        "weight_womens": [
+          9.1,
+          8.4
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/altra-torin-8 (brand 10.1/8.4)",
+        "Doctors of Running 8.4 oz (search preview)"
+      ]
+    },
+    "altra-torin-9": {
+      "changed": {
+        "weight_mens": [
+          10.1,
+          9.8
+        ],
+        "weight_womens": [
+          9,
+          8.1
+        ]
+      },
+      "sources": [
+        "Doctors of Running 9.8/8.05 oz, OutdoorGearLab weighed 9.85 oz (search previews)",
+        "Runner's Plus 228 g women's",
+        "https://runrepeat.com/altra-torin-9 (brand 9.5/8.6, lab 9.3)"
+      ]
+    },
+    "mizuno-wave-rider-29": {
+      "changed": {
+        "weight_mens": [
+          9.9,
+          9.3
+        ],
+        "weight_womens": [
+          8.8,
+          8
+        ],
+        "stack": [
+          38,
+          39
+        ]
+      },
+      "sources": [
+        "Mizuno 9.3 oz (men's 9), 8.0 oz (women's 8), 39/29 mm through Runner's Plus",
+        "https://runrepeat.com/mizuno-wave-rider-29 (brand 9.3/8.0, 39 mm)"
+      ]
+    },
+    "puma-fast-r-nitro-elite-2": {
+      "changed": {
+        "weight_mens": [
+          8.2,
+          9.3
+        ],
+        "stack": [
+          38,
+          40
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Puma (lib/shoe-sources.ts, already on the page)",
+        "https://runrepeat.com/puma-fast-r-nitro-elite-2 (40 mm, lab 9.3 oz)"
+      ]
+    },
+    "puma-fast-r-nitro-elite-3": {
+      "changed": {
+        "weight_mens": [
+          6.2,
+          6
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "Puma 167 to 170 g (lib/shoe-sources.ts, already on the page)"
+      ]
+    },
+    "puma-deviate-nitro-elite-4": {
+      "changed": {
+        "weight_mens": [
+          6.9,
+          6
+        ]
+      },
+      "sources": [
+        "170 g on two US stores' brand figures (search previews)",
+        "https://runrepeat.com/puma-deviate-nitro-elite-4 (brand 6.2, lab 6.1 oz)"
+      ]
+    },
+    "saucony-kinvara-15": {
+      "changed": {
+        "weight_mens": [
+          7.2,
+          6.7
+        ],
+        "weight_womens": [
+          6.3,
+          6
+        ],
+        "stack": [
+          31,
+          30
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/saucony-kinvara-15 (brand 6.7/6.0 oz and 30/26 mm, lab 6.8 oz)",
+        "Doctors of Running: 6.7 oz men's US 9 (search preview)"
+      ]
+    },
+    "altra-fwd-via": {
+      "changed": {
+        "weight_mens": [
+          10.5,
+          9.5
+        ],
+        "weight_womens": [
+          9.4,
+          8.3
+        ],
+        "stack": [
+          35,
+          37
+        ],
+        "stability": [
+          "mild",
+          "neutral"
+        ],
+        "description": "reworded",
+        "pros": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/altra-fwd-via (brand 9.5/8.3 oz, 37 mm, neutral; lab 9.0 oz; EGO FLO foam measured firm)",
+        "Doctors of Running: 9.5 oz men's US 9 (search preview)"
+      ]
+    },
+    "altra-fwd-via-2": {
+      "changed": {
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/altra-fwd-via-2 (brand 9.7/8.7 oz against 9.5/8.3 for the first one)"
+      ]
+    },
+    "hoka-mach-x-2": {
+      "changed": {
+        "weight_mens": [
+          9.5,
+          8.9
+        ],
+        "weight_womens": [
+          8.3,
+          7.7
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-mach-x-2 (brand 8.9/7.7 oz, lab 8.7 oz)",
+        "Running Warehouse: 8.9 oz men's size 9, 7.7 oz women's size 8 (search preview)"
+      ]
+    },
+    "hoka-rincon-4": {
+      "changed": {
+        "weight_mens": [
+          7.7,
+          8
+        ],
+        "weight_womens": [
+          6.5,
+          6.8
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/hoka-rincon-4 (brand 8.0/6.8 oz, lab 8.1 oz)"
+      ]
+    },
+    "nike-revolution-7": {
+      "changed": {
+        "weight_mens": [
+          8.8,
+          10
+        ],
+        "weight_womens": [
+          7.5,
+          8.6
+        ],
+        "pros": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/nike-revolution-7 (brand 10.0/8.6 oz, lab 9.9 oz)",
+        "https://runrepeat.com/nike-revolution-8 (version 8 is 6% lighter than version 7 on the same scale)"
+      ]
+    },
+    "asics-magic-speed-4": {
+      "changed": {
+        "weight_mens": [
+          8.1,
+          8.5
+        ],
+        "weight_womens": [
+          7.1,
+          7.3
+        ],
+        "stack": [
+          39,
+          43.5
+        ],
+        "description": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/asics-magic-speed-4 (brand 8.5/7.3 oz and 43.5 mm, lab 8.4 oz and 42.5 mm)",
+        "Running Warehouse: 241 g men's size 9, 44 mm (search preview)"
+      ]
+    },
+    "asics-magic-speed-5": {
+      "changed": {
+        "description": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/asics-magic-speed-5 (cut in half: FF Leap over FF Blast+)"
+      ]
+    },
+    "saucony-endorphin-pro-5": {
+      "changed": {
+        "toe_box": [
+          "narrow",
+          "standard"
+        ],
+        "description": "reworded",
+        "pros": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "https://runrepeat.com/saucony-endorphin-pro-5 (120.1 mm forefoot, 95.2 mm at the widest part of the foot, heel 36.5 mm)",
+        "https://www.wildfiresports.com.au/blog/our-blog/saucony-endorphin-pro-5-review (firmer base layer, more room than the Pro 4)"
+      ]
+    },
+    "adidas-adizero-evo-sl-2": {
+      "changed": {
+        "weight_mens": [
+          8.5,
+          7.8
+        ],
+        "weight_womens": [
+          7.2,
+          6.5
+        ],
+        "description": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "adidas: 220 g men's UK 8.5 (US 9), 184 g women's UK 5.5, in https://www.prodirectsport.com/blogs/running/adidas-adizero-evo-sl-2-first-look",
+        "https://runrepeat.com/adidas-adizero-evo-sl-2 (brand 7.8/6.5 oz; its own US 9 weighed 7.5 oz, 4.5% under the first version; foam softer than the first version, 35.6 against 43.5 AC; heel platform still narrow)",
+        "The old 8.5/7.2 came from Marathon Sports, which prints no size"
+      ]
+    },
+    "adidas-adizero-evo-sl": {
+      "changed": {
+        "weight_womens": [
+          6.9,
+          6.6
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/adidas-adizero-evo-sl (brand 7.9/6.6 oz, the same women's size adidas uses for version 2)"
+      ]
+    },
+    "puma-velocity-nitro-4": {
+      "changed": {
+        "weight_mens": [
+          9.5,
+          8.6
+        ],
+        "weight_womens": [
+          8.3,
+          7.2
+        ],
+        "stack": [
+          37,
+          36
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/puma-velocity-nitro-4 (brand 8.6 oz and 36/26 mm, lab 7.9 oz)",
+        "Road Trail Run and Believe in the Run: 245 g men's US 9; 7.2 oz women's (search previews)"
+      ]
+    },
+    "mizuno-neo-vista-2": {
+      "changed": {
+        "price": [
+          185,
+          200
+        ],
+        "weight_mens": [
+          9.5,
+          9.4
+        ],
+        "weight_womens": [
+          8.4,
+          7.9
+        ],
+        "stack": [
+          42,
+          44.5
+        ],
+        "drop": [
+          4,
+          8
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/mizuno-neo-vista-2 (brand 9.4/7.9 oz, 44.5 mm, 8 mm, $200; lab 9.3 oz, 8.5 mm drop)",
+        "Running Warehouse $199.95 and 9.3 oz men's size 9; Believe in the Run 44.5/36.5 mm (search previews)"
+      ]
+    },
+    "mizuno-neo-vista": {
+      "changed": {
+        "weight_mens": [
+          9.1,
+          9.4
+        ],
+        "weight_womens": [
+          7.7,
+          7.8
+        ],
+        "stack": [
+          45,
+          44.5
+        ],
+        "drop": [
+          10,
+          8
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/mizuno-neo-vista (brand 9.4/7.8 oz, 44.5 mm, 8 mm; lab 9.1 oz), same basis as version 2"
+      ]
+    },
+    "hoka-clifton-pro": {
+      "changed": {
+        "weight_mens": [
+          10.4,
+          9.9
+        ],
+        "description": "reworded",
+        "cons": "reworded"
+      },
+      "sources": [
+        "Hoka's 10.4 oz is a men's US 10 (Believe in the Run, search preview); converted to US 9",
+        "https://marathonhandbook.com/hoka-clifton-pro-review/ (0.4 oz over the Clifton 11 on Hoka's figures)",
+        "https://runrepeat.com/hoka-clifton-pro (on its scale the two weigh the same)"
+      ]
+    },
+    "mizuno-wave-inspire-22": {
+      "changed": {
+        "stack": [
+          38,
+          38.5
+        ],
+        "drop": [
+          12,
+          10
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/mizuno-wave-inspire-22 (brand 38.5 mm and 10 mm, lab 36.6 mm and 7.6 mm)",
+        "Fleet Feet 38.5/28.5 mm (search preview)"
+      ]
+    },
+    "adidas-adizero-adios-9": {
+      "changed": {
+        "weight_mens": [
+          7.1,
+          6.2
+        ],
+        "weight_womens": [
+          6.1,
+          5.1
+        ],
+        "drop": [
+          8,
+          7
+        ]
+      },
+      "sources": [
+        "https://runrepeat.com/adidas-adizero-adios-9 (brand 176 g/144 g, 6.2/5.1 oz, 7 mm; its own pair weighed 176 g)",
+        "Running Warehouse: 176 g in a men's US 9 (search preview)",
+        "adidas Australia: 177 g in a UK 8.5, 7 mm drop, 27/20 mm (search preview); the 27 mm heel stays"
+      ]
+    }
+  }
+}

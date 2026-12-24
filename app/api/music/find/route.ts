@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { isWrongSpotify } from "@/lib/music/corrections";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { deezer, spotifyAvailable, spotifyImage, spotifySearchTracks, type DeezerTrack } from "@/lib/music/sources";
 
@@ -64,7 +65,9 @@ export async function GET(request: Request) {
     if (supabase && results.length) {
       const column = results[0].source === "spotify" ? "spotify_id" : "deezer_id";
       const { data } = await supabase.from("music_songs").select("id,spotify_id,deezer_id,bpm").in(column, results.map((r) => r.id)).not("bpm", "is", null);
-      const known = new Map(((data ?? []) as { id: string; spotify_id: string | null; deezer_id: number | null }[]).map((row) => [String(column === "spotify_id" ? row.spotify_id : row.deezer_id), row.id]));
+      const known = new Map(((data ?? []) as { id: string; spotify_id: string | null; deezer_id: number | null }[])
+        .filter((row) => column === "deezer_id" || !isWrongSpotify(row.id, row.spotify_id))
+        .map((row) => [String(column === "spotify_id" ? row.spotify_id : row.deezer_id), row.id]));
       for (const r of results) r.songId = known.get(r.id) ?? null;
     }
     return NextResponse.json({ results }, { headers: { "Cache-Control": "public, s-maxage=600" } });

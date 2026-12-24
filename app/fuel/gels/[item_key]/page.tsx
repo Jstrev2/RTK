@@ -1,3 +1,4 @@
+import SourceNote from "@/components/source-note";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -12,7 +13,7 @@ import {
   pairsFor,
   servingsFor
 } from "@/lib/content/fuel";
-import { finishLabel, findRaceDef, isPlannable, unitFor, type FuelProduct } from "@/lib/fueling";
+import { finishLabel, findRaceDef, isPlannable, partsFor, partsText, unitFor, type FuelProduct } from "@/lib/fueling";
 import { Crumbs, FuelJsonLd } from "../../_ui/fuel-ui";
 import FuelBuyLinks from "../../_ui/fuel-buy-links";
 import FuelPhoto from "../../_ui/fuel-photo";
@@ -54,6 +55,7 @@ export default async function ProductPage({ params }: Params) {
   }
 
   const plannable = isPlannable(product);
+  const parts = partsFor(product);
   const similar = neighboursOf(product, products, 4);
   const pairs = pairsFor(product, products);
   const crumbs = [
@@ -126,6 +128,7 @@ export default async function ProductPage({ params }: Params) {
           {product.caffeineMg > 0 && (
             <p>Check caffeine across all servings and drinks. Where a single product exceeds the planner’s limit, switch to a caffeine-free base.</p>
           )}
+          {parts > 1 && <p>{partsText({ parts, product })}</p>}
           <div className={s.raceCounts}>
             {PRODUCT_PAGE_RACES.map(({ race: slug, minutes }) => {
               const race = findRaceDef(slug);
@@ -187,6 +190,7 @@ export default async function ProductPage({ params }: Params) {
             changes the numbers.
           </p>
         </details>
+        <SourceNote about={product.display} kind="fuel" />
       </section>
     </>
   );

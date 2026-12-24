@@ -9,8 +9,6 @@ type Source = {
   stack?: number;
   source?: string;
   sample?: string;
-  /** A distinct width option. The standard shoe keeps its own toe-box rating. */
-  wideOption?: boolean;
   shopLabel?: string;
   womenUrl?: string;
   purchase?: string;
@@ -18,6 +16,54 @@ type Source = {
   note?: string;
   reference?: { url: string; label: string };
 };
+
+/**
+ * Width sizes a shoe is sold in, copied from a page we read. Sizes are written
+ * as that page writes them: letters (men's D is standard, women's B is), or
+ * "Wide" where the page gives no letter. A gender we didn't read is left out.
+ *
+ * No entry means we haven't checked. Never show it as "not made in wide".
+ * To add a shoe, add a row here with the page and the date; nothing else changes.
+ */
+export type Widths = { men?: string[]; women?: string[]; url: string; womenUrl?: string; read: string };
+
+const SAUCONY_WIDE = "https://www.saucony.com/en/mens-wide-running-shoes/";
+
+const widths: Record<string, Widths> = {
+  "brooks-ghost-18": {
+    men: ["B", "D", "2E", "4E"], women: ["2A", "B", "D", "2E"], read: "2026-12-23",
+    url: "https://www.fleetfeet.com/products/mens-brooks-ghost-18", womenUrl: "https://www.fleetfeet.com/products/womens-brooks-ghost-18"
+  },
+  "hoka-clifton-11": {
+    men: ["D", "2E", "4E"], women: ["B", "D", "2E"], read: "2026-12-23",
+    url: "https://www.fleetfeet.com/products/mens-hoka-clifton-11", womenUrl: "https://www.fleetfeet.com/products/womens-hoka-clifton-11"
+  },
+  "asics-gel-nimbus-28": {
+    men: ["D", "2E", "4E"], women: ["2A", "B", "D"], read: "2026-12-23",
+    url: "https://www.fleetfeet.com/products/mens-asics-gel-nimbus-28", womenUrl: "https://www.fleetfeet.com/products/womens-asics-gel-nimbus-28"
+  },
+  "hoka-bondi-9": { men: ["D", "2E", "4E"], read: "2026-12-23", url: "https://www.runningwarehouse.com/HOKA_Bondi_9/descpage-HO9BM03.html" },
+  "saucony-endorphin-speed-6": { men: ["Wide"], read: "2026-12-23", url: SAUCONY_WIDE },
+  "saucony-hurricane-26": { men: ["Wide"], read: "2026-12-23", url: SAUCONY_WIDE },
+  "saucony-triumph-24": { men: ["Wide"], read: "2026-12-23", url: SAUCONY_WIDE },
+  "saucony-guide-19": { men: ["Wide", "Extra Wide"], read: "2026-12-23", url: SAUCONY_WIDE },
+  "saucony-echelon-11": { men: ["Wide", "Extra Wide"], read: "2026-12-23", url: SAUCONY_WIDE },
+  "saucony-cohesion-19": { men: ["Wide"], read: "2026-12-23", url: SAUCONY_WIDE },
+  "asics-gt-1000-15": { men: ["Wide"], read: "2026-12-14", url: "https://www.asics.com/us/en-us/gt-1000-15-wide/p/ANA_1011C232-001.html" },
+  "hoka-rincon-4": { men: ["Wide"], read: "2026-12-14", url: "https://nz.hoka.com/products/m-rincon-4-wide-1155132-bwht-bwht" },
+  "hoka-rincon-5": { men: ["Wide"], read: "2026-12-14", url: "https://www.footlocker.com/product/~/7512BWHT.html" },
+  "nike-winflo-12": { men: ["Wide"], read: "2026-12-14", url: "https://www.nike.com/t/winflo-12-mens-road-running-shoes-GYVSurvY/II7229-002" }
+};
+
+const WIDE_MEN = ["2E", "4E", "6E", "Wide", "Extra Wide"];
+const WIDE_WOMEN = ["D", ...WIDE_MEN];
+
+/** The sizes wider than standard, for men and women. Undefined when we have none on record. */
+export function wideSizes(id: string): { men: string[]; women: string[] } | undefined {
+  const men = widths[id]?.men?.filter((width) => WIDE_MEN.includes(width)) ?? [];
+  const women = widths[id]?.women?.filter((width) => WIDE_WOMEN.includes(width)) ?? [];
+  return men.length || women.length ? { men, women } : undefined;
+}
 
 const models: Record<string, Source> = {
   "brooks-launch-gts-10": {
@@ -45,17 +91,15 @@ const models: Record<string, Source> = {
   "asics-gt-1000-15": {
     source: "https://www.asics.com/us/en-us/gt-1000-15/p/ANA_1011C230-001.html",
     womenUrl: "https://www.asics.com/us/en-us/gt-1000-15/p/ANA_1012B994-001.html",
-    wideOption: true,
     note: "ASICS sells the GT-1000 15 in several widths. For extra space, choose Wide in the size selector and check the full model name before ordering.",
     reference: { url: "https://www.asics.com/us/en-us/gt-1000-15-wide/p/ANA_1011C232-001.html", label: "ASICS GT-1000 15 Wide" }
   },
   "hoka-rincon-4": {
-    wideOption: true,
     note: "Choose the separate Rincon 4 Wide for more room. The men’s Wide style starts with 1155132. This older model suits steady long runs if you already enjoy firm cushioning. Sizes can be hard to find.",
     reference: { url: "https://www.runningshoesguru.com/reviews/road/hoka-rincon-4-review/", label: "Running Shoes Guru ride test" }
   },
   "hoka-rincon-5": {
-    wideOption: true, shopLabel: "Foot Locker · Wide",
+    shopLabel: "Foot Locker · Wide",
     source: "https://www.footlocker.com/product/~/7512BWHT.html",
     note: "The link opens the men’s Rincon 5 Wide. Check the width on your size before ordering. The standard shoe has a different fit."
   },
@@ -70,20 +114,17 @@ const models: Record<string, Source> = {
   "nike-winflo-12": {
     source: "https://www.nike.com/t/winflo-12-mens-road-running-shoes-GYVSurvY/II7229-002",
     womenUrl: "https://www.nike.com/t/winflo-12-womens-road-running-shoes-OvlEv0az/HV9273-105",
-    wideOption: true, sample: "men’s US 10",
     note: "The men’s link opens the Wide version. Confirm the fit selector after changing colors. Nike lists 9.2 oz for a women’s US 8. The 40.9 mm heel measurement comes from RunRepeat’s lab sample. The 10 mm drop is Nike’s specification.",
     reference: { url: "https://runrepeat.com/nike-winflo-12", label: "RunRepeat Winflo 12 measurements" }
   },
   "nike-vomero-18": {
     source: "https://www.nike.com/t/vomero-18-mens-road-running-shoes-RbJFbp/IB4033-102",
     womenUrl: "https://www.nike.com/t/nike-vomero-18-7rbVWb/IO9915-100",
-    sample: "men’s US 10",
-    note: "Nike lists the women’s US 8 at 9.3 oz. The ReactX base gives this model a firmer landing than the full ZoomX midsole in the Plus."
+    note: "Nike lists the women’s US 8 at 9.2 oz. The ReactX base gives this model a firmer landing than the full ZoomX midsole in the Plus."
   },
   "nike-vomero-plus": {
     source: "https://www.nike.com/t/vomero-plus-mens-road-running-shoes-5npsVBwT/HV8150-018",
     womenUrl: "https://www.nike.com/t/vomero-plus-womens-road-running-shoes-8AH6updi/IO9916-101",
-    sample: "men’s US 10",
     note: "Nike lists the women’s US 8 at 8.5 oz. Try a few turns in the Plus to see how the softer base feels under your heel."
   },
   "new-balance-fresh-foam-x-880-v15": {
@@ -94,22 +135,22 @@ const models: Record<string, Source> = {
     note: "New Balance lists a 6 mm drop for the Fresh Foam X 880v15. The men’s model weighs 299 g and the women’s weighs 236 g. Check the width selector as well as the size, since the product link can open on a specific width."
   },
   "nike-pegasus-premium": {
-    men: 11.5, drop: 10, sample: "men’s US 10",
+    drop: 10,
     source: "https://www.nike.com/t/pegasus-premium-mens-road-running-shoes-kWXqW9yR/HQ2592-102",
     title: "Nike Pegasus Premium Sizing, Weight & Drop",
     note: "Runners in RunRepeat’s fit poll leaned slightly small. If you’re between sizes, try your usual running size alongside a half size up. Check toe room and heel hold in both with the socks you run in.",
     reference: { url: "https://runrepeat.com/nike-pegasus-premium", label: "RunRepeat fit survey" }
   },
   "nike-vaporfly-4": {
-    men: 6.7, drop: 6, sample: "men’s US 10", source: "https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/II7203-100"
+    drop: 6, source: "https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/II7203-100"
   },
   "nike-alphafly-3": {
-    men: 7.7, drop: 8, sample: "men’s US 10"
+    drop: 8
   },
   "nike-alphafly-4": {
-    men: 6.6, women: 6.6, drop: 8, sample: "men’s US 8.5 / women’s US 10",
+    drop: 8,
     source: "https://www.nike.com/t/alphafly-4-mens-road-racing-shoes-kMpKnW4b/IM5546-800",
-    note: "Nike reports 188 g for a smaller sample than its men’s US 10 Alphafly 3. The two published weights alone can’t tell you how much lighter the 4 is in your size."
+    note: "Nike weighs different sizes for each Alphafly: 188 g for this one in a men’s US 8.5, and a US 10 for the 3. We converted both to a US 9 so you can compare them."
   },
   "puma-fast-r-nitro-elite-2": {
     men: 9.3, drop: 8, stack: 40, sample: "EU 42",
@@ -140,6 +181,9 @@ const models: Record<string, Source> = {
   }
 };
 
-export function shoeSource(id: string): Source | undefined {
-  return brooksSpecs(id) ?? models[id];
+/** What we hold on a shoe. `wideOption` follows from the width sizes above. */
+export function shoeSource(id: string): (Source & { wideOption?: boolean; widths?: Widths }) | undefined {
+  const source: Source | undefined = brooksSpecs(id) ?? models[id];
+  if (!widths[id]) return source;
+  return { ...source, widths: widths[id], wideOption: Boolean(wideSizes(id)) };
 }

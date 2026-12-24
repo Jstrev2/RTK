@@ -1,0 +1,38 @@
+.tool {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  margin-bottom: 34px;
+}
+.form { border: 2px solid var(--asphalt); border-radius: var(--r-md); padding: clamp(14px, 2.4vw, 26px); background: var(--paper); }
+.top { margin-bottom: 16px; justify-content: space-between; }
+.units { display: inline-flex; gap: 8px; }
+.inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
+.inputs label { display: grid; gap: 6px; font-size: .9rem; font-weight: 700; }
+.inputs > div { display: grid; gap: 6px; align-content: start; }
+.inputs :is(input, select) { width: 100%; min-width: 0; font-size: 1rem; font-weight: 700; }
+.inputs input[aria-invalid="true"] { border-color: var(--flare); }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) 76px; gap: 6px; }
+.pair select { padding-inline: 10px 22px; }
+.private { margin: 14px 0 0; font-size: .85rem; color: var(--muted); }
+
+.answer { padding: clamp(16px, 2.6vw, 30px); }
+.answer p { margin: 0 0 14px; line-height: 1.5; }
+.pace b { font-size: clamp(2.7rem, 7vw, 4.2rem); line-height: 1; color: var(--volt); }
+.pace span { display: block; margin-top: 8px; font-size: .95rem; }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; margin: 0 0 16px; }
+/* Without a climb there are three, so distance takes the whole first row. */
+.stats div:first-child:nth-last-child(3) { grid-column: 1 / -1; }
+.stats div { background: var(--asphalt-2); padding: 10px 12px; }
+.stats dt { font-size: .82rem; font-weight: 700; }
+.stats dd { margin: 4px 0 0; font-family: var(--font-mono); font-size: 1.3rem; font-weight: 800; }
+.note { font-size: .88rem; }
+.answer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.links { display: flex; flex-wrap: wrap; gap: 10px 22px; font-weight: 700; }
+
+@media (max-width: 760px) {
+  .tool { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .top { margin-bottom: 12px; }
+  .inputs { gap: 10px; }
+}

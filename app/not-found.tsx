@@ -18,7 +18,8 @@ export default function NotFound() {
         </p>
         <div className="button-row">
           <Link className="btn btn-primary" href="/">Back to the homepage</Link>
-          <Link className="btn btn-secondary" href="/shoes">Browse the shoe database</Link>
+          <Link className="btn btn-secondary" href="/shoes" prefetch={false}>Browse the shoe database</Link>
+          <Link className="btn btn-secondary" href="/tools">All tools</Link>
           <Link className="btn btn-secondary" href="/rundown">Read the Runner Guides</Link>
         </div>
       </section>

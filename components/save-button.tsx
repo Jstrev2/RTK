@@ -1,134 +1,46 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useAuth } from "@/components/auth-provider";
-import { getSupabaseClient } from "@/lib/supabase-client";
+import { trackEvent } from "@/lib/analytics";
+import { useSavedShoes, type SavedShoe } from "@/lib/saved-shoes";
 
-type SaveButtonProps = {
-  itemType: "shoe" | "attire" | "song" | "plan";
-  itemId: string;
-  label: string;
-  metadata?: Record<string, unknown>;
-};
+/** Save on a shoe page. Works without an account (lib/saved-shoes.ts). */
+export default function SaveButton({ id, name }: SavedShoe) {
+  const { list, save, remove, signedIn } = useSavedShoes();
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState("");
+  const saved = list.some((shoe) => shoe.id === id);
 
-type SaveState = "idle" | "saving" | "saved" | "error";
-
-export default function SaveButton({
-  itemType,
-  itemId,
-  label,
-  metadata
-}: SaveButtonProps) {
-  const { user, supabaseAvailable } = useAuth();
-  const [state, setState] = useState<SaveState>("idle");
-  const [checked, setChecked] = useState(false);
-  const pathname = usePathname();
-
-  useEffect(() => {
-    const supabase = getSupabaseClient();
-    if (!supabase || !user) {
-      return;
+  const toggle = async () => {
+    setBusy(true);
+    if (saved) {
+      setMessage((await remove(id)) ? "" : "Your account didn’t answer. Try again in a moment.");
+    } else {
+      const where = await save({ id, name });
+      if (where) trackEvent("shoe_saved");
+      setMessage(
+        where === null
+          ? "This browser can’t keep shoes. Sign in to save them."
+          : where === "device" && signedIn
+            ? "Your account didn’t answer, so it’s saved in this browser."
+            : ""
+      );
     }
-
-    let active = true;
-
-    supabase
-      .from("saved_items")
-      .select("id")
-      .eq("user_id", user.id)
-      .eq("item_type", itemType)
-      .eq("item_id", itemId)
-      .maybeSingle()
-      .then(({ data }) => {
-        if (!active) {
-          return;
-        }
-        setState(data ? "saved" : "idle");
-        setChecked(true);
-      });
-
-    return () => {
-      active = false;
-    };
-  }, [itemType, itemId, user]);
-
-  const handleToggle = async () => {
-    const supabase = getSupabaseClient();
-    if (!supabase || !user) {
-      return;
-    }
-
-    const isSaved = state === "saved";
-    setState("saving");
-
-    if (isSaved) {
-      const { error } = await supabase
-        .from("saved_items")
-        .delete()
-        .eq("user_id", user.id)
-        .eq("item_type", itemType)
-        .eq("item_id", itemId);
-
-      if (error) {
-        setState("error");
-        return;
-      }
-
-      setState("idle");
-      return;
-    }
-
-    const { error } = await supabase
-      .from("saved_items")
-      .upsert({
-        user_id: user.id,
-        item_type: itemType,
-        item_id: itemId,
-        label,
-        metadata
-      });
-
-    if (error) {
-      setState("error");
-      return;
-    }
-
-    setState("saved");
+    setBusy(false);
   };
 
-  if (!supabaseAvailable) {
-    return null;
-  }
-
-  if (!user) {
-    const redirect = pathname ? `?redirect=${encodeURIComponent(pathname)}` : "";
-    return (
-      <Link className="btn btn-ghost btn-sm" href={`/login${redirect}`}>
-        Sign in to save
-      </Link>
-    );
-  }
-
-  if (!checked) {
-    return <span className="brand-sub">Checking...</span>;
-  }
-
   return (
-    <button
-      className={`btn btn-sm ${state === "saved" ? "btn-primary" : "btn-ghost"}`}
-      type="button"
-      onClick={handleToggle}
-      disabled={state === "saving"}
-      aria-pressed={state === "saved"}
-      title={state === "saved" ? "Remove from saved" : "Save this item"}
-    >
-      {state === "saving"
-        ? "Saving"
-        : state === "saved"
-        ? "Saved"
-        : "Save"}
-    </button>
+    <>
+      <button type="button" className={`btn btn-sm ${saved ? "" : "btn-ghost"}`} aria-pressed={saved} disabled={busy} onClick={toggle}>
+        {saved ? "Saved ✓" : "Save"}
+      </button>
+      {saved ? (
+        <Link className="text-link" href="/shoes?saved=1" prefetch={false}>
+          Your saved shoes ({list.length})
+        </Link>
+      ) : null}
+      <span className="save-note" role="status">{message}</span>
+    </>
   );
 }

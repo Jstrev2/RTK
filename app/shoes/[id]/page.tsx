@@ -4,19 +4,24 @@ import { notFound, redirect } from "next/navigation";
 import { cache } from "react";
 import { shoes } from "@/lib/data";
 import type { Shoe } from "@/lib/data";
-import { mapDbShoe, displayName, prettyLabel, type DbShoe } from "@/lib/shoe-utils";
+import { mapDbShoe, displayName, prettyLabel, wideText, type DbShoe } from "@/lib/shoe-utils";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
-import { shoeSource } from "@/lib/shoe-sources";
+import { shoeSource, wideSizes } from "@/lib/shoe-sources";
 import BuyLinks from "@/components/buy-links";
 import FinderNudge from "@/components/finder-nudge";
+import SourceNote from "@/components/source-note";
 import JsonLd from "@/components/json-ld";
 import SaveButton from "@/components/save-button";
 import BrooksComparisons from "@/components/brooks-comparisons";
 import ShoeBib from "@/components/shoe-bib";
+import WhatChanged from "@/components/what-changed";
+import UpcomingShoePage from "@/components/upcoming-shoe";
+import { dueText, upcomingAfter, upcomingShoe } from "@/lib/upcoming-shoes";
+import { sourceSite, waterproofVersion } from "@/lib/shoe-facts";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
 import "@/components/shoes.css";
-import { SITE_URL } from "@/lib/seo";
-import { getComparisonsForShoe, getCollectionIndex, loadContentShoes, retiredShoeTarget, similarShoes } from "@/lib/content/shoes";
+import { pageMetadata, SITE_URL } from "@/lib/seo";
+import { getComparisonsForShoe, getCollectionIndex, loadContentShoes, pairSlug, retiredShoeTarget, similarShoes } from "@/lib/content/shoes";
 
 export const revalidate = 86400;
 
@@ -62,7 +67,15 @@ const loadShoe = cache(async (id: string): Promise<Shoe | undefined> => {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const shoe = await loadShoe(id);
-  if (!shoe) return { title: "Shoe Not Found" };
+  if (!shoe) {
+    const soon = upcomingShoe(id);
+    if (!soon) return { title: "Shoe Not Found" };
+    return pageMetadata({
+      title: `${soon.name}: Release Date, Price and Changes`,
+      description: `The ${soon.name} ${dueText(soon)}. See its weight, drop and what's new since the last version.`,
+      path: `/shoes/${id}`
+    });
+  }
   const name = displayName(shoe);
   const spec = shoeSource(id);
   const title = spec?.title ?? `${name} | Drop, Weight & Fit`;
@@ -95,6 +108,9 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
   const { id } = await params;
   const shoe = await loadShoe(id);
   if (!shoe) {
+    const soon = upcomingShoe(id);
+    const previous = soon && (await loadShoe(soon.previous));
+    if (soon && previous) return <UpcomingShoePage shoe={soon} previousName={displayName(previous)} />;
     // A page we published for a shoe that is not on sale: send the visitor
     // to the current model until this one has a row of its own.
     const current = retiredShoeTarget(id);
@@ -102,15 +118,26 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
     notFound();
   }
 
-  const [alternatives, comparisons, brandList] = await Promise.all([
-    // Like the comparison links, this row is extra: a failed read leaves it out.
-    loadContentShoes().then((all) => similarShoes(all, shoe)).catch(() => []),
+  const [catalog, comparisons, brandList] = await Promise.all([
+    // Like the comparison links, similar shoes are extra: a failed read leaves them out.
+    loadContentShoes().catch(() => []),
     // Comparison links are extra: a failed catalog read must not break the page.
     getComparisonsForShoe(shoe.id).catch(() => []),
     getCollectionIndex().then((index) =>
       index.list.find((item) => item.facetIds.length === 1 && item.facetIds[0] === `brand:${shoe.brand}`)
     ).catch(() => undefined)
   ]);
+  const alternatives = similarShoes(catalog, shoe);
+  // Point out the first one that saves real money at list price.
+  const cheaper = alternatives.find((alt) => alt.price > 0 && shoe.price - alt.price >= 20);
+  const newer = catalog.find((item) => item.id === shoe.id)?.current;
+  const previous = catalog.find((item) => item.nextId === shoe.id);
+  const next = upcomingAfter(shoe.id);
+  const waterproof = waterproofVersion(shoe.id);
+  const monthYearOf = (day: string) => new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+  const wide = wideSizes(shoe.id);
+  const widths = shoeSource(shoe.id)?.widths;
+  const newerCompare = newer && comparisons.find(({ other }) => other.id === newer.id);
   const title = displayName(shoe);
   const source = shoeSource(id);
   const otherLightSpray = id === "on-cloudboom-strike-lightspray"
@@ -171,7 +198,6 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
     { label: "Weight (W)", value: shoe.weightWomens || null, unit: "oz" },
     { label: "Drop", value: shoe.drop ?? null, unit: "mm" },
     { label: "Heel stack", value: shoe.stack || null, unit: "mm" },
-    { label: "Toe box", value: prettyLabel(shoe.toeBox) },
     {
       label: "Released",
       value: shoe.releaseDate
@@ -202,8 +228,8 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
         </div>
         <div className="shoe-detail-head">
           <nav className="shoe-detail-crumbs" aria-label="Breadcrumb">
-            <Link href="/shoes">All shoes</Link>
-            <Link href={`/shoes?brand=${encodeURIComponent(shoe.brand)}`}>{shoe.brand}</Link>
+            <Link href="/shoes" prefetch={false}>All shoes</Link>
+            <Link href={`/shoes?brand=${encodeURIComponent(shoe.brand)}`} prefetch={false}>{shoe.brand}</Link>
           </nav>
           <h1>{title}</h1>
           <div className="shoe-detail-tags">
@@ -215,6 +241,37 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
             <span className="tag">{CUSHION_LABEL[shoe.cushion] ?? prettyLabel(shoe.cushion)}</span>
             <span className="tag">{SUPPORT_LABEL[shoe.stability] ?? prettyLabel(shoe.stability)}</span>
           </div>
+          <div className="shoe-detail-price">
+            <span className="clock">
+              {shoe.price ? `$${shoe.price}` : "Price varies"}
+              {shoe.price ? <small>list price</small> : null}
+            </span>
+            <a className="btn btn-sm btn-primary" href="#shop">See stores</a>
+            <SaveButton id={shoe.id} name={title} />
+          </div>
+          {newer ? (
+            <p className="version-note">
+              A newer version is out: the{" "}
+              <Link className="text-link" href={`/shoes/${newer.id}`}>
+                {displayName(newer)}
+              </Link>
+              .{" "}
+              {newerCompare ? (
+                <Link className="text-link" href={`/shoes/compare/${newerCompare.slug}`}>
+                  See what changed →
+                </Link>
+              ) : null}
+            </p>
+          ) : null}
+          {next && !newer ? (
+            <p className="version-note">
+              The next one, the{" "}
+              <Link className="text-link" href={`/shoes/${next.id}`}>
+                {next.name}
+              </Link>
+              , {dueText(next)}.
+            </p>
+          ) : null}
           {shoe.description ? <p className="shoe-detail-verdict">{shoe.description}</p> : null}
           <div className="spec-strip">
             {specs.map((spec) => (
@@ -227,12 +284,22 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
               </span>
             ))}
           </div>
-          <div className="shoe-detail-price">
-            <span className="clock">{shoe.price ? `$${shoe.price}` : "Price varies"}</span>
-            <SaveButton itemType="shoe" itemId={shoe.id} label={title} />
-          </div>
+          {waterproof ? (
+            <p className="version-note">
+              Also made in a waterproof version: the{" "}
+              <a className="text-link" href={waterproof.source} target="_blank" rel="noopener">{waterproof.name}</a>.
+            </p>
+          ) : null}
         </div>
       </section>
+
+      {previous ? (
+        <WhatChanged
+          older={previous}
+          newer={catalog.find((item) => item.id === shoe.id) ?? previous}
+          compare={`/shoes/compare/${pairSlug(previous.id, shoe.id)}`}
+        />
+      ) : null}
 
       {source?.purchase && (
         <section className="container shoe-section">
@@ -243,7 +310,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
       )}
       <section className="container shoe-detail-grid">
         <div className="panel">
-          <h2 className="eyebrow">How it rides</h2>
+          <h2 className="eyebrow">How we rate it</h2>
           <div className="meter-list">
             {meters.map((meter) => (
               <div key={meter.label} className="meter">
@@ -255,10 +322,20 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
               </div>
             ))}
           </div>
+          <p className="brand-sub">
+            Toe box: {prettyLabel(shoe.toeBox).toLowerCase()}. Cushion, support and toe box are{" "}
+            <Link className="text-link" href="/methodology#ratings">our own ratings</Link>, not measurements.
+          </p>
         </div>
-        <div className="panel">
-          <BuyLinks name={title} brand={shoe.brand} brandUrl={source?.source} shopLabel={source?.shopLabel} womenUrl={source?.womenUrl} wideOption={source?.wideOption} />
-          <p className="brand-sub">Catalog prices are for comparison. Sizes, colors and retailer prices vary.</p>
+        <div className="panel" id="shop">
+          <BuyLinks id={shoe.id} name={title} brand={shoe.brand} from="shoe" />
+          {wide && widths ? (
+            <p>
+              <strong>Wide sizes:</strong> {wideText(wide)}. Seen on{" "}
+              <a className="text-link" href={widths.url} target="_blank" rel="noopener">{sourceSite(widths.url)}</a> in {monthYearOf(widths.read)}.
+            </p>
+          ) : null}
+          {newer ? <p className="brand-sub">Stores often charge less than list price for an older version.</p> : null}
         </div>
         {shoe.pros.length ? (
           <div className="panel goodbad good">
@@ -291,28 +368,15 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
         </section>
       )}
 
-      {alternatives.length ? (
-        <section className="container shoe-section">
-          <div className="section-head">
-            <h2>Similar shoes</h2>
-            <Link className="btn btn-sm" href={`/shoes?use=${shoe.usageTypes[0] ?? ""}`}>
-              More like this
+      {comparisons.length ? (
+        <section className="container shoe-section" data-block="shoe_compare">
+          <h2>Compare it</h2>
+          <div className="compare-links">
+            {comparisons.slice(0, 8).map(compareLink)}
+            <Link className="chip" href={`/shoes/compare?a=${shoe.id}`} rel="nofollow" prefetch={false}>
+              Pick any shoe →
             </Link>
           </div>
-          <div className="bib-grid">
-            {alternatives.map((alt) => (
-              <ShoeBib key={alt.id} shoe={shoeToCard(alt)} />
-            ))}
-          </div>
-        </section>
-      ) : null}
-
-      {shoe.brand === "Brooks" && <BrooksComparisons />}
-
-      {comparisons.length ? (
-        <section className="container shoe-section">
-          <h2>Compare it</h2>
-          <div className="compare-links">{comparisons.slice(0, 8).map(compareLink)}</div>
           {comparisons.length > 8 && (
             <details className="fineprint">
               <summary>See {comparisons.length - 8} more comparisons</summary>
@@ -325,6 +389,24 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
         </section>
       ) : null}
 
+      {alternatives.length ? (
+        <section className="container shoe-section" data-block="shoe_similar">
+          <div className="section-head">
+            <h2>Similar shoes</h2>
+            <Link className="btn btn-sm" href={`/shoes?use=${shoe.usageTypes[0] ?? ""}`} prefetch={false}>
+              More like this
+            </Link>
+          </div>
+          <div className="bib-grid">
+            {alternatives.map((alt) => (
+              <ShoeBib key={alt.id} shoe={shoeToCard(alt)} badge={alt === cheaper ? `$${shoe.price - alt.price} less` : undefined} />
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {shoe.brand === "Brooks" && <BrooksComparisons />}
+
       <FinderNudge heading="Not sure this is the one?" run={shoe.usageTypes[0]} />
 
       {shoe.productUrl ? (
@@ -334,6 +416,9 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           </a>
         </section>
       ) : null}
+      <section className="container shoe-section">
+        <SourceNote about={title} />
+      </section>
     </div>
   );
 }

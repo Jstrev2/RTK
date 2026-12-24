@@ -18,7 +18,10 @@ const nextConfig = {
       { source: "/rescue", destination: "/", permanent: true },
       { source: "/rescue/:path*", destination: "/rundown", permanent: true },
       { source: "/premium", destination: "/", permanent: true },
-      { source: "/tools/training-plans", destination: "/rundown", permanent: true }
+      { source: "/tools/training-plans", destination: "/rundown", permanent: true },
+      // Lists left with fewer than three shoes after the December 2026 spec corrections.
+      { source: "/shoes/best/mild-stability-speed-work-shoes", destination: "/shoes/best/mild-stability-running-shoes", permanent: true },
+      { source: "/shoes/best/wide-toe-box-mild-stability-running-shoes", destination: "/shoes/best/wide-toe-box-running-shoes", permanent: true }
     ];
   }
 };

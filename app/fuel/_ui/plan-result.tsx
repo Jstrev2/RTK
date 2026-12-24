@@ -1,4 +1,4 @@
-import { CAFFEINE_MAX, exceedsCaffeineLimit, clock, finishLabel, unitFor, type FuelPlan } from "@/lib/fueling";
+import { BOTTLE_ML, CAFFEINE_MAX, exceedsCaffeineLimit, clock, finishLabel, partsText, unitFor, type FuelPlan } from "@/lib/fueling";
 import FuelPhoto from "./fuel-photo";
 import s from "../fuel.module.css";
 
@@ -43,6 +43,7 @@ export function RaceStrip({ plan }: { plan: FuelPlan }) {
 /** Three numbers a runner needs on race morning. */
 export function PlanNumbers({ plan }: { plan: FuelPlan }) {
   const unit = unitFor(plan.product.type, plan.pack);
+  const each = plan.parts === 1 ? "One" : plan.parts === 2 ? "Half" : `1/${plan.parts}`;
   return (
     <div className={s.numbers}>
       <div>
@@ -50,7 +51,7 @@ export function PlanNumbers({ plan }: { plan: FuelPlan }) {
         <b className="clock">{plan.carbsPerHour}<small>g</small></b>
       </div>
       <div>
-        <span className={s.numLabel}>{plan.servings.length > 1 ? "One every" : "Take it at"}</span>
+        <span className={s.numLabel}>{plan.servings.length > 1 ? `${each} every` : `Take ${plan.parts === 1 ? "it" : each.toLowerCase()} at`}</span>
         <b className="clock">
           {plan.servings.length > 1 ? (
             <>
@@ -70,6 +71,22 @@ export function PlanNumbers({ plan }: { plan: FuelPlan }) {
         </b>
       </div>
     </div>
+  );
+}
+
+/** How much to drink: the usual range, and what a drink-mix plan adds up to. */
+function DrinkLine({ plan }: { plan: FuelPlan }) {
+  return (
+    <p className={s.resultLine}>
+      {plan.litresPerHour ? (
+        <>
+          This is about {plan.litresPerHour.toFixed(1)} L an hour at {plan.product.waterMl ?? BOTTLE_ML} ml a bottle.
+          {plan.drinkCapped ? " For more carbs, add a gel, not another bottle." : ""}{" "}
+        </>
+      ) : null}
+      Drinking: <a href="https://doi.org/10.1249/MSS.0000000000000852">0.4 to 0.8 L an hour</a> suits most runners. Don&apos;t
+      drink more than you sweat.
+    </p>
   );
 }
 
@@ -101,10 +118,11 @@ export default function PlanResult({ plan, children }: { plan: FuelPlan; childre
       <RaceStrip plan={plan} />
       <p className={s.resultLine}>
         {plan.need === "optional"
-          ? `Optional: one ${unitFor(plan.product.type)} helps some runners at this length.`
+          ? "Optional: a small amount helps some runners at this length."
           : plan.spare
-            ? `${plan.servings.length} on the course plus 1 spare. ${plan.totalCarbs}g carbs in all.`
+            ? `${plan.used} on the course plus 1 spare. ${plan.totalCarbs}g carbs in all.`
             : `${plan.totalCarbs}g carbs in all.`}
+        {plan.parts > 1 ? ` ${partsText(plan)}` : ""}
         {plan.totalCaffeine ? ` ${plan.totalCaffeine}mg caffeine.` : ""}
         {plan.totalCaffeine > 0 && (
           <> Check the flavor label and count caffeine from other drinks and food.{" "}
@@ -112,6 +130,7 @@ export default function PlanResult({ plan, children }: { plan: FuelPlan; childre
           </>
         )}
       </p>
+      {plan.need === "yes" ? <DrinkLine plan={plan} /> : null}
       {children}
     </div>
   );

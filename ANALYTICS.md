@@ -39,9 +39,12 @@ Report the number of users as well as event counts. A runner can copy a link sev
 | `outfit_adjusted` | First adjustment on a clothing calculator visit. |
 | `music_mix_share`, `music_mix_open` | Successful copy of a playlist link or loading a shared mix with at least one available track. |
 | `music_spotify_start`, `music_spotify_saved`, `music_spotify_failed` | Export started, tracks actually added or a failed callback. An empty playlist counts as failed. |
+| `music_weekly_mix` | "This week's mix" opened. |
 | `music_copy`, `music_preview`, `music_swap`, `music_stride_set`, `music_add_song` | Related interactions, separate from confirmed Spotify saves. |
 | `sign_up`, `generate_lead` | A sign-up or a newsletter submission. |
-| `buy_link_click` | Retailer click. No purchase is inferred. |
+| `buy_link_click` | Retailer click. No purchase is inferred. `link` says whether it opened the shoe's own page (`exact`) or a store search (`search`); `from` is the page type. |
+| `next_step` | A click on a link inside a marked block (`data-block`), for example `compare_more`, `shoe_similar` or `finder_nudge`. Shows whether a visitor goes on to a second page. |
+| `shoe_compare_pick` | Two shoes picked on `/shoes/compare`. |
 
 ## Release checks
 

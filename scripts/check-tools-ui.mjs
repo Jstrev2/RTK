@@ -59,7 +59,7 @@ const FINDER = [
   { run: "Everyday miles", use: "daily_trainer", feel: "Balanced", feet: "Nothing special", budget: "Any price", max: 0 },
   { run: "Long runs", use: "long_run", feel: "Soft", feet: "Support", budget: "$160 or less", max: 160 },
   { run: "Race day", use: "race_day", feel: "Fast", feet: "Nothing special", budget: "Any price", max: 0 },
-  { run: "Fast workouts", use: "speed_work", feel: "Fast", feet: "More room", budget: "$200 or less", max: 200 },
+  { run: "Fast workouts", use: "speed_work", feel: "Fast", feet: "Wide sizes", budget: "$200 or less", max: 200 },
   { run: "Easy days", use: "recovery_runs", feel: "Soft", feet: "Nothing special", budget: "$130 or less", max: 130 }
 ];
 for (const answers of FINDER) {
@@ -119,7 +119,8 @@ for (const steps of [150, 170, 190]) {
     await context.clearCookies();
     await open(`/tools/music?steps=${steps}&minutes=45`);
     const tracks = page.locator("section[aria-label='Your playlist'] ol > li");
-    await tracks.first().waitFor({ timeout: 60000 });
+    // The page opens on a default mix; wait for the one this link asks for.
+    await page.locator("section[aria-label='Your playlist'] .split b", { hasText: new RegExp(`^${steps}$`) }).first().waitFor({ timeout: 60000 });
     const count = await tracks.count();
     const shown = await page.locator("section[aria-label='Your playlist'] .split b").allInnerTexts();
     if (count < 8) throw new Error(`${steps} steps: ${count} songs`);

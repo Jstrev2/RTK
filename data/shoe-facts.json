@@ -1,0 +1,1332 @@
+{
+  "brooks-adrenaline-gts-25": {
+    "changes": {
+      "from": "brooks-adrenaline-gts-24",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Still DNA Loft v3 foam, but RunRepeat measured it 27% softer.",
+          "source": "https://runrepeat.com/brooks-adrenaline-gts-25",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "The base is a bit wider, to steady the softer foam.",
+          "source": "https://runrepeat.com/brooks-adrenaline-gts-25",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-ghost-18": {
+    "changes": {
+      "from": "brooks-ghost-17",
+      "items": [
+        {
+          "part": "upper",
+          "text": "The tongue is a soft knit, not the mesh used on the rest of the upper.",
+          "source": "https://runrepeat.com/brooks-ghost-18",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Same rubber and flex grooves, under the same DNA Loft v3 foam.",
+          "source": "https://runrepeat.com/brooks-ghost-18",
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    "waterproof": {
+      "name": "Brooks Ghost 18 GTX",
+      "source": "https://www.marathonsports.com/products/brooks-mens-ghost-18-gtx",
+      "checked": "2026-12-23"
+    }
+  },
+  "hoka-clifton-11": {
+    "changes": {
+      "from": "hoka-clifton-10",
+      "items": [
+        {
+          "part": "upper",
+          "text": "New jacquard knit upper with a double lace lock, plus a softer insole.",
+          "source": "https://www.t3.com/active/running/hoka-clifton-11-launch-0726",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Essentially the same outsole, under the same EVA foam.",
+          "source": "https://runrepeat.com/hoka-clifton-11",
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    "waterproof": {
+      "name": "Hoka Clifton 11 GTX",
+      "source": "https://runrepeat.com/hoka-clifton-11-gtx",
+      "checked": "2026-12-23"
+    }
+  },
+  "brooks-adrenaline-gts-26": {
+    "changes": {
+      "from": "brooks-adrenaline-gts-25",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Still DNA Loft v3 foam, but tuned differently.",
+          "source": "https://www.confluencerunning.com/blogs/running-footwear-best-new-releases/brooks-adrenaline-gts-26-preview-vs-adrenaline-gts-25",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "New engineered air mesh, with a softer flat-knit tongue and heel loop.",
+          "source": "https://www.confluencerunning.com/blogs/running-footwear-best-new-releases/brooks-adrenaline-gts-26-preview-vs-adrenaline-gts-25",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "support",
+          "text": "The GuideRails are unchanged.",
+          "source": "https://www.confluencerunning.com/blogs/running-footwear-best-new-releases/brooks-adrenaline-gts-26-preview-vs-adrenaline-gts-25",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "nike-pegasus-42": {
+    "changes": {
+      "from": "nike-pegasus-41",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "One curved, full-length Air Zoom unit replaces the two separate ones. The ReactX foam stays.",
+          "source": "https://about.nike.com/newsroom/releases/nike-pegasus-42-official-images",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "New, lighter upper.",
+          "source": "https://about.nike.com/newsroom/releases/nike-pegasus-42-official-images",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "Nike changed the last for a more accommodating fit.",
+          "source": "https://about.nike.com/newsroom/releases/nike-pegasus-42-official-images",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Three zones with less rubber replace most of the old waffle pattern.",
+          "source": "https://runrepeat.com/nike-pegasus-42",
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    "waterproof": {
+      "name": "Nike Pegasus 42 GTX",
+      "source": "https://www.marathonsports.com/products/nike-mens-pegasus-42-gtx",
+      "checked": "2026-12-23"
+    }
+  },
+  "new-balance-fresh-foam-x-880-v15": {
+    "changes": {
+      "from": "new-balance-fresh-foam-x-880-v14",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "Wave-shaped rubber strips replace the chunky pods, with less rubber overall.",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-880-v-15",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-glycerin-23": {
+    "changes": {
+      "from": "brooks-glycerin-22",
+      "items": [
+        {
+          "part": "geometry",
+          "text": "A much wider heel: 98.6 mm in RunRepeat's lab, up from 89.7 mm.",
+          "source": "https://runrepeat.com/brooks-glycerin-23",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Deeper-cut flex grooves across the shoe, plus two new ones running lengthwise.",
+          "source": "https://runrepeat.com/brooks-glycerin-23",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "hoka-arahi-9": {
+    "changes": {
+      "from": "hoka-arahi-8",
+      "items": [
+        {
+          "part": "support",
+          "text": "The H-Frame stays, in a slightly softer foam.",
+          "source": "https://www.marathonsports.com/blog/hoka-arahi-9-review-a-familiar-feel-with-minor-updates",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "Lighter engineered mesh with more give at the toes and midfoot.",
+          "source": "https://www.marathonsports.com/blog/hoka-arahi-9-review-a-familiar-feel-with-minor-updates",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Same pattern, in a new rubber compound.",
+          "source": "https://runrepeat.com/hoka-arahi-9",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "The forefoot starts to curve up a little later.",
+          "source": "https://runrepeat.com/hoka-arahi-9",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "on-cloudrunner-3": {
+    "changes": {
+      "from": "on-cloudrunner-2",
+      "items": [
+        {
+          "part": "support",
+          "text": "A reworked heel clip gives the back of the shoe more structure.",
+          "source": "https://www.therunningcompany.com.au/on-cloudrunner-3-vs-2-stability-and-comfort-refined/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Redesigned, with more rubber and a wider center channel.",
+          "source": "https://runrepeat.com/on-cloudrunner-3",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A much more curved sole from heel to toe, over the same Helion foam.",
+          "source": "https://runrepeat.com/on-cloudrunner-3",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-endorphin-speed-5": {
+    "changes": {
+      "from": "saucony-endorphin-speed-4",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Same PWRRUN PB foam. The plate now has a wing on the inner side only.",
+          "source": "https://www.runningshoesguru.com/comparison/saucony-endorphin-speed-5-vs-saucony-endorphin-speed-4/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "Thinner, more breathable upper.",
+          "source": "https://www.runningshoesguru.com/comparison/saucony-endorphin-speed-5-vs-saucony-endorphin-speed-4/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "Roomier than the Speed 4.",
+          "source": "https://www.runningshoesguru.com/comparison/saucony-endorphin-speed-5-vs-saucony-endorphin-speed-4/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Thicker rubber: 2.5 mm, up from 2.0 mm in RunRepeat's lab.",
+          "source": "https://runrepeat.com/saucony-endorphin-speed-5",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-ride-19": {
+    "changes": {
+      "from": "saucony-ride-18",
+      "items": [
+        {
+          "part": "upper",
+          "text": "A thicker, more padded upper.",
+          "source": "https://www.runningshoesguru.com/reviews/road/saucony-ride-19-review/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A wider midsole with a thinner insole on top.",
+          "source": "https://www.runningshoesguru.com/reviews/road/saucony-ride-19-review/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "Punched eyelets replace the lace loops.",
+          "source": "https://runrepeat.com/saucony-ride-19",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Thicker XT-900 rubber.",
+          "source": "https://www.marathonsports.com/blog/saucony-ride-19-review",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-glycerin-23-gts": {
+    "changes": {
+      "from": "brooks-glycerin-22-gts",
+      "items": [
+        {
+          "part": "support",
+          "text": "The GuideRails keep the same setup.",
+          "source": "https://findmyfootwear.com/brooks-glycerin-gts-22-vs-gts-23-small-changes-big-impact/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "midsole",
+          "text": "More DNA Tuned foam under the forefoot.",
+          "source": "https://findmyfootwear.com/brooks-glycerin-gts-22-vs-gts-23-small-changes-big-impact/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "A snugger fit, with less room in the forefoot.",
+          "source": "https://findmyfootwear.com/brooks-glycerin-gts-22-vs-gts-23-small-changes-big-impact/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "New triple-jacquard upper.",
+          "source": "https://findmyfootwear.com/brooks-glycerin-gts-22-vs-gts-23-small-changes-big-impact/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "New outsole pattern.",
+          "source": "https://findmyfootwear.com/brooks-glycerin-gts-22-vs-gts-23-small-changes-big-impact/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gel-nimbus-28": {
+    "changes": {
+      "from": "asics-gel-nimbus-27",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Softer GEL in the heel, ASICS says.",
+          "source": "https://corp.asics.com/en/press/article/the-new-gel-nimbustm-28-shoe-offers-more-comfort-with-less-weight",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "New engineered knit, with loops on the tongue and eyelets.",
+          "source": "https://corp.asics.com/en/press/article/the-new-gel-nimbustm-28-shoe-offers-more-comfort-with-less-weight",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Much less rubber, with deeper grooves, under the same FF Blast Plus foam.",
+          "source": "https://www.runningshoesguru.com/reviews/road/asics-gel-nimbus-28-review/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gel-kayano-33": {
+    "changes": {
+      "from": "asics-gel-kayano-32",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A full layer of FF Blast Max foam now sits on top of the FF Blast Plus.",
+          "source": "https://runrepeat.com/asics-gel-kayano-33",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "support",
+          "text": "FluidSupport replaces the 4D Guidance System.",
+          "source": "https://runrepeat.com/asics-gel-kayano-33",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "The heel curves up slightly more.",
+          "source": "https://runrepeat.com/asics-gel-kayano-33",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-ghost-max-4": {
+    "changes": {
+      "from": "brooks-ghost-max-3",
+      "items": [
+        {
+          "part": "upper",
+          "text": "A thicker, more padded upper over the same DNA Loft v3 foam.",
+          "source": "https://runrepeat.com/brooks-ghost-max-4",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "The toe box measured about 2 mm narrower in RunRepeat's lab.",
+          "source": "https://runrepeat.com/brooks-ghost-max-4",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gel-cumulus-28": {
+    "changes": {
+      "from": "asics-gel-cumulus-27",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "The forefoot is redesigned with a white rubber section for more grip.",
+          "source": "https://runrepeat.com/asics-gel-cumulus-28",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "hoka-arahi-8": {
+    "changes": {
+      "from": "hoka-arahi-7",
+      "items": [
+        {
+          "part": "support",
+          "text": "The H-Frame from the Gaviota replaces the J-Frame.",
+          "source": "https://runrepeat.com/hoka-arahi-8",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "A wider toe box: 73.6 mm in RunRepeat's lab, up from 70.0 mm.",
+          "source": "https://runrepeat.com/hoka-arahi-8",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "The sole curves up more, mostly at the heel.",
+          "source": "https://runrepeat.com/hoka-arahi-8",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "Double jacquard mesh replaces the flat knit.",
+          "source": "https://www.runningshoesguru.com/reviews/road/hoka-arahi-8-review/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "A thicker outsole.",
+          "source": "https://www.runningshoesguru.com/reviews/road/hoka-arahi-8-review/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-guide-19": {
+    "changes": {
+      "from": "saucony-guide-18",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "RunRepeat found the PWRRUN foam softer than in any earlier Guide.",
+          "source": "https://runrepeat.com/saucony-guide-19",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Rubber now covers the middle of the forefoot. Some side pods have small cutouts.",
+          "source": "https://runrepeat.com/saucony-guide-19",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "new-balance-fresh-foam-x-860-v15": {
+    "changes": {
+      "from": "new-balance-fresh-foam-x-860-v14",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Softer foam than the v14, according to the shop Northern Runner.",
+          "source": "https://www.northernrunner.com/blog/new-balance-860v15-review/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A wider base with higher sidewalls.",
+          "source": "https://www.northernrunner.com/blog/new-balance-860v15-review/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "new-balance-sc-elite-v5": {
+    "changes": {
+      "from": "new-balance-sc-elite-v4",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Same PEBA foam, with a stiffer carbon plate.",
+          "source": "https://www.runningmagazine.ca/sections/gear/shoes/shoe-review-new-balance-supercomp-elite-v5/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A narrower platform.",
+          "source": "https://www.runningmagazine.ca/sections/gear/shoes/shoe-review-new-balance-supercomp-elite-v5/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "A gusseted tongue and a cushioned heel.",
+          "source": "https://www.runningmagazine.ca/sections/gear/shoes/shoe-review-new-balance-supercomp-elite-v5/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "A narrower toe box: 74.5 mm in RunRepeat's lab, down from 78.4 mm.",
+          "source": "https://runrepeat.com/new-balance-fuel-cell-super-comp-elite-v-5",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-endorphin-pro-5": {
+    "changes": {
+      "from": "saucony-endorphin-pro-4",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A slotted carbon plate, with a firmer PWRRUN PB layer at the base.",
+          "source": "https://www.wildfiresports.com.au/blog/our-blog/saucony-endorphin-pro-5-review",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "More room from heel to toe, and a less snug heel.",
+          "source": "https://www.wildfiresports.com.au/blog/our-blog/saucony-endorphin-pro-5-review",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "The upper stretches less.",
+          "source": "https://www.wildfiresports.com.au/blog/our-blog/saucony-endorphin-pro-5-review",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "The lattice pattern is gone.",
+          "source": "https://www.wildfiresports.com.au/blog/our-blog/saucony-endorphin-pro-5-review",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "new-balance-fresh-foam-x-1080-v15": {
+    "changes": {
+      "from": "new-balance-fresh-foam-x-1080-v14",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Infinion foam replaces Fresh Foam X.",
+          "source": "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-new-balance-1080v15",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "New contoured mesh upper.",
+          "source": "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-new-balance-1080v15",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "A new outsole design that bends more easily.",
+          "source": "https://runrepeat.com/new-balance-1080-v-15",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-ghost-17": {
+    "changes": {
+      "from": "brooks-ghost-16",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "More of the foam is left bare than on the Ghost 16.",
+          "source": "https://runrepeat.com/brooks-ghost-17",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "on-cloudmonster-3": {
+    "changes": {
+      "from": "on-cloudmonster-2",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "The hollow pods now sit in three layers. The Helion foam and the plate are unchanged.",
+          "source": "https://runrepeat.com/on-cloudmonster-3",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "A narrower toe box: 71.0 mm in RunRepeat's lab, down from 74.5 mm.",
+          "source": "https://runrepeat.com/on-cloudmonster-3",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-novablast-6": {
+    "changes": {
+      "from": "asics-novablast-5",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A piece of FF Turbo Squared foam now sits under the forefoot. The rest is FF Blast Max.",
+          "source": "https://runrepeat.com/asics-novablast-6",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A narrower base: 115.2 mm at the forefoot in RunRepeat's lab, down from 122.3 mm.",
+          "source": "https://runrepeat.com/asics-novablast-6",
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    "waterproof": {
+      "name": "ASICS Novablast 6 GTX",
+      "source": "https://runrepeat.com/asics-novablast-6-gtx",
+      "checked": "2026-12-23"
+    }
+  },
+  "new-balance-fuelcell-rebel-v5": {
+    "changes": {
+      "from": "new-balance-fuelcell-rebel-v4",
+      "items": [
+        {
+          "part": "upper",
+          "text": "A redone tongue and a thickly padded heel, both complaints about the v4.",
+          "source": "https://runrepeat.com/new-balance-fuel-cell-rebel-v-5",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Thinner rubber: 2.6 mm in RunRepeat's lab, down from 3.2 mm.",
+          "source": "https://runrepeat.com/new-balance-fuel-cell-rebel-v-5",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gel-nimbus-27": {
+    "changes": {
+      "from": "asics-gel-nimbus-26",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "The rubber now has several cutouts that leave foam showing.",
+          "source": "https://runrepeat.com/asics-gel-nimbus-27",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "mizuno-wave-rider-30": {
+    "changes": {
+      "from": "mizuno-wave-rider-29",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A full-length plate replaces the partial one, in a foam RunRepeat measured as much softer.",
+          "source": "https://runrepeat.com/mizuno-wave-rider-30",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "The forefoot is 3 mm wider.",
+          "source": "https://runrepeat.com/mizuno-wave-rider-30",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "new-balance-fresh-foam-x-more-v6": {
+    "changes": {
+      "from": "new-balance-fresh-foam-x-more-v5",
+      "items": [
+        {
+          "part": "geometry",
+          "text": "The sole curves less than on the v5, and the midfoot is wider.",
+          "source": "https://runrepeat.com/new-balance-fresh-foam-x-more-v-6",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "hoka-mach-7": {
+    "changes": {
+      "from": "hoka-mach-6",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "Two rubber compounds, with a tougher one at the outer heel, under the same foam.",
+          "source": "https://runrepeat.com/hoka-mach-7",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-endorphin-speed-6": {
+    "changes": {
+      "from": "saucony-endorphin-speed-5",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "PWRRUN PBX replaces PWRRUN PB, the foam in the first five versions.",
+          "source": "https://runrepeat.com/saucony-endorphin-speed-6",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "A narrower toe box: 70.2 mm in RunRepeat's lab, down from 72.9 mm.",
+          "source": "https://runrepeat.com/saucony-endorphin-speed-6",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "The tongue is 40% thinner and the reflective parts are gone.",
+          "source": "https://runrepeat.com/saucony-endorphin-speed-6",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-revel-9": {
+    "changes": {
+      "from": "brooks-revel-8",
+      "items": [
+        {
+          "part": "geometry",
+          "text": "The forefoot is 4.6 mm wider, on the same DNA Loft v2 foam.",
+          "source": "https://runrepeat.com/brooks-revel-9",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gel-kayano-32": {
+    "changes": {
+      "from": "asics-gel-kayano-31",
+      "items": [
+        {
+          "part": "upper",
+          "text": "Single-layer mesh and a new tongue, with an extra wrap on the inner side.",
+          "source": "https://findmyfootwear.com/asics-gel-kayano-32-vs-kayano-31-which-stability-trainer-should-you-buy/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A new heel shape.",
+          "source": "https://findmyfootwear.com/asics-gel-kayano-32-vs-kayano-31-which-stability-trainer-should-you-buy/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Same Hybrid ASICSGRIP rubber.",
+          "source": "https://findmyfootwear.com/asics-gel-kayano-32-vs-kayano-31-which-stability-trainer-should-you-buy/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-hurricane-25": {
+    "changes": {
+      "from": "saucony-hurricane-24",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A slightly firmer version of the PWRRUN PB foam.",
+          "source": "https://runrepeat.com/saucony-hurricane-25",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A slightly narrower midfoot.",
+          "source": "https://runrepeat.com/saucony-hurricane-25",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "More rubber coverage.",
+          "source": "https://runrepeat.com/saucony-hurricane-25",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-beast-gts-26": {
+    "changes": {
+      "from": "brooks-beast-gts-24",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "New RoadTack rubber. The DNA Loft v3 foam stays.",
+          "source": "https://runrepeat.com/brooks-beast-gts-26",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "A finger loop at the heel, which the GTS 24 lacked.",
+          "source": "https://runrepeat.com/brooks-beast-gts-26",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "A little more padding in the mesh.",
+          "source": "https://findmyfootwear.com/brooks-beast-gts-26-review-built-for-max-stability/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gt-2000-14": {
+    "changes": {
+      "from": "asics-gt-2000-13",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "FF Blast Max foam replaces FF Blast Plus.",
+          "source": "https://runrepeat.com/asics-gt-2000-14",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "support",
+          "text": "The 3D Guidance System stays.",
+          "source": "https://runrepeat.com/asics-gt-2000-14",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "The finger loop at the heel is gone.",
+          "source": "https://runrepeat.com/asics-gt-2000-14",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Deeper cutouts and less rubber.",
+          "source": "https://runrepeat.com/asics-gt-2000-14",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "altra-experience-flow-3": {
+    "changes": {
+      "from": "altra-experience-flow-2",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "More rubber on both sides of the midfoot.",
+          "source": "https://runrepeat.com/altra-experience-flow-3",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "altra-fwd-via-2": {
+    "changes": {
+      "from": "altra-fwd-via",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "EGO P35 foam replaces EGO FLO. RunRepeat measured it 59% softer.",
+          "source": "https://runrepeat.com/altra-fwd-via-2",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "altra-torin-9": {
+    "changes": {
+      "from": "altra-torin-8",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "The first Vibram outsole on a road running shoe replaces Altra's own rubber.",
+          "source": "https://runrepeat.com/altra-torin-9",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "midsole",
+          "text": "New EGO P35X foam in two densities.",
+          "source": "https://runrepeat.com/altra-torin-9",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gt-2000-15": {
+    "changes": {
+      "from": "asics-gt-2000-14",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Still FF Blast Max foam, in a newer formula.",
+          "source": "https://runrepeat.com/asics-gt-2000-15",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "A new pattern replaces the one that looked like the Kayano's.",
+          "source": "https://runrepeat.com/asics-gt-2000-15",
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    "waterproof": {
+      "name": "ASICS GT-2000 15 GTX",
+      "source": "https://www.asics.com/ca/en-ca/gt-2000-15-gtx-1011c237-020",
+      "checked": "2026-12-23"
+    }
+  },
+  "nike-alphafly-4": {
+    "changes": {
+      "from": "nike-alphafly-3",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "ZoomX LT foam joins the ZoomX, with updated Air Zoom units.",
+          "source": "https://about.nike.com/en/newsroom/releases/nike-alphafly-4-helps-more-runners-go-the-distance-with-speed-and-confidence",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "New Atomknit upper.",
+          "source": "https://about.nike.com/en/newsroom/releases/nike-alphafly-4-helps-more-runners-go-the-distance-with-speed-and-confidence",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "New Fast Shot outsole.",
+          "source": "https://about.nike.com/en/newsroom/releases/nike-alphafly-4-helps-more-runners-go-the-distance-with-speed-and-confidence",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-triumph-24": {
+    "changes": {
+      "from": "saucony-triumph-23",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "incrediLUX foam replaces PWRRUN PB.",
+          "source": "https://runrepeat.com/saucony-triumph-24",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "A new rubber compound in a more segmented tread.",
+          "source": "https://runrepeat.com/saucony-triumph-24",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "A more open weave.",
+          "source": "https://runnerscove.com/running-shoe-compare/saucony-triumph-23-vs-triumph-24/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gt-1000-15": {
+    "changes": {
+      "from": "asics-gt-1000-14",
+      "items": [
+        {
+          "part": "outsole",
+          "text": "Tougher AHARPLUS rubber from heel to toe. It used to cover only the heel.",
+          "source": "https://runrepeat.com/asics-gt-1000-15",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A wider base: 119.4 mm at the forefoot in RunRepeat's lab, up from 113.6 mm.",
+          "source": "https://runrepeat.com/asics-gt-1000-15",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "The finger loop at the heel is gone.",
+          "source": "https://runrepeat.com/asics-gt-1000-15",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "hoka-mach-x-3": {
+    "changes": {
+      "from": "hoka-mach-x-2",
+      "items": [
+        {
+          "part": "upper",
+          "text": "A new padded upper fixes the heel rub that caused blisters for some in the Mach X 2.",
+          "source": "https://runrepeat.com/hoka-mach-x-3",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-hyperion-elite-6": {
+    "changes": {
+      "from": "brooks-hyperion-elite-5",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A redesigned carbon plate.",
+          "source": "https://runrepeat.com/brooks-hyperion-elite-6",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "The rocker curves up more sharply.",
+          "source": "https://runrepeat.com/brooks-hyperion-elite-6",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-kinvara-16": {
+    "changes": {
+      "from": "saucony-kinvara-15",
+      "items": [
+        {
+          "part": "upper",
+          "text": "A new upper with a 3D-molded heel cup and a more padded tongue.",
+          "source": "https://runrepeat.com/saucony-kinvara-16",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "nike-revolution-8": {
+    "changes": {
+      "from": "nike-revolution-7",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A new EVA foam replaces Phylon.",
+          "source": "https://runrepeat.com/nike-revolution-8",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "The tongue is attached at the sides, so it stays in place.",
+          "source": "https://runrepeat.com/nike-revolution-8",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-ariel-gts-26": {
+    "changes": {
+      "from": "brooks-ariel-gts-24",
+      "items": [
+        {
+          "part": "upper",
+          "text": "A little more padding in the engineered mesh. The DNA Loft v3 foam stays.",
+          "source": "https://findmyfootwear.com/brooks-beast-gts-26-review-built-for-max-stability/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "saucony-hurricane-26": {
+    "changes": {
+      "from": "saucony-hurricane-25",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "incrediLUX foam replaces PWRRUN PB.",
+          "source": "https://runrepeat.com/saucony-hurricane-26",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-gel-nimbus-29": {
+    "changes": {
+      "from": "asics-gel-nimbus-28",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "FF Luxe Plus foam replaces FF Blast Plus.",
+          "source": "https://www.asics.com/au/en-au/blog/gel-nimbus-29-vs-gel-nimbus-28-comparison/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "Engineered mesh replaces the knit, with a ribbed collar, a pull tab and a knit tongue.",
+          "source": "https://www.asics.com/au/en-au/blog/gel-nimbus-29-vs-gel-nimbus-28-comparison/",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "The rubber covers more of the sole.",
+          "source": "https://www.asics.com/au/en-au/blog/gel-nimbus-29-vs-gel-nimbus-28-comparison/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-magic-speed-5": {
+    "changes": {
+      "from": "asics-magic-speed-4",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A full layer of FF Leap foam replaces the small FF Turbo piece in the forefoot.",
+          "source": "https://runrepeat.com/asics-magic-speed-5",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-launch-12": {
+    "changes": {
+      "from": "brooks-launch-11",
+      "items": [
+        {
+          "part": "upper",
+          "text": "Completely redesigned upper.",
+          "source": "https://runrepeat.com/brooks-launch-12",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "The outsole is nearly identical.",
+          "source": "https://runrepeat.com/brooks-launch-12",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "on-cloudsurfer-3": {
+    "changes": {
+      "from": "on-cloudsurfer-2",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Surreal, a supercritical foam, replaces Helion.",
+          "source": "https://www.marathonsports.com/blog/on-cloudsurfer-3-review-surreal-foam-for-a-surreal-ride",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "Warp knit replaces the mesh.",
+          "source": "https://www.marathonsports.com/blog/on-cloudsurfer-3-review-surreal-foam-for-a-surreal-ride",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "More room inside, according to Marathon Sports.",
+          "source": "https://www.marathonsports.com/blog/on-cloudsurfer-3-review-surreal-foam-for-a-surreal-ride",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "brooks-glycerin-max-3": {
+    "changes": {
+      "from": "brooks-glycerin-max-2",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "DNA Rise Tuned foam replaces DNA Tuned.",
+          "source": "https://runrepeat.com/brooks-glycerin-max-3",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "adidas-adizero-adios-pro-5": {
+    "changes": {
+      "from": "adidas-adizero-adios-pro-4",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A carbon structure called ENERGYRIM replaces the EnergyRods.",
+          "source": "https://www.t3.com/active/running/adidas-adizero-adios-pro-5-launch-0926",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "Redesigned Lightlock upper.",
+          "source": "https://www.t3.com/active/running/adidas-adizero-adios-pro-5-launch-0926",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "adidas-adizero-evo-sl-2": {
+    "changes": {
+      "from": "adidas-adizero-evo-sl",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "Still called Lightstrike Pro, but now a different foam (A-TPU).",
+          "source": "https://runrepeat.com/adidas-adizero-evo-sl-2",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "outsole",
+          "text": "Long slots in the Continental rubber, and more rubber at the heel.",
+          "source": "https://runrepeat.com/adidas-adizero-evo-sl-2",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "A softly padded, gusseted tongue.",
+          "source": "https://www.prodirectsport.com/blogs/running/adidas-adizero-evo-sl-2-first-look",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "puma-deviate-nitro-4": {
+    "changes": {
+      "from": "puma-deviate-nitro-3",
+      "items": [
+        {
+          "part": "upper",
+          "text": "A redesigned upper in very light mesh.",
+          "source": "https://runrepeat.com/puma-deviate-nitro-4",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "asics-superblast-3": {
+    "changes": {
+      "from": "asics-superblast-2",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "FF Leap foam replaces the firmer FF Turbo Plus.",
+          "source": "https://runrepeat.com/asics-superblast-3",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "A woven upper with cord loops in place of most of the punched eyelets.",
+          "source": "https://marathonhandbook.com/asics-superblast-3/",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "mizuno-neo-vista-2": {
+    "changes": {
+      "from": "mizuno-neo-vista",
+      "items": [
+        {
+          "part": "upper",
+          "text": "The one-piece knit now has dozens of ventilation holes.",
+          "source": "https://runrepeat.com/mizuno-neo-vista-2",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "geometry",
+          "text": "A narrower channel down the middle of the sole.",
+          "source": "https://runrepeat.com/mizuno-neo-vista-2",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "puma-velocity-nitro-4": {
+    "changes": {
+      "from": "puma-velocity-nitro-3",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "One foam replaces the two-foam setup.",
+          "source": "https://runrepeat.com/puma-velocity-nitro-4",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "A little more space in the toe box.",
+          "source": "https://runrepeat.com/puma-velocity-nitro-4",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "puma-velocity-nitro-5": {
+    "changes": {
+      "from": "puma-velocity-nitro-4",
+      "items": [
+        {
+          "part": "midsole",
+          "text": "A second, softer foam layer joins the foam from the Velocity Nitro 4.",
+          "source": "https://runrepeat.com/puma-velocity-nitro-5",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "upper",
+          "text": "A much thicker tongue: 9.3 mm in RunRepeat's lab, up from 4.1 mm.",
+          "source": "https://runrepeat.com/puma-velocity-nitro-5",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "hoka-skyward-x-2": {
+    "changes": {
+      "from": "hoka-skyward-x",
+      "items": [
+        {
+          "part": "geometry",
+          "text": "The base is 3.6 mm wider.",
+          "source": "https://runrepeat.com/hoka-skyward-x-2",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "nike-pegasus-plus-2": {
+    "changes": {
+      "from": "nike-pegasus-plus",
+      "items": [
+        {
+          "part": "upper",
+          "text": "Engineered mesh replaces the Flyknit.",
+          "source": "https://runrepeat.com/nike-pegasus-plus-2",
+          "checked": "2026-12-23"
+        },
+        {
+          "part": "fit",
+          "text": "Nike changed the last for a more accommodating fit, mostly at the forefoot.",
+          "source": "https://runrepeat.com/nike-pegasus-plus-2",
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  }
+}

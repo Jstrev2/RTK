@@ -9,6 +9,7 @@
 .columns > * { min-width: 0; }
 .top, .plan { scroll-margin-top: 90px; }
 .top { margin-top: 24px; }
+.ask { align-self: center; }
 .plan { margin: 44px auto; }
 .heading, .buttons, .extras { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .heading { margin-bottom: 22px; justify-content: space-between; }
@@ -19,6 +20,10 @@
 .saved li { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; gap: 14px; border-bottom: 1px solid var(--line); }
 .saved li button { cursor: pointer; text-decoration: underline; }
 .saved button:disabled { opacity: .8; cursor: default; }
+.date { display: flex; align-items: flex-end; gap: 10px 18px; margin: 0 0 22px; flex-wrap: wrap; }
+.date input { width: auto; min-width: 170px; }
+.date p { margin: 0; padding-bottom: 12px; }
+.date p:empty { display: none; }
 .heading h2 { margin: 8px 0 0; font-size: clamp(1.6rem, 4vw, 2.8rem); }
 .heading h2 span { white-space: nowrap; }
 .plan h3 { margin: 0 0 18px; font-size: 1.5rem; }

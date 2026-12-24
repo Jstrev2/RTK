@@ -1,5 +1,7 @@
 import { KM_PER_MILE, raceMiles } from "@/lib/pace-band";
-import { findRaceDef, planTimesFor, finishSlug, type RaceDef } from "@/lib/fueling";
+import { findRaceDef, planTimesFor, finishSlug, NO_FUEL_UNDER, type RaceDef } from "@/lib/fueling";
+import { beltSpeeds } from "@/lib/run-math";
+import { equivalentTime } from "@/lib/race-predict";
 
 /*
  * Pace charts (/pace-chart, /pace-chart/<race>): finish time to pace and
@@ -9,7 +11,8 @@ import { findRaceDef, planTimesFor, finishSlug, type RaceDef } from "@/lib/fueli
  * chart" 2,400.
  */
 
-export type Split = { label: string; miles: number };
+/** `miles` left out means halfway. Use raceMiles: 3.107 for a 5K moves some splits by a second. */
+export type Split = { label: string; miles?: number };
 
 export type ChartDef = {
   race: RaceDef;
@@ -50,7 +53,7 @@ export const CHARTS: ChartDef[] = [
     goals: [20, 25, 30, 35, 40],
     // A 1-mile split would repeat the per-mile column.
     splits: [
-      { label: "Halfway", miles: 3.107 / 2 },
+      { label: "Halfway" },
       { label: "2 miles", miles: 2 }
     ],
     guides: []
@@ -63,7 +66,7 @@ export const CHARTS: ChartDef[] = [
     step: 1,
     goals: [40, 45, 50, 55, 60, 70],
     splits: [
-      { label: "5K", miles: 3.107 },
+      { label: "5K", miles: raceMiles["5k"] },
       { label: "5 miles", miles: 5 }
     ],
     guides: [{ slug: "how-to-pace-a-10k", text: "How to pace a 10K" }]
@@ -77,9 +80,9 @@ export const CHARTS: ChartDef[] = [
     step: 1,
     goals: [60, 75, 90],
     splits: [
-      { label: "5K", miles: 3.107 },
+      { label: "5K", miles: raceMiles["5k"] },
       { label: "5 miles", miles: 5 },
-      { label: "10K", miles: 6.214 }
+      { label: "10K", miles: raceMiles["10k"] }
     ],
     guides: []
   },
@@ -91,9 +94,9 @@ export const CHARTS: ChartDef[] = [
     step: 5,
     goals: [70, 80, 90, 100, 120],
     splits: [
-      { label: "5K", miles: 3.107 },
+      { label: "5K", miles: raceMiles["5k"] },
       { label: "5 miles", miles: 5 },
-      { label: "10K", miles: 6.214 }
+      { label: "10K", miles: raceMiles["10k"] }
     ],
     guides: [],
     distance: "Ten miles is 16.1 km."
@@ -106,8 +109,8 @@ export const CHARTS: ChartDef[] = [
     step: 5,
     goals: [90, 105, 120, 135, 150],
     splits: [
-      { label: "5K", miles: 3.107 },
-      { label: "10K", miles: 6.214 },
+      { label: "5K", miles: raceMiles["5k"] },
+      { label: "10K", miles: raceMiles["10k"] },
       { label: "10 miles", miles: 10 }
     ],
     guides: [
@@ -123,8 +126,8 @@ export const CHARTS: ChartDef[] = [
     step: 5,
     goals: [180, 210, 240, 270, 300],
     splits: [
-      { label: "10K", miles: 6.214 },
-      { label: "Halfway", miles: 13.109 },
+      { label: "10K", miles: raceMiles["10k"] },
+      { label: "Halfway" },
       { label: "20 miles", miles: 20 }
     ],
     guides: [
@@ -142,12 +145,16 @@ export const CHARTS: ChartDef[] = [
     goals: [240, 300, 360, 420, 480],
     splits: [
       { label: "10 miles", miles: 10 },
-      { label: "Halfway", miles: 31.069 / 2 },
-      { label: "Marathon", miles: 26.219 }
+      { label: "Halfway" },
+      { label: "Marathon", miles: raceMiles.marathon }
     ],
     guides: [{ slug: "how-many-gels-for-a-marathon", text: "How many gels for a marathon" }]
   }
 ];
+
+/** Seconds into the race at a checkpoint, on even pace. */
+const splitSeconds = (chart: ChartDef, split: Split, finish: number) =>
+  split.miles ? (finish * split.miles) / chart.race.miles : finish / 2;
 
 /** The four races the all-paces, treadmill and same-effort tables show. */
 export const CORE_CHARTS = CHARTS.filter((chart) => ["5k", "10k", "half-marathon", "marathon"].includes(chart.race.slug));
@@ -200,7 +207,7 @@ export const chartRows = (chart: ChartDef): ChartRow[] => {
       finish: finishText(chart, minutes),
       perMile: clockSeconds(secondsPerMile),
       perKm: clockSeconds(secondsPerMile / KM_PER_MILE),
-      splits: chart.splits.map((split) => clockSeconds(secondsPerMile * split.miles)),
+      splits: chart.splits.map((split) => clockSeconds(splitSeconds(chart, split, minutes * 60))),
       goal: chart.goals.includes(minutes),
       fuelPath:
         hasFuelPlans(chart) && fuelTimes.has(minutes)
@@ -306,8 +313,16 @@ export const secondsPerMile = (goal: Goal) => (goal.minutes * 60) / goal.chart.r
 
 export const perKm = (goal: Goal) => clockSeconds(secondsPerMile(goal) / KM_PER_MILE);
 
-/** Treadmill speed for the pace, to one decimal: "6.6". */
-export const mphFor = (goal: Goal) => (3600 / secondsPerMile(goal)).toFixed(1);
+/**
+ * The treadmill setting that meets the goal, and the one just under it with
+ * what it costs. Rounding to the nearest tenth used to give a 5-hour marathon
+ * 5.2 mph, which finishes in 5:02:31.
+ */
+export const treadmillFor = (goal: Goal) => {
+  const { fast, slow } = beltSpeeds(goal.chart.race.miles, goal.minutes * 60);
+  const text = ({ mph, seconds }: { mph: string; seconds: number }) => ({ mph, finish: clockSeconds(seconds) });
+  return { fast: text(fast), slow: slow && text(slow) };
+};
 
 export type GoalSplit = { label: string; time: string };
 
@@ -333,17 +348,16 @@ export const kmSplits = (goal: Goal): GoalSplit[] => {
 
 /** The chart's own splits for this goal: "10K in 56:53". */
 export const goalCheckpoints = (goal: Goal) =>
-  goal.chart.splits.map((split) => ({ label: split.label, time: clockSeconds(secondsPerMile(goal) * split.miles) }));
+  goal.chart.splits.map((split) => ({ label: split.label, time: clockSeconds(splitSeconds(goal.chart, split, goal.minutes * 60)) }));
 
 /**
- * The same effort at the other distances, from Riegel's formula (time grows
- * with distance to the power 1.06). It assumes training for the distance, so
- * the longer the jump, the more optimistic.
+ * The same effort at the other distances, by the race time predictor's maths:
+ * the middle runner of its study, on 30 miles a week for the marathon.
  */
 export const equivalents = (goal: Goal) =>
   CORE_CHARTS.filter((chart) => chart !== goal.chart).map((chart) => ({
     chart,
-    time: clockSeconds(goal.minutes * 60 * Math.pow(chart.race.miles / goal.chart.race.miles, 1.06))
+    time: clockSeconds(equivalentTime(goal.chart.race.miles, goal.minutes * 60, chart.race.miles))
   }));
 
 /** /fuel/plan page for the goal, when there is one (not for the 5K). */
@@ -352,10 +366,21 @@ export const goalFuelPath = (goal: Goal) =>
     ? `/fuel/plan/${goal.chart.race.slug}/${finishSlug(goal.minutes)}`
     : null;
 
+/** Fuel page link text, matching what that page says. A plan under an hour has no gels in it. */
+export const goalFuelText = (goal: Goal) =>
+  goal.minutes < NO_FUEL_UNDER ? `Why a ${goalName(goal)} needs no gels` : `Gels for a ${goalName(goal)}: how many, and when`;
+
 /** Guides written about one goal, by race and finish time. */
 export const GOAL_GUIDES: Record<string, { slug: string; text: string }> = {
   "marathon/210": { slug: "marathon-pace-for-a-3-30-finish", text: "Marathon pace for a 3:30 finish: the plan" },
   "half-marathon/120": { slug: "pace-for-a-2-hour-half-marathon", text: "What a 2-hour half marathon takes" }
+};
+
+/** Guides for a goal page: its own first, then the general ones. Never one written for another goal. */
+export const goalGuides = (goal: Goal) => {
+  const own = GOAL_GUIDES[`${goal.chart.race.slug}/${goal.minutes}`];
+  const forOneGoal = new Set(Object.values(GOAL_GUIDES).map((guide) => guide.slug));
+  return [...(own ? [own] : []), ...goal.chart.guides.filter((guide) => !forOneGoal.has(guide.slug))];
 };
 
 // ---------------------------------------------------------------------------

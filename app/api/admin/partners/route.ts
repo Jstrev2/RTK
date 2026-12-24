@@ -28,7 +28,7 @@ const SEED_PROGRAMS = [
     signup_url: "https://www.avantlink.com/",
     env_var: "NEXT_PUBLIC_RUNNING_WAREHOUSE_LINK_PREFIX",
     notes:
-      "Highest-value target: specialist running retailer, strong rates, carries most of the shoe database. Apply on AvantLink and search for the Running Warehouse merchant program.",
+      "Specialist running store that carries most of the shoe database. It had paused new applications on December 23, 2026; check runningwarehouse.com/programs before applying.",
     priority: 2
   },
   {
@@ -45,13 +45,13 @@ const SEED_PROGRAMS = [
   },
   {
     name: "Fleet Feet",
-    network: "Impact (verify)",
+    network: "Rakuten (verify)",
     category: "shoes",
     commission: "verify on application",
     cookie_window: "verify",
     signup_url: "https://www.fleetfeet.com/",
     env_var: "NEXT_PUBLIC_FLEET_FEET_LINK_PREFIX",
-    notes: "Already linked from every shoe page; specialist credibility. Find the program via their site footer or Impact marketplace.",
+    notes: "Already linked from every shoe page; specialist credibility. Listed on Rakuten by a directory in December 2026. Confirm on their own site.",
     priority: 4
   },
   {

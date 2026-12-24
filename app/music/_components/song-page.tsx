@@ -6,7 +6,7 @@ import { getMusicIndex, slugify, type MusicPageModel } from "@/lib/content/music
 import { SITE_URL } from "@/lib/seo";
 import styles from "../music.module.css";
 
-/** Every /music data page: two sentences, a button into the finder, the cover grid, related links. */
+/** Every /music data page: a line or two, a button into the finder, the songs, then everything else. */
 export default async function SongPage({ page }: { page: MusicPageModel }) {
   const index = await getMusicIndex();
   const pages = new Set(index.artists.map((a) => a.slug));
@@ -43,21 +43,42 @@ export default async function SongPage({ page }: { page: MusicPageModel }) {
         <span aria-current="page">{page.crumbs[page.crumbs.length - 1].name}</span>
       </nav>
       <header className={styles.head}>
-        <span className="eyebrow">{page.eyebrow}</span>
         <h1>{page.h1}</h1>
-        <p className="page-hero-sub">
-          {page.lines[0]} {page.lines[1]}
-        </p>
+        <p className="page-hero-sub">{page.lead}</p>
         <Link className="btn btn-flare" href={page.toolHref}>
           {page.toolLabel}
         </Link>
       </header>
+      <SongGrid songs={page.songs} steps={page.steps} artistPages={artistPages} strideId={page.stride ? "my-steps" : undefined} />
+      {page.notes.length ? (
+        <section className={styles.notes} aria-label="About these songs">
+          {page.notes.map((note) => <p key={note}>{note}</p>)}
+        </section>
+      ) : null}
       {page.stride ? (
-        <div className={styles.stride}>
+        <div className={styles.stride} id="my-steps">
           <StridePicker pace={page.stride.pace} unit={page.stride.unit} />
         </div>
       ) : null}
-      <SongGrid songs={page.songs} steps={page.steps} artistPages={artistPages} />
+      {page.paceTable ? (
+        <section className={styles.paceTable} aria-labelledby="every-pace">
+          <h2 id="every-pace">BPM for every mile pace</h2>
+          <table>
+            <thead>
+              <tr><th scope="col">Pace</th><th scope="col">BPM</th><th scope="col">Typical range</th></tr>
+            </thead>
+            <tbody>
+              {page.paceTable.map((row) => (
+                <tr key={row.pace}>
+                  <th scope="row">{row.path === page.path ? row.pace : <Link href={row.path}>{row.pace}</Link>}</th>
+                  <td><b>{row.bpm}</b></td>
+                  <td>{row.low} to {row.high}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      ) : null}
       <div className={styles.related}>
         {page.related
           .filter((group) => group.links.length)
@@ -75,8 +96,8 @@ export default async function SongPage({ page }: { page: MusicPageModel }) {
           ))}
       </div>
       <p className={styles.credit}>
-        BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> or Deezer where they know the song, otherwise read from the
-        beat of the song&apos;s preview. Covers and previews from Deezer.
+        Most BPMs are read from the beat of the song&apos;s preview. The rest come from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> and
+        Deezer. We aren&apos;t sure of the ones marked &quot;About&quot;. Covers, previews and explicit marks are Deezer&apos;s.
       </p>
     </div>
   );

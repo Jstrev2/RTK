@@ -1,0 +1,28 @@
+{
+  "adidas-adizero-adios-10": {
+    "name": "Adidas Adizero Adios 10",
+    "brand": "Adidas",
+    "previous": "adidas-adizero-adios-9",
+    "due": "2027-01",
+    "price": 140,
+    "checked": "2026-12-23",
+    "summary": "A light, low, plate-free shoe for short races and fast workouts. It looks like the shoe adidas already sells in Japan as the Adizero Japan 10.",
+    "specs": [
+      { "label": "Weight (M)", "value": "5.5", "unit": "oz" },
+      { "label": "Drop", "value": "7", "unit": "mm" },
+      { "label": "Heel stack", "value": "27", "unit": "mm" },
+      { "label": "Forefoot stack", "value": "20", "unit": "mm" }
+    ],
+    "specNote": "These are adidas Japan's figures for the Adizero Japan 10. The weight is 155 g in a 27 cm shoe, about a men's US 9. Running Warehouse lists the same 7 mm drop.",
+    "changes": [
+      { "part": "Weight", "text": "Down from 176 g to 155 g, by adidas Japan's figures." },
+      { "part": "Upper", "text": "A new woven upper." },
+      { "part": "Outsole", "text": "More Continental rubber under the forefoot." },
+      { "part": "Midsole", "text": "Full-length Lightstrike Pro foam. The stiffener in the arch is smaller. There is no carbon plate." }
+    ],
+    "sources": [
+      { "label": "Running Warehouse listing", "url": "https://www.runningwarehouse.com/adidas_adizero_Adios_10/descpage-AAD10M0.html" },
+      { "label": "adidas Japan's announcement, on Sportsmania", "url": "https://sportsmania.jp/371186/" }
+    ]
+  }
+}

@@ -20,6 +20,47 @@
 .table th,
 .table td {
   white-space: nowrap;
+  /* The heading font would set the first column lower than its row. */
+  vertical-align: baseline;
+}
+
+.table tbody th {
+  font-size: inherit;
+}
+
+.table tbody tr:last-child th {
+  border-bottom: none;
+}
+
+.finish {
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
+}
+
+.table td:first-child {
+  min-width: 0;
+}
+
+/* Space for a table under a button or a line of text. */
+.wrap,
+.twoTables {
+  margin-top: 18px;
+}
+
+.swipe {
+  display: none;
+}
+
+.shortHero {
+  padding: 30px 0 4px;
+}
+
+.stickyFirst tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--chalk);
 }
 
 .goal td,
@@ -33,9 +74,55 @@
 
 @media (max-width: 600px) {
   .table th,
-  .table td {
+  .table td,
+  .table tbody th {
     padding: 10px 9px;
     font-size: 0.9rem;
+  }
+
+  /* Seven or eight columns on a phone, so the marathon isn't off the edge. */
+  .fit th,
+  .fit td,
+  .fit tbody th {
+    padding: 9px 3px;
+    font-size: 0.8rem;
+    letter-spacing: -0.02em;
+  }
+
+  .fit thead th {
+    font-size: 0.64rem;
+    letter-spacing: -0.03em;
+    white-space: normal;
+  }
+
+  /* Long group names wrap. Times never do. */
+  .fit.wrapHead tbody th {
+    white-space: normal;
+  }
+
+  .fit tr > :first-child {
+    padding-left: 10px;
+  }
+
+  /* Eight columns, or six with a long first one. */
+  .fit.tight th,
+  .fit.tight td {
+    padding-inline: 2px 1px;
+  }
+
+  .fit.tight tr > :first-child {
+    padding-left: 8px;
+  }
+
+  .swipe {
+    display: block;
+    margin: 0;
+    font-size: 0.88rem;
+    font-weight: 700;
+  }
+
+  .shortHero {
+    padding-top: 18px;
   }
 }
 
@@ -65,7 +152,7 @@
 /* The first column is the one you look up, so it reads like the data, not
    like a column label. */
 .table tbody th {
-  font-size: inherit;
+  font-family: inherit;
   text-transform: none;
   letter-spacing: 0;
   color: var(--ink);

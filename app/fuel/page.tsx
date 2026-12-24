@@ -43,6 +43,10 @@ export default async function FuelHubPage() {
 
       <section className={`container ${s.block}`}>
         <div className={s.lists}>
+          <span className="eyebrow">Side by side</span>
+          <div className="chips">
+            <Link className="chip" href="/fuel/compare">Compare any two products</Link>
+          </div>
           <span className="eyebrow">Best lists</span>
           <div className="chips">
             {collections.map((collection) => (

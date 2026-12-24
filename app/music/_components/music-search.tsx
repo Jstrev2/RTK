@@ -10,14 +10,19 @@ import styles from "../music.module.css";
 export default function MusicSearch({ total, artistPages }: { total: number; artistPages: string[] }) {
   const [query, setQuery] = useState("");
   const [library, setLibrary] = useState<LibSong[] | null>(null);
+  const [failed, setFailed] = useState(false);
   const loading = useRef(false);
 
   const load = () => {
     if (loading.current) return;
     loading.current = true;
+    setFailed(false);
     fetchLibrary()
       .then(setLibrary)
-      .catch(() => setLibrary([]));
+      .catch(() => {
+        loading.current = false; // so the next try starts over
+        setFailed(true);
+      });
   };
 
   useEffect(() => {
@@ -43,7 +48,11 @@ export default function MusicSearch({ total, artistPages }: { total: number; art
       </label>
       {query.trim() ? (
         <div className={styles.results}>
-          {!library ? (
+          {failed ? (
+            <p className="empty">
+              The song list didn&apos;t load. <button type="button" className="text-button" onClick={load}>Try again</button>
+            </p>
+          ) : !library ? (
             <p className="empty">Loading the library...</p>
           ) : results.length ? (
             <SongGrid songs={results} artistPages={artistPages} />

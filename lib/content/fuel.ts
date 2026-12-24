@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { cache } from "react";
 import { memo } from "@/lib/memo";
+import { waterMlFor } from "@/lib/content/fuel-water";
 import {
   RACE_DEFS,
   exceedsCaffeineLimit,
@@ -76,17 +77,19 @@ const inferType = (row: Row): FuelType => {
 const mapRow = (row: Row): FuelProduct => {
   const name = String(row.name).trim();
   const brand = String(row.brand).trim();
+  const type = inferType(row);
   return {
     key: row.item_key,
     brand,
     name,
     display: displayNameFor(brand, name),
-    type: inferType(row),
+    type,
     carbs: Number(row.carbs_g) || 0,
     caffeineMg: Number(row.caffeine_mg) || 0,
     sodiumMg: Number(row.sodium_mg) || 0,
     calories: Number(row.calories) || 0,
     servingSize: row.serving_size ?? undefined,
+    waterMl: type === "drink" ? waterMlFor(row.item_key, row.serving_size, row.notes) : undefined,
     flavors: (row.flavors ?? []).filter(Boolean),
     priceUsd: row.price_usd != null ? Number(row.price_usd) : undefined,
     imageUrl: row.image_url ?? undefined,
@@ -261,6 +264,21 @@ const TRAIT_COLLECTIONS: Collection[] = [
 
 export const MIN_COLLECTION = 3;
 
+/** The kinds a brand really sells, in words: "gels, drink mixes and bars". */
+const soldText = (list: FuelProduct[]) => {
+  const has = (test: (p: FuelProduct) => boolean) => list.some(test);
+  const waffle = (p: FuelProduct) => /waffle/i.test(p.name);
+  const kinds = [
+    has((p) => p.type === "gel") && "gels",
+    has((p) => p.type === "chew") && "chews",
+    has((p) => p.type === "drink") && "drink mixes",
+    has((p) => p.type === "bar" && !waffle(p)) && "bars",
+    has((p) => p.type === "bar" && waffle(p)) && "waffles",
+    has((p) => p.type === "electrolyte") && "electrolytes"
+  ].filter((kind): kind is string => Boolean(kind));
+  return kinds.length > 1 ? `${kinds.slice(0, -1).join(", ")} and ${kinds[kinds.length - 1]}` : kinds[0];
+};
+
 export const collectionsFor = (products: FuelProduct[]): Collection[] => {
   const brands = new Map<string, string>();
   products.forEach((p) => brands.set(slugify(p.brand), p.brand));
@@ -268,8 +286,8 @@ export const collectionsFor = (products: FuelProduct[]): Collection[] => {
     .sort((a, b) => a[0].localeCompare(b[0]))
     .map(([slug, brand]) => ({
       slug: `${slug}-gels`,
-      title: `${brand} Gels, Chews and Drink Mixes Compared`,
-      h1: `Every ${brand} product`,
+      title: `${brand} ${soldText(products.filter((p) => p.brand === brand)).replace(/\b(?!and\b)[a-z]/g, (letter) => letter.toUpperCase())}`,
+      h1: `${brand} ${soldText(products.filter((p) => p.brand === brand))}`,
       filter: (p: FuelProduct) => slugify(p.brand) === slug,
       sort: (a: FuelProduct, b: FuelProduct) => TYPES.indexOf(a.type) - TYPES.indexOf(b.type) || a.caffeineMg - b.caffeineMg || b.carbs - a.carbs || byKey(a, b),
       metric: "carbs" as const,
@@ -285,7 +303,7 @@ export const findCollection = (products: FuelProduct[], slug: string) =>
 
 // ---------- Reference counts ----------
 
-/** Races shown on every product page: how many servings that product takes. */
+/** Races shown on every product page: how many packets that product takes. */
 export const PRODUCT_PAGE_RACES: { race: string; minutes: number }[] = [
   { race: "half-marathon", minutes: 120 },
   { race: "marathon", minutes: 210 },
@@ -297,7 +315,7 @@ export const servingsFor = (product: FuelProduct, raceSlug: string, minutes: num
   const race = RACE_DEFS.find((r) => r.slug === raceSlug);
   if (!race) return 0;
   const plan = planFuel({ minutes, miles: race.miles, product });
-  return exceedsCaffeineLimit(plan) ? null : plan.servings.length;
+  return exceedsCaffeineLimit(plan) ? null : plan.used;
 };
 
 // ---------- Sitemap ----------
@@ -318,6 +336,7 @@ export async function getFuelContentSitemapEntries(): Promise<MetadataRoute.Site
   for (const collection of collectionsFor(products)) {
     entries.push({ url: `${base}/best/${collection.slug}`, changeFrequency: "monthly", priority: 0.6 });
   }
+  entries.push({ url: `${base}/compare`, changeFrequency: "monthly", priority: 0.6 });
   for (const slug of comparePairs(products).keys()) {
     entries.push({ url: `${base}/compare/${slug}`, changeFrequency: "monthly", priority: 0.5 });
   }

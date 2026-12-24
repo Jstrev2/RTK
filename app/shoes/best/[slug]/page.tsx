@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/json-ld";
+import SourceNote from "@/components/source-note";
+import BuyLinks, { COMMISSION_NOTE } from "@/components/buy-links";
 import BrooksComparisons from "@/components/brooks-comparisons";
 import ShoeBib from "@/components/shoe-bib";
 import { shoeToCard, shortParagraphs } from "@/lib/shoe-catalog";
@@ -112,7 +114,7 @@ export default async function CollectionPage({ params }: Props) {
       <section className="page-hero collection-hero">
         <div className="container">
           <nav className="shoe-detail-crumbs" aria-label="Breadcrumb">
-            <Link href="/shoes">All shoes</Link>
+            <Link href="/shoes" prefetch={false}>All shoes</Link>
             <Link href="/shoes/best">Best running shoes</Link>
           </nav>
           <h1>{title}</h1>
@@ -141,16 +143,19 @@ export default async function CollectionPage({ params }: Props) {
       <section className="container shoe-section">
         <div className="bib-grid finder-results-grid">
           {podium.map((row, i) => (
-            <ShoeBib
-              key={row.shoe.id}
-              shoe={shoeToCard(row.shoe)}
-              number={row.rank}
-              badge={i === 0 ? "Top pick" : undefined}
-              reason={row.shoe.pros[0] ? `${row.shoe.pros[0]}.` : undefined}
-              eager
-            />
+            <div key={row.shoe.id} className="collection-item">
+              <ShoeBib
+                shoe={shoeToCard(row.shoe)}
+                number={row.rank}
+                badge={i === 0 ? "Top pick" : undefined}
+                reason={row.shoe.pros[0] ? `${row.shoe.pros[0]}.` : undefined}
+                eager
+              />
+              <BuyLinks id={row.shoe.id} name={shoeName(row.shoe)} brand={row.shoe.brand} from="best" compact={2} />
+            </div>
           ))}
         </div>
+        <p className="brand-sub">{COMMISSION_NOTE}</p>
       </section>
 
       {(slug.startsWith("brooks-") || slug === "stability-running-shoes") && <BrooksComparisons current={slug} />}
@@ -162,36 +167,40 @@ export default async function CollectionPage({ params }: Props) {
             {chasers.map((row) => {
               const shoe = row.shoe;
               return (
-                <Link key={shoe.id} href={`/shoes/${shoe.id}`} className="collection-row">
-                  <span className="bib-photo">
-                    {shoe.imageUrl ? (
-                      <img src={shoe.imageUrl} alt={`${shoeName(shoe)} running shoe`} width={900} height={600} loading="lazy" />
-                    ) : (
-                      <span className="bib-photo-fallback">{shoe.brand}</span>
-                    )}
-                  </span>
-                  <span className="collection-row-body">
-                    <span className="collection-row-title">
-                      <span className="clock">{String(row.rank).padStart(2, "0")}</span>
-                      <strong>{shoeName(shoe)}</strong>
+                <div key={shoe.id} className="collection-item">
+                  <Link href={`/shoes/${shoe.id}`} className="collection-row">
+                    <span className="bib-photo">
+                      {shoe.imageUrl ? (
+                        <img src={shoe.imageUrl} alt={`${shoeName(shoe)} running shoe`} width={900} height={600} loading="lazy" />
+                      ) : (
+                        <span className="bib-photo-fallback">{shoe.brand}</span>
+                      )}
                     </span>
-                    <span className="bib-stats">
-                      <span className="split">
-                        <b>{shoe.price ? money(shoe.price) : "n/a"}</b>
+                    <span className="collection-row-body">
+                      <span className="collection-row-title">
+                        <span className="clock">{String(row.rank).padStart(2, "0")}</span>
+                        <strong>{shoeName(shoe)}</strong>
                       </span>
-                      {shoe.weightMens ? (
+                      <span className="bib-stats">
                         <span className="split">
-                          <b>{shoe.weightMens}</b>oz
+                          <b>{shoe.price ? money(shoe.price) : "n/a"}</b>{shoe.price ? "list" : ""}
                         </span>
-                      ) : null}
-                      <span className="split">
-                        <b>{shoe.drop}</b>mm drop
+                        {shoe.weightMens ? (
+                          <span className="split">
+                            <b>{shoe.weightMens}</b>oz
+                          </span>
+                        ) : null}
+                        <span className="split">
+                          <b>{shoe.drop}</b>mm drop
+                        </span>
+                        <span className="split">{supportLabel(shoe.stability)}</span>
+                        {shoe.current ? <span className="split">Older version</span> : null}
                       </span>
-                      <span className="split">{supportLabel(shoe.stability)}</span>
+                      {shoe.pros[0] ? <p>{shoe.pros[0]}.</p> : null}
                     </span>
-                    {shoe.pros[0] ? <p>{shoe.pros[0]}.</p> : null}
-                  </span>
-                </Link>
+                  </Link>
+                  <BuyLinks id={shoe.id} name={shoeName(shoe)} brand={shoe.brand} from="best" compact={2} />
+                </div>
               );
             })}
           </div>
@@ -207,6 +216,7 @@ export default async function CollectionPage({ params }: Props) {
             {rest.map((row) => (
               <Link key={row.shoe.id} className="chip" href={`/shoes/${row.shoe.id}`}>
                 {row.rank}. {shoeName(row.shoe)}
+                {row.shoe.current ? " (older version)" : ""}
               </Link>
             ))}
           </div>
@@ -243,6 +253,7 @@ export default async function CollectionPage({ params }: Props) {
                     <Link className="text-link" href={`/shoes/${row.shoe.id}`}>
                       {shoeName(row.shoe)}
                     </Link>
+                    {row.shoe.current ? <small> Older version</small> : null}
                   </td>
                   <td>{row.shoe.price ? money(row.shoe.price) : "n/a"}</td>
                   <td>{row.shoe.weightMens ? oz(row.shoe.weightMens) : "n/a"}</td>
@@ -296,9 +307,9 @@ export default async function CollectionPage({ params }: Props) {
           ))}
         </details>
         <p className="fineprint-inline">
-          Runner Toolkit may earn a commission from retailer links. That never changes the order of this list or the price
-          you pay. Not sure? The <Link className="text-link" href="/tools/shoe-selector">Shoe Finder</Link> suggests up to three matches.
+          Not sure? The <Link className="text-link" href="/tools/shoe-selector" prefetch={false}>Shoe Finder</Link> suggests up to three matches.
         </p>
+        <SourceNote about={`Best ${collection.title}`} />
       </section>
     </div>
   );

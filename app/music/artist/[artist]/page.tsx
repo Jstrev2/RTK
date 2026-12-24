@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { permanentRedirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import SongPage from "../../_components/song-page";
 import { getArtistPage } from "@/lib/content/music";
 import { pageMetadata } from "@/lib/seo";
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const page = await getArtistPage((await params).artist);
-  // Pages that no longer have enough songs (or never existed) send readers to the hub.
-  if (!page) permanentRedirect("/music");
+  // An artist we don't have is a 404: sending every made-up name to /music told search engines it had moved there.
+  if (!page) notFound();
   return <SongPage page={page} />;
 }

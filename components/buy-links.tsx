@@ -1,73 +1,60 @@
-"use client";
-
-import { trackEvent } from "@/lib/analytics";
-import { getRetailerLinks } from "@/lib/affiliate";
+import ShopLink from "@/components/shop-link";
+import { shopLinks, topShopLinks } from "@/lib/store-links";
 
 type Props = {
+  id: string;
   name: string;
   brand: string;
-  compact?: boolean;
-  brandUrl?: string;
-  womenUrl?: string;
-  shopLabel?: string;
-  wideOption?: boolean;
+  /** Where the buttons are, for the click report: "shoe", "compare" or "best". */
+  from: string;
+  /** At most this many buttons in a short row, for comparisons and lists. The page says the commission line once, next to them. */
+  compact?: number;
 };
 
-export default function BuyLinks({ name, brand, compact, brandUrl, womenUrl, shopLabel, wideOption }: Props) {
-  const links = getRetailerLinks({ name, brand });
-  if (wideOption && !shopLabel) {
-    const wide = getRetailerLinks({ name: name + " Wide", brand }).find(link => link.retailer === "running_warehouse");
-    if (wide) links.unshift({ ...wide, retailer: "running_warehouse_wide", label: "Wide at Running Warehouse" });
-  }
-  const direct = [
-    ...(brandUrl ? [{ retailer: "brand", label: (shopLabel || brand) + (womenUrl ? " · Men" : ""), url: brandUrl, affiliated: false }] : []),
-    ...(womenUrl ? [{ retailer: "brand_women", label: (shopLabel || brand) + " · Women", url: womenUrl, affiliated: false }] : [])
-  ];
-  links.unshift(...direct);
-  const trackClick = (retailer: string) => {
-    trackEvent("buy_link_click", { retailer, shoe: name, brand });
-  };
+export const COMMISSION_NOTE = "Runner Toolkit may earn a commission from store links. It never changes your price or how we rank shoes.";
 
+export default function BuyLinks({ id, name, brand, from, compact }: Props) {
   if (compact) {
     return (
       <div className="buy-links-compact">
-        {links.slice(0, 2).map((link) => (
-          <a
-            key={link.retailer}
-            className="btn btn-xs btn-secondary"
-            href={link.url}
-            target="_blank"
-            rel={direct.includes(link) ? "noopener noreferrer" : "sponsored noopener noreferrer"}
-            onClick={() => trackClick(link.retailer)}
-          >
-            {direct.includes(link) ? link.label : `Search ${link.label}`}
-          </a>
+        {topShopLinks({ id, name, brand }, compact).map((link) => (
+          <ShopLink key={link.url} link={link} shoe={name} brand={brand} from={from} className="btn btn-xs btn-secondary">
+            {link.exact ? link.label : `Search ${link.label}`}
+          </ShopLink>
         ))}
       </div>
     );
   }
 
+  const { exact, search } = shopLinks({ id, name, brand });
   return (
     <div className="stack">
-      <strong>Shop this shoe</strong>
+      <strong>{exact.length ? "Check sizes and today's price" : "Search for this shoe"}</strong>
+      {(["all", "men", "women"] as const).map((size) => {
+        const row = exact.filter((link) => link.size === size);
+        if (!row.length) return null;
+        const label = { all: "", men: "Men's", women: "Women's" }[size];
+        return (
+          <div key={size} className="shop-row">
+            {label ? <span>{label}</span> : null}
+            {row.map((link) => (
+              <ShopLink key={link.url} link={link} shoe={name} brand={brand} from={from} className={`btn ${link === exact[0] ? "btn-primary" : "btn-secondary"}`}>
+                {label ? <span className="sr-only">{label} at </span> : null}
+                {link.store}
+              </ShopLink>
+            ))}
+          </div>
+        );
+      })}
+      {exact.length ? <span className="brand-sub">Or search another store:</span> : null}
       <div className="tag-grid">
-        {links.map((link) => (
-          <a
-            key={link.retailer}
-            className="btn btn-secondary"
-            href={link.url}
-            target="_blank"
-            rel={direct.includes(link) ? "noopener noreferrer" : "sponsored noopener noreferrer"}
-            onClick={() => trackClick(link.retailer)}
-          >
-            {direct.includes(link) ? `Check sizes at ${link.label}` : `Search ${link.label}`}
-          </a>
+        {search.map((link) => (
+          <ShopLink key={link.url} link={link} shoe={name} brand={brand} from={from} className={`btn btn-secondary${exact.length ? " btn-xs" : ""}`}>
+            {link.label}
+          </ShopLink>
         ))}
       </div>
-      <p className="brand-sub">
-        Runner Toolkit may earn a commission when you buy through these links.
-        It never affects the price you pay or which shoes we recommend.
-      </p>
+      <p className="brand-sub">{COMMISSION_NOTE}</p>
     </div>
   );
 }

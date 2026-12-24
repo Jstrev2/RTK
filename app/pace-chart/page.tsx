@@ -34,8 +34,8 @@ export default function PaceChartPage() {
       </section>
 
       <section className="container">
-        <div className="table-wrap">
-          <table className={`results-table ${s.table}`}>
+        <div className={`table-wrap ${s.wrap}`}>
+          <table className={`results-table ${s.table} ${s.fit}`}>
             <caption className="sr-only">Race finish times by pace per mile</caption>
             <thead>
               <tr>
@@ -67,15 +67,17 @@ export default function PaceChartPage() {
 
       <section className="section container prose-block">
         <h2>Choose a target</h2>
-        <p>Check <Link href="/pace-chart/average-half-marathon-time">average half marathon times by age</Link> or
-          use the <Link href="/pace-chart/boston-qualifying-times">Boston Marathon qualifying calculator</Link> to
+        <p>See average times by age for the <Link href="/pace-chart/average-5k-time">5K</Link>,{" "}
+          <Link href="/pace-chart/average-half-marathon-time">half marathon</Link> and{" "}
+          <Link href="/pace-chart/average-marathon-time">marathon</Link>, or use the <Link href="/pace-chart/boston-qualifying-times">Boston Marathon qualifying calculator</Link> to
           turn a standard into an exact pace band.</p>
         <h2>How to use it</h2>
         <p>
           Find your pace in the first column and read across for the finish time at each distance. Each finish
           assumes you hold that pace the whole way, which few runners manage for a marathon on their first try. To
-          guess a marathon from a shorter race, the <Link href="/tools/pace-calculator">pace calculator</Link> adds
-          the slowdown that comes with a longer distance.
+          guess a marathon from a shorter race, use the{" "}
+          <Link href="/tools/race-time-predictor">race time predictor</Link>. For easy days, the{" "}
+          <Link href="/tools/zone-2-calculator">zone 2 calculator</Link> gives a pace and a heart rate.
         </p>
         <p>
           Each race has its own chart with every finish time and the splits to check on the way:{" "}

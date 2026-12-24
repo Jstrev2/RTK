@@ -76,6 +76,7 @@
 
 .shoe-grid-count {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: 14px;
   margin: 6px 0 14px;
@@ -84,6 +85,35 @@
 
 .shoe-grid-count .clock {
   font-size: 1.25rem;
+}
+
+.shoe-grid-note,
+.finder-results > .form-message {
+  margin: 0 0 14px;
+}
+
+.shoe-grid-more {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.shoe-names h2 {
+  margin: 18px 0 4px;
+  font-size: 1.05rem;
+}
+
+.shoe-names ul {
+  margin: 0;
+  padding: 0;
+  columns: 240px;
+  list-style: none;
+}
+
+.shoe-names a {
+  display: inline-block;
+  padding: 4px 0;
 }
 
 @media (max-width: 720px) {
@@ -241,6 +271,8 @@
 .finder-results {
   min-width: 0;
   margin-top: 30px;
+  /* The page scrolls here; keep the heading clear of the sticky header. */
+  scroll-margin-top: 90px;
 }
 
 .finder-results .bib-grid {
@@ -385,7 +417,11 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  margin: 18px 0 8px;
+  margin: 0 0 16px;
+}
+
+.save-note:empty {
+  display: none;
 }
 
 .shoe-detail-price .clock {
@@ -529,6 +565,12 @@
     grid-template-columns: 1fr;
     gap: 18px;
   }
+
+  /* Name, price and the store button fit on a phone's first screen. */
+  .shoe-detail-photo {
+    width: 100%;
+    max-height: 220px;
+  }
 }
 
 /* ---------- Collections ---------- */
@@ -614,6 +656,126 @@
   }
 }
 
+/* A newer version of this shoe is out: shoe and comparison pages. */
+.version-note {
+  max-width: 62ch;
+  margin: 14px 0 0;
+  padding: 2px 0 2px 14px;
+  border-left: 4px solid var(--volt);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.shoe-detail-head .version-note {
+  margin: 0 0 14px;
+}
+
+/* The answer at the top of a comparison, like the one in guides. */
+.short-answer {
+  margin: 10px 0 26px;
+  padding: 20px 22px;
+  border: 2px solid var(--asphalt);
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  box-shadow: 6px 6px 0 var(--volt);
+}
+
+.short-answer .eyebrow {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--asphalt);
+  color: var(--volt);
+}
+
+.short-answer p {
+  max-width: 68ch;
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+  line-height: 1.45;
+}
+
+.short-answer > small {
+  display: block;
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.short-answer-shop {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 2px dashed var(--line-strong);
+}
+
+.short-answer-shop .buy-links-compact,
+.collection-item .buy-links-compact {
+  margin-top: 8px;
+}
+
+:is(.short-answer-shop, .collection-item) .buy-links-compact {
+  flex-flow: row wrap;
+}
+
+:is(.short-answer-shop, .collection-item) .btn-xs {
+  min-height: 40px;
+  padding-inline: 11px;
+  font-size: 0.8rem;
+}
+
+/* A card with its store buttons under it. */
+.bib-grid .collection-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.bib-grid .collection-item .bib {
+  flex: 1;
+}
+
+/* Every price we print is a list price, and says so. */
+.bib-price small,
+.clock small {
+  margin-left: 6px;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* What a new version changed, each line with its source. */
+.change-list {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.change-list li {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 12px;
+  line-height: 1.45;
+}
+
+.change-list a {
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+.vs-table td small {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 /* ---------- Comparisons ---------- */
 
 .versus {
@@ -640,6 +802,14 @@
 
 .versus .bib {
   height: 100%;
+}
+
+/* The table is what people came for: keep the photos from filling the screen. */
+@media (min-width: 721px) {
+  .versus .bib-photo {
+    aspect-ratio: auto;
+    height: 230px;
+  }
 }
 
 .vs-table {
@@ -700,6 +870,19 @@
 }
 
 @media (max-width: 720px) {
+  .short-answer {
+    padding: 16px;
+    box-shadow: 5px 5px 0 var(--volt);
+  }
+
+  .short-answer p {
+    font-size: 1.04rem;
+  }
+
+  .short-answer-shop {
+    grid-template-columns: 1fr;
+  }
+
   .versus {
     grid-template-columns: 1fr 1fr;
   }
@@ -726,12 +909,6 @@
   .vs-table td {
     padding: 9px 10px;
   }
-}
-
-.fineprint-inline {
-  margin: 18px 0 0;
-  color: var(--muted);
-  font-size: 0.86rem;
 }
 
 .shoe-detail-crumbs span {
@@ -788,4 +965,23 @@
   padding-block: 6px;
   white-space: normal;
   line-height: 1.2;
+}
+
+/* Store buttons on a shoe page: one row for men's sizes, one for women's. */
+.shop-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.shop-row > span {
+  width: 72px;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .shop-row > span {
+    width: 100%;
+  }
 }

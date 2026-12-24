@@ -5,16 +5,18 @@ import { pageMetadata } from "@/lib/seo";
 import { DEFAULT_KEY, getFuelProducts, parseFinishSlug } from "@/lib/content/fuel";
 import {
   RACE_DEFS,
-  clock,
+  carbTargetFor,
   findRaceDef,
   finishLabel,
   finishSlug,
   paceLabel,
+  pickCount,
   picksFor,
   planFuel,
   planTimesFor,
+  rateText,
+  scheduleText,
   unitFor,
-  type FuelPlan,
   type RaceDef
 } from "@/lib/fueling";
 import { Crumbs, FuelJsonLd } from "../../../_ui/fuel-ui";
@@ -41,13 +43,6 @@ const resolve = (raceSlug: string, finish: string) => {
 
 const raceName = (race: RaceDef) => (race.slug === "half-marathon" ? "Half marathon" : race.label.charAt(0).toUpperCase() + race.label.slice(1));
 
-const summary = (plan: FuelPlan) => {
-  const n = plan.servings.length;
-  if (plan.need === "none" || !n) return "No fuel needed: you're done before you'd use it.";
-  if (plan.need === "optional") return `One ${unitFor(plan.product.type)} at ${clock(plan.servings[0].at)} if you want it. It's optional.`;
-  return `${n} ${unitFor(plan.product.type, n)}, one every ${plan.every} minutes from ${clock(plan.servings[0].at)}.`;
-};
-
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { race: raceSlug, finish } = await params;
   const found = resolve(raceSlug, finish);
@@ -55,7 +50,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { race, minutes } = found;
   const products = await getFuelProducts();
   const [pick] = picksFor({ minutes, miles: race.miles, products, defaultKey: DEFAULT_KEY });
-  const n = pick?.plan.servings.length ?? 0;
+  const n = pick?.plan.used ?? 0;
   const time = finishLabel(minutes);
   return pageMetadata({
     title: n
@@ -66,8 +61,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
         ? `A ${time} ${race.label} needs one gel at most, and it's optional. See when a gel starts to help.`
         : `A ${time} ${race.label} takes 1 gel. See the timeline and what to carry.`
       : n
-      ? `A ${time} ${race.label} takes ${n} gels, one every ${pick.plan.every} minutes, about ${pick.plan.carbsPerHour}g carbs an hour. See the timeline and the best products to carry.`
-      : `A ${time} ${race.label} needs no fuel. Here's why, and when a gel starts to help.`,
+      ? `A ${time} ${race.label} takes ${n} gels, one every ${pick.plan.every} minutes, about ${pick.plan.carbsPerHour}g carbs an hour. See the timeline and what to carry.`
+      : `A ${time} ${race.label} needs no fuel. See when a gel starts to help.`,
     path: `/fuel/plan/${race.slug}/${finish}`
   });
 }
@@ -83,6 +78,9 @@ export default async function PlanPage({ params }: Params) {
   if (!fallback) notFound();
   const plan = picks[0]?.plan ?? planFuel({ minutes, miles: race.miles, product: fallback });
   const time = finishLabel(minutes);
+  const paceEases = plan.target < carbTargetFor(minutes);
+  const latePick = picks.find((pick) => pick.id === "caffeine");
+  const lateCount = latePick?.plan.packs.find(({ product }) => product === latePick.plan.late)?.count ?? 0;
 
   const crumbs = [
     { name: "Home", path: "/" },
@@ -103,7 +101,7 @@ export default async function PlanPage({ params }: Params) {
             {raceName(race)} in <span className={s.hClock}>{time}</span>
           </h1>
           <p className="page-hero-sub">
-            {summary(plan)} <span className={s.pace}>{paceLabel(minutes, race.miles)}</span>
+            {scheduleText(plan)} <span className={s.pace}>{paceLabel(minutes, race.miles)}</span>
           </p>
         </div>
       </section>
@@ -136,18 +134,13 @@ export default async function PlanPage({ params }: Params) {
           </div>
           <div className={s.picks}>
             {picks.map((pick) => {
-              const count = pick.plan.servings.length;
               const shown = pick.plan.late ?? pick.plan.product;
               return (
                 <ProductBib
                   key={pick.id}
                   product={shown}
                   badge={pick.label}
-                  countLine={
-                    pick.id === "caffeine"
-                      ? `Last ${pick.plan.servings.filter((sv) => sv.product.caffeineMg > 0).length} of ${count}`
-                      : `${count} ${unitFor(pick.plan.product.type, count)}`
-                  }
+                  countLine={pickCount(pick)}
                 />
               );
             })}
@@ -180,13 +173,25 @@ export default async function PlanPage({ params }: Params) {
         </div>
         <details className="fineprint">
           <summary>How this plan is worked out</summary>
-          <p>
-            Target: {plan.target}g of carbs an hour for a {time} finish. The base numbers follow ACSM and IOC guidance: none
-            under an hour, 30 to 60g an hour up to 2:30, up to 90g beyond for a trained gut. Capping walk-run pace at 45g is
-            our own rule. The first serving comes no earlier than 20 minutes in, then a steady rhythm, with nothing in the
-            last 15 minutes. Miles assume an even {paceLabel(minutes, race.miles)} pace. The caffeine pick swaps the last
-            servings for a caffeinated one, up to about 200mg in all. Label numbers come from each brand&apos;s page. Practise it on long runs first.
-          </p>
+          {plan.need === "none" ? (
+            <p>
+              ACSM and IOC guidance: no carbs needed in races under about 45 minutes, and a small amount is optional from 45
+              to 75. We start suggesting a gel at an hour. A {time} {race.label} is {paceLabel(minutes, race.miles)}.
+            </p>
+          ) : (
+            <>
+              <p>
+                {rateText(plan)} The aim follows ACSM and IOC guidance: a small amount at around an hour, 30 to 60g an hour
+                up to 2:30, and up to 90g beyond that for a trained gut.
+                {paceEases ? " Slower than 12:00 a mile we ease the aim down, to 45g an hour at 15:00, because easier running burns fewer carbs. The slope is our own." : ""}
+              </p>
+              <p>
+                Miles assume an even {paceLabel(minutes, race.miles)} pace.
+                {latePick ? ` The caffeine pick swaps the last ${lateCount === 1 ? unitFor(plan.product.type) : `${lateCount} ${unitFor(plan.product.type, lateCount)}`} for a caffeinated one, ${latePick.plan.totalCaffeine}mg of caffeine in all.` : ""}{" "}
+                Label numbers come from each brand&apos;s page. Practise it on long runs first.
+              </p>
+            </>
+          )}
         </details>
       </section>
     </>

@@ -54,7 +54,9 @@ policies); the API gates on `ADMIN_EMAILS` (defaults to the site owner).
 Order of attack:
 1. **Amazon Associates** — self-serve, approves fast, unlocks every Amazon
    link. Watch the 3-sales-in-180-days requirement.
-2. **Running Warehouse (AvantLink)** — best rates, most catalog overlap.
+2. **Rakuten publisher account**, for Zappos and Fleet Feet (a directory lists
+   both there; confirm on their own pages). Running Warehouse has paused new
+   applications (checked Dec 23, 2026).
 3. **The Feed** — fuel-specific, pairs with the Fuel Planner.
 4. Fleet Feet / Dick's / REI / Holabird as capacity allows.
 

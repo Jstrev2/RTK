@@ -1,0 +1,40 @@
+.group {
+  margin-bottom: 40px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tool {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  padding: 18px 20px;
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-bib);
+  color: var(--asphalt);
+  text-decoration: none;
+}
+
+.tool:hover {
+  box-shadow: 5px 5px 0 var(--volt);
+}
+
+.tool strong {
+  font-stretch: 112%;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.tool span {
+  color: var(--ink-2);
+  line-height: 1.4;
+}

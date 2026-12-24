@@ -30,6 +30,12 @@ export type LibSong = {
   p: number;
   /** length in seconds */
   len?: number;
+  /** Deezer's explicit mark: 1 marked, 0 checked and not marked, missing = not checked (data/music-deezer.json) */
+  x?: 0 | 1;
+  /** On our list of running songs (data/music-anthems.json) */
+  h?: 1;
+  /** Our beat reader wasn't sure of this BPM: shown as "About", and kept down the lists */
+  q?: 1;
 };
 
 export const ENERGY_WORDS = ["Low", "Medium", "High", "Extreme"] as const;
@@ -41,7 +47,11 @@ export const ENERGY_WORDS = ["Low", "Medium", "High", "Extreme"] as const;
  */
 const GENRE_CODES = ["pop", "hip-hop", "rock", "electronic", "r-and-b", "latin", "country", "metal", "punk", "soul", "folk", "reggae", "christian", "jazz", "blues", "world", "funk", "classical", "new-age"];
 
-export type PackedSong = [string, string, string, number, number, number[], string | null, string | null, number | null, number, number];
+export type PackedSong = [string, string, string, number, number, number[], string | null, string | null, number | null, number, number, number?];
+const EXPLICIT = 1;
+const CLEAN = 2;
+const RUNNING = 4;
+const UNSURE = 8;
 
 export const packSong = (s: LibSong): PackedSong => [
   s.id,
@@ -54,7 +64,8 @@ export const packSong = (s: LibSong): PackedSong => [
   s.s,
   s.d,
   s.p,
-  s.len ?? 0
+  s.len ?? 0,
+  (s.x === 1 ? EXPLICIT : s.x === 0 ? CLEAN : 0) | (s.h ? RUNNING : 0) | (s.q ? UNSURE : 0)
 ];
 
 export const unpackSong = (r: PackedSong): LibSong => ({
@@ -68,15 +79,21 @@ export const unpackSong = (r: PackedSong): LibSong => ({
   s: r[7],
   d: r[8],
   p: r[9],
-  ...(r[10] ? { len: r[10] } : {})
+  ...(r[10] ? { len: r[10] } : {}),
+  ...((r[11] ?? 0) & EXPLICIT ? { x: 1 as const } : (r[11] ?? 0) & CLEAN ? { x: 0 as const } : {}),
+  ...((r[11] ?? 0) & RUNNING ? { h: 1 as const } : {}),
+  ...((r[11] ?? 0) & UNSURE ? { q: 1 as const } : {})
 });
 
 /** The finder and the hub search both load the library from here. */
-export const LIBRARY_URL = "/api/music/library?v=2";
+export const LIBRARY_URL = "/api/music/library?v=3";
 
 export const fetchLibrary = async (): Promise<LibSong[]> => {
-  const data = (await (await fetch(LIBRARY_URL)).json()) as { rows?: PackedSong[] };
-  return (data.rows ?? []).map(unpackSong);
+  const response = await fetch(LIBRARY_URL);
+  const rows = response.ok ? ((await response.json()) as { rows?: PackedSong[] }).rows : undefined;
+  // An empty library is a failed read, not a site without songs.
+  if (!rows?.length) throw new Error("The song library didn't load");
+  return rows.map(unpackSong);
 };
 
 export const GENRES: { slug: string; label: string }[] = [
@@ -129,6 +146,8 @@ export const spotifyLink = (song: Pick<LibSong, "s" | "t" | "a">) =>
 export const CADENCE_MIN = 140;
 export const CADENCE_MAX = 200;
 
+export const clampSteps = (steps: number) => Math.max(CADENCE_MIN, Math.min(CADENCE_MAX, steps));
+
 /** The step rate a song lines up with: on the beat, or two steps a beat. */
 export const stepsFor = (bpm: number): { steps: number; half: boolean } | null => {
   if (bpm >= CADENCE_MIN && bpm <= CADENCE_MAX) return { steps: bpm, half: false };
@@ -179,21 +198,13 @@ export const stepsFromTaps = (times: number[]) => {
   return steps >= 120 && steps <= 220 ? steps : null;
 };
 
-export const paceForCadence = (steps: number) => {
-  const kmh = (steps - 140) / 2.3;
-  if (kmh <= 0) return null;
-  const mile = (3600 * KM_PER_MILE) / kmh;
-  const km = 3600 / kmh;
-  return { mile: clock(mile), km: clock(km) };
-};
-
 export const clock = (seconds: number) => {
   const rounded = Math.round(seconds / 5) * 5;
   return `${Math.floor(rounded / 60)}:${String(rounded % 60).padStart(2, "0")}`;
 };
 
 export const parsePace = (value: string) => {
-  const match = value.trim().match(/^(\d{1,2})(?::(\d{1,2}))?$/);
+  const match = value.trim().match(/^(\d{1,2})(?::([0-5]\d))?$/);
   if (!match) return null;
   const seconds = Number(match[1]) * 60 + Number(match[2] ?? 0);
   return seconds >= 150 && seconds <= 1200 ? seconds : null;
@@ -245,26 +256,109 @@ export const runnable = (song: LibSong) => {
   return Boolean(match && (!match.half || song.e >= 1));
 };
 
+/*
+ * Christmas songs chart every December, so the charts count them among the
+ * most played songs of all. They stay searchable and on their artists' pages
+ * all year, and join the browse pages and playlists from November 20 to the
+ * end of December. Halloween songs do the same in the second half of October.
+ * Titles that don't name the season are listed whole.
+ */
+const CHRISTMAS =
+  /\b(christmas(time)?|xmas|santa (claus|baby|tell me)|santa'?s coming|santa, can|(oh|hey|skinny) santa|kissing santa|jingle|sleigh|mistletoe|reindeer|rudolph|navidad|holly jolly|let it snow|winter wonderland|silent night|deck the halls?|o holy night|happy holidays|holiday season|for the holidays|snowman|little drummer boy|silver bells|ring out the bells|bach's bells|yule(tide)?|grinch|carol(l)?ing|god rest ye|first no[eë]l|a winter's tale|cold december night|snow in california|most wonderful time of the year|baby,? it'?s cold outside|fairytale of new york|saint nick|come all ye faithful|candy cane|wenceslas|mary's boy child|tannenbaum|marshmallow world|man with the bag|angels we have heard|child is born|do you hear what i hear|the manger)\b/i;
+const CHRISTMAS_TITLES = new Set([
+  "underneath the tree|kelly clarkson",
+  "one more sleep|leona lewis",
+  "stay another day|east 17",
+  "2000 miles|pretenders",
+  "walking in the air|aled jones",
+  "linus and lucy|vince guaraldi trio",
+  "i'll be home|meghan trainor",
+  "my kind of present|meghan trainor",
+  "december|ariana grande",
+  "true love|ariana grande",
+  "winter things|ariana grande",
+  "warm in december|samara joy",
+  "wintering|the 1975",
+  "old toy trains|susan aglukark",
+  "this one's for the children|new kids on the block"
+]);
+const HALLOWEEN = /\b(this is halloween|monster mash)\b/i;
+
+type Titled = { t: string; a?: string };
+const bareTitle = (song: Titled) => `${song.t.replace(/\s*[([].*$/, "")}|${song.a ?? ""}`.toLowerCase();
+const isChristmas = (song: Titled) => CHRISTMAS.test(song.t) || CHRISTMAS_TITLES.has(bareTitle(song));
+export const isHoliday = (song: Titled) => isChristmas(song) || HALLOWEEN.test(song.t);
+export const inSeason = (song: Titled, now = new Date()) => {
+  const day = (now.getMonth() + 1) * 100 + now.getDate();
+  if (HALLOWEEN.test(song.t)) return day >= 1015 && day <= 1031;
+  return day >= 1120 || !isChristmas(song);
+};
+
 /**
  * Off the beat but worth a place: popular, lively songs whose tempo lands on
  * no running stride (most pop sits at 115-135 BPM). Exercise studies find
  * people pick music around 120-140 BPM to work out to when they aren't
  * matching steps to it, and it still lifts the effort.
+ * "Big" means on the US or UK charts (reach.ts keeps every other song below CHART_FLOOR).
  */
-/*
- * Christmas songs chart every December, so the charts count them among the
- * most played songs of all. They stay searchable and on their artists' pages
- * all year, and join the browse pages and playlists from November 20 to the
- * end of December.
- */
-const HOLIDAY =
-  /\b(christmas(time)?|xmas|santa (claus|baby|tell me)|santa'?s coming|santa, can|(oh|hey|skinny) santa|kissing santa|jingle|sleigh|mistletoe|reindeer|rudolph|navidad|holly jolly|let it snow|winter wonderland|silent night|deck the halls?|o holy night|happy holidays|holiday season|for the holidays|snowman|little drummer boy|silver bells|ring out the bells|bach's bells|yule(tide)?|mr\.? grinch|carol(l)?ing|god rest ye|first no[eë]l|a winter's tale|cold december night|snow in california)\b/i;
-export const isHoliday = (song: { t: string }) => HOLIDAY.test(song.t);
-export const holidaySeason = (now = new Date()) => now.getMonth() === 11 || (now.getMonth() === 10 && now.getDate() >= 20);
-export const inSeason = (song: { t: string }) => !isHoliday(song) || holidaySeason();
-
-// "Big" means on the US or UK charts (lib/music/reach.ts keeps every other song below CHART_FLOOR).
 export const offBeatPick = (song: LibSong) => !stepsFor(song.b) && song.e >= 2 && song.p >= CHART_FLOOR;
+
+/* ---------- How well a song runs ---------- */
+
+/** Live, stripped-down and remixed recordings: fine songs, rarely the one people mean. */
+const ALTERNATE = /[([-].*\b(live|unplugged|acoustic|stripped|remix|mix|sessions?|demo|intro|interlude|skit|outro)\b/i;
+const UNSUITABLE = /\b(white noise|baby sleep|lullaby|skit|rape)\b/i;
+
+/**
+ * One number for "would a runner be glad of this song", used in place of raw
+ * popularity on every music page and in the Music Finder. Popularity alone
+ * can't order the top: hundreds of songs share the highest score, so lists ran
+ * A to Z and opened with ballads. Lively songs, songs people already run to
+ * and songs with a beat for every step go up; quiet ones, alternate versions,
+ * very short or long tracks, seasonal songs and BPMs we aren't sure of go
+ * down (checked against Spotify, an unsure BPM is wrong about one time in
+ * five; the rest, one in thirteen).
+ * `wanted` is the energy one spot in a mix asks for; without it, more is better.
+ */
+export const runScore = (song: LibSong, wanted?: EnergyLevel) => {
+  let score = (song.p / 100) * 4;
+  score += wanted === undefined ? [-4, 0, 2, 2][song.e] : -Math.abs(song.e - wanted) * 2.2;
+  if (stepsFor(song.b)?.half === false) score += 1;
+  if (song.h) score += 3;
+  if (ALTERNATE.test(song.t)) score -= 2;
+  if (song.len && (song.len < 105 || song.len > 480)) score -= 3;
+  if (isHoliday(song)) score -= 3;
+  if (song.q) score -= 4;
+  if (UNSUITABLE.test(song.t)) score -= 8;
+  return score;
+};
+
+/**
+ * Best to run to first. Ties keep the library's own order (popularity, then plays: library.ts).
+ * With a target stride, songs more than two steps off it lose a little for every step.
+ */
+export const byRun = (songs: LibSong[], target?: number) =>
+  songs
+    .map((song) => ({ song, score: runScore(song) - (target ? Math.max(0, (fitOf(song, target)?.off ?? 20) - 2) * 0.6 : 0) }))
+    .sort((a, b) => b.score - a.score)
+    .map((x) => x.song);
+
+/** One song an artist, and no song twice, in the first `lead` places. Everything else keeps its order. */
+export const mixArtists = (songs: LibSong[], lead = 12) => {
+  const seen = new Set<string>();
+  const first: LibSong[] = [];
+  const rest: LibSong[] = [];
+  for (const song of songs) {
+    const artist = leadArtist(song);
+    if (first.length < lead && !seen.has(artist)) {
+      seen.add(artist);
+      first.push(song);
+    } else rest.push(song);
+  }
+  return [...first, ...rest];
+};
+/** "Calvin Harris & Dua Lipa" and "Calvin Harris" are one artist here. */
+const leadArtist = (song: LibSong) => song.a.toLowerCase().split(/,| & | feat\.? | x /)[0].trim();
 
 /** Two or three words on why a song suits its spot. */
 export const whyItFits = (song: LibSong, slot: Slot) => {
@@ -287,24 +381,20 @@ const hash = (text: string, seed: number) => {
   return ((h >>> 0) % 1000) / 1000;
 };
 
-export const scoreSong = (song: LibSong, slot: Slot, options: { window: number; seed: number; genres: string[]; offBeat?: boolean }) => {
-  if (!inSeason(song)) return null;
+/** How far seeded luck can move a song. Mix 1 has none: everyone's first mix is the best one we can build. */
+const LUCK = 6.5;
+const luck = (song: LibSong, seed: number) => (seed > 1 ? hash(song.id, seed) * LUCK : 0);
+
+type ScoreOptions = { window: number; seed: number; genres: string[]; offBeat?: boolean; clean?: boolean };
+
+/** How well a song suits one spot, or null when it can't go there. */
+export const scoreSong = (song: LibSong, slot: Slot, options: ScoreOptions) => {
   const fit = fitOf(song, slot.steps);
-  if (options.offBeat && !fit && offBeatPick(song)) {
-    // Scored like a song five steps off: in the mix, never ahead of a close fit.
-    let score = 10 - 6 - Math.abs(song.e - slot.energy) * 2.2 + (song.p / 100) * 4;
-    if (options.genres.length && song.g.some((g) => options.genres.includes(g))) score += 3;
-    return score + hash(song.id, options.seed) * 2.5;
-  }
-  if (!fit || fit.off > options.window) return null;
-  if (fit.half && song.e === 0) return null;
-  let score = 10 - fit.off * 1.2;
-  score -= Math.abs(song.e - slot.energy) * 2.2;
-  score += (song.p / 100) * 4;
-  if (!fit.half) score += 0.6;
-  if (options.genres.length && song.g.some((g) => options.genres.includes(g))) score += 3;
-  score += hash(song.id, options.seed) * 2.5;
-  return score;
+  if (fit ? fit.off > options.window || (fit.half && song.e === 0) : !options.offBeat || !offBeatPick(song)) return null;
+  if ((options.clean && song.x !== 0) || !inSeason(song)) return null;
+  const genre = options.genres.length && song.g.some((g) => options.genres.includes(g)) ? 3 : 0;
+  // Off the beat (when asked for) counts like a song five steps off: never ahead of a close fit.
+  return 10 - (fit ? fit.off : 5) * 1.2 + runScore(song, slot.energy) + genre + luck(song, options.seed);
 };
 
 export type PlaylistRequest = {
@@ -314,9 +404,12 @@ export type PlaylistRequest = {
   genres: string[];
   runType: RunType;
   seed: number;
-  exclude?: Set<string>;
+  /** Songs from the last few mixes, left out while anything else fits. */
+  recent?: Set<string>;
   /** Mix in popular songs off the beat (at most a third of the main set and finish). */
   offBeat?: boolean;
+  /** Only songs Deezer has checked and doesn't mark explicit. */
+  clean?: boolean;
 };
 
 export type PlaylistTrack = { song: LibSong; slot: Slot; why: string };
@@ -328,96 +421,145 @@ const PHASE_NAMES: Record<Slot["phase"], { label: string; note: string }> = {
   finish: { label: "Finish", note: "Same stride, the loudest songs saved for last." }
 };
 
+/** Said on a song without the genre tag asked for, once those run out. Our tags miss some, so it never says "not punk". */
+export const OTHER_GENRE = "Fills the run";
+/** What to reach for first when a small genre runs out. */
+const NEXT_GENRE: Record<string, string[]> = {
+  punk: ["rock"],
+  metal: ["rock"],
+  blues: ["rock", "soul"],
+  jazz: ["soul"],
+  soul: ["r-and-b"],
+  folk: ["country"],
+  world: ["latin"]
+};
+
+export const lengthOf = (song: LibSong) => song.len ?? 215;
+
 /**
- * Build the playlist: warm-up (about a fifth), main set, finish (about a
- * sixth). Songs must line up with the slot's step rate (on the beat or
- * half-time); the window widens only if the library runs short. At most two
- * songs per artist.
+ * Build the playlist: warm-up (about a fifth of the time), main set, finish
+ * (about a sixth), filled to the minutes asked for with real song lengths.
+ * Songs must line up with the slot's step rate (on the beat or half-time); the
+ * window widens only if the library runs short. A picked genre goes first and
+ * other songs only fill what it can't. At most two songs per artist.
  */
 export const buildPlaylist = (library: LibSong[], request: PlaylistRequest): PlaylistPhase[] => {
-  const averageSeconds = 215;
-  const total = Math.max(4, Math.min(60, Math.round((request.minutes * 60) / averageSeconds)));
-  const warmCount = request.minutes >= 20 ? Math.max(2, Math.round(total / 5)) : 0;
-  const finishCount = Math.max(1, Math.round(total / 6));
-  const mainCount = Math.max(1, total - warmCount - finishCount);
+  const total = request.minutes * 60;
+  const finishTime = total / 6;
+  const warmTime = request.minutes >= 20 ? total / 5 : 0;
   const up = (e: number) => Math.min(3, e + 1) as EnergyLevel;
   const down = (e: number) => Math.max(0, e - 1) as EnergyLevel;
-  const mainEnergy = request.energy;
-  const plan: { phase: Slot["phase"]; count: number; slot: Slot }[] = [
-    { phase: "warm", count: warmCount, slot: { phase: "warm", steps: request.steps - 4, energy: down(mainEnergy) } },
-    { phase: "main", count: mainCount, slot: { phase: "main", steps: request.steps, energy: mainEnergy } },
-    { phase: "finish", count: finishCount, slot: { phase: "finish", steps: request.steps + (request.runType === "easy" ? 0 : 2), energy: up(mainEnergy) } }
-  ];
+  const { energy, genres, seed, recent, clean } = request;
+  const slots: Record<Slot["phase"], Slot> = {
+    warm: { phase: "warm", steps: clampSteps(request.steps - 4), energy: down(energy) },
+    main: { phase: "main", steps: clampSteps(request.steps), energy },
+    finish: { phase: "finish", steps: clampSteps(request.steps + (request.runType === "easy" ? 0 : 2)), energy: up(energy) }
+  };
 
-  const used = new Set<string>(request.exclude ?? []);
+  const nearby = genres.flatMap((g) => NEXT_GENRE[g] ?? []);
+  const inGenre = (song: LibSong) => !genres.length || song.g.some((g) => genres.includes(g));
+  const used = new Set<string>();
   const perArtist = new Map<string, number>();
-  const genrePool = request.genres.length ? library.filter((s) => s.g.some((g) => request.genres.includes(g))) : library;
-  const pool = genrePool.length >= total * 3 ? genrePool : library;
+  // One release of a song is enough: "Titanium" and "Titanium (Remix)" are the same pick.
+  const pick = (song: LibSong) => `${leadArtist(song)}|${song.t.replace(/\s*([([]| - ).*$/, "").toLowerCase()}`;
+  const free = (song: LibSong) => !used.has(song.id) && !used.has(pick(song)) && (perArtist.get(leadArtist(song)) ?? 0) < 2;
 
-  return plan
-    .filter((p) => p.count > 0)
-    .map((p) => {
-      const tracks: PlaylistTrack[] = [];
-      const take = (song: LibSong) => {
-        const artist = song.a.toLowerCase();
-        if ((perArtist.get(artist) ?? 0) >= 2 || used.has(song.id)) return false;
-        used.add(song.id);
-        perArtist.set(artist, (perArtist.get(artist) ?? 0) + 1);
-        tracks.push({ song, slot: p.slot, why: whyItFits(song, p.slot) });
-        return true;
-      };
-      // Off-beat picks (when asked for) get a third of the main set and finish, never the warm-up:
-      // they score below any close fit, so they have to be given their places.
-      const offBeatCount = request.offBeat && p.phase !== "warm" ? Math.max(1, Math.floor(p.count / 3)) : 0;
-      const onBeatCount = p.count - offBeatCount;
-      for (const window of [3, 5, 8]) {
-        if (tracks.length >= onBeatCount) break;
-        const ranked = pool
-          .map((song) => ({ song, score: used.has(song.id) ? null : scoreSong(song, p.slot, { window, seed: request.seed, genres: request.genres }) }))
-          .filter((x): x is { song: LibSong; score: number } => x.score !== null)
-          .sort((a, b) => b.score - a.score);
-        for (const { song } of ranked) {
-          if (tracks.length >= onBeatCount) break;
-          take(song);
-        }
+  /** Good enough to be chosen for its length: a song we'd pick anyway, and not one from the last few mixes. */
+  const fine = (song: LibSong, slot: Slot) => !recent?.has(song.id) && runScore(song, slot.energy) >= 0;
+
+  /** Songs for one spot, best first. */
+  const ranked = (slot: Slot, only: (song: LibSong) => boolean, window: number, offBeat = false) =>
+    library
+      .flatMap((song) => {
+        if (used.has(song.id) || !only(song) || (offBeat && fitOf(song, slot.steps))) return [];
+        const score = scoreSong(song, slot, { window, seed, genres: nearby, offBeat, clean });
+        return score === null ? [] : [{ song, score: score - (recent?.has(song.id) ? 12 : 0) }];
+      })
+      .sort((a, b) => b.score - a.score)
+      .map((x) => x.song);
+
+  /** Take songs until `seconds` are filled, choosing the last one for its length. Returns the seconds still open. */
+  const fill = (tracks: PlaylistTrack[], songs: LibSong[], slot: Slot, seconds: number) => {
+    let left = seconds;
+    const take = (song: LibSong) => {
+      const artist = leadArtist(song);
+      used.add(song.id).add(pick(song));
+      perArtist.set(artist, (perArtist.get(artist) ?? 0) + 1);
+      tracks.push({ song, slot, why: inGenre(song) ? whyItFits(song, slot) : OTHER_GENRE });
+      left -= lengthOf(song);
+    };
+    for (let i = 0; i < songs.length && left > 45; i += 1) {
+      const song = songs[i];
+      if (!free(song)) continue;
+      if (left > 340) {
+        take(song);
+        continue;
       }
-      if (offBeatCount) {
-        const onBeat = tracks.splice(0);
-        const ranked = pool
-          .filter((song) => !used.has(song.id) && offBeatPick(song))
-          .map((song) => ({ song, score: scoreSong(song, p.slot, { window: 0, seed: request.seed, genres: request.genres, offBeat: true })! }))
-          .sort((a, b) => b.score - a.score);
-        for (const { song } of ranked) {
-          if (tracks.length >= offBeatCount) break;
-          take(song);
-        }
-        const offBeatTracks = tracks.splice(0);
-        // Spread them out: every third song.
-        for (const t of onBeat) {
-          tracks.push(t);
-          if (tracks.length % 3 === 2 && offBeatTracks.length) tracks.push(offBeatTracks.shift()!);
-        }
-        tracks.push(...offBeatTracks);
-      }
-      if (p.phase === "finish") tracks.sort((a, b) => a.song.e - b.song.e);
-      return { id: p.phase, ...PHASE_NAMES[p.phase], steps: p.slot.steps, tracks };
-    });
+      const miss = (s: LibSong) => Math.abs(lengthOf(s) - left);
+      const last = songs.slice(i, i + 60).filter((s) => free(s) && fine(s, slot)).sort((a, b) => miss(a) - miss(b))[0];
+      if (last && miss(last) <= 25) take(last);
+      else if (lengthOf(song) <= left && fine(song, slot)) take(song);
+    }
+    return left;
+  };
+
+  const build = (phase: Slot["phase"], seconds: number) => {
+    const slot = slots[phase];
+    const tracks: PlaylistTrack[] = [];
+    if (seconds <= 0) return tracks;
+    // Off-beat picks (when asked for) get a third of the main set and finish, never the warm-up:
+    // they score below any close fit, so they have to be given their places.
+    const lifts: PlaylistTrack[] = [];
+    if (request.offBeat && phase !== "warm") fill(lifts, ranked(slot, inGenre, 0, true), slot, Math.max(seconds / 3, 200));
+    let left = seconds - lifts.reduce((sum, t) => sum + lengthOf(t.song), 0);
+    for (const [only, window] of [
+      [inGenre, genres.length ? 4 : 3],
+      [() => true, 3],
+      [() => true, 5],
+      [() => true, 8]
+    ] as [(song: LibSong) => boolean, number][]) {
+      if (left <= 45) break;
+      left = fill(tracks, ranked(slot, only, window), slot, left);
+    }
+    // A minute or so left and no song that short: one that runs a little over beats stopping early.
+    if (phase === "main" && left > 45) {
+      const miss = (song: LibSong) => Math.abs(lengthOf(song) - left);
+      const near = ranked(slot, inGenre, 5).concat(ranked(slot, () => true, 5)).filter((s) => free(s) && fine(s, slot)).sort((a, b) => miss(a) - miss(b))[0];
+      if (near && miss(near) < left) fill(tracks, [near], slot, lengthOf(near));
+    }
+    // Spread the off-beat ones out: every third song.
+    for (let i = 2; lifts.length; i += 3) tracks.splice(Math.min(i, tracks.length), 0, lifts.shift()!);
+    if (phase === "finish") tracks.sort((a, b) => a.song.e - b.song.e);
+    return tracks;
+  };
+
+  // The main set is built last, so it can make the whole mix come out at the time asked for.
+  const seconds = (tracks: PlaylistTrack[]) => tracks.reduce((sum, t) => sum + lengthOf(t.song), 0);
+  const finish = build("finish", finishTime);
+  const warm = build("warm", warmTime);
+  const main = build("main", total - seconds(finish) - seconds(warm));
+  return ([["warm", warm], ["main", main], ["finish", finish]] as const)
+    .filter(([, tracks]) => tracks.length)
+    .map(([id, tracks]) => ({ id, ...PHASE_NAMES[id], steps: slots[id].steps, tracks }));
 };
+
+/** How people type it: "dont stop", "acdc", "jay z" and "kesha" find Don't Stop, AC/DC, JAY-Z and Ke$ha. */
+const plain = (text: string) =>
+  text
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f'’‘./]/g, "")
+    .replace(/\$/g, "s")
+    .replace(/(?<=\p{L})!(?=\p{L})/gu, "i")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
 
 /** Search the library by title or artist; best fit to the target first when one is given. */
 export const searchSongs = (library: LibSong[], query: string, target?: number, limit = 30) => {
-  const words = query
-    .toLowerCase()
-    .normalize("NFKD")
-    .replace(/[̀-ͯ]/g, "")
-    .split(/\s+/)
-    .filter(Boolean);
+  const words = plain(query).split(/\s+/).filter(Boolean);
   if (!words.length) return [];
-  const hay = (s: LibSong) =>
-    `${s.t} ${s.a}`
-      .toLowerCase()
-      .normalize("NFKD")
-      .replace(/[̀-ͯ]/g, "");
+  const whole = words.join(" ");
+  const hay = (s: LibSong) => plain(`${s.t} ${s.a}`);
   return library
     .filter((song) => {
       const text = hay(song);
@@ -426,9 +568,11 @@ export const searchSongs = (library: LibSong[], query: string, target?: number, 
     .map((song) => {
       const fit = target ? fitOf(song, target) : null;
       const starts = hay(song).startsWith(words[0]) ? 1 : 0;
+      // Typed in full: an artist brings their own songs, a title brings that song.
+      const theirs = plain(song.a) === whole ? 8 + song.p / 10 : plain(song.t) === whole ? 3 : 0;
       // The song people mean comes first (popularity), then how well it fits the stride.
       const fitScore = target ? (fit && fit.off <= 3 ? 4 : 0) - (fit ? Math.min(fit.off, 20) : 24) / 4 : 0;
-      return { song, rank: song.p / 5 + starts * 2 + fitScore };
+      return { song, rank: song.p / 5 + starts * 2 + theirs + fitScore };
     })
     .sort((a, b) => b.rank - a.rank)
     .slice(0, limit)

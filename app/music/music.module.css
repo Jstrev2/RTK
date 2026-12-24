@@ -13,15 +13,57 @@
 }
 
 .head {
-  padding: 16px 0 28px;
+  padding: 16px 0 22px;
+}
+
+.head :global(.page-hero-sub) {
+  margin-bottom: 18px;
 }
 
 .head h1 {
   margin-bottom: 10px;
 }
 
+/* Under the site's sticky header when a link jumps here. */
 .stride {
-  margin: 0 0 24px;
+  margin: 28px 0;
+  scroll-margin-top: 96px;
+}
+
+.notes {
+  max-width: 720px;
+  margin: 32px 0 0;
+}
+
+.notes p {
+  margin: 0 0 10px;
+}
+
+.paceTable {
+  max-width: 520px;
+  margin: 36px 0;
+}
+
+.paceTable table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.paceTable th,
+.paceTable td {
+  padding: 11px 10px 11px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.paceTable thead th {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.paceTable a {
+  color: var(--lane);
 }
 
 .related {
@@ -53,6 +95,7 @@
 
 .credit a {
   color: var(--lane);
+  text-decoration: underline;
 }
 
 /* Hub */
@@ -175,10 +218,6 @@
   max-width: 760px;
 }
 
-.heroStride {
-  margin-top: 16px;
-}
-
 .heroActions {
   display: flex;
   flex-wrap: wrap;
@@ -191,6 +230,23 @@
 }
 
 @media (max-width: 520px) {
+  .crumbs {
+    padding-top: 14px;
+  }
+
+  .head {
+    padding: 8px 0 14px;
+  }
+
+  .head :global(.page-hero-sub) {
+    margin-bottom: 14px;
+    font-size: 1.05rem;
+  }
+
+  .hero {
+    padding: 18px 0 0;
+  }
+
   .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;

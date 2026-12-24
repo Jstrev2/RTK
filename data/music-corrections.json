@@ -1,0 +1,747 @@
+{
+ "about": "Reviewed fixes to single songs, applied when the library loads (lib/music/library.ts), because the database is not changed by hand. `was` is the stored BPM a fix replaces and `wrongSpotify` the stored Spotify id; when the database has another value, the fix stops applying. A BPM changes only when two independent sources agree against ours. `lookedAt` lists disputed songs that were left as they are.",
+ "checked": "2026-12-23",
+ "songs": {
+  "a809c87f-aebf-4d3a-9a3b-3e2d4a02f4a4": {
+   "title": "9 to 5",
+   "artist": "Dolly Parton",
+   "was": 102,
+   "bpm": 106,
+   "why": "Spotify 105.4; Deezer 106; our reading of the preview 105.9."
+  },
+  "bcecb555-b8eb-47e7-9584-de007f032c3a": {
+   "title": "Alarm",
+   "artist": "Anne-Marie",
+   "was": 98,
+   "bpm": 147,
+   "why": "Spotify 146.9; Deezer 147.13."
+  },
+  "bc8e1a98-8434-4a6f-94b1-fca242e9154b": {
+   "title": "Alone No More",
+   "artist": "Philip George",
+   "was": 83,
+   "bpm": 125,
+   "why": "Spotify 125; Deezer 124.91."
+  },
+  "c16ed0d6-71bc-4b2a-b9ce-c6e41d8e1392": {
+   "title": "American Woman",
+   "artist": "The Guess Who",
+   "was": 110,
+   "bpm": 93,
+   "why": "Spotify 92.7; Deezer 187.1."
+  },
+  "dc4c53ce-5b25-450a-96a0-227e2ca20a23": {
+   "title": "Behind Blue Eyes",
+   "artist": "Limp Bizkit",
+   "was": 116,
+   "bpm": 120,
+   "why": "Spotify 120.3; Deezer 120.2; our reading of the preview 120.3."
+  },
+  "1b7f6d54-e6a9-4842-8427-886a93ae6d4a": {
+   "title": "Best Friend (feat. Doja Cat) (Party Pupils Remix)",
+   "artist": "Saweetie",
+   "wrongSpotify": "2etHQJxIbV0soyPhelVs9Y",
+   "spotifyOpens": "Best Friend (feat. Doja Cat)"
+  },
+  "3855dd5a-3fba-4e55-a4cf-96b101f9dc78": {
+   "title": "Big Energy (feat. DJ Khaled) (Remix)",
+   "artist": "Latto",
+   "wrongSpotify": "4pi1G1x8tl9VfdD9bL3maT",
+   "spotifyOpens": "Big Energy"
+  },
+  "13fc2039-0144-4818-977d-2132672d0e23": {
+   "title": "Bittersweet Goodbye (Tiësto’s Hardcore Remix)",
+   "artist": "Issey Cross",
+   "wrongSpotify": "5RHIevCuoIZcY1AlnJ01fN",
+   "spotifyOpens": "Bittersweet Goodbye"
+  },
+  "9cd0e4c3-149f-4e47-bcbc-cb4e174955e0": {
+   "title": "Black Balloon",
+   "artist": "The Goo Goo Dolls",
+   "was": 136,
+   "bpm": 105,
+   "why": "Spotify 104.7; Deezer 105.7."
+  },
+  "dc3ae409-8b3c-47f1-ab59-bdc42fa0fb68": {
+   "title": "Blame (Bunker Sessions)",
+   "artist": "Bastille",
+   "wrongSpotify": "0971OVvnot9vK0KxDV6Cqb",
+   "spotifyOpens": "Blame"
+  },
+  "8b141f42-0890-4119-af64-e65e5c266a0b": {
+   "title": "Bored",
+   "artist": "Billie Eilish",
+   "was": 116,
+   "bpm": 120,
+   "why": "Spotify 120; Deezer 119.84."
+  },
+  "9bd9ff0d-fc4d-4bab-b14d-64690bae641f": {
+   "title": "Break Stuff",
+   "artist": "Limp Bizkit",
+   "was": 100,
+   "bpm": 109,
+   "why": "Spotify 108.9; Deezer 109.1; our reading of the preview 110.7."
+  },
+  "58b84961-c76a-4c04-ba4a-76776e4a66bf": {
+   "title": "Bring Your Love (Stuart Price Afterhours Mix)",
+   "artist": "Madonna",
+   "wrongSpotify": "7rAr4Ai9dysthnfNRRC55Q",
+   "spotifyOpens": "Bring Your Love"
+  },
+  "9ef34a17-e7f7-456d-ac90-c601116e901c": {
+   "title": "Broken Smile (My All)",
+   "artist": "Lil Peep",
+   "was": 100,
+   "bpm": 120,
+   "why": "Spotify 120; Deezer 119.84."
+  },
+  "3a9e3495-1469-4eb8-bbb4-60f785c1a5ca": {
+   "title": "Bump & Grind 2014 (Special Request VIP)",
+   "artist": "Waze & Odyssey",
+   "wrongSpotify": "3jcr84rjFk3rA4MZoU5QJS",
+   "spotifyOpens": "Bump & Grind 2014 - Radio Edit"
+  },
+  "13e5c908-01cf-4b91-b31b-915dcb600dc6": {
+   "title": "Carry on Wayward Son",
+   "artist": "Kansas",
+   "was": 118,
+   "bpm": 127,
+   "why": "Spotify 126.8; Deezer 127.2."
+  },
+  "fe3d69ff-8be3-4f59-b60c-43610364ffa9": {
+   "title": "Come & Get It (Dave Audé Club Remix)",
+   "artist": "Selena Gomez",
+   "wrongSpotify": "7Gkphzdh5ouurEt7JT49Yu",
+   "spotifyOpens": "Come & Get It"
+  },
+  "d9aaf718-26b4-461e-8f17-cb4536d2dcad": {
+   "title": "Come Closer (feat. Drake)",
+   "artist": "Wizkid",
+   "was": 133,
+   "bpm": 100,
+   "why": "Spotify 100; Deezer 99.86."
+  },
+  "b023b342-9234-4967-9c01-23b34cd967b1": {
+   "title": "Comeback (Stripped)",
+   "artist": "Ella Eyre",
+   "wrongSpotify": "6iF3DAPEgDtC6xVocE19P0",
+   "spotifyOpens": "Comeback"
+  },
+  "b69544ab-d365-4144-932e-a629abc387a0": {
+   "title": "Danza Kuduro",
+   "artist": "Lucenzo",
+   "was": 176,
+   "bpm": 130,
+   "why": "Spotify 130; Deezer 130.01; our reading of the preview 65."
+  },
+  "1e364fb5-12b8-49ff-8738-09bc6dbb9ad5": {
+   "title": "Decadence",
+   "artist": "Disturbed",
+   "was": 123,
+   "bpm": 92,
+   "why": "Spotify 91.9; Deezer 183.8."
+  },
+  "c819655e-c589-4d50-86be-166608762b30": {
+   "title": "Dirty Diana (2012 Remaster)",
+   "artist": "Michael Jackson",
+   "was": 136,
+   "bpm": 131,
+   "why": "Spotify 131.4; Deezer 131.2; our reading of the preview 131.3."
+  },
+  "b321e870-d970-418b-a540-7c7c30741c5d": {
+   "title": "Do I Wanna Know? - Live",
+   "artist": "Arctic Monkeys",
+   "was": 86,
+   "bpm": 85,
+   "why": "Deezer 84.89; our reading of this recording 85."
+  },
+  "15bf6a54-93e3-4528-999b-4f4d05fb73a4": {
+   "title": "Do They Know It's Christmas? (2024 Ultimate Mix)",
+   "artist": "Band Aid",
+   "wrongSpotify": "4Yg2w0P29BBBMixyeNjDtj",
+   "spotifyOpens": "Do They Know It's Christmas? - 1984 Version"
+  },
+  "1b2cb0d5-8e17-4c1c-9a7f-59c8270e174c": {
+   "title": "Don't Stop Me Now - …revisited",
+   "artist": "Queen",
+   "was": 80,
+   "bpm": 157,
+   "why": "Our reading of this recording 156.6, in line with the original. The stored 80 was looked up by title."
+  },
+  "bbaa6b70-35f4-4666-ab65-b0d67da928ea": {
+   "title": "Drive",
+   "artist": "The Cars",
+   "was": 111,
+   "bpm": 84,
+   "why": "Spotify 83.5; Deezer 166.71."
+  },
+  "c8f7f0d0-7092-4bc4-a91e-41ae7b38e3ab": {
+   "title": "Elderly Woman Behind the Counter in a Small Town (Remastered)",
+   "artist": "Pearl Jam",
+   "was": 91,
+   "bpm": 121,
+   "why": "Spotify 60.8; Deezer 120.5; our reading of the preview 118.1."
+  },
+  "2205fbb9-2950-4410-9f68-3ef01d11b4e8": {
+   "title": "Fresh Eyes (Stripped)",
+   "artist": "Andy Grammer",
+   "wrongSpotify": "4nMlau89VAjmV7agkl7OY3",
+   "spotifyOpens": "Fresh Eyes"
+  },
+  "a6c8c0dc-54f7-4c50-9f5a-613b73c2135d": {
+   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+   "artist": "ABBA",
+   "was": 129,
+   "bpm": 119,
+   "why": "Spotify 119.5; Deezer 119.1; our reading of the preview 119."
+  },
+  "7901ce78-a2b7-42c3-ac6d-e9e980eacdc2": {
+   "title": "Go Fuck Yourself",
+   "artist": "Two Feet",
+   "was": 140,
+   "bpm": 75,
+   "why": "Spotify 74.9; Deezer 149.8."
+  },
+  "a9c212af-a239-4ee9-8fbe-972b10d7df5d": {
+   "title": "Godzilla",
+   "artist": "Eminem",
+   "was": 161,
+   "bpm": 166,
+   "why": "Spotify 166; Deezer 166.04; our reading of the preview 83."
+  },
+  "9e35ab02-be4c-4891-9a71-61c9bf05f835": {
+   "title": "Good Luck, Babe!",
+   "artist": "Chappell Roan",
+   "was": 170,
+   "bpm": 117,
+   "why": "Wikipedia (citing MusicRadar, July 8, 2024) 117 in the verses and 116 in the choruses; Beatport 117; our reading of the preview 116. The stored 170 came with the first hand-built song list (bpm_source catalog) and was never checked against the audio."
+  },
+  "73775c32-a594-4204-a46f-c38416908150": {
+   "title": "Good Thing",
+   "artist": "Zedd",
+   "was": 124,
+   "bpm": 93,
+   "why": "Spotify 185.9; Deezer 92.91."
+  },
+  "48d8714a-cd25-47c6-adef-fe870a9a21c5": {
+   "title": "Graduation",
+   "artist": "benny blanco",
+   "was": 103,
+   "bpm": 155,
+   "why": "Spotify 155; Deezer 154.85."
+  },
+  "c880043f-1b51-43ba-b275-a1fbd988df95": {
+   "title": "Happier (Breathe Carolina Remix)",
+   "artist": "Marshmello",
+   "wrongSpotify": "2dpaYNEQHiRxtZbfNsse99",
+   "spotifyOpens": "Happier"
+  },
+  "866433e2-4713-4b2a-ad7f-f84ba81b80c4": {
+   "title": "Happy Xmas (War Is Over) (Ultimate Mix)",
+   "artist": "John Lennon",
+   "wrongSpotify": "27RYrbL6S02LNVhDWVl38b",
+   "spotifyOpens": "Happy Xmas (War Is Over) - Remastered 2010"
+  },
+  "7fae682f-f425-482d-bc60-f173813073e5": {
+   "title": "Hero (feat. Josey Scott)",
+   "artist": "Chad Kroeger",
+   "was": 98,
+   "bpm": 147,
+   "why": "Spotify 147.4; Deezer 147.1."
+  },
+  "4f716d65-4c6b-45b6-9772-ed34c0a425a7": {
+   "title": "Hold Me Closer (Joel Corry Remix)",
+   "artist": "Elton John",
+   "wrongSpotify": "5TJEBoTCDbJXiKMdCN9pd3",
+   "spotifyOpens": "Hold Me Closer"
+  },
+  "04833e33-89a9-4277-9f52-860271aa0265": {
+   "title": "Holiday",
+   "artist": "Green Day",
+   "was": 83,
+   "bpm": 147,
+   "why": "Spotify 146.5; Deezer 146.6; our reading of the preview 146.5."
+  },
+  "0331618f-0852-4a63-adbc-7737dbb6bfc9": {
+   "title": "Honey, I'm Good (Stripped)",
+   "artist": "Andy Grammer",
+   "wrongSpotify": "4orphgwPHHRsdEkfUmANSD",
+   "spotifyOpens": "Honey, I'm Good."
+  },
+  "96b7e6f1-f7f5-4b77-8b47-30d2d82770f6": {
+   "title": "Hope",
+   "artist": "XXXTENTACION",
+   "was": 97,
+   "bpm": 146,
+   "why": "Spotify 146; Deezer 146.09."
+  },
+  "3e79c45a-d83c-4443-9fe6-828b0c7c11f5": {
+   "title": "How Deep Is Your Love (Chris Lake Remix)",
+   "artist": "Calvin Harris",
+   "wrongSpotify": "22mek4IiqubGD9ctzxc69s",
+   "spotifyOpens": "How Deep Is Your Love"
+  },
+  "5f08cd9a-6926-43f8-b35c-c61cefcb3561": {
+   "title": "Hurricane (Arty Remix)",
+   "artist": "Halsey",
+   "wrongSpotify": "5Dg2h1wsm7ZijCo0yLmbvR",
+   "spotifyOpens": "Hurricane"
+  },
+  "8c7ba6eb-11e0-4758-a6a7-afd5dd5cec40": {
+   "title": "I Feel Like I'm Drowning",
+   "artist": "Two Feet",
+   "was": 70,
+   "bpm": 105,
+   "why": "Spotify 104.9; Deezer 104.93."
+  },
+  "f737db3b-3a38-4240-a29f-883e9700730c": {
+   "title": "I Guess That's Why They Call It The Blues",
+   "artist": "Elton John",
+   "was": 80,
+   "bpm": 121,
+   "why": "Spotify 120.6; Deezer 120.5."
+  },
+  "71469dbe-5dc7-419b-90be-e7a1b4aff449": {
+   "title": "I Want You Back",
+   "artist": "Jackson 5",
+   "was": 103,
+   "bpm": 98,
+   "why": "Spotify 196.6; Deezer 98.2; our reading of the preview 98.4."
+  },
+  "5e7d40fa-9a8f-46ec-ac53-60fc64a6baf5": {
+   "title": "I Will Survive (VIP)",
+   "artist": "Belters Only",
+   "wrongSpotify": "5Fi4nPER6YbntbYDW4P3Pz",
+   "spotifyOpens": "I Will Survive"
+  },
+  "62ea7474-f125-4f9f-a34c-876d991fe8d0": {
+   "title": "KEHLANI (REMIX) [feat. Kehlani]",
+   "artist": "Jordan Adetunji",
+   "wrongSpotify": "2hrycoFU1mZw6YPvMcn8yC",
+   "spotifyOpens": "KEHLANI"
+  },
+  "2e9eb53c-e64b-444d-9703-4770ff84a3bf": {
+   "title": "Kiss It Better (R3hab Remix)",
+   "artist": "Rihanna",
+   "wrongSpotify": "0UHB9METy4VCXNgkcGqHqS",
+   "spotifyOpens": "Kiss It Better"
+  },
+  "c83f5d83-33fa-46fb-a7ac-11c3a79a7323": {
+   "title": "Last Christmas (Pudding Mix)",
+   "artist": "Wham!",
+   "wrongSpotify": "2FRnf9qhLbvw8fu4IBXx78",
+   "spotifyOpens": "Last Christmas"
+  },
+  "48677e05-92ed-4380-b27b-9b899d296e57": {
+   "title": "Last Resort - Live",
+   "artist": "Papa Roach",
+   "was": 93,
+   "bpm": 91,
+   "why": "Deezer 90.5; our reading of this recording 90.6. The stored 93 was looked up by title."
+  },
+  "bc825cdd-14de-4d2b-8ddb-b46b030ada61": {
+   "title": "Let’s Go Home Together (Stripped)",
+   "artist": "Ella Henderson",
+   "wrongSpotify": "4CH0dVylkeBPydRM7AaG8g",
+   "spotifyOpens": "Let’s Go Home Together"
+  },
+  "d6b7dde7-b530-40df-8f56-2eeea3206a42": {
+   "title": "Like A G6",
+   "artist": "Far East Movement",
+   "was": 129,
+   "bpm": 125,
+   "why": "Spotify 124.9; Deezer 124.9; our reading of the preview 124.9."
+  },
+  "8454f074-101e-4bab-9bb3-7640ef63a9f2": {
+   "title": "Love Me Like You Do (From \"Fifty Shades Of Grey\")",
+   "artist": "Ellie Goulding",
+   "was": 92,
+   "bpm": 95,
+   "why": "Spotify 189.9; Deezer 95.04; our reading of the preview 94.9."
+  },
+  "53177838-e8fa-4baa-974d-46f9f4f1bbad": {
+   "title": "Lovin' So Hard",
+   "artist": "Becky G",
+   "was": 103,
+   "bpm": 78,
+   "why": "Spotify 77.5; Deezer 154.8."
+  },
+  "35d70dbc-0224-41d2-a96e-3b3cc2905abd": {
+   "title": "Magnets (A-Trak Remix)",
+   "artist": "Disclosure",
+   "wrongSpotify": "43Ei9NSyEjgFYXoKLISyz4",
+   "spotifyOpens": "Magnets"
+  },
+  "fa549414-9d2b-45a6-b99c-7f0c3e023316": {
+   "title": "Make Me (Franky Rizardo Remix)",
+   "artist": "Borai & Denham Audio",
+   "wrongSpotify": "6RaaQvkGUe8Je8yAkdwQNm",
+   "spotifyOpens": "Make Me"
+  },
+  "722ab348-8a0b-416e-85db-9527778b0dd4": {
+   "title": "medicine",
+   "artist": "Bring Me The Horizon",
+   "was": 129,
+   "bpm": 97,
+   "why": "Spotify 97; Deezer 97.05."
+  },
+  "bd1adf74-2b7e-4bc3-a37b-85fade4f7788": {
+   "title": "Morena (Remix)",
+   "artist": "Neton Vega",
+   "wrongSpotify": "4oB8Xd7gMlUEtWoD8bmCXW",
+   "spotifyOpens": "Morena"
+  },
+  "fd863d7c-3560-4a91-8c0f-267dc532ab18": {
+   "title": "Moth To A Flame (Chris Lake Remix)",
+   "artist": "Swedish House Mafia",
+   "wrongSpotify": "2gpWyfu7eZ01zzncHpxOtA",
+   "spotifyOpens": "Moth To A Flame (with The Weeknd)"
+  },
+  "296294e5-a0c7-4eb0-a6e7-2af503d3aa43": {
+   "title": "Needed Time",
+   "artist": "Yxng Bane",
+   "was": 139,
+   "bpm": 104,
+   "why": "Spotify 104.1; Deezer 103.88."
+  },
+  "86a9d41d-56a7-4ec9-a2f2-5d545256065f": {
+   "title": "Never Forget You",
+   "artist": "Zara Larsson",
+   "was": 97,
+   "bpm": 146,
+   "why": "Spotify 146; Deezer 146.09."
+  },
+  "b872164a-c251-4362-abdc-207931d31355": {
+   "title": "New Gold (feat. Tame Impala and Bootie Brown) (Dom Dolla Remix)",
+   "artist": "Gorillaz",
+   "wrongSpotify": "64dLd6rVqDLtkXFYrEUHIU",
+   "spotifyOpens": "New Gold (feat. Tame Impala and Bootie Brown)"
+  },
+  "566c2f79-a056-457c-bf84-d05768edbb1a": {
+   "title": "Nothing Breaks Like a Heart (feat. Miley Cyrus) (Don Diablo Remix)",
+   "artist": "Mark Ronson",
+   "wrongSpotify": "27rdGxbavYJeBphck5MZAF",
+   "spotifyOpens": "Nothing Breaks Like a Heart (feat. Miley Cyrus)"
+  },
+  "a2e3ad65-d673-4f11-ab36-301a2c7dbbf1": {
+   "title": "One Time",
+   "artist": "Justin Bieber",
+   "was": 97,
+   "bpm": 146,
+   "why": "Spotify 146; Deezer 146.1."
+  },
+  "416f4198-fe8a-454e-a449-46a8d1fddb94": {
+   "title": "Party Girl (VIZE Remix)",
+   "artist": "StaySolidRocky",
+   "wrongSpotify": "5RqR4ZCCKJDcBLIn4sih9l",
+   "spotifyOpens": "Party Girl"
+  },
+  "24944805-e780-43e8-94e7-f9ffd5308b4c": {
+   "title": "Personal",
+   "artist": "HRVY",
+   "was": 93,
+   "bpm": 139,
+   "why": "Spotify 139; Deezer 138.74."
+  },
+  "d0f55c27-028e-4cb3-9c0c-e9671e45fc44": {
+   "title": "Photograph",
+   "artist": "Nickelback",
+   "was": 97,
+   "bpm": 146,
+   "why": "Spotify 145.9; Deezer 146.1."
+  },
+  "fc8ba9b7-fa20-469b-b6cc-52ecba9ddd87": {
+   "title": "Pjanoo (Radio Edit)",
+   "artist": "Eric Prydz",
+   "was": 81,
+   "bpm": 126,
+   "why": "Spotify 126; Deezer 126.05; our reading of the preview 63."
+  },
+  "93448d58-2753-4ab8-985a-ec729c37078b": {
+   "title": "Prisoner (feat. Dua Lipa) (Jax Jones Remix)",
+   "artist": "Miley Cyrus",
+   "wrongSpotify": "2Oycxb8QbPkpHTo8ZrmG0B",
+   "spotifyOpens": "Prisoner (feat. Dua Lipa)"
+  },
+  "6ac0cffe-0a08-405a-b648-45703de86c63": {
+   "title": "Psychosocial",
+   "artist": "Slipknot",
+   "was": 140,
+   "bpm": 135,
+   "why": "Spotify 135.1; Deezer 135.1; our reading of the preview 135.4."
+  },
+  "935449ea-498d-4fe8-8890-3cecffdf0509": {
+   "title": "Purple Rain (2015 Paisley Park Remaster)",
+   "artist": "Prince",
+   "was": 170,
+   "bpm": 113,
+   "why": "Spotify 113.1; Deezer 113.58; our reading of the preview 114.5."
+  },
+  "337e64f5-91b0-4499-9dfd-9662e9d61706": {
+   "title": "Pursuit Of Happiness (Extended Steve Aoki Remix)",
+   "artist": "Kid Cudi",
+   "wrongSpotify": "4kTLpAbhuEGHAAdDjOIWaa",
+   "spotifyOpens": "Pursuit Of Happiness (Nightmare)"
+  },
+  "7fdc221d-d5e7-48cb-9cc6-3487c11334f8": {
+   "title": "Riders on the Storm",
+   "artist": "The Doors",
+   "was": 198,
+   "bpm": 104,
+   "why": "Spotify 103.9; Deezer 103.6; our reading of the preview 103.1."
+  },
+  "f81f47f6-a583-4d7e-9c65-46e5e63f37c6": {
+   "title": "Rollin' (Air Raid Vehicle)",
+   "artist": "Limp Bizkit",
+   "was": 90,
+   "bpm": 96,
+   "why": "Spotify 96.3; Deezer 96.6; our reading of the preview 97."
+  },
+  "fbb88296-32b0-4bd9-957c-f49d0f3fbd46": {
+   "title": "Saturno",
+   "artist": "Pablo Alborán",
+   "was": 127,
+   "bpm": 95,
+   "why": "Spotify 95.4; Deezer 95.04."
+  },
+  "04f0f47b-bcfd-4815-8487-862af926889d": {
+   "title": "Savage (Major Lazer Remix)",
+   "artist": "Megan Thee Stallion",
+   "wrongSpotify": "55CHeLEfn5iJ0IIkgaa4si",
+   "spotifyOpens": "Savage"
+  },
+  "501a658a-e082-4b47-b97d-3ab07362be40": {
+   "title": "Schism",
+   "artist": "TOOL",
+   "was": 166,
+   "bpm": 107,
+   "why": "Spotify 107.4; Deezer 107.11; our reading of the preview 107."
+  },
+  "63ab2a47-fed8-43ca-97da-3da219565047": {
+   "title": "Self Esteem (2008 Remaster)",
+   "artist": "The Offspring",
+   "was": 108,
+   "bpm": 105,
+   "why": "Spotify 104.6; Deezer 104.4; our reading of the preview 104.6."
+  },
+  "2a56b087-3ba9-46ec-a8dc-5b1e3830f0b1": {
+   "title": "September (Eric Kupper Radio Mix)",
+   "artist": "Earth, Wind & Fire",
+   "wrongSpotify": "3kXoKlD84c6OmIcOLfrfEs",
+   "spotifyOpens": "September"
+  },
+  "7f3ba283-1b52-49ef-a2fb-f805f21fbd2c": {
+   "title": "She Looks Like Fun",
+   "artist": "Arctic Monkeys",
+   "was": 139,
+   "bpm": 104,
+   "why": "Spotify 103.9; Deezer 103.88."
+  },
+  "2e80110d-4026-4493-aa08-d7d45a047427": {
+   "title": "SI NO ES CONTIGO (REMIX)",
+   "artist": "Cris MJ",
+   "wrongSpotify": "5Uptvz6j1sjDKxidAcnH2L",
+   "spotifyOpens": "SI NO ES CONTIGO"
+  },
+  "623eeeda-d75f-4683-90d7-e937367a3695": {
+   "title": "Small Things",
+   "artist": "Ben Howard",
+   "was": 131,
+   "bpm": 136,
+   "why": "Spotify 135.8; Deezer 136.4."
+  },
+  "e6344096-88ad-48cb-87ba-d7040af16219": {
+   "title": "Smalltown Boy",
+   "artist": "Bronski Beat",
+   "was": 129,
+   "bpm": 134,
+   "why": "Spotify 134.5; Deezer 134.23; our reading of the preview 134.4."
+  },
+  "1b0612a0-a252-41e8-be12-3a41b0781b1b": {
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "was": 130,
+   "bpm": 117,
+   "why": "SongBPM 117; Karaoke Version 117; Bonedo's drum lesson 116 to 118."
+  },
+  "07ce3849-85f7-4da3-bfdf-e96a3190cea9": {
+   "title": "So Mi Like It",
+   "artist": "Spice",
+   "was": 120,
+   "bpm": 90,
+   "why": "Spotify 90.1; Deezer 180.5."
+  },
+  "bae3fbec-eb09-49e9-be39-aa35a71447f7": {
+   "title": "Streets (Disclosure Remix)",
+   "artist": "Doja Cat",
+   "wrongSpotify": "60ynsPSSKe6O3sfwRnIBRf",
+   "spotifyOpens": "Streets"
+  },
+  "8faf5847-8f51-400e-8b9d-c8f953f73326": {
+   "title": "Sweet Caroline (Two Friends Remix)",
+   "artist": "Neil Diamond",
+   "wrongSpotify": "62AuGbAkt8Ox2IrFFb8GKV",
+   "spotifyOpens": "Sweet Caroline"
+  },
+  "cc93f5ea-1432-491d-b152-93b4410985b1": {
+   "title": "Sweet Lovin' (Original Mix)",
+   "artist": "Sigala",
+   "wrongSpotify": "614TxLN6BP9nN8pFcPdLVE",
+   "spotifyOpens": "Sweet Lovin' - Radio Edit"
+  },
+  "0a70a89d-27e3-4ae1-921d-bf67402b3078": {
+   "title": "Take On Me - MTV Unplugged",
+   "artist": "a-ha",
+   "was": 172,
+   "bpm": 84,
+   "why": "Deezer 168.8; our reading of this recording 84.4. The stored 172 is the studio version's."
+  },
+  "9d8efcde-7eab-4f36-830e-e058472c133f": {
+   "title": "The Motto",
+   "artist": "Tiesto & Ava Max",
+   "was": 124,
+   "bpm": 118,
+   "why": "Spotify 118; our reading of the preview 118."
+  },
+  "11a6d99d-1b2e-421c-b592-37a71caae653": {
+   "title": "The One That Got Away",
+   "artist": "Katy Perry",
+   "was": 123,
+   "bpm": 134,
+   "why": "Spotify 134; Deezer 133.8; our reading of the preview 134."
+  },
+  "be79d4ae-f14a-44c9-9008-5bb6f63920ba": {
+   "title": "The Way I Are (Max Dean Remix - Extended)",
+   "artist": "Timbaland",
+   "wrongSpotify": "2bLqfJjuC5syrsgDsZfGmn",
+   "spotifyOpens": "The Way I Are"
+  },
+  "b68a58b4-7e1f-43cc-8611-12f728d65d1c": {
+   "title": "The Weekend (Funk Wav Remix)",
+   "artist": "SZA",
+   "wrongSpotify": "6gU9OKjOE7ghfEd55oRO57",
+   "spotifyOpens": "The Weekend"
+  },
+  "6a3ae0de-5b1d-423a-8b21-c6cc041fe2e1": {
+   "title": "The Winner Takes It All",
+   "artist": "ABBA",
+   "was": 122,
+   "bpm": 127,
+   "why": "Spotify 126.2; Deezer 127.2."
+  },
+  "240d1a27-031c-4d63-a31d-9084f2cd5488": {
+   "title": "Walking On A Dream (BLOND:ISH Remix)",
+   "artist": "Empire Of The Sun",
+   "wrongSpotify": "5r5cp9IpziiIsR6b93vcnQ",
+   "spotifyOpens": "Walking On A Dream"
+  },
+  "266af2b2-ccf2-4e37-87ee-c835c5c958da": {
+   "title": "What I've Done",
+   "artist": "Linkin Park",
+   "was": 116,
+   "bpm": 120,
+   "why": "Web check 120; our reading of the preview 120."
+  },
+  "8ad1fff5-8d04-4727-993f-6874b53897ff": {
+   "title": "Where Have You Been (Hardwell Club Mix)",
+   "artist": "Rihanna",
+   "wrongSpotify": "1uN0f4NqMDcReSwXO6PLuG",
+   "spotifyOpens": "Where Have You Been"
+  },
+  "ac92c3fc-a5de-4655-8e37-499977417979": {
+   "title": "Wish You Were Here",
+   "artist": "Incubus",
+   "was": 113,
+   "bpm": 170,
+   "why": "Spotify 169.9; Deezer 170.1."
+  },
+  "e7551065-c2f1-41a1-b77e-e6bbbc6d55c4": {
+   "title": "With Arms Wide Open",
+   "artist": "Creed",
+   "was": 93,
+   "bpm": 139,
+   "why": "Spotify 141.9; Deezer 138.7. Kept at the lower one, off the stride pages."
+  },
+  "20b4721a-a31a-40ed-ad4b-0c3219ace035": {
+   "title": "You Get Me So High",
+   "artist": "The Neighbourhood",
+   "was": 117,
+   "bpm": 88,
+   "why": "Spotify 88; Deezer 175.93."
+  }
+ },
+ "lookedAt": {
+  "cf547e33-a070-4fa3-afc4-5bcaf4b5c803": {
+   "title": "Dandelions",
+   "artist": "Ruth B.",
+   "bpm": 78,
+   "why": "In 6/8. Our 78 is the beat you feel; the references count three against it."
+  },
+  "84300a27-c457-41fe-85e4-782a3a5ef297": {
+   "title": "Perfect",
+   "artist": "Ed Sheeran",
+   "bpm": 63,
+   "why": "In 6/8, same as Dandelions."
+  },
+  "73a2c551-9836-42c7-8668-c6f42b512004": {
+   "title": "Proud Mary",
+   "artist": "Tina Turner",
+   "bpm": 91,
+   "why": "Speeds up as it goes: the preview reads 91 (182 steps), the whole-song averages 170."
+  },
+  "37cff351-f0c4-4a12-9725-ad5b46c6989a": {
+   "title": "2000 Miles (2007 Remaster)",
+   "artist": "Pretenders",
+   "bpm": 66,
+   "why": "In 6/8. 66 is the felt beat."
+  },
+  "ced21f4a-0ed6-4b6a-9f55-c8232ca8f0cd": {
+   "title": "Blue Ain't Your Color",
+   "artist": "Keith Urban",
+   "bpm": 110,
+   "why": "In 6/8 at about 55. The references count the eighth notes, which would put a slow song on the 165 page."
+  },
+  "6d928747-9a4d-48a4-b4b9-d1a40c8102ce": {
+   "title": "She's Always a Woman",
+   "artist": "Billy Joel",
+   "bpm": 117,
+   "why": "In 6/8 at about 59, same problem."
+  },
+  "8f07a7fb-5a05-44d4-a8fe-4790aa319e47": {
+   "title": "Vermilion, Pt. 2",
+   "artist": "Slipknot",
+   "bpm": 82,
+   "why": "Quiet song that never reaches a stride page, and our reading and the references are a 2 to 3 mix-up apart."
+  },
+  "497ab8c4-462c-46a8-aa75-5a08f2dbe18e": {
+   "title": "Great Spirit",
+   "artist": "Armin van Buuren",
+   "bpm": 138,
+   "why": "Trance at 138 on our reading of its audio. Both references report three quarters of that (103.5)."
+  },
+  "c7db4573-b662-42b5-aa38-53948172c6ed": {
+   "title": "Forty Six & 2",
+   "artist": "TOOL",
+   "bpm": 108,
+   "why": "Changes meter, and three readings give three answers."
+  },
+  "7428d988-3955-453f-a31c-b0edcc7a216e": {
+   "title": "Lateralus",
+   "artist": "TOOL",
+   "bpm": 63,
+   "why": "Changes meter; no steady stride to match."
+  },
+  "9c62cb5e-4538-4cfb-a897-1d9893d6d928": {
+   "title": "Holy Wars...The Punishment Due (2004 Remix)",
+   "artist": "Megadeth",
+   "bpm": 84,
+   "why": "Our 84 (168 steps) matches its audio. Both references report three quarters of 167."
+  },
+  "4b15a060-c289-4a85-9abe-7d2c3927de48": {
+   "title": "Jimmy Cooks",
+   "artist": "Drake",
+   "bpm": 156,
+   "why": "The preview reads 156; outside sources spread from 162 to 166 and none could be confirmed."
+  }
+ }
+}

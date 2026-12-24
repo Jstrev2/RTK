@@ -22,6 +22,7 @@ import {
 } from "./sources";
 import { tempoFromPreview, type TempoResult } from "./tempo";
 import { artistKey, energyFromIntensity, fitsAudience, foldTempo, isJunk, songKey, workoutTags, type Energy } from "./catalog-rules";
+import { isWrongSpotify } from "./corrections";
 import { audiencePopularity } from "./reach";
 
 /*
@@ -481,7 +482,10 @@ export async function addSpotifyTrack(db: Db, spotifyId: string, userId: string 
     if (userId) await db.from("user_songs").upsert({ user_id: userId, song_id: row.id }, { onConflict: "user_id,song_id" });
   };
 
-  const { data: bySpotify } = await db.from("music_songs").select(SONG_COLUMNS).eq("spotify_id", track.id).maybeSingle();
+  const { data: holder } = await db.from("music_songs").select(SONG_COLUMNS).eq("spotify_id", track.id).maybeSingle();
+  // Another song may hold this id by mistake: then this one is new, and goes in without the id.
+  const misfiled = holder !== null && isWrongSpotify((holder as unknown as SongRow).id, track.id);
+  const bySpotify = misfiled ? null : holder;
   if (bySpotify && (bySpotify as unknown as SongRow).bpm) {
     await remember(bySpotify as unknown as SongRow);
     return { row: bySpotify as unknown as SongRow, created: false };
@@ -491,7 +495,7 @@ export async function addSpotifyTrack(db: Db, spotifyId: string, userId: string 
     const { data: byIsrc } = await db.from("music_songs").select(SONG_COLUMNS).eq("isrc", isrc).maybeSingle();
     const row = byIsrc as unknown as SongRow | null;
     if (row && row.bpm) {
-      if (!row.spotify_id) await db.from("music_songs").update({ spotify_id: track.id }).eq("id", row.id);
+      if (!row.spotify_id && !misfiled) await db.from("music_songs").update({ spotify_id: track.id }).eq("id", row.id);
       await remember(row);
       return { row: { ...row, spotify_id: row.spotify_id ?? track.id }, created: false };
     }
@@ -529,7 +533,7 @@ export async function addSpotifyTrack(db: Db, spotifyId: string, userId: string 
     duration_ms: track.duration_ms,
     popularity: deezerMatch?.rank ?? null,
     genre: genres,
-    spotify_id: track.id,
+    spotify_id: misfiled ? null : track.id,
     source: "user",
     item_key: `spotify-${track.id}`,
     added_by: userId,

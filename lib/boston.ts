@@ -1,4 +1,4 @@
-// B.A.A. qualifying standards for 2027 and 2028, checked 2026-12-11.
+// B.A.A. qualifying standards for 2027 and 2028, checked 2026-12-23.
 // https://www.baa.org/races/boston-marathon/qualify/
 // Index by age on Boston race day. Times are in minutes.
 export const standards = [
@@ -13,6 +13,17 @@ export const standards = [
   { age: "70–74", men: 260, women: 290, nonbinary: 290 },
   { age: "75–79", men: 275, women: 305, nonbinary: 305 },
   { age: "80+", men: 290, women: 320, nonbinary: 320 }
+] as const;
+
+/** How far under the standard applicants had to be, and how many qualifiers missed out. Same page, same day. */
+export const cutoffs = [
+  { year: 2022, cutoff: 0, missed: 0 },
+  { year: 2023, cutoff: 0, missed: 0 },
+  { year: 2024, cutoff: 329, missed: 11039 },
+  { year: 2025, cutoff: 411, missed: 12324 },
+  // Standards got five minutes faster for everyone under 60 from this year.
+  { year: 2026, cutoff: 274, missed: 8887 },
+  { year: 2027, cutoff: 317, missed: 8019 }
 ] as const;
 
 export type Division = "men" | "women" | "nonbinary";

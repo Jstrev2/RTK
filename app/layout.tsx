@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import SiteAnalytics from "@/components/site-analytics";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -16,9 +16,12 @@ import { SITE_URL } from "@/lib/seo";
 // Archivo is variable in weight and width: headlines run it wide (125%).
 const archivo = localFont({
   src: "./fonts/archivo-latin-wdth-normal.woff2",
-  variable: "--font-display",
+  variable: "--font-archivo",
   weight: "100 900",
   display: "swap",
+  // Next's stand-in ignores our wide headlines, so they jumped when the font
+  // arrived. app/design.css has one per width instead.
+  adjustFontFallback: false,
   declarations: [{ prop: "font-stretch", value: "62% 125%" }]
 });
 
@@ -26,7 +29,8 @@ const mono = localFont({
   src: "./fonts/jetbrains-mono-latin-wght-normal.woff2",
   variable: "--font-mono-face",
   weight: "100 800",
-  display: "swap"
+  display: "swap",
+  adjustFontFallback: false
 });
 
 export const viewport: Viewport = {
@@ -109,7 +113,11 @@ export default function RootLayout({
         <AuthProvider>
           <a className="skip-to-content" href="#main-content">Skip to content</a>
           <SiteHeader />
-          <main id="main-content" tabIndex={-1}>{children}</main>
+          <main id="main-content" tabIndex={-1}>
+            {/* The key matters: without this step React sometimes hydrates <main> twice on a big page (error 418)
+                when the page's data is still arriving, and redraws the whole page. */}
+            <Fragment key="page">{children}</Fragment>
+          </main>
           <SiteFooter />
         </AuthProvider>
         <SiteAnalytics />

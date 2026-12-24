@@ -4,21 +4,22 @@ import { notFound } from "next/navigation";
 import { pageMetadata } from "@/lib/seo";
 import {
   GOALS,
-  GOAL_GUIDES,
   clockSeconds,
   equivalents,
   findGoal,
   goalCheckpoints,
   goalFuelPath,
+  goalFuelText,
+  goalGuides,
   goalName,
   goalPath,
   goalTitle,
   goalsFor,
   kmSplits,
   mileSplits,
-  mphFor,
   perKm,
   secondsPerMile,
+  treadmillFor,
   type Goal
 } from "@/lib/content/pace-chart";
 import { PACES } from "@/lib/content/music";
@@ -73,7 +74,7 @@ export default async function GoalPacePage({ params }: Props) {
   const kms = kmSplits(goal);
   const fuelPath = goalFuelPath(goal);
   const songs = songsFor(goal);
-  const guide = GOAL_GUIDES[`${chart.race.slug}/${goal.minutes}`];
+  const belt = treadmillFor(goal);
   const others = goalsFor(chart).filter((g) => g !== goal);
 
   return (
@@ -108,13 +109,19 @@ export default async function GoalPacePage({ params }: Props) {
           </div>
           <div>
             <dt>Treadmill</dt>
-            <dd>{mphFor(goal)} mph</dd>
+            <dd>{belt.fast.mph} mph</dd>
           </div>
           <div>
             <dt>Finish</dt>
             <dd>{clockSeconds(goal.minutes * 60)}</dd>
           </div>
         </dl>
+        {belt.slow ? (
+          <p>
+            Treadmills move in tenths. {belt.fast.mph} mph finishes in {belt.fast.finish}, and {belt.slow.mph} mph
+            takes {belt.slow.finish}.
+          </p>
+        ) : null}
 
         <Link className="btn btn-flare" href={`/tools/pace-calculator?race=${chart.race.slug}&t=${goal.minutes}#plan`}>
           Print a pace band &amp; plan this race →
@@ -185,39 +192,33 @@ export default async function GoalPacePage({ params }: Props) {
           </table>
         </div>
         <p>
-          From Riegel&apos;s formula, the standard race-time estimate. It assumes you&apos;ve trained for the
-          distance, so a marathon guess from a 5K is the optimistic end.
+          These are what the middle runner ran in a study of 2,303 runners. A marathon time assumes about 30 miles a
+          week of training. See your likely range in the{" "}
+          <Link href="/tools/race-time-predictor">race time predictor</Link>.
         </p>
 
         <h2>Plan the rest of the race</h2>
         <ul>
           {fuelPath ? (
             <li>
-              <Link href={fuelPath}>How many gels a {name} takes, and when</Link>
+              <Link href={fuelPath}>{goalFuelText(goal)}</Link>
             </li>
           ) : null}
           {songs ? (
             <li>
-              <Link href={`/music/pace/${songs.slug}`}>Songs for a {songs.label} pace</Link>, about {songs.center}{" "}
-              steps a minute
+              <Link href={`/music/pace/${songs.slug}`}>Songs for {songs.label}</Link>, about {songs.center} steps a
+              minute
             </li>
           ) : null}
           <li>
-            On a treadmill, {perMile(goal)} a mile is {mphFor(goal)} mph:{" "}
-            <Link href="/pace-chart/treadmill">treadmill pace chart</Link>
+            <Link href={`/pace-chart/treadmill?mph=${belt.fast.mph}`}>{belt.fast.mph} mph on the treadmill calculator</Link>,
+            with incline and calories
           </li>
-          {guide ? (
-            <li>
-              <Link href={`/rundown/${guide.slug}`}>{guide.text}</Link>
+          {goalGuides(goal).map((g) => (
+            <li key={g.slug}>
+              <Link href={`/rundown/${g.slug}`}>{g.text}</Link>
             </li>
-          ) : null}
-          {chart.guides
-            .filter((g) => g.slug !== guide?.slug)
-            .map((g) => (
-              <li key={g.slug}>
-                <Link href={`/rundown/${g.slug}`}>{g.text}</Link>
-              </li>
-            ))}
+          ))}
         </ul>
         <p>
           The splits assume the same pace all the way. For a different finish time, see the{" "}

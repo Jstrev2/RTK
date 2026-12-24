@@ -36,28 +36,35 @@ export default async function MusicHubPage() {
         }}
       />
       <header className={styles.hero}>
-        <span className="eyebrow">Running songs</span>
         <h1>Songs that land on your stride</h1>
         <p className="page-hero-sub">
-          {fmt(index.total)} popular songs with their BPM, {fmt(index.onBeat)} of them on a running beat. Everyone&apos;s stride is
-          different, so set yours once and every song shows how close it lands.
+          {fmt(index.total)} songs with their BPM, {fmt(index.onBeat)} of them on a running beat.
         </p>
         <MusicSearch total={index.total} artistPages={artistPages} />
-        <div className={styles.heroStride}>
-          <StridePicker />
-        </div>
         <p className={styles.heroActions}>
           <Link className="btn btn-flare" href="/tools/music">
-            Build my playlist
+            Make a mix
           </Link>
           {index.artists.length > 0 && <Link className="btn btn-ghost" href="/music/artists">Browse by artist</Link>}
-          {index.anthems.count >= 8 ? (
-            <Link className="btn btn-ghost" href={ANTHEMS_PATH}>
-              The best running songs
-            </Link>
-          ) : null}
         </p>
       </header>
+
+      <section className={styles.section} aria-labelledby="popular">
+        <div className="section-head">
+          <h2 id="popular">Popular running songs</h2>
+          <span className="eyebrow">Well-known and upbeat first</span>
+          {index.anthems.count >= 8 ? (
+            <Link className="text-link" href={ANTHEMS_PATH}>
+              The {fmt(index.anthems.count)} best running songs
+            </Link>
+          ) : null}
+        </div>
+        <SongGrid songs={index.popular} first={12} artistPages={artistPages.filter((s) => index.popular.some((p) => slugify(p.a) === s))} strideId="my-steps" />
+      </section>
+
+      <div className={styles.stride} id="my-steps">
+        <StridePicker />
+      </div>
 
       <section className={styles.section} aria-labelledby="by-pace">
         <div className="section-head">
@@ -106,19 +113,6 @@ export default async function MusicHubPage() {
         </div>
       </section>
 
-      <section className={styles.section} aria-labelledby="popular">
-        <div className="section-head">
-          <h2 id="popular">Popular running songs</h2>
-          <span className="eyebrow">Ranked by chart streams, not plays here</span>
-          {index.anthems.count >= 8 ? (
-            <Link className="text-link" href={ANTHEMS_PATH}>
-              All {fmt(index.anthems.count)} running anthems
-            </Link>
-          ) : null}
-        </div>
-        <SongGrid songs={index.popular} first={12} artistPages={artistPages.filter((s) => index.popular.some((p) => slugify(p.a) === s))} />
-      </section>
-
       <section className={styles.section} aria-labelledby="by-genre">
         <div className="section-head">
           <h2 id="by-genre">By genre</h2>
@@ -153,8 +147,8 @@ export default async function MusicHubPage() {
       </section>
 
       <p className={styles.credit}>
-        BPM from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> or Deezer where they know the song, otherwise read from the beat
-        of the song&apos;s preview. Covers and previews from Deezer.
+        Most BPMs are read from the beat of the song&apos;s preview. The rest come from <a href="https://getsongbpm.com" target="_blank" rel="noreferrer">GetSongBPM</a> and
+        Deezer. We aren&apos;t sure of the ones marked &quot;About&quot;. Covers, previews and explicit marks are Deezer&apos;s.
       </p>
     </div>
   );

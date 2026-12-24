@@ -1,0 +1,257 @@
+/* The race predictor and the zone 2 calculator: inputs beside a dark result. */
+.tool {
+  display: grid;
+  grid-template-columns: minmax(250px, 320px) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.inputs {
+  display: grid;
+  gap: 18px;
+}
+
+.help,
+.error {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.error {
+  color: var(--flare-deep);
+  font-weight: 700;
+}
+
+.asks {
+  margin-top: 8px;
+}
+
+.results > h2 {
+  font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+  line-height: 1.15;
+}
+
+/* A half-typed time: the old numbers stay, faded, until it reads as one. */
+.results[data-stale] > :not(h2) {
+  opacity: 0.45;
+}
+
+.rows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rows li {
+  padding: 18px 0;
+  border-top: 1px solid var(--asphalt-3);
+}
+
+.rowHead {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 2px 12px;
+}
+
+.rowHead h3 {
+  margin: 0;
+}
+
+.rowHead b {
+  color: var(--volt);
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.rowHead span {
+  grid-column: 1 / -1;
+}
+
+.rowHead span,
+.results p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #cfcfcf;
+}
+
+.results p strong {
+  color: #fff;
+}
+
+.bar {
+  position: relative;
+  height: 16px;
+  margin: 10px 0 8px;
+}
+
+.bar > * {
+  position: absolute;
+  top: 6px;
+  height: 4px;
+  border-radius: 2px;
+  background: #6d6d6d;
+}
+
+.bar b {
+  top: 4px;
+  height: 8px;
+  background: var(--volt);
+}
+
+.bar em {
+  top: 0;
+  width: 4px;
+  height: 16px;
+  margin-left: -2px;
+  background: #fff;
+  box-shadow: 0 0 0 2px var(--asphalt);
+}
+
+.results .note {
+  margin-top: 8px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.results .key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 14px 0 18px;
+  font-size: 0.82rem;
+}
+
+.key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.key i,
+.key b,
+.key em {
+  width: 18px;
+  height: 4px;
+  border-radius: 2px;
+  background: #6d6d6d;
+}
+
+.key b {
+  height: 8px;
+  background: var(--volt);
+}
+
+.key em {
+  width: 4px;
+  height: 14px;
+  background: #fff;
+}
+
+/* Zone 2: heart rate and pace side by side, once per definition. */
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 24px;
+  margin: 12px 0 10px;
+}
+
+.pair dt {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #cfcfcf;
+}
+
+.pair dd {
+  margin: 2px 0 0;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--volt);
+}
+
+.pair dd + dd {
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #cfcfcf;
+}
+
+.answer {
+  padding: 18px 0;
+  border-top: 1px solid var(--asphalt-3);
+}
+
+.answer h3 {
+  margin: 0 0 4px;
+}
+
+.results > p + .answer {
+  margin-top: 18px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* The plain button's dark border disappears into the dark panel. */
+.buttons :global(.btn:not(.btn-volt)) {
+  border-color: var(--paper);
+}
+
+.tableHead {
+  max-width: 760px;
+  margin-bottom: 18px;
+}
+
+.tableHead p {
+  margin: 0;
+  line-height: 1.55;
+}
+
+@media (max-width: 860px) {
+  .tool,
+  .rows {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .inputs,
+  .results {
+    padding: 18px;
+  }
+
+  .pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
+
+.credit {
+  margin-top: 28px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}

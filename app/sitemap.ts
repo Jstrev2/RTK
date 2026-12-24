@@ -24,6 +24,7 @@ export default async function sitemap(): Promise<Entries> {
   // everything "just modified" and trains crawlers to ignore the field.
   const staticPages: Entries = [
     { url: baseUrl, changeFrequency: "daily", priority: 1.0 },
+    { url: `${baseUrl}/tools`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/tools/shoe-selector`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/tools/music`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/tools/fueling`, changeFrequency: "monthly", priority: 0.9 },
@@ -31,6 +32,8 @@ export default async function sitemap(): Promise<Entries> {
     { url: `${baseUrl}/shoes`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/tools/attire-guide`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/tools/pace-calculator`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${baseUrl}/tools/race-time-predictor`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${baseUrl}/tools/zone-2-calculator`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/pace-chart`, changeFrequency: "yearly", priority: 0.6 },
     ...CHARTS.map((chart) => ({
       url: `${baseUrl}/pace-chart/${chart.race.slug}`,
@@ -39,6 +42,8 @@ export default async function sitemap(): Promise<Entries> {
     })),
     { url: `${baseUrl}/pace-chart/boston-qualifying-times`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/pace-chart/average-half-marathon-time`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${baseUrl}/pace-chart/average-marathon-time`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${baseUrl}/pace-chart/average-5k-time`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/pace-chart/treadmill`, changeFrequency: "yearly", priority: 0.6 },
     ...GOALS.map((goal) => ({
       url: `${baseUrl}${goalPath(goal)}`,

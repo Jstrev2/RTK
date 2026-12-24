@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/auth-provider";
 import { SignupCard } from "@/components/account-gate";
+import DeviceShoes from "@/components/device-shoes";
 import { getSupabaseClient } from "@/lib/supabase-client";
 
 type SavedItem = {
@@ -65,6 +66,7 @@ export default function AccountPage() {
   const [saved, setSaved] = useState<SavedItem[]>([]);
   const [counts, setCounts] = useState<{ logs: number; songs: number } | null>(null);
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle");
+  const [moved, setMoved] = useState(0);
 
   useEffect(() => {
     const supabase = getSupabaseClient();
@@ -87,7 +89,7 @@ export default function AccountPage() {
       setCounts({ logs: logs.count ?? 0, songs: songs.count ?? 0 });
       setStatus("idle");
     });
-  }, [user]);
+  }, [user, moved]);
 
   if (!supabaseAvailable) {
     return (
@@ -108,6 +110,7 @@ export default function AccountPage() {
   if (!user) {
     return (
       <section className="section container">
+        <DeviceShoes />
         <SignupCard tool="shoes" unlocks="keep your plans, mixes and shoes" />
       </section>
     );
@@ -126,6 +129,7 @@ export default function AccountPage() {
 
       <section className="section container">
         {status === "error" ? <div className="notice">We couldn&apos;t load your saved items right now.</div> : null}
+        <DeviceShoes onMoved={() => setMoved((n) => n + 1)} />
         <div className="grid grid-2">
           {SECTIONS.map((section) => {
             const items = saved.filter((item) => item.item_type === section.type);

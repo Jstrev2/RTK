@@ -1,4 +1,4 @@
-import type { LibSong, PlaylistPhase, Slot } from "./shared";
+import { clampSteps, type LibSong, type PlaylistPhase, type Slot } from "./shared";
 
 const phases = [
   ["warm", "Warm up"],
@@ -43,7 +43,7 @@ export function decodeMix(hash: string, catalog: Map<string, LibSong>) {
     if (!songs.length) continue;
     // Estimate a swap target from this mix's tracks, independent of the sender.
     const tempos = songs.map(song => song.b < 105 ? song.b * 2 : song.b).sort((a, b) => a - b);
-    const steps = Math.max(145, Math.min(195, Math.round(tempos[Math.floor(tempos.length / 2)])));
+    const steps = clampSteps(Math.round(tempos[Math.floor(tempos.length / 2)]));
     const tracks = songs.map(song => {
       const slot: Slot = { phase: id, steps, energy: song.e };
       return { song, slot, why: "From the shared mix" };

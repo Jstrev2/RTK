@@ -5,6 +5,9 @@ import { memo } from "@/lib/memo";
 import { packCover, type EnergyLevel, type LibSong } from "./shared";
 import { genreSlug } from "./catalog-rules";
 import { scoreFromRank } from "./reach";
+import { anthemIds } from "./anthems";
+import { CORRECTIONS, isWrongSpotify } from "./corrections";
+import deezer from "@/data/music-deezer.json";
 
 /*
  * The playable library: every song with a trusted BPM and a cover. Read once
@@ -43,21 +46,35 @@ const popularityScore = (rank: number | null, votes: number) => {
   return Math.max(0, Math.min(100, Math.round(scoreFromRank(rank)) + votes * 5));
 };
 
+/**
+ * Deezer track id to [mark, plays rank], for the songs the pages and mixes show
+ * first (scripts/music/check-deezer.mjs). 1 is explicit, 0 is not, 2 means the
+ * label doesn't say: that and a song not looked up yet are both left unmarked.
+ */
+const DEEZER = deezer.tracks as unknown as Record<string, [0 | 1 | 2, number]>;
+
 export const toLibSong = (row: Row): LibSong | null => {
   if (!row.bpm || !row.title || !row.artist) return null;
+  const fix = CORRECTIONS.get(row.id);
+  const mark = row.deezer_id ? DEEZER[String(row.deezer_id)]?.[0] : undefined;
+  const fixed = fix?.bpm && fix.was === row.bpm ? fix.bpm : null;
   const genres = [...new Set((row.genre ?? []).map(genreSlug).filter(Boolean))];
   return {
     id: row.id,
     t: row.title,
     a: row.artist,
-    b: row.bpm,
+    b: fixed ?? row.bpm,
     e: ENERGY[row.energy ?? "medium"] ?? 1,
     g: genres,
     i: packCover(row.image_url),
-    s: row.spotify_id,
+    // Without an id the Spotify button searches for the title we show, which finds the right recording.
+    s: isWrongSpotify(row.id, row.spotify_id) ? null : row.spotify_id,
     d: row.deezer_id ? Number(row.deezer_id) : null,
     p: popularityScore(row.popularity, (row.upvotes ?? 0) - (row.downvotes ?? 0)),
-    ...(row.duration_ms ? { len: Math.round(row.duration_ms / 1000) } : {})
+    // 30 seconds is the length of a preview, not of a song.
+    ...(row.duration_ms && row.duration_ms > 30_000 ? { len: Math.round(row.duration_ms / 1000) } : {}),
+    ...(mark === 0 || mark === 1 ? { x: mark } : {}),
+    ...(row.bpm_source === "analysis-unsure" && !fixed ? { q: 1 as const } : {})
   };
 };
 
@@ -105,11 +122,16 @@ const readSlice = unstable_cache(
 
 export async function readLibrary(): Promise<LibSong[]> {
   const slices = await Promise.all(Array.from({ length: SLICES }, (_, i) => readSlice(i)));
-  return slices
+  const songs = slices
     .flat()
     .map(toLibSong)
-    .filter((song): song is LibSong => Boolean(song))
-    .sort((a, b) => b.p - a.p);
+    .filter((song): song is LibSong => Boolean(song));
+  const anthems = anthemIds(songs);
+  // Popularity first. Hundreds share the top score, so Deezer's own play rank settles those ties, not the alphabet.
+  const plays = (song: LibSong) => (song.d ? DEEZER[String(song.d)]?.[1] ?? 0 : 0);
+  return songs
+    .map((song) => (anthems.has(song.id) ? { ...song, h: 1 as const } : song))
+    .sort((a, b) => b.p - a.p || plays(b) - plays(a) || a.t.localeCompare(b.t));
 }
 
 /** One read per server instance every few minutes (lib/memo.ts), shared by every page it renders. */

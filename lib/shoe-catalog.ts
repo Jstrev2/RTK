@@ -1,33 +1,10 @@
-import { shoeSource } from "./shoe-sources";
-import { versionFamily } from "./shoe-utils";
+import { shoeSource, wideSizes } from "./shoe-sources";
+import { versionFamily, type ShoeCard } from "./shoe-card";
 import { unstable_cache } from "next/cache";
 import { getSupabaseAdmin } from "./supabase-admin";
 import type { Shoe } from "./data";
 
-/**
- * The compact shoe record every shoe list uses (grid, finder, collections,
- * comparisons). Small enough to send all of them to the browser.
- */
-export type ShoeCard = {
-  id: string;
-  name: string;
-  brand: string;
-  price: number;
-  uses: string[];
-  cushion: string;
-  support: string;
-  toeBox: string;
-  wideOption?: boolean;
-  drop: number | null;
-  stack: number | null;
-  weight: number | null;
-  popularity: number;
-  released: string | null;
-  image: string | null;
-  imageAlt: string | null;
-  /** A newer version of the same model is in the catalog (Ghost 17 once Ghost 18 is out). */
-  superseded: boolean;
-};
+export * from "./shoe-card";
 
 type Row = {
   item_key: string;
@@ -59,6 +36,7 @@ export const toShoeCard = (row: Row): ShoeCard => ({
   cushion: row.cushion ?? "moderate",
   support: row.stability ?? "neutral",
   wideOption: shoeSource(row.item_key)?.wideOption,
+  wide: wideSizes(row.item_key),
   toeBox: row.toe_box ?? "standard",
   drop: shoeSource(row.item_key)?.drop ?? row.drop,
   stack: shoeSource(row.item_key)?.stack ?? row.stack,
@@ -83,12 +61,10 @@ export function markSuperseded(cards: ShoeCard[]): ShoeCard[] {
   return cards.map((card) => ({ ...card, superseded: (card.released ?? "") < (newest.get(familyOf(card)) ?? "") }));
 }
 
-/** Popularity for ranking: older versions sit below the current one. */
-export const rankPopularity = (card: ShoeCard) => card.popularity - (card.superseded ? 15 : 0);
-
 /**
- * Every active, released shoe, most popular first. Cached for 30 minutes so
- * pages that read search params (and render per request) stay cheap.
+ * Every active, released shoe, most popular first. Cached for 6 hours, which
+ * is also how often the static pages built on it (/shoes, the Shoe Finder)
+ * are written again; a catalog change clears it at once through its tag.
  */
 export const loadShoeCards = unstable_cache(async (): Promise<ShoeCard[]> => {
   const supabase = getSupabaseAdmin();
@@ -104,39 +80,10 @@ export const loadShoeCards = unstable_cache(async (): Promise<ShoeCard[]> => {
     .limit(2000);
   if (error) throw new Error(`Failed to load shoes: ${error.message}`);
   return markSuperseded(((data ?? []) as Row[]).map(toShoeCard));
-}, ["shoe-cards-v6"], { revalidate: 1800, tags: ["shoes"] });
-
-/** Model name without the brand in front ("Ghost 18" for "Brooks Ghost 18"). */
-export const modelName = (shoe: { name: string; brand: string }) =>
-  shoe.name.toLowerCase().startsWith(shoe.brand.toLowerCase() + " ") ? shoe.name.slice(shoe.brand.length + 1) : shoe.name;
-
-export const USE_LABEL: Record<string, string> = {
-  daily_trainer: "Daily",
-  long_run: "Long run",
-  speed_work: "Speed",
-  race_day: "Race",
-  recovery_runs: "Recovery"
-};
-
-export const CUSHION_LABEL: Record<string, string> = {
-  minimal: "Firm",
-  moderate: "Balanced",
-  maximum: "Max cushion"
-};
-
-export const SUPPORT_LABEL: Record<string, string> = {
-  neutral: "Neutral",
-  mild: "Light support",
-  moderate: "Stability",
-  motion_control: "Max support"
-};
-
-/** "Daily · Max cushion · Neutral": the one-line description under a card title. */
-export const cardLine = (shoe: ShoeCard) =>
-  [USE_LABEL[shoe.uses[0]] ?? null, CUSHION_LABEL[shoe.cushion], SUPPORT_LABEL[shoe.support], shoe.wideOption ? "Wide option" : null].filter(Boolean).join(" · ");
+}, ["shoe-cards-v7"], { revalidate: 21600, tags: ["shoes"] });
 
 /** The full Shoe record (detail, collection and comparison pages) as a card. */
-export const shoeToCard = (shoe: Shoe): ShoeCard => ({
+export const shoeToCard = (shoe: Shoe & { current?: object | null }): ShoeCard => ({
   id: shoe.id,
   name: shoe.name,
   brand: shoe.brand,
@@ -146,6 +93,7 @@ export const shoeToCard = (shoe: Shoe): ShoeCard => ({
   support: shoe.stability,
   toeBox: shoe.toeBox,
   wideOption: shoeSource(shoe.id)?.wideOption,
+  wide: wideSizes(shoe.id),
   drop: shoe.drop ?? null,
   stack: shoe.stack || null,
   weight: shoe.weightMens || null,
@@ -153,7 +101,7 @@ export const shoeToCard = (shoe: Shoe): ShoeCard => ({
   released: shoe.releaseDate ?? null,
   image: shoe.imageUrl ?? null,
   imageAlt: null,
-  superseded: false
+  superseded: Boolean(shoe.current)
 });
 
 /** Splits copy into paragraphs of at most three sentences. */

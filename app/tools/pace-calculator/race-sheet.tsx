@@ -8,6 +8,7 @@ type Props = {
   plan: FuelPlan | null;
   raceName: string;
   finish: string;
+  /** Per mile or per km, whichever `unit` is. */
   pace: string;
 };
 
@@ -16,7 +17,6 @@ export default function RaceSheet({ unit, splits, plan, raceName, finish, pace }
   const rows = bandRows(splits);
   const columns = rows.length > 25 ? 2 : 1;
   const perColumn = Math.ceil(rows.length / columns);
-  const paceSeconds = Math.round((splits.at(-1)?.elapsed ?? 0) / (splits.at(-1)?.marker || 1));
   const cues = plan?.servings ?? [];
   const cost = plan && packingCost(plan);
   const byProduct = new Map<string, string[]>();
@@ -48,7 +48,7 @@ export default function RaceSheet({ unit, splits, plan, raceName, finish, pace }
       <div className={s.notes}>
         <strong>RUNNER TOOLKIT</strong>
         <h2>{raceName}</h2>
-        <p>Finish {finish} · {unit === "mi" ? pace : clockTime(paceSeconds)}/{unit}</p>
+        <p>Finish {finish} · {pace}/{unit}</p>
         <p>Cut out the band along the dashed line. Read down each column, starting on the left. Match the elapsed time on your watch at each marker.</p>
         <h3>Fuel</h3>
         {!plan && <p>Open Fuel Finder to choose a plan.</p>}
