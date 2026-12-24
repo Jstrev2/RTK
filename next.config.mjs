@@ -1,3 +1,8 @@
+import { readFileSync } from "node:fs";
+
+// Guides merged into another guide: old slug -> the one that replaced it.
+const mergedGuides = JSON.parse(readFileSync(new URL("./lib/guide-redirects.json", import.meta.url), "utf8"));
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -19,6 +24,10 @@ const nextConfig = {
       { source: "/rescue/:path*", destination: "/rundown", permanent: true },
       { source: "/premium", destination: "/", permanent: true },
       { source: "/tools/training-plans", destination: "/rundown", permanent: true },
+      // Topic pages that merged in December 2026.
+      { source: "/rundown/tag/gear", destination: "/rundown/tag/shoes", permanent: true },
+      { source: "/rundown/tag/nutrition", destination: "/rundown/tag/fueling", permanent: true },
+      ...Object.entries(mergedGuides).map(([from, to]) => ({ source: `/rundown/${from}`, destination: `/rundown/${to}`, permanent: true })),
       // Lists left with fewer than three shoes after the December 2026 spec corrections.
       { source: "/shoes/best/mild-stability-speed-work-shoes", destination: "/shoes/best/mild-stability-running-shoes", permanent: true },
       { source: "/shoes/best/stability-race-day-shoes", destination: "/shoes/best/stability-running-shoes", permanent: true },

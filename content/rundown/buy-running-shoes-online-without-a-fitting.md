@@ -13,7 +13,7 @@ photo: cobblestone-strides
 
 The safest online purchase is the next version of a shoe you already run in. Updates between versions are usually small, as the [Pegasus 42 vs 41](/rundown/nike-pegasus-42-vs-41) comparison shows. Order the same size.
 
-Switching brands carries the risk. Sizing varies between brands, and between models within a brand. Check our model page for notes on fit. The [Endorphin Speed 6](/shoes/saucony-endorphin-speed-6) listing, for example, says it fits slightly short and suggests sizing up.
+Switching brands carries the risk. Sizing varies between brands, and between models within a brand. Check our model page for notes on fit. The [Endorphin Speed 6](/shoes/saucony-endorphin-speed-6) page, for example, shows a narrower toe box than the Speed 5's.
 
 ## Measure in the evening, then check the size chart
 

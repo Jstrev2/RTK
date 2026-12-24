@@ -17,13 +17,13 @@ Our [carbon plate guide](/rundown/carbon-plate-shoes-for-non-elite-runners) cove
 
 ## Three choices from our data
 
-- Your trainer. The Nike Zoom Fly 6 is a carbon super trainer at $180, 9.4 oz and 42 mm. It is "noticeably heavier than race-day supershoes".
-- Plated, mid-price. The [Endorphin Speed 6](/shoes/saucony-endorphin-speed-6) has a nylon plate, 38 mm stack and 8 mm drop. Our data lists it as durable enough for regular training and says it fits slightly short.
-- Super shoe. The [Vaporfly 4](/shoes/nike-vaporfly-4) is $270 and 6.7 oz in men's US 10. The Adidas Adizero Adios Pro 5 is $275 and 6.2 oz, built for full-effort half marathons and marathons.
+- Your trainer. The Nike Zoom Fly 6 is a carbon super trainer at $180, 8.9 oz and 40 mm. That is three ounces more than the Vaporfly 4.
+- Plated, mid-price. The [Endorphin Speed 6](/shoes/saucony-endorphin-speed-6) has a nylon plate, 38 mm stack and 8 mm drop. It trains as well as it races, and it comes in regular and wide widths.
+- Super shoe. The [Vaporfly 4](/shoes/nike-vaporfly-4) is $270 and 5.9 oz. The Adidas Adizero Adios Pro 5 is $275 and 6.2 oz, built for full-effort half marathons and marathons.
 
 ## The Endorphin Speed 6 is the default
 
-It costs $90 to $95 less than the two super shoes above. Check each brand's sample size when you compare weights. It is also firm enough to train in, so the two practice long runs are cheap to do.
+It costs $90 to $95 less than the two super shoes above. It is also firm enough to train in, so the two practice long runs are cheap to do.
 
 Buy the Zoom Fly 6 instead if you want a single plated shoe for long runs and race day. The [super trainers guide](/rundown/super-trainers-explained) covers that category.
 
@@ -35,6 +35,6 @@ Plan fueling too: the [marathon gel guide](/rundown/how-many-gels-for-a-marathon
 
 ## Wide feet and first marathons change the pick
 
-- Wide feet. The Vaporfly 4 is narrow, and the Endorphin Speed 6 is standard width.
+- Wide feet. The Vaporfly 4 is narrow and comes in one width. The Endorphin Speed 6 comes in wide.
 - First-time marathoners running to finish. Your trainer is the safest pick, as the [first racing shoe guide](/rundown/how-to-choose-your-first-racing-shoe) explains.
 - Runners with a time goal who want the lightest option. Compare the [Vaporfly 4 and Alphafly 4](/rundown/nike-vaporfly-4-vs-alphafly-4).

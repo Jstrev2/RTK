@@ -32,7 +32,7 @@ A runner who walks part of the way can use the same table. Take the total time a
 Going the other way, divide the goal time by 3.1069.
 
 - 20:00 needs 6:26 a mile.
-- 25:00 needs 8:03 a mile, shown in the [25-minute pace chart](/pace-chart/5k/25-minutes).
+- 25:00 needs 8:03 a mile. See how that compares in [average 5K times by age](/pace-chart/average-5k-time).
 - 30:00 needs 9:39 a mile, shown in the [30-minute pace chart](/pace-chart/5k/30-minutes).
 - 35:00 needs 11:16 a mile.
 - 40:00 needs 12:52 a mile.

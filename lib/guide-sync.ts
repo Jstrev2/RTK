@@ -1,3 +1,5 @@
+import merged from "@/lib/guide-redirects.json";
+
 /**
  * Keeps the live articles table in step with the guides on GitHub.
  *
@@ -7,8 +9,10 @@
  * then calls /api/guides/sync; the daily cron runs the same sync as a
  * fallback. Nobody imports a guide by hand.
  *
- * The sync only adds and updates. It never unpublishes an article that is
+ * The sync adds and updates. It never unpublishes an article for being
  * missing from the bundle, so a truncated download cannot take pages down.
+ * The one way to retire a guide is to name it in lib/guide-redirects.json,
+ * which also redirects its address to the guide that replaced it.
  */
 
 export const GUIDES_URL = "https://raw.githubusercontent.com/Jstrev2/RTK/main/content/guides.json";
@@ -62,6 +66,8 @@ export type GuideSyncResult = {
   updated: string[];
   /** Guides whose only change was their photo: refreshed, not re-announced. */
   rephotographed: string[];
+  /** Guides merged into another one (lib/guide-redirects.json) and unpublished in this run. */
+  retired: string[];
 };
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -80,7 +86,7 @@ function valid(guide: BundledGuide) {
 }
 
 export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<GuideSyncResult> {
-  const result: GuideSyncResult = { ok: false, dryRun, total: 0, added: [], updated: [], rephotographed: [] };
+  const result: GuideSyncResult = { ok: false, dryRun, total: 0, added: [], updated: [], rephotographed: [], retired: [] };
 
   const response = await fetch(await bundleUrl(), { cache: "no-store" });
   if (!response.ok) return { ...result, error: `guide bundle fetch failed: HTTP ${response.status}` };
@@ -92,15 +98,15 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
   } catch {
     return { ...result, error: "guide bundle is not valid JSON" };
   }
-  guides = guides.filter(valid);
+  guides = guides.filter((guide) => valid(guide) && !(guide.slug in merged));
   result.total = guides.length;
 
   const { data: existing, error: readError } = await db
     .from("articles")
-    .select("id, slug, title, excerpt, body, tags, published_at, cover_image");
+    .select("id, slug, title, excerpt, body, tags, published_at, cover_image, is_published");
   if (readError) return { ...result, error: `articles read failed: ${readError.message}` };
 
-  type Row = { id: string; slug: string; title: string; excerpt: string | null; body: string; tags: string[]; published_at: string | null; cover_image: string | null };
+  type Row = { id: string; slug: string; title: string; excerpt: string | null; body: string; tags: string[]; published_at: string | null; cover_image: string | null; is_published: boolean };
   const bySlug = new Map<string, Row>(((existing ?? []) as Row[]).map((row) => [row.slug, row]));
 
   const now = new Date().toISOString();
@@ -143,7 +149,18 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
   result.added = inserts.map((row) => row.slug as string);
   result.updated = updates.map((update) => update.slug);
   result.rephotographed = photoUpdates.map((update) => update.slug);
+  // Retire a guide only while the one it points to is in the bundle.
+  const live = new Set(guides.map((guide) => guide.slug));
+  const retire = Object.entries(merged as Record<string, string>)
+    .filter(([slug, survivor]) => live.has(survivor) && bySlug.get(slug)?.is_published)
+    .map(([slug]) => slug);
+  result.retired = retire;
   if (dryRun) return { ...result, ok: true };
+
+  if (retire.length) {
+    const { error } = await db.from("articles").update({ is_published: false }).in("slug", retire);
+    if (error) return { ...result, error: `retiring merged guides failed: ${error.message}` };
+  }
 
   if (inserts.length) {
     const { error } = await db.from("articles").insert(inserts);

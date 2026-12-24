@@ -25,7 +25,7 @@ A song two or three BPM off still works as a rhythm. Past five, the beat starts 
 
 ## Half-time songs double the pool
 
-A song at 84 BPM matches 168 steps if each foot lands on one beat. Hip-hop and R&B have many tracks near that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting.
+A song at 84 BPM matches 168 steps because one foot lands on the beat and the other lands between. Hip-hop and R&B have many tracks near that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting.
 
 The [170 BPM guide](/rundown/170-bpm-running-songs) covers the nearby range and why 170 shows up so often.
 
@@ -41,4 +41,4 @@ A playlist is a rhythm aid and cannot set pace. Check the first mile on the watc
 
 ## Check the song against your run
 
-Play the song while running and count footfalls for 15 seconds. If the count lands within 3 steps of the song's BPM, it fits. If you keep drifting ahead or behind, move one BPM page up or down.
+Play the song while running, count every step for 15 seconds and multiply by four. If that lands within 3 of the song's BPM, or of double it for a half-time song, it fits. If you keep drifting ahead or behind, move one BPM page up or down.

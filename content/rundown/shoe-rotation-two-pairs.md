@@ -20,15 +20,15 @@ The evidence is one study: 264 runners over 22 weeks, where those who rotated mo
 Durable, comfortable at easy pace and stable when you're tired. Three well-known choices from our data:
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz
-- [Nike Pegasus 42](/shoes/nike-pegasus-42): $145, 9.8 oz
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz, the softest of the three
+- [Nike Pegasus 42](/shoes/nike-pegasus-42): $145, 10.1 oz
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.5 oz, the softest of the three
 
 ## Pair two is lighter, for fast days
 
 It doesn't need a carbon plate. A light trainer with livelier foam changes how intervals and tempo runs feel:
 
-- [Hoka Mach 7](/shoes/hoka-mach-7): $145, 8.3 oz, handles easy pace through tempo
-- [Adidas Adizero Evo SL](/shoes/adidas-adizero-evo-sl): $150, 7.9 oz, light for its 39 mm stack
+- [Hoka Mach 7](/shoes/hoka-mach-7): $145, 7.9 oz, handles easy pace through tempo
+- [Adidas Adizero Evo SL 2](/shoes/adidas-adizero-evo-sl-2): $150, 7.8 oz, light for its 39 mm stack
 
 Wear the daily trainer most days and the fast shoe on workout days. With two quality sessions a week, neither midsole runs two days in a row.
 

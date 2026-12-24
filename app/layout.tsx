@@ -41,7 +41,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted",
+    default: "Runner Toolkit: Running Shoes, Playlists, Race Fuel and Pace",
     template: "%s | Runner Toolkit"
   },
   description:
@@ -52,14 +52,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     siteName: "Runner Toolkit",
-    title: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted",
+    title: "Runner Toolkit: Running Shoes, Playlists, Race Fuel and Pace",
     description:
       "Find shoes that fit how you run, build music for the workout, and plan fuel for the distance.",
-    images: [{ url: "/og-race-day.jpg", width: 1200, height: 630, alt: "Runner Toolkit: Shoes. Songs. Gels. Sorted." }],
+    images: [{ url: "/og-race-day.jpg", width: 1200, height: 630, alt: "Runner Toolkit: Just add miles." }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted",
+    title: "Runner Toolkit: Running Shoes, Playlists, Race Fuel and Pace",
     description:
       "Find shoes that fit how you run, build music for the workout, and plan fuel for the distance.",
     images: ["/og-race-day.jpg"],

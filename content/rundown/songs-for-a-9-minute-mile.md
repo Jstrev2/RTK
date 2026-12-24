@@ -25,7 +25,7 @@ A song two or three BPM off still works. If it feels rushed, move down a page.
 
 ## Half-time songs widen the pool
 
-A song at 82 or 83 BPM matches 165 steps if each foot lands on one beat. Slower hip-hop, R&B and reggae often sit there. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) points to styles to try.
+A song at 82 or 83 BPM matches 165 steps because one foot lands on the beat and the other lands between. Slower hip-hop, R&B and reggae often sit there. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) points to styles to try.
 
 ## Keep easy days easy
 
@@ -39,4 +39,4 @@ The watch sets pace, not the playlist. If the song and the watch disagree, chang
 
 ## Test a song before a long run
 
-Play the song on a short easy stretch and count footfalls for 15 seconds. If the count lands within 3 steps of the song's BPM, it fits. Otherwise move one BPM page up or down. Do this before race day, not during it.
+Play the song on a short easy stretch, count every step for 15 seconds and multiply by four. If that lands within 3 of the song's BPM, or of double it for a half-time song, it fits. Otherwise move one BPM page up or down. Do this before race day, not during it.

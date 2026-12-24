@@ -25,7 +25,7 @@ Our [race morning breakfast guide](/rundown/race-morning-breakfast) and the [pre
 
 Jeukendrup's 2017 review in Sports Medicine, Training the Gut for Athletes, reports that bloating, cramping, diarrhea and vomiting are common in endurance sports. It argues that targeted training of the gut can reduce some of them.
 
-A 2023 systematic review in Sports Medicine (Martinez, Mika, Biesiekierski and Costa) found eight studies in which gut training or feeding challenge reduced gut discomfort. The studies are small. The [gut training guide](/rundown/train-your-gut-race-fueling) gives a six to eight week build from 30 to 60 grams an hour.
+A 2023 systematic review in Sports Medicine (Martinez, Mika, Biesiekierski and Costa) looked at eight small studies of gut training. Discomfort fell by 47% on average in two that ran for two weeks, while results for other symptoms were mixed. The [gut training guide](/rundown/train-your-gut-race-fueling) gives a six to eight week build from 30 to 60 grams an hour.
 
 ## Smaller, lower-sugar gels from our table
 

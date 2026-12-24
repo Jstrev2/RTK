@@ -11,7 +11,7 @@ photo: cup-rows-volunteer
 
 ## Start at 60 g an hour, not 90
 
-Jeukendrup's 2014 review in Sports Medicine gives about 60 g an hour for 2 to 3 hours and about 90 g an hour for ultra-endurance events. The 90 g figure needs mixed sugars, glucose plus fructose, and the review is guidance for well-trained athletes. For most ultra runners, 60 g is the default, and 90 g is a target to train toward.
+Jeukendrup's 2014 review in Sports Medicine gives about 60 g an hour for 2 to 3 hours and about 90 g an hour for ultra-endurance events. The 90 g figure needs mixed sugars, glucose plus fructose, and the review says to take less when the effort is low. For most ultra runners, 60 g is the default, and 90 g is a target to train toward.
 
 At 60 g an hour, a six-hour 50K needs 360 g of carbs. That is about 16 [GU Energy Gels](/fuel/gels/gu-original-energy-gel) at 23 g each, which is too many sweet gels to eat in a row.
 

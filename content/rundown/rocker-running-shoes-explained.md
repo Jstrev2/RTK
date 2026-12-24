@@ -17,19 +17,19 @@ Our shoe descriptions mention a rocker on trainers and racers alike. Tall, soft 
 
 ## Rockered trainers in our data
 
-- Hoka Rincon 5: $125, 9.7 oz, 36 mm stack, 5 mm drop. The cheapest entry.
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz, 42 mm stack, 8 mm drop.
-- Brooks Ghost Max 3: $160, 10.4 oz, 39 mm stack, 6 mm drop.
-- [Brooks Glycerin Max 2](/shoes/brooks-glycerin-max-2): $200, 11.0 oz, 45 mm stack, 6 mm drop.
-- Hoka Skyward X 2: $225, 11.0 oz, 48 mm stack, 5 mm drop.
+- Hoka Rincon 5: $125, 9.2 oz, 38 mm stack, 8 mm drop. The cheapest entry.
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.5 oz, 42 mm stack, 8 mm drop.
+- Brooks Ghost Max 4: $165, 10.3 oz, 40 mm stack, 6 mm drop.
+- [Brooks Glycerin Max 3](/shoes/brooks-glycerin-max-3): $200, 10.7 oz, 45 mm stack, 6 mm drop.
+- Hoka Skyward X 2: $225, 10.0 oz, 44 mm stack, 5 mm drop.
 
 The more stack, the more the shoe relies on the curve to roll.
 
-The [Hoka Clifton Pro](/shoes/hoka-clifton-pro) is the same family with a more aggressive MetaRocker, per our data. It is $165 and 10.4 oz, so it costs $10 and 0.7 oz more than the Clifton 11. Pick it only if the plain Clifton feels flat to you.
+The [Hoka Clifton Pro](/shoes/hoka-clifton-pro) is the same family with a livelier supercritical EVA midsole. It is $165 and 9.4 oz, so it costs $10 more and weighs 0.1 oz less than the Clifton 11. Pick it if the plain Clifton feels flat to you.
 
 ## The race versions are far more aggressive
 
-Our data calls the [Hoka Cielo X1 3.0](/shoes/hoka-cielo-x1-3-0) ($275, 7.5 oz) extreme in rocker. The [Hoka Rocket X 3](/shoes/hoka-rocket-x-3) ($250, 7.4 oz) is described as unusually stable by comparison, for runners who find the Cielo line unstable.
+The [Hoka Cielo X1 3.0](/shoes/hoka-cielo-x1-3-0) ($275, 6.8 oz) has the more curved sole of Hoka's two racers. The [Hoka Rocket X 3](/shoes/hoka-rocket-x-3) ($250, 7.6 oz) is flatter, with raised foam sidewalls for support.
 
 A strong rocker rewards a steady pace, because the shoe wants to keep rolling. At a jog it can feel like falling forward. Read more in [marathon race shoe: plated, unplated, or your trainer](/rundown/marathon-race-shoe-plated-unplated-or-trainer).
 

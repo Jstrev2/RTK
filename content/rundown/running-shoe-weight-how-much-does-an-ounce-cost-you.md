@@ -21,15 +21,15 @@ An ounce is 28.35 g, so our arithmetic from those numbers is:
 
 The runners were fast, young and male, and the test was 3000 m on a treadmill. Treat the figures as a size, not a promise.
 
-## A 3.2-ounce gap is about 23 seconds in a 10K
+## A 2.9-ounce gap is about 21 seconds in a 10K
 
-At 9:00 a mile, a 10K takes about 55:55. A 0.7% gain is about 23 seconds. That is what the study's per-ounce number predicts for the [Saucony Kinvara 16](/shoes/saucony-kinvara-16) (7.0 oz, $130) against the [Brooks Ghost 18](/shoes/brooks-ghost-18) (10.2 oz, $150).
+At 9:00 a mile, a 10K takes about 55:55. A 0.64% gain is about 21 seconds. That is what the study's per-ounce number predicts for the [Saucony Kinvara 16](/shoes/saucony-kinvara-16) (7.3 oz, $130) against the [Brooks Ghost 18](/shoes/brooks-ghost-18) (10.2 oz, $150).
 
-Real shoes also differ in foam, stack and fit, and the study held those fixed. The Ghost's extra cushion may help on the last miles of a long run, and the study doesn't measure that. So the 23 seconds is a ceiling on what weight alone does, not a forecast.
+Real shoes also differ in foam, stack and fit, and the study held those fixed. The Ghost's extra cushion may help on the last miles of a long run, and the study doesn't measure that. So the 21 seconds is a ceiling on what weight alone does, not a forecast.
 
 ## Race shoes show the range
 
-Our data puts the [Nike Vaporfly 4](/shoes/nike-vaporfly-4) at 6.7 oz in men's US 10 and $270. The [Nike Pegasus 42](/shoes/nike-pegasus-42) is 9.8 oz and $145, a 3.1 oz difference in the listed weights. The heaviest shoe in our data, the [Brooks Beast GTS 26](/shoes/brooks-beast-gts-26), is 12.4 oz.
+Our data puts the [Nike Vaporfly 4](/shoes/nike-vaporfly-4) at 5.9 oz and $270. The [Nike Pegasus 42](/shoes/nike-pegasus-42) is 10.1 oz and $145, a 4.2 oz difference in a men's US 9. The heaviest shoe in our data, the [Skechers Max Cushioning Arch Fit 2.0](/shoes/skechers-max-cushioning-arch-fit-2), is 13.5 oz.
 
 Foam and plate design change cost far more than weight in the super shoes, so the Vaporfly's edge is not a weight story. Compare plated and unplated options in [carbon plate shoes for non-elite runners](/rundown/carbon-plate-shoes-for-non-elite-runners).
 

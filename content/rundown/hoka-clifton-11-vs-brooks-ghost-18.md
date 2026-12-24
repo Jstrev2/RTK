@@ -1,7 +1,7 @@
 ---
 slug: hoka-clifton-11-vs-brooks-ghost-18
 title: Hoka Clifton 11 vs Brooks Ghost 18: Which Daily Trainer to Buy
-excerpt: They are $5 apart and weigh within 0.5 oz. The Ghost 18 is the safer default for most runners, and the Clifton 11 is the pick if softer is the goal.
+excerpt: They are $5 apart and weigh within 0.7 oz. The Ghost 18 is the safer default for most runners, and the Clifton 11 is the pick if softer is the goal.
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-23T23:10:00Z
@@ -13,20 +13,20 @@ photo: white-laces-knit
 
 Price and weight barely separate these two. The difference is how tall and how soft each one is.
 
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz (men's), 42 mm stack, 8 mm drop, maximum cushion.
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.5 oz (men's), 42 mm stack, 8 mm drop, maximum cushion.
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz (men's), 36 mm stack, 10 mm drop, moderate cushion.
 
-In women's sizes the Clifton is 8 oz and the Ghost is 9.2 oz, so the weight gap is larger there. The Clifton 11 is newer in our data (July 2026) than the Ghost 18 (May 2026), and both are current models.
+In women's sizes the Clifton is 8.3 oz and the Ghost is 9.2 oz, a gap of 0.9 oz. The Clifton 11 is newer in our data (July 2026) than the Ghost 18 (May 2026), and both are current models.
 
 ## The Ghost 18 is the default pick
 
-The Ghost 17 and 18 have the same drop. Our data lists a durable outsole, a fit that suits most feet and wide sizes. Its main weakness is a ride with little energy return.
+The Ghost 17 and 18 have the same drop. Rubber covers most of the outsole, and it comes in four widths for men and women.
 
 Choose it if this is your first serious pair, or if you want one shoe that handles easy days and long runs. Our [guide to first running shoes](/rundown/best-running-shoes-for-beginners) covers what else to check before buying.
 
 ## The Clifton 11 is the softer, taller option
 
-The Clifton 11 keeps the tall EVA platform and 8 mm drop of the [Clifton 10](/shoes/hoka-clifton-10). It has a rocker shape that rolls you forward, and our data says it works for walking and standing all day.
+The Clifton 11 keeps the tall EVA platform and 8 mm drop of the [Clifton 10](/shoes/hoka-clifton-10). It has a rocker shape that rolls you forward, which also suits walking and standing all day.
 
 The cost is versatility. The foam is ordinary EVA at this price, and the shoe is not built for faster paces. Skip it if you want one shoe for tempo runs too.
 

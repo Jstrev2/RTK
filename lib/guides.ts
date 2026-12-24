@@ -1,7 +1,8 @@
 import { cache } from "react";
 import { memo } from "@/lib/memo";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
-import { allPhotos, guidePhoto } from "@/lib/photos";
+import { placeGuide } from "@/lib/guide-hubs";
+import merged from "@/lib/guide-redirects.json";
 
 export interface GuideSummary {
   slug: string;
@@ -13,29 +14,8 @@ export interface GuideSummary {
   published_at: string;
 }
 
-/** What a guide card needs on the client: no body, a photo picked on the server. */
-export type GuideCard = {
-  slug: string;
-  title: string;
-  excerpt: string | null;
-  tags: string[];
-  published_at: string;
-  photo: { src: string; alt: string };
-};
-
-export type TopicChip = { tag: string; label: string; count: number };
-
-/** The topics the guide index is organized by, in menu order. */
-export const GUIDE_TOPICS: { tag: string; label: string; blurb: string }[] = [
-  { tag: "shoes", label: "Shoes", blurb: "Choosing, fitting, rotating and replacing running shoes, with real prices and specs." },
-  { tag: "fueling", label: "Fuel", blurb: "Gels, carbs per hour and how to practice race-day fueling." },
-  { tag: "music", label: "Music", blurb: "Cadence, BPM and playlists that fit the run you're about to do." },
-  { tag: "race-day", label: "Race day", blurb: "Pacing, shoes, fuel and logistics for the day it counts." },
-  { tag: "training", label: "Training", blurb: "Easy runs, long runs, tempo work and the plans around them." },
-  { tag: "beginners", label: "Beginners", blurb: "Where to start: first shoes, first plans, first races." },
-  { tag: "nutrition", label: "Nutrition", blurb: "What to eat before, during and after running." },
-  { tag: "gear", label: "Gear", blurb: "Clothing, headphones and the rest of the kit." }
-];
+/** What a guide row or the search box needs: no body. */
+export type GuideRow = { slug: string; title: string; excerpt: string | null; topic: string };
 
 const publishedGuides = cache(memo(async (): Promise<GuideSummary[]> => {
   const supabase = getSupabaseAdmin();
@@ -53,7 +33,8 @@ const publishedGuides = cache(memo(async (): Promise<GuideSummary[]> => {
     rows.push(...((data as GuideSummary[]) ?? []));
     if (!data || data.length < 1000) break;
   }
-  return rows;
+  // A merged guide redirects to the one that replaced it (next.config.mjs).
+  return rows.filter((row) => !(row.slug in merged));
 }, 60_000));
 
 const isNews = (guide: GuideSummary) => guide.tags.some((tag) => tag.toLowerCase() === "news");
@@ -62,44 +43,12 @@ const isNews = (guide: GuideSummary) => guide.tags.some((tag) => tag.toLowerCase
 export const getRaceReports = cache(async () => (await publishedGuides()).filter(isNews));
 export const getGuides = cache(async () => (await publishedGuides()).filter((guide) => !isNews(guide)));
 
-export function guidesForTag(guides: GuideSummary[], tag: string) {
-  return guides.filter((guide) => guide.tags.map((t) => t.toLowerCase()).includes(tag));
-}
-
-export function tagCounts(guides: GuideSummary[]) {
-  const counts: Record<string, number> = {};
-  for (const guide of guides) for (const tag of guide.tags) counts[tag.toLowerCase()] = (counts[tag.toLowerCase()] ?? 0) + 1;
-  return counts;
-}
-
-/** Every running photo, for cards that need an alternative to their first pick. */
-export function photoChoices(): { src: string; alt: string }[] {
-  return allPhotos().map((photo) => ({ src: photo.src, alt: photo.alt }));
-}
-
-export function toCards(guides: GuideSummary[]): GuideCard[] {
-  return guides.map((guide) => {
-    const photo = guidePhoto(guide);
-    return {
-      slug: guide.slug,
-      title: guide.title,
-      excerpt: guide.excerpt,
-      tags: guide.tags.map((tag) => tag.toLowerCase()),
-      published_at: guide.published_at,
-      photo: { src: photo.src, alt: photo.alt }
-    };
-  });
-}
-
-/** Topic chips for the topics that have at least one guide, in menu order. */
-export function topicChips(guides: GuideSummary[]): TopicChip[] {
-  const counts = tagCounts(guides);
-  return GUIDE_TOPICS.filter((topic) => (counts[topic.tag] ?? 0) > 0).map((topic) => ({
-    tag: topic.tag,
-    label: topic.label,
-    count: counts[topic.tag]
-  }));
-}
+export const toRow = (guide: GuideSummary): GuideRow => ({
+  slug: guide.slug,
+  title: guide.title,
+  excerpt: guide.excerpt,
+  topic: placeGuide(guide).hub.label
+});
 
 /**
  * Every guide opens with a "**Short answer:** ..." paragraph

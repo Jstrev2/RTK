@@ -7,9 +7,10 @@ import BrooksComparisons from "@/components/brooks-comparisons";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import JsonLd from "@/components/json-ld";
 import { SITE_URL } from "@/lib/seo";
-import { GUIDE_TOPICS, getGuides, photoChoices, readingMinutes, splitShortAnswer, toCards, topicChips } from "@/lib/guides";
+import { getGuides, readingMinutes, splitShortAnswer, toRow } from "@/lib/guides";
+import { hubSections, placeGuide, RACE_HUBS } from "@/lib/guide-hubs";
 import { guidePhoto } from "@/lib/photos";
-import { GuideCards } from "../guide-browser";
+import GuideRows from "../guide-rows";
 
 // A day: the guide sync refreshes a guide the moment it changes
 // (lib/guide-publish.ts), so a short window only re-rendered unchanged pages.
@@ -177,17 +178,16 @@ export default async function ArticlePage({
   const pageUrl = `${SITE_URL}/rundown/${article.slug}`;
   const tags = article.tags.map((tag) => tag.toLowerCase());
   const { shortAnswer, rest } = splitShortAnswer(article.body);
-  const topics = GUIDE_TOPICS.filter((topic) => tags.includes(topic.tag));
+  const { hub, section } = placeGuide(article);
 
   const allGuides = await getGuides().catch(() => []);
   const photo = guidePhoto(article);
-  const related = allGuides
-    .filter((guide) => guide.slug !== article.slug)
-    .map((guide) => ({ guide, shared: guide.tags.filter((tag) => tags.includes(tag.toLowerCase())).length }))
-    .filter((entry) => entry.shared > 0)
-    .sort((a, b) => b.shared - a.shared || b.guide.published_at.localeCompare(a.guide.published_at))
-    .slice(0, 3)
-    .map((entry) => entry.guide);
+  // The guides after this one in its section, then from the top: a reader who
+  // keeps going works through the section instead of getting the same three.
+  const siblings = hubSections(hub, allGuides).find((part) => part.id === section.id)?.guides ?? [];
+  const at = siblings.findIndex((guide) => guide.slug === article.slug);
+  const next = [...siblings.slice(at + 1), ...siblings.slice(0, Math.max(at, 0))].slice(0, 4);
+  const races = RACE_HUBS.filter((race) => race.steps.some((step) => step.slugs.includes(article.slug)));
   const tool = TOOL_CTA.find((cta) => cta.tags.some((tag) => tags.includes(tag)));
 
   const jsonLd = {
@@ -213,7 +213,8 @@ export default async function ArticlePage({
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
       { "@type": "ListItem", position: 2, name: "Runner Guides", item: `${SITE_URL}/rundown` },
-      { "@type": "ListItem", position: 3, name: article.title },
+      { "@type": "ListItem", position: 3, name: hub.label, item: `${SITE_URL}/rundown/tag/${hub.slug}` },
+      { "@type": "ListItem", position: 4, name: article.title },
     ],
   };
 
@@ -227,12 +228,15 @@ export default async function ArticlePage({
           <img src={photo.src} alt={photo.alt} fetchPriority="high" />
         </div>
         <div className="container" style={{ paddingBottom: shortAnswer ? 56 : 0 }}>
-          <Link href="/rundown" className="rd-back">&larr; Runner Guides</Link>
+          <nav className="rd-crumbs" aria-label="Breadcrumb">
+            <Link href="/rundown">Guides</Link>
+            <span aria-hidden="true">/</span>
+            <Link href={`/rundown/tag/${hub.slug}`}>{hub.label}</Link>
+            <span aria-hidden="true">/</span>
+            <Link href={`/rundown/tag/${hub.slug}#${section.id}`}>{section.title}</Link>
+          </nav>
           <h1>{article.title}</h1>
           <div className="rd-meta">
-            {topics.map((topic) => (
-              <Link key={topic.tag} href={`/rundown/tag/${topic.tag}`}>{topic.label}</Link>
-            ))}
             <span>{formatDate(article.published_at)}</span>
             {article.updated_at && formatDate(article.updated_at) !== formatDate(article.published_at) ? (
               <>
@@ -275,13 +279,20 @@ export default async function ArticlePage({
         <BrooksComparisons current={article.slug} />
       )}
 
-      {related.length ? (
-        <section className="container rd-related" aria-labelledby="related-guides">
-          <div className="section-head">
-            <h2 id="related-guides">Keep reading</h2>
-            <Link className="btn btn-sm" href="/rundown">All guides</Link>
+      {next.length || races.length ? (
+        <section className="rd-article rd-next" aria-labelledby="next-guides">
+          {next.length ? (
+            <>
+              <h2 id="next-guides">More on {section.title.charAt(0).toLowerCase() + section.title.slice(1)}</h2>
+              <GuideRows guides={next.map(toRow)} />
+            </>
+          ) : null}
+          <div className="rd-links">
+            <Link className="btn btn-sm" href={`/rundown/tag/${hub.slug}`}>All guides: {hub.label}</Link>
+            {races.map((race) => (
+              <Link key={race.slug} className="btn btn-sm" href={`/rundown/race/${race.slug}`}>{race.title}</Link>
+            ))}
           </div>
-          <GuideCards guides={toCards(related)} topics={topicChips(allGuides)} photos={photoChoices()} />
         </section>
       ) : null}
     </div>

@@ -1,10 +1,9 @@
 # Guide topic backlog
 
-The guide routine writes two guides a day, each from a different section,
-and marks each `- [x]` with the slug it published. When fewer than 30 remain
-unchecked, or a section has fewer than five, it adds new ones at the bottom
-of that section (searches runners actually make, not already covered by a
-guide or a data page). Format: `- [ ] Working title | tags | angle`.
+On hold since December 24, 2026: the daily routine improves existing guides
+now (`scripts/rundown/ROUTINE-guides.md`) and writes no new ones. These ideas
+are kept for a guide written by hand. A published topic is marked `- [x]` with
+its slug. Format: `- [ ] Working title | tags | angle`.
 
 Each unchecked topic ends with the US searches a month for its main
 wording, from Semrush in December 2026 (several wordings added up where
@@ -158,7 +157,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] how-to-calculate-your-sweat-rate: How to calculate your sweat rate | fueling | weigh before and after
 - [x] how-to-fuel-a-run-in-hot-weather: Fueling in hot weather | fueling, race-day | more fluid and sodium, same carbs
 - [x] glucose-fructose-gels-and-the-2-1-ratio: Glucose-fructose gels and the 2:1 ratio | fueling | why mixed sugars absorb more
-- [x] caffeine-free-gels-when-to-skip-caffeine: Gels with no caffeine | fueling | when and why to skip caffeine
+- [x] caffeine-free-gels-when-to-skip-caffeine: (merged into gels-with-the-most-caffeine) Gels with no caffeine | fueling | when and why to skip caffeine
 - [x] why-gels-upset-your-stomach-and-what-to-change: Why gels upset your stomach, and what to change in your fuel plan | fueling | concentration, timing, fiber and fat before the run; low-concentration gels from our table
 - [x] how-to-take-a-gel-while-running: How to take a gel while running | fueling, race-day | open, sip, water, toss responsibly
 - [x] ultramarathon-fueling-basics: Ultramarathon fueling basics | fueling | hours, savory food, variety
@@ -174,37 +173,37 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] gels-with-40-grams-of-carbs-or-more: Gels with 40 g of carbs or more | fueling | big-packet gels from our table and who needs them
 - [x] best-chews-for-running: Best chews for running | fueling | carbs and sodium per serving from our chew data
 - [x] gels-with-the-most-caffeine: Gels with caffeine: which has the most | fueling, race-day | mg per gel from our table and a dose plan
-- [x] caffeinated-gels-with-sodium: Gels with caffeine and sodium together | fueling | caffeinated gels that also carry 100 mg or more sodium, from our table
-- [x] best-gels-under-100-calories: Best gels under 100 calories | fueling | low-calorie gels and their carbs per packet from our data
+- [x] caffeinated-gels-with-sodium: (merged into gels-with-the-most-sodium) Gels with caffeine and sodium together | fueling | caffeinated gels that also carry 100 mg or more sodium, from our table
+- [x] best-gels-under-100-calories: (merged into gels-with-40-grams-of-carbs-or-more) Best gels under 100 calories | fueling | low-calorie gels and their carbs per packet from our data
 - [x] honey-stinger-vs-gu-gel-carbs-and-sodium: How many carbs in a Honey Stinger gel vs a GU gel | fueling | per-packet carbs and sodium from our data
 - [x] maurten-vs-gu-gel-carbs-and-sodium: (already covered by this guide) Maurten Gel 160 vs Gel 100 | fueling | 40 g vs 25 g carbs, sodium and packet counts for a marathon
 - [x] naak-vs-neversecond-vs-sis-beta-fuel-gels: Näak vs Neversecond vs SiS Beta Fuel gels | fueling | 30 to 40 g gels compared on carbs, sodium and caffeine
-- [x] gels-with-no-sodium: Gels with no sodium | fueling | zero-sodium gels from our table and what to pair them with
-- [x] caffeinated-chews-which-has-the-most-caffeine: Chews with caffeine: which has the most | fueling | mg per serving from our chew data and a dose plan
+- [x] gels-with-no-sodium: (merged into gels-with-the-most-sodium) Gels with no sodium | fueling | zero-sodium gels from our table and what to pair them with
+- [x] caffeinated-chews-which-has-the-most-caffeine: (merged into best-chews-for-running) Chews with caffeine: which has the most | fueling | mg per serving from our chew data and a dose plan
 - [x] best-energy-bars-for-long-runs: Best energy bars for long runs | fueling | carbs per bar from our bar data and when a bar beats a gel
 - [x] best-drink-mixes-by-carbs-per-serving: Best drink mixes by carbs per serving | fueling | high-carb drink mixes from our drink data
-- [x] gels-under-25-grams-of-carbs: Gels under 25 g of carbs | fueling | small-packet gels from our table and when they suit a half marathon
+- [x] gels-under-25-grams-of-carbs: (merged into gels-with-40-grams-of-carbs-or-more) Gels under 25 g of carbs | fueling | small-packet gels from our table and when they suit a half marathon
 
 - [x] do-you-need-gels-for-a-10k: (already covered by this guide) Best gels for a 10K or 5K | fueling | one gel or none, with 25 g options from our table
-- [x] best-gels-under-100-calories: (already covered by this guide and gels-under-25-grams-of-carbs; our data has no sugar field) Gels with the least sugar per packet | fueling | carbs and calories per gel from our data
+- [x] best-gels-under-100-calories: (merged into gels-with-40-grams-of-carbs-or-more; our data has no sugar field) Gels with the least sugar per packet | fueling | carbs and calories per gel from our data
 - [x] skipped: (our data has no vegan field, so it can't be answered from our numbers) Vegan gels and chews for running | fueling | options in our data and what to check on the label
-- [x] salted-vs-unsalted-gels-for-a-long-run: Salted vs unsalted gels: which one for a long run | fueling | sodium per gel from our table and when it matters
+- [x] salted-vs-unsalted-gels-for-a-long-run: (merged into gels-with-the-most-sodium) Salted vs unsalted gels: which one for a long run | fueling | sodium per gel from our table and when it matters
 - [x] sis-beta-fuel-vs-maurten-gel-160: SiS Beta Fuel vs Maurten Gel 160 | fueling | 40 g gels compared on carbs, sodium and packet counts
-- [x] best-gels-for-a-3-30-marathon: Best gels for a 3:30 marathon | fueling, race-day | 210 g plan and the packet counts from our data
-- [x] best-gels-for-a-4-00-marathon: Best gels for a 4:00 marathon | fueling, race-day | packet counts from our data at 60 g an hour
-- [x] drink-mixes-with-caffeine-which-has-the-most: Drink mixes with caffeine: which has the most | fueling | mg per serving from our drink data
-- [x] drink-mixes-with-the-most-sodium: Drink mixes with the most sodium | fueling | sodium per serving from our drink data and who needs it
+- [x] best-gels-for-a-3-30-marathon: (merged into how-many-gels-for-a-marathon) Best gels for a 3:30 marathon | fueling, race-day | 210 g plan and the packet counts from our data
+- [x] best-gels-for-a-4-00-marathon: (merged into how-many-gels-for-a-marathon) Best gels for a 4:00 marathon | fueling, race-day | packet counts from our data at 60 g an hour
+- [x] drink-mixes-with-caffeine-which-has-the-most: (merged into best-drink-mixes-by-carbs-per-serving) Drink mixes with caffeine: which has the most | fueling | mg per serving from our drink data
+- [x] drink-mixes-with-the-most-sodium: (merged into best-drink-mixes-by-carbs-per-serving) Drink mixes with the most sodium | fueling | sodium per serving from our drink data and who needs it
 - [x] best-energy-bars-for-long-runs: (already covered by this guide and energy-waffles-vs-gels) Best bars and waffles for a 10K or half marathon | fueling | when solid food is worth it, with carbs from our data
-- [x] chews-with-the-most-sodium: Chews with the most sodium | fueling | mg per serving from our chew data
+- [x] chews-with-the-most-sodium: (merged into best-chews-for-running) Chews with the most sodium | fueling | mg per serving from our chew data
 - [x] electrolyte-tablets-and-capsules-with-the-most-sodium: Electrolyte tablets and capsules with the most sodium | fueling | mg per tablet or capsule from our electrolyte data and who needs a high dose
-- [x] electrolyte-products-with-caffeine-which-has-the-most: Electrolyte products with caffeine: which has the most | fueling, race-day | mg per serving from our electrolyte data, with SaltStick, Nuun and Hammer compared
-- [x] drink-mixes-with-the-least-sodium: Drink mixes with the least sodium | fueling | zero and near-zero mixes from our drink data and what to pair them with
-- [x] energy-chews-with-the-most-carbs-per-serving: Energy chews with the most carbs per serving | fueling | grams per serving from our chew data, with the PowerBar and SiS packs against the 24 g chews
-- [x] bars-and-waffles-with-the-most-sodium: Bars and waffles with the most sodium | fueling | mg per bar from our bar data and when a salty bar replaces a drink
-- [x] drink-mixes-with-the-fewest-calories-per-serving: Drink mixes with the fewest calories per serving | fueling, nutrition | calories and carbs from our drink data for short runs
+- [x] electrolyte-products-with-caffeine-which-has-the-most: (merged into electrolyte-tablets-and-capsules-with-the-most-sodium) Electrolyte products with caffeine: which has the most | fueling, race-day | mg per serving from our electrolyte data, with SaltStick, Nuun and Hammer compared
+- [x] drink-mixes-with-the-least-sodium: (merged into best-drink-mixes-by-carbs-per-serving) Drink mixes with the least sodium | fueling | zero and near-zero mixes from our drink data and what to pair them with
+- [x] energy-chews-with-the-most-carbs-per-serving: (merged into best-chews-for-running) Energy chews with the most carbs per serving | fueling | grams per serving from our chew data, with the PowerBar and SiS packs against the 24 g chews
+- [x] bars-and-waffles-with-the-most-sodium: (merged into best-energy-bars-for-long-runs) Bars and waffles with the most sodium | fueling | mg per bar from our bar data and when a salty bar replaces a drink
+- [x] drink-mixes-with-the-fewest-calories-per-serving: (merged into best-drink-mixes-by-carbs-per-serving) Drink mixes with the fewest calories per serving | fueling, nutrition | calories and carbs from our drink data for short runs
 
-- [x] energy-bars-with-the-least-sodium: Energy bars with the least sodium | fueling | mg per bar from our bar data and what to pair them with
-- [x] electrolyte-mixes-with-the-most-carbs: Electrolyte mixes with the most carbs | fueling, nutrition | Tailwind Rapid Hydration and Infinit Hydrate against the zero-carb tablets
+- [x] energy-bars-with-the-least-sodium: (merged into best-energy-bars-for-long-runs) Energy bars with the least sodium | fueling | mg per bar from our bar data and what to pair them with
+- [x] electrolyte-mixes-with-the-most-carbs: (merged into electrolyte-tablets-and-capsules-with-the-most-sodium) Electrolyte mixes with the most carbs | fueling, nutrition | Tailwind Rapid Hydration and Infinit Hydrate against the zero-carb tablets
 - [x] what-to-eat-the-night-before-a-marathon (already covered, skipped): Carb loading: how much and for how many days | fueling, race-day | grams per kg, one to three days, who needs it; link the night-before guide | 4,480/mo across wordings
 - [x] what-to-eat-before-a-long-run (already covered, skipped): What to eat before a run | fueling, nutrition | by how long the run is and how long until you start; link the long-run guide for 90 minutes and more | 3,600/mo
 - [x] what-to-eat-before-a-long-run (variation of covered guide, skipped): What to eat before a 5K | fueling, race-day | a short race needs less than you think: timing and what to skip | 880/mo

@@ -31,9 +31,11 @@ const SITE = "https://runnertoolkit.com";
 // its page stays up. Every guide still needs one of the topic tags.
 const TAGS = new Set(["shoes", "gear", "music", "fueling", "training", "race-day", "beginners", "nutrition"]);
 const SPECIAL_TAGS = new Set(["news"]);
-// One routine run a day writes two guides (Jon, Dec 7 2026: slow the cadence).
-const MAX_NEW_PER_PR = 3;
-const PR_ALLOWED = [/^content\/rundown\/[a-z0-9-]+\.md$/, /^content\/guides\.json$/, /^content\/topics\.md$/, /^content\/site-paths\.txt$/];
+// The daily routine improves guides and writes no new ones (Jon, Dec 24 2026).
+const MAX_CHANGED_PER_PR = 3;
+const PR_ALLOWED = [/^content\/rundown\/[a-z0-9-]+\.md$/, /^content\/guides\.json$/, /^content\/guide-reviews\.tsv$/];
+// What a guide keeps when it is improved: its address, its date and its photo.
+const KEPT_FIELDS = ["slug", "published_at", "photo", "author"];
 
 // Guide photos: lib/photo-credits.json (key = file name in public/photos).
 const PHOTO_TOPICS = new Map(
@@ -163,6 +165,9 @@ function checkVoice(guide, file) {
   if (fp) fail(file, `first person singular "${fp[2]}": no narrator and no invented anecdotes`);
 }
 
+/** Guides merged into another one: gone for good, so no new guide or link may use the address. */
+const MERGED = JSON.parse(fs.readFileSync(path.join(ROOT, "lib", "guide-redirects.json"), "utf8"));
+
 function checkBody(guide, file, known, slugs) {
   const body = guide.body;
   const blocks = body.split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean);
@@ -273,6 +278,7 @@ function checkBody(guide, file, known, slugs) {
     if (rundown ? !slugs.has(rundown[1]) && !known.paths.has(clean) : !known.paths.has(clean) && !offlineOk) {
       fail(file, `link ${href} points to a page that doesn't exist`);
     }
+    if (rundown && MERGED[rundown[1]]) fail(file, `link ${href} was merged; link /rundown/${MERGED[rundown[1]]}`);
     if (clean === `/rundown/${guide.slug}`) fail(file, "links to itself");
   }
   for (const href of links.filter((h) => !h.startsWith("/"))) {
@@ -282,6 +288,7 @@ function checkBody(guide, file, known, slugs) {
 
 function checkGuide(guide, file, known, slugs) {
   const expected = path.basename(file, ".md");
+  if (MERGED[guide.slug]) fail(file, `"${guide.slug}" was merged into ${MERGED[guide.slug]}; improve that guide instead`);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(guide.slug)) fail(file, `slug "${guide.slug}" must be lowercase-hyphenated`);
   if (guide.slug !== expected) fail(file, `slug "${guide.slug}" must match the file name "${expected}"`);
   if (guide.title.length < 15 || guide.title.length > 95) fail(file, `title must be 15-95 characters (is ${guide.title.length})`);
@@ -348,14 +355,28 @@ function checkDiff(existingFiles) {
     errors.push("diff: branch has no changes against origin/main");
     return;
   }
-  let added = 0;
+  const changed = [];
   for (const line of out.split("\n")) {
     const [status, file] = line.split("\t");
     if (!PR_ALLOWED.some((re) => re.test(file))) errors.push(`diff: ${file} is outside what the guide routine may change`);
     if (status.startsWith("D") && file.startsWith("content/rundown/")) errors.push(`diff: ${file} deletes a published guide`);
-    if (status.startsWith("A") && file.startsWith("content/rundown/")) added += 1;
+    if (/^[AR]/.test(status) && line.includes("content/rundown/")) errors.push(`diff: ${line.split("\t").at(-1)} is a new or renamed guide; the routine only improves existing ones`);
+    if (status.startsWith("M") && file.startsWith("content/rundown/")) changed.push(file);
   }
-  if (added > MAX_NEW_PER_PR) errors.push(`diff: ${added} new guides; limit is ${MAX_NEW_PER_PR} per PR`);
+  if (changed.length > MAX_CHANGED_PER_PR) errors.push(`diff: ${changed.length} guides changed; limit is ${MAX_CHANGED_PER_PR} per PR`);
+  const field = (text, key) => text.match(new RegExp(`^${key}: *(.*?)\\r?$`, "m"))?.[1] ?? "";
+  const base = execSync("git merge-base origin/main HEAD", { cwd: ROOT, encoding: "utf8" }).trim();
+  const show = (ref, file) => execSync(`git show ${ref}:${file}`, { cwd: ROOT, encoding: "utf8", maxBuffer: 1e8 });
+  // Every guide touched needs a new line in the review log, saying what changed.
+  const logLines = (ref) => new Set(show(ref, "content/guide-reviews.tsv").split(/\r?\n/));
+  const before = logLines(base);
+  const logged = new Set([...logLines("HEAD")].filter((l) => l && !before.has(l)).map((l) => l.split("\t")[0]));
+  for (const file of changed) {
+    const slug = path.basename(file, ".md");
+    if (!logged.has(slug)) errors.push(`diff: ${slug} changed but isn't logged; run review.mjs --done ${slug} "what changed"`);
+    const [was, now] = [show(base, file), show("HEAD", file)];
+    for (const key of KEPT_FIELDS) if (field(was, key) !== field(now, key)) errors.push(`diff: ${slug} changes ${key}; leave it as it was`);
+  }
   // The bundle must match the guides on the branch.
   const bundle = fs.existsSync(BUNDLE) ? JSON.parse(fs.readFileSync(BUNDLE, "utf8")) : { guides: [] };
   if (bundle.guides.length !== existingFiles.length) errors.push("diff: content/guides.json is stale; rerun with --write");

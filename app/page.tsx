@@ -1,22 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AccountPitch from "@/components/account-pitch";
-import SiteSearch from "@/components/site-search";
+import HomePlanner from "@/components/home-planner";
+import { DEFAULT_KEY, findProduct, getFuelProducts, toClient } from "@/lib/content/fuel";
+import { GUIDE_HUBS } from "@/lib/guide-hubs";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
-import { PHOTOS, allPhotos, guidePhoto } from "@/lib/photos";
+import { PHOTOS } from "@/lib/photos";
 import { loadShoeCards, rankPopularity } from "@/lib/shoe-catalog";
+import RaceBibs from "./rundown/race-bibs";
+import "./rundown/rundown.css";
 
 export const revalidate = 1800;
 
 export const metadata: Metadata = {
-  title: { absolute: "Runner Toolkit: Running Shoes, Music and Race Fuel, Sorted" },
+  title: { absolute: "Runner Toolkit: Running Shoes, Playlists, Race Fuel and Pace" },
   description:
     "Find running shoes that fit how you run, a playlist that matches your pace and a fuel plan for race day. Free tools: hundreds of current shoes, thousands of songs and the gels runners use.",
   alternates: { canonical: "/" }
 };
 
 type Shoe = { item_key: string; name: string; brand: string; price: number | null; image_url: string | null; weight_mens: number | null; drop: number | null };
-type Guide = { slug: string; title: string; excerpt: string | null; tags: string[]; cover_image: string | null };
 type Fresh = { label: string; href: string };
 
 /** "Nov" for a YYYY-MM-DD date. Release dates are often only right to the month. */
@@ -27,17 +30,16 @@ const NEW_SHOE_DAYS = 120;
 
 async function getHomeData() {
   const supabase = getSupabaseAdmin();
-  const empty = { shoes: [] as Shoe[], guides: [] as Guide[], fresh: [] as Fresh[] };
-  if (!supabase) return empty;
+  if (!supabase) return { shoes: [] as Shoe[], fresh: [] as Fresh[], gel: null };
 
   // Same ranking as /shoes, so the order agrees. Nothing here swallows a
   // failed read: the page is regenerated in the background, and a failure
   // keeps the last good copy. Falling back to empty lists published a
-  // homepage with no shoes and no guides while the database was unreachable
+  // homepage with no shoes while the database was unreachable
   // (December 10, 2026).
   const now = Date.now();
   const day = (offset: number) => new Date(now - offset * 86_400_000).toISOString().slice(0, 10);
-  const [cards, newest, guides] = await Promise.all([
+  const [cards, newest, products] = await Promise.all([
     loadShoeCards(),
     // Only shoes actually out, and only recent ones: "New" must stay true
     // even if the catalog stops growing.
@@ -48,17 +50,10 @@ async function getHomeData() {
       .lte("release_date", day(0))
       .gte("release_date", day(NEW_SHOE_DAYS))
       .order("release_date", { ascending: false })
-      .limit(8),
-    supabase
-      .from("articles")
-      .select("slug,title,excerpt,tags,cover_image")
-      .eq("is_published", true)
-      .order("published_at", { ascending: false })
-      .limit(12)
+      .limit(10),
+    getFuelProducts()
   ]);
-  for (const [what, result] of Object.entries({ "new shoes": newest, guides })) {
-    if (result.error) throw new Error(`homepage: ${what} read failed: ${result.error.message}`);
-  }
+  if (newest.error) throw new Error(`homepage: new shoes read failed: ${newest.error.message}`);
 
   const shoes: Shoe[] = [...cards]
     .sort((a, b) => rankPopularity(b) - rankPopularity(a) || (b.released ?? "").localeCompare(a.released ?? ""))
@@ -66,20 +61,13 @@ async function getHomeData() {
     .sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)))
     .slice(0, 8)
     .map((c) => ({ item_key: c.id, name: c.name, brand: c.brand, price: c.price, image_url: c.image, weight_mens: c.weight, drop: c.drop }));
-  const guideRows = ((guides.data as Guide[]) ?? []).filter((g) => !g.tags.map((t) => t.toLowerCase()).includes("news"));
-  const fresh: Fresh[] = [
-    ...((newest.data as { item_key: string; name: string; release_date: string }[]) ?? []).map((s) => ({
-      label: `New in ${releaseMonth(s.release_date)}: ${s.name}`,
-      href: `/shoes/${s.item_key}`
-    })),
-    ...guideRows.slice(0, 6).map((g) => ({ label: `New guide: ${g.title}`, href: `/rundown/${g.slug}` }))
-  ];
+  const fresh: Fresh[] = ((newest.data as { item_key: string; name: string; release_date: string }[]) ?? []).map((s) => ({
+    label: `New in ${releaseMonth(s.release_date)}: ${s.name}`,
+    href: `/shoes/${s.item_key}`
+  }));
+  const gel = findProduct(products, DEFAULT_KEY);
 
-  return {
-    shoes,
-    guides: guideRows.slice(0, 6),
-    fresh
-  };
+  return { shoes, fresh, gel: gel ? toClient([gel])[0] : null };
 }
 
 const TOOLS = [
@@ -91,19 +79,6 @@ const TOOLS = [
 export default async function HomePage() {
   const data = await getHomeData();
   const hero = PHOTOS.home();
-  // Each guide keeps its own photo unless an earlier card already shows it.
-  const pool = allPhotos().filter((p) => p.src !== hero.src);
-  const used = new Set<string>();
-  const guidePhotos = data.guides.map((guide) => {
-    let photo = guidePhoto(guide);
-    for (let step = 0, at = pool.findIndex((p) => p.src === photo.src); used.has(photo.src) && step < pool.length; step += 1) {
-      at = (at + 1) % pool.length;
-      photo = pool[at];
-    }
-    used.add(photo.src);
-    return photo;
-  });
-
   return (
     <div>
       <section className="home-hero2">
@@ -111,26 +86,21 @@ export default async function HomePage() {
           <img src={hero.src} alt={hero.alt} fetchPriority="high" />
         </div>
         <div className="container home-hero2-inner">
-          <span className="home-hero2-bib">Tools that work as hard as you do.</span>
-          <h1>
-            Shoes. Songs. Gels.<br />
-            <span>Sorted.</span>
-          </h1>
-          <p className="page-hero-sub">Everything you need between now and the start line, minus the research.</p>
-          <div className="home-hero2-search">
-            <SiteSearch />
+          <div>
+            <span className="home-hero2-bib">Tools that work as hard as you do.</span>
+            <h1>
+              Just add <span>miles.</span>
+            </h1>
+            <p className="page-hero-sub">Your shoes, songs, gels and splits, worked out before you lace up. Free, no account.</p>
+            <div className="home-hero2-actions" id="tools">
+              {TOOLS.map((tool) => (
+                <Link key={tool.href} href={tool.href} prefetch={tool.href === "/tools/shoe-selector" ? false : undefined} className="btn btn-volt">
+                  {tool.cta}
+                </Link>
+              ))}
+            </div>
           </div>
-          <div className="home-hero2-actions" id="tools">
-            {TOOLS.map((tool) => (
-              <Link key={tool.href} href={tool.href} className="btn btn-volt">
-                {tool.cta}
-              </Link>
-            ))}
-          </div>
-          <div className="home-run-links">
-            <Link href="/tools/pace-calculator">Calculate pace &amp; print a band →</Link>
-            <Link href="/tools/attire-guide">What to wear running →</Link>
-          </div>
+          {data.gel ? <HomePlanner gel={data.gel} /> : null}
         </div>
         <span className="photo-credit">
           Photo: <a href={hero.source} target="_blank" rel="noopener noreferrer">{hero.author}</a>, {hero.license}
@@ -138,7 +108,7 @@ export default async function HomePage() {
       </section>
 
       {data.fresh.length ? (
-        <div className="ticker" aria-label="Just added">
+        <div className="ticker" aria-label="New shoes">
           <div className="ticker-track">
             {[...data.fresh, ...data.fresh].map((item, i) => (
               <Link key={i} href={item.href}>
@@ -152,7 +122,48 @@ export default async function HomePage() {
       <section className="container home-block">
         <div className="section-head">
           <div>
-            <span className="eyebrow">Popularity ranking</span>
+            <h2>Start with whatever&apos;s bugging you</h2>
+          </div>
+        </div>
+        <div className="tool-tiles">
+          {TOOLS.map((tool) => {
+            const photo = tool.photo();
+            return (
+              <Link key={tool.href} href={tool.href} prefetch={tool.href === "/tools/shoe-selector" ? false : undefined} className="tool-tile">
+                <div className="photo-duo">
+                  <img src={photo.src} alt={photo.alt} loading="lazy" />
+                </div>
+                <div className="tool-tile-body">
+                  <span className="eyebrow">{tool.kicker}</span>
+                  <h3>{tool.title}</h3>
+                  <span className="btn btn-volt btn-sm">{tool.cta} →</span>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="container home-block">
+        <div className="section-head">
+          <div>
+            <h2>Got a race on the calendar?</h2>
+            <p className="section-note">Training, pace, fuel and race morning, in the order you need them.</p>
+          </div>
+          <Link className="btn" href="/rundown">All guides</Link>
+        </div>
+        <RaceBibs />
+        <div className="rd-links">
+          {GUIDE_HUBS.map((hub) => (
+            <Link key={hub.slug} className="btn btn-sm" href={`/rundown/tag/${hub.slug}`}>{hub.label}</Link>
+          ))}
+          <Link className="btn btn-sm" href="/tools/attire-guide">What to wear today</Link>
+        </div>
+      </section>
+
+      <section className="container home-block">
+        <div className="section-head">
+          <div>
             <h2>The shoes runners buy most</h2>
             <p className="section-note">
               Ranked by where each shoe sits in Zappos&apos; and Running Warehouse&apos;s best-seller rankings, its
@@ -160,7 +171,7 @@ export default async function HomePage() {
               <Link href="/methodology#popularity">How we rank</Link>
             </p>
           </div>
-          <Link className="btn" href="/shoes">See every shoe</Link>
+          <Link className="btn" href="/shoes" prefetch={false}>See every shoe</Link>
         </div>
         <div className="bib-grid">
           {data.shoes.map((shoe, i) => (
@@ -188,58 +199,6 @@ export default async function HomePage() {
           ))}
         </div>
       </section>
-
-      <section className="container home-block">
-        <div className="section-head">
-          <div>
-            <span className="eyebrow">Three finders</span>
-            <h2>Answer a couple of questions. Get the answer.</h2>
-          </div>
-        </div>
-        <div className="tool-tiles">
-          {TOOLS.map((tool) => {
-            const photo = tool.photo();
-            return (
-              <Link key={tool.href} href={tool.href} className="tool-tile">
-                <div className="photo-duo">
-                  <img src={photo.src} alt={photo.alt} loading="lazy" />
-                </div>
-                <div className="tool-tile-body">
-                  <span className="eyebrow">{tool.kicker}</span>
-                  <h3>{tool.title}</h3>
-                  <span className="btn btn-volt btn-sm">{tool.cta} →</span>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      {data.guides.length ? (
-        <section className="container home-block">
-          <div className="section-head">
-            <div>
-              <span className="eyebrow">Fresh guides</span>
-              <h2>Short answers to real questions</h2>
-            </div>
-            <Link className="btn" href="/rundown">All guides</Link>
-          </div>
-          <div className="guide-cards">
-            {data.guides.map((guide, i) => {
-              const photo = guidePhotos[i];
-              return (
-                <Link key={guide.slug} href={`/rundown/${guide.slug}`} className="guide-card2">
-                  <span className="guide-card2-photo">
-                    <img src={photo.src} alt="" loading="lazy" />
-                  </span>
-                  <span className="guide-card2-tag">{guide.tags[0] ?? "guide"}</span>
-                  <strong>{guide.title}</strong>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
-      ) : null}
 
       <AccountPitch />
     </div>

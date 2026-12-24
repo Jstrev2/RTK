@@ -12,7 +12,7 @@ export async function runGuideSync(): Promise<[Record<string, unknown>, { status
   const guides = await syncGuides(supabase);
   let indexNow: Awaited<ReturnType<typeof submitToIndexNow>> | null = null;
   const touched = [...guides.added, ...guides.updated];
-  const refreshed = [...touched, ...(guides.rephotographed ?? [])];
+  const refreshed = [...touched, ...(guides.rephotographed ?? []), ...guides.retired];
   if (guides.ok && refreshed.length) {
     // On Vercel a bare revalidatePath(p) purges every cached page whose path
     // starts with p: "/" emptied the whole site's cache on each publish
@@ -20,9 +20,10 @@ export async function runGuideSync(): Promise<[Record<string, unknown>, { status
     for (const slug of refreshed) revalidatePath(`/rundown/${slug}`);
     revalidatePath("/rundown", "page");
     revalidatePath("/rundown/tag/[tag]", "page");
+    revalidatePath("/rundown/race/[race]", "page");
     revalidatePath("/", "page");
   }
-  if (guides.ok && touched.length) {
+  if (guides.ok && (touched.length || guides.retired.length)) {
     revalidatePath("/sitemap.xml");
     indexNow = await submitToIndexNow([`${SITE_URL}/rundown`, ...touched.map((slug) => `${SITE_URL}/rundown/${slug}`)]).catch(() => null);
   }

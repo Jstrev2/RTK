@@ -5,7 +5,7 @@ export default async function RaceReports() {
   const reports = await getRaceReports();
   if (!reports.length) return null;
   return (
-    <section className="section prose-block">
+    <section className="rd-section">
       <h2>From the finish line</h2>
       {reports.map((report) => (
         <p key={report.slug}>

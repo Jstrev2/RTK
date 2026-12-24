@@ -15,20 +15,27 @@ Runner Toolkit publishes on its own. Nobody imports, merges or deploys by hand.
    - Fuel: `/fuel/gels/*`, `/fuel/compare/*`, `/fuel/plan/<race>/<finish>`, `/fuel/best/*` (`lib/content/fuel.ts`).
    Every page has a minimum-data rule and 404s below it. When the catalog grows,
    new pages appear by themselves and enter the sitemap.
-2. **Guides** (`content/rundown/*.md`): written once a day (11:00 UTC) by the
+2. **Guides** (`content/rundown/*.md`): improved once a day (11:00 UTC) by the
    scheduled Claude routine **"Runner Toolkit guide writer"** (claude.ai,
-   routines; prompt in `scripts/rundown/ROUTINE-guides.md`), two per run from
-   two different sections of the backlog in `content/topics.md`. Until
-   December 7, 2026 it wrote eight a day; Jon slowed it after a run of
-   near-identical fuel lists.
+   routines; prompt in `scripts/rundown/ROUTINE-guides.md`), three existing
+   guides per run. It writes no new ones: Jon stopped that on December 24,
+   2026, after a catalog recheck found 44 guides quoting old shoe specs.
+   `scripts/rundown/review.mjs` picks the three: first guides naming a shoe
+   that has been replaced since their last review, then guides whose shoe
+   lines disagree with the catalog, then the longest unreviewed.
+   `content/guide-reviews.tsv` is the log. At three a day every guide gets
+   read about every seven weeks. `content/topics.md` keeps the unused ideas
+   for new guides.
 
 ## How a guide goes live
 
-1. The routine writes guides, marks their topics done, runs
+1. The routine edits its guides, logs each one with `review.mjs --done`, runs
    `node scripts/rundown/check-guides.mjs --write` (voice rules, links, format)
    and opens a PR from a `guides-*` branch.
-2. It runs `node scripts/rundown/check-guides.mjs --pr` (only content files,
-   at most 8 new guides, no deletions, bundle up to date) and squash-merges.
+2. It runs `node scripts/rundown/check-guides.mjs --pr` (only guides, bundle
+   and log; at most 3 guides, none added or deleted, each one logged, address,
+   date and photo unchanged) and squash-merges. That gate is only for the
+   routine; a new guide written by hand goes in with a normal push.
 3. Every push to main makes Vercel run `scripts/vercel-ignore.sh` (the
    project's `ignoreCommand`). It opens `https://runnertoolkit.com/api/guides/sync`,
    which reads `content/guides.json` at main's current commit into the
@@ -44,8 +51,21 @@ The routine can't see the live site, so it works from snapshots in the repo:
 the check also accepts the generated page shapes) and `data/fuel-gels-live.json` (the live gel table,
 exported November 23, 2026).
 
-The sync only adds and updates; it never unpublishes. To take a guide down,
-delete its row in Supabase (`articles`) and its file in `content/rundown/`.
+The sync never unpublishes a guide for being missing from the bundle. To merge
+one guide into another: delete its file, add `"old-slug": "surviving-slug"` to
+`lib/guide-redirects.json`, fix links to it, and push. The site redirects the
+old address and the next sync unpublishes the old row. (19 fuel lists were
+folded into 8 this way in December 2026.)
+
+## How the guides are arranged
+
+`lib/guide-hubs.ts` is the map: six topics split into sections, and four race
+pages (`/rundown/race/<5k|10k|half-marathon|marathon>`) that put guides, pace
+charts and tools in the order a runner needs them. Slugs are listed by hand,
+best first. A new guide isn't listed, so `placeGuide()` files
+it in the closest section by slug and first tag. When a guide earns a better
+spot, move it there by hand. The old `gear` and `nutrition` topic pages
+redirect to Shoes and Fuel; both still work as tags.
 
 ## Guide photos
 
@@ -209,7 +229,7 @@ Guides do not need a deploy (they come through the sync).
 
 ## If something stops
 
-- No new guides: check the routine's runs at claude.ai (Routines) and any open
+- No guide edits for a few days (see `content/guide-reviews.tsv`): check the routine's runs at claude.ai (Routines) and any open
   `guides-*` PR on GitHub; the PR comment says what failed.
 - Guides merged but not live: open `/api/guides/sync` in a browser; the JSON
   says what it added or why it failed.

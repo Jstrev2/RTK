@@ -10,7 +10,8 @@ const COLUMNS = [
       { href: "/tools/fueling", label: "Fuel Finder" },
       { href: "/tools/pace-calculator", label: "Pace Calculator & Bands" },
       { href: "/tools/attire-guide", label: "What to Wear Running" },
-      { href: "/pace-chart", label: "Pace Charts" }
+      { href: "/pace-chart", label: "Pace Charts" },
+      { href: "/tools", label: "All tools" }
     ]
   },
   {
@@ -18,6 +19,7 @@ const COLUMNS = [
     links: [
       { href: "/shoes", label: "Every running shoe" },
       { href: "/shoes/best", label: "Best shoes by need" },
+      { href: "/shoes/compare", label: "Compare two shoes" },
       { href: "/music", label: "Running songs" },
       { href: "/fuel", label: "Gels, chews and drink mix" },
       { href: "/rundown", label: "Guides" }
@@ -34,6 +36,9 @@ const COLUMNS = [
   }
 ];
 
+// Static pages with a lot of shoe data: load them on a click, not on every visit.
+const NO_PREFETCH = ["/shoes", "/tools/shoe-selector"];
+
 export default function SiteFooter() {
   return (
     <footer className="rt-footer">
@@ -49,7 +54,7 @@ export default function SiteFooter() {
               link.href.startsWith("mailto:") ? (
                 <a key={link.href} href={link.href}>{link.label}</a>
               ) : (
-                <Link key={link.href} href={link.href}>{link.label}</Link>
+                <Link key={link.href} href={link.href} prefetch={NO_PREFETCH.includes(link.href) ? false : undefined}>{link.label}</Link>
               )
             )}
           </div>

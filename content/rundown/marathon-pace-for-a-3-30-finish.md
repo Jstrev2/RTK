@@ -45,4 +45,4 @@ If you have not held 8:00 a mile for a long tempo, pick a slower goal and use th
 
 ## Fuel and shoes for a 3:30
 
-The fuel plan is 160 g of carbs from minute 30, which is 7 gels of 25 g, in [best gels for a 3:30 marathon](/rundown/best-gels-for-a-3-30-marathon). The [fuel finder](/tools/fueling) and the [shoe finder](/tools/shoe-selector) set the rest. Weekly mileage for this goal is in [how many miles a week to train for a marathon](/rundown/how-many-miles-a-week-to-train-for-a-marathon).
+The fuel plan is 160 g of carbs from minute 30, which is 7 gels of 25 g, timed in the [marathon gel count](/rundown/how-many-gels-for-a-marathon). The [fuel finder](/tools/fueling) and the [shoe finder](/tools/shoe-selector) set the rest. Weekly mileage for this goal is in [how many miles a week to train for a marathon](/rundown/how-many-miles-a-week-to-train-for-a-marathon).

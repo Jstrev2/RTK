@@ -25,7 +25,7 @@ A song two or three BPM off still works. A bigger gap makes the beat hard to fol
 
 ## Half-time songs fit well here
 
-A song at 80 BPM matches 160 steps if each foot lands on one beat. Many R&B, soul and reggae tracks sit close to that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) points to styles to try.
+A song at 80 BPM matches 160 steps because one foot lands on the beat and the other lands between. Many R&B, soul and reggae tracks sit close to that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) points to styles to try.
 
 ## Run-walk changes the plan
 
@@ -41,4 +41,4 @@ Runners who find the beat distracting should drop it and run by effort. Short wa
 
 ## Test a song on a short stretch
 
-Play the song for a few minutes at your normal pace and count footfalls for 15 seconds. If the count lands within 3 steps of the song's BPM, it fits. Otherwise move one BPM page up or down. Doing this on a short loop costs nothing.
+Play the song for a few minutes at your normal pace, count every step for 15 seconds and multiply by four. If that lands within 3 of the song's BPM, or of double it for a half-time song, it fits. Otherwise move one BPM page up or down. Doing this on a short loop costs nothing.

@@ -17,19 +17,19 @@ That is faster than 5:00 per mile. We have no number we trust for a 9:00 runner,
 
 ## A plate is one part of the shoe
 
-Foam, stack and rocker shape do much of the work, and some of the best fast shoes in our data have no plate. The [ASICS Hyper Speed 6](/shoes/asics-hyper-speed-6) is $95 and 7.8 oz with no plate.
+Foam, stack and rocker shape do much of the work, and some of the best fast shoes in our data have no plate. The [ASICS Hyper Speed 6](/shoes/asics-hyper-speed-6) is $110 and 7.8 oz with no plate.
 
-Plated racers also cost more. Our data lists durability as "only fair" for the $250 [Adidas Adizero Adios Pro 4](/shoes/adidas-adizero-adios-pro-4).
+Plated racers also cost more. They can also wear out sooner: RunRepeat found that the foam in the $250 [Adidas Adizero Adios Pro 4](/shoes/adidas-adizero-adios-pro-4) wears faster than the Pro 3's.
 
 ## The value pick is the Magic Speed 5
 
-The [ASICS Magic Speed 5](/shoes/asics-magic-speed-5) has a full carbon plate for $180 at 6.9 oz, 39 mm stack and 7 mm drop. Our data says it is tough enough for repeated tempo sessions and lists it as a legitimate racer.
+The [ASICS Magic Speed 5](/shoes/asics-magic-speed-5) has a full carbon plate for $180 at 6.9 oz, with a 37.5 mm stack and a 7 mm drop. That is under the 40 mm race limit, and it comes in a wide version.
 
-Compare that with the $270 [Nike Vaporfly 4](/shoes/nike-vaporfly-4), which weighs 6.7 oz in a men's US 10. The Vaporfly has a narrower fit.
+Compare that with the $270 [Nike Vaporfly 4](/shoes/nike-vaporfly-4), which weighs 5.9 oz. The Vaporfly comes in one width, with a narrow fit.
 
 ## The options by budget
 
-- $95: Hyper Speed 6, no plate, for 5K and 10K.
+- $110: Hyper Speed 6, no plate, for 5K and 10K.
 - $180: Magic Speed 5, carbon plate, for a half marathon or marathon.
 - $180: Saucony Endorphin Speed 6, nylon plate, for tempo runs and race day.
 - $270: Vaporfly 4, top-tier carbon, if the budget allows it.

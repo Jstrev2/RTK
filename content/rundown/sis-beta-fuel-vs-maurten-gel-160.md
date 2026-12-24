@@ -35,4 +35,4 @@ Sodium is where the totals split. Over 5 packets the gels deliver:
 
 Take the Beta Fuel + Electrolyte if your race is over 90 minutes and you carry no other salt. Take either plain gel if you already drink a sodium mix or use tablets.
 
-If you have only used 22 to 25 g gels, go slowly with a 40 g one. Doubling the carbs in one swallow is a stomach test, so use the gel on long runs first with the plan in [training your gut for race fueling](/rundown/train-your-gut-race-fueling). Smaller packets are listed in the [gels under 25 g guide](/rundown/gels-under-25-grams-of-carbs), and every 40 g option is in [gels with 40 grams of carbs or more](/rundown/gels-with-40-grams-of-carbs-or-more).
+If you have only used 22 to 25 g gels, go slowly with a 40 g one. Doubling the carbs in one swallow is a stomach test, so use the gel on long runs first with the plan in [training your gut for race fueling](/rundown/train-your-gut-race-fueling). Every 40 g option, and the smaller packets to start with, are in [gels with 40 grams of carbs or more](/rundown/gels-with-40-grams-of-carbs-or-more).

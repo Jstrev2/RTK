@@ -1,13 +1,13 @@
 ---
 slug: heel-drop-explained-4mm-vs-10mm
 title: Heel Drop Explained: Does 4mm vs 10mm Matter for You?
-excerpt: Heel drop shifts work between your calves and your knees, and the injury research is thin. Stay within 4 mm of the drop you run in now, and change it slowly if you change it at all.
+excerpt: A trial of 553 runners found no overall difference in injuries between 0, 6 and 10 mm shoes. Stay within 4 mm of the drop you run in now, and change it slowly if you change it at all.
 tags: shoes, training, beginners
 author: Runner Toolkit
 published_at: 2026-11-23T17:10:00+00:00
 photo: trail-shoe-log
 ---
-**Short answer:** Heel drop shifts load between your calves and your knees, and no trial shows one drop is safer. Buy within 4 mm of the drop you run in pain-free now, and change it over weeks if you change it.
+**Short answer:** Heel drop shifts load between your calves and your knees, and no one drop is safer for everybody. Buy within 4 mm of the drop you run in pain-free now, and change it over weeks if you change it.
 
 ## Drop is heel height minus forefoot height
 
@@ -19,7 +19,7 @@ A 12 mm drop means your heel sits 12 mm higher than the ball of your foot. Zero 
 - Saucony Kinvara 16: 4 mm, $130
 - [Altra Torin 9](/shoes/altra-torin-9): 0 mm, $160
 
-Brands have house habits. In our data, Nike's running shoes run 4 to 10 mm, Hoka's 5 to 8 and Altra's 0 to 4. Brooks ranges from 6 to 12. If you've only bought one brand, you may have run in a narrow slice of this range without knowing it.
+Brands have house habits. Among shoes released since 2025 in our data, Nike's run 4 to 10 mm, Hoka's 4 to 8 and Altra's 0 to 4. Brooks ranges from 6 to 12. If you've only bought one brand, you may have run in a narrow slice of this range without knowing it.
 
 ## What drop changes
 
@@ -27,11 +27,20 @@ A higher heel moves load toward the knee and away from the calf and Achilles ten
 
 Drop doesn't decide how you land. Speed, cadence and habit set that, and plenty of heel strikers run in 4 mm shoes.
 
-The injury evidence is thin. The studies are small and measure joint loads in a lab, not injuries over a season. If pain lingers, see a doctor or physical therapist rather than shopping for a new drop.
+## The best trial found no safest drop
+
+Malisoux and colleagues gave 553 leisure runners a 10, 6 or 0 mm shoe and followed them for six months (American Journal of Sports Medicine, 2016). Overall injury risk was no different between the three.
+
+How often people already ran did matter:
+
+- Occasional runners, with under six months of weekly running in the past year, had about half the injury risk in the 0 and 6 mm shoes.
+- Regular runners had about 1.7 times the risk in those same low shoes.
+
+It is one trial of one shoe model, so treat it as a reason for regular runners to go carefully with low drops. If pain lingers, see a doctor or physical therapist rather than shopping for a new drop.
 
 ## Stack height changes the feel too
 
-Two shoes with the same drop can feel nothing alike. The [New Balance More v6](/shoes/new-balance-fresh-foam-x-more-v6) has a 4 mm drop on a 43 mm stack. The [Altra Escalante 5](/shoes/altra-escalante-5) is zero drop on 24 mm. Compare both numbers.
+Two shoes with the same drop can feel nothing alike. The [New Balance More v6](/shoes/new-balance-fresh-foam-x-more-v6) has a 4 mm drop on a 44 mm stack. The [Altra Escalante 5](/shoes/altra-escalante-5) is zero drop on 24 mm. Compare both numbers.
 
 ## Stay within 4 mm of what works
 

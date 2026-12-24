@@ -13,15 +13,15 @@ photo: race-shoes-stride
 
 One reason daily trainers cost less is the foam. Budget midsoles are firmer EVA blends: durable and predictable, without the spring of a $170 trainer. You notice it most late in long runs.
 
-The $110 [Winflo 12](/shoes/nike-winflo-12) weighs 11.4 oz in a men's US 10. Check the sample size alongside the weight when comparing shoes. For long runs, try the fit with the socks you normally wear.
+The $110 [Winflo 12](/shoes/nike-winflo-12) weighs 10.5 oz, 0.4 oz more than the $145 Pegasus 42. It comes in regular, wide and extra wide for men. For long runs, try the fit with the socks you normally wear.
 
 ## Five worth buying
 
-- Nike Winflo 12, $110, 11.4 oz, 10 mm drop. Tall cushioning and a durable outsole. The pick if you're not sure what you want.
+- Nike Winflo 12, $110, 10.5 oz, 10 mm drop. A 40 mm stack on a wide heel base. The pick if you're not sure what you want.
 - [ASICS GT-1000 15](/shoes/asics-gt-1000-15), $115, 9.8 oz. A stability trainer with a separate Wide option.
 - [Brooks Launch GTS 10](/shoes/brooks-launch-gts-10), $110, 8.6 oz. Look for GTS if you want light support for tempo runs. Stock is limited. The similar-looking regular Launch leaves out the GuideRails. If a store has only the regular version in your size, try the GT-1000 for support.
-- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 9.5 oz. A flexible shoe that doubles as an everyday sneaker. Firm over long distances.
-- [New Balance Fresh Foam 680 v9](/shoes/new-balance-fresh-foam-680-v9), $85, 9.1 oz. Soft, comes in several widths, and the best value in the group.
+- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 9.5 oz. A 32 mm stack for short runs, walking and the gym.
+- [New Balance Fresh Foam 680 v9](/shoes/new-balance-fresh-foam-680-v9), $85, 9.7 oz. Softer than the v8, comes in three widths, and the best value in the group.
 
 The Nike Revolution 8 at $75 sits one step below: firm, basic cushioning and not built for long runs. Prices are list prices from our data, and all five are often on sale for less. The full list is on [running shoes under $120](/shoes/best/running-shoes-under-120).
 

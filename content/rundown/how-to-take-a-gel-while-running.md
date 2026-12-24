@@ -27,7 +27,7 @@ Our [guide to stomach trouble from gels](/rundown/why-gels-upset-your-stomach-an
 
 ## Spacing sets the carbs per hour
 
-Jeukendrup's 2014 review in Sports Medicine puts the target at about 60 g of carbs an hour for exercise of 2 to 3 hours (a review of the evidence, aimed at well-trained athletes). A [GU Energy Gel](/fuel/gels/gu-original-energy-gel) holds 23 g, so one every 23 minutes gives 60 g an hour. Beginners usually start nearer 30 to 40 g an hour and build, which is one gel about every 35 to 45 minutes.
+Jeukendrup's 2014 review in Sports Medicine puts the target at about 60 g of carbs an hour for 2 to 3 hours of exercise. You need less at an easy effort. A [GU Energy Gel](/fuel/gels/gu-original-energy-gel) holds 23 g, so one every 23 minutes gives 60 g an hour. Beginners usually start nearer 30 to 40 g an hour and build, which is one gel about every 35 to 45 minutes.
 
 The gels below differ in size, so the spacing changes:
 

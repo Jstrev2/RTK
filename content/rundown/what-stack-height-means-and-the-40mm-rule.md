@@ -17,22 +17,22 @@ Our data lists both. The Nike Pegasus 42 is 37 mm with a 10 mm drop, and the Hok
 
 ## The limit is 40 mm for road races
 
-World Athletics set the road limit at 40 mm in its 2020 shoe rules and kept it when it amended them that year (World Athletics press releases, January and July 2020). Track shoes face a lower limit, 25 mm in the 2020 rules, and the table has been revised since, so check the current regulations before buying spikes.
+World Athletics set the road limit at 40 mm in its 2020 shoe rules and kept it when it amended them that year (World Athletics press releases, January and July 2020). Track shoes face a lower limit: 20 mm for every track event since November 1, 2024 (World Athletics press release, December 2021). Check the current regulations before buying spikes.
 
 The rule is written for World Athletics competition.
 
 ## Racing shoes cluster just under the line
 
-In our data, 88 of 362 shoes have a stack of 39 to 40 mm. The race models:
+In our data, 135 of 775 shoes have a stack of 39 to 40 mm. Many are race models:
 
-- [Nike Alphafly 4](/shoes/nike-alphafly-4): 40 mm, $280, 6.6 oz in men's US 8.5.
-- [ASICS Metaspeed Sky Tokyo](/shoes/asics-metaspeed-sky-tokyo): 39 mm, $270, 6.2 oz.
-- [Adidas Adizero Adios Pro 4](/shoes/adidas-adizero-adios-pro-4): 39 mm, $250, 7.7 oz.
-- [ASICS Magic Speed 4](/shoes/asics-magic-speed-4): 39 mm, $160, 8.1 oz.
+- [Nike Alphafly 4](/shoes/nike-alphafly-4): 39 mm, $280, 6.8 oz.
+- [ASICS Metaspeed Sky Tokyo](/shoes/asics-metaspeed-sky-tokyo): 39.5 mm, $270, 5.7 oz.
+- [Adidas Adizero Adios Pro 5](/shoes/adidas-adizero-adios-pro-5): 39 mm, $275, 6.2 oz.
+- [Hoka Rocket X 3](/shoes/hoka-rocket-x-3): 40 mm, $250, 7.6 oz.
 
-Not every racer sits at the line. The [Nike Vaporfly 4](/shoes/nike-vaporfly-4) is 35 mm at the heel.
+Not every racer sits at the line. The [Nike Vaporfly 4](/shoes/nike-vaporfly-4) is 35 mm at the heel. A plate doesn't make a shoe legal either: the ASICS Magic Speed 4 has one and stands 43.5 mm.
 
-Taller trainers are not restricted: 65 shoes in our data list more than 40 mm, including the Hoka Bondi 9 at 43.
+Taller trainers are not restricted: 93 shoes in our data list more than 40 mm, including the Hoka Bondi 9 at 43.
 
 ## For most runners the number is about cushion, not legality
 

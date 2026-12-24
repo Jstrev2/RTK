@@ -25,13 +25,13 @@ Gels that mix glucose and fructose, such as SIS Beta Fuel and Maurten, cost more
 
 The full ranking is on the [cheapest gels page](/fuel/best/cheapest-gels).
 
-## A marathon costs $9.60 to $36.00 in gels
+## A marathon costs $7.60 to $28.50 in gels
 
-A 4:00 marathon at 60 grams of carbs an hour needs 240 grams, the target in our [marathon gel count](/rundown/how-many-gels-for-a-marathon). At the prices above, that is $9.60 with Carbs Fuel Original 50g and $16.70 with Honey Stinger Classic. GU Energy Gel costs $20.87, SIS Beta Fuel $21.48 and Maurten Gel 100 $36.00.
+A 4:00 marathon takes about 190 grams of carbs from gels, the target in our [marathon gel count](/rundown/how-many-gels-for-a-marathon). At the prices above, that is $7.60 with Carbs Fuel Original 50g and $13.22 with Honey Stinger Classic. GU Energy Gel costs $16.52, SIS Beta Fuel $17.01 and Maurten Gel 100 $28.50.
 
 ## Cheaper gels are not all equal
 
-The cheapest gels carry little sodium. Carbs Fuel Original 50g has 105 mg and Hammer Gel has 25 mg, against 125 mg in GU Roctane. Runners who sweat heavily in warm races can add sodium separately, as the [salted gel guide](/rundown/salted-vs-unsalted-gels-for-a-long-run) explains.
+The cheapest gels carry little sodium. Carbs Fuel Original 50g has 105 mg and Hammer Gel has 25 mg, against 125 mg in GU Roctane. Runners who sweat heavily in warm races can add sodium separately, as the guide to [gels with the most sodium](/rundown/gels-with-the-most-sodium) explains.
 
 The price gap is largest in long races, so a runner who takes 8 or more gels in a race saves the most by moving to a cheaper brand. Switching gels also means switching texture. Test any new gel on a long run first, since the [stomach upset guide](/rundown/why-gels-upset-your-stomach-and-what-to-change) lists what to change if it sits badly.
 

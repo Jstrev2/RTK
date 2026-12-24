@@ -1,37 +1,49 @@
 ---
 slug: new-balance-880-vs-1080
 title: New Balance 880 v15 vs 1080 v15: Which to Buy
-excerpt: The 880 v15 is $150 and the 1080 v15 is $170. Buy the 880 for most daily miles and the 1080 only if you want the plusher ride for easy days and long runs.
+excerpt: The 1080 v15 is $170 and 1.3 oz lighter than the $150 880 v15, with nearly the same stack and the same drop. Buy the 880 only if the $20 matters.
 tags: shoes
 author: Runner Toolkit
 published_at: 2026-12-21T11:10:00Z
 photo: trail-shoe-log
 ---
-**Short answer:** Buy the 880 v15 at $150 for daily miles. Pay $170 for the 1080 v15 only if you want a softer shoe for easy days and long runs and don't plan to run fast in it.
+**Short answer:** Buy the 1080 v15 at $170: it is 1.3 oz lighter than the 880 v15 in men's sizes, with nearly the same stack and the same drop. Take the 880 v15 at $150 if you'd rather keep the $20.
 
-## The 1080 costs $20 more and cushions more
+## The 1080 costs $20 more and weighs less
 
-Both are neutral New Balance road trainers on Fresh Foam X with a 6 mm drop.
+Both are neutral New Balance road trainers with maximum cushion and a 6 mm drop.
 
-- [New Balance Fresh Foam X 880 v15](/shoes/new-balance-fresh-foam-x-880-v15): $150, 10.4 oz (men's), 8.3 oz (women's), 40.5 mm stack. Released January 2025.
-- [New Balance Fresh Foam X 1080 v15](/shoes/new-balance-fresh-foam-x-1080-v15): $170, 10.1 oz (men's), 9.0 oz (women's), 38 mm stack. Released January 2026.
+- [New Balance Fresh Foam X 880 v15](/shoes/new-balance-fresh-foam-x-880-v15): $150, 10.5 oz (men's), 8.3 oz (women's), 40.5 mm stack. Released February 2025.
+- [New Balance Fresh Foam X 1080 v15](/shoes/new-balance-fresh-foam-x-1080-v15): $170, 9.2 oz (men's), 7.3 oz (women's), 40 mm stack. Released January 2026.
 
-Our [comparison page](/shoes/compare/new-balance-fresh-foam-x-1080-v15-vs-new-balance-fresh-foam-x-880-v15) lists every field side by side. The listed stack heights favor the 880, but our data rates the 1080 as maximum cushion and the 880 as moderate, so go by the feel described below, not the millimeters.
+The gap is 1.3 oz for men and 1 oz for women. Our [comparison page](/shoes/compare/new-balance-fresh-foam-x-1080-v15-vs-new-balance-fresh-foam-x-880-v15) lists every field side by side.
 
-## The 880 is the all-round shoe
+## A new foam made the 1080 the light one
 
-Our description calls the 880 a no-drama workhorse with a balanced midsole that is neither mushy nor harsh. Its listed pros are a dependable everyday ride, a durable outsole and upper, and width options. Its listed cons are that it is unexciting for speed work and heavier than newer foam-forward shoes.
+The 1080 v14 weighed 10.5 oz, the same as the 880 v15 does now. The v15 moved to a foam called Infinion, added 2 mm of stack and lost 1.3 oz. It also has a new outsole that bends more easily.
 
-It is also the more popular shoe in our data, with a popularity score of 73 against 54 for the 1080. The 880 v14 is $140, 8.8 oz and has an 8 mm drop, so it is the pick if you want a lighter shoe with a higher drop and don't mind an older version.
+The trade is rubber. The 1080's outsole leaves foam exposed under the midfoot, so watch that spot if you scuff your feet.
 
-## The 1080 is for easy miles
+## The 880 is the cheaper all-round shoe
 
-The 1080 v15 keeps the soft, rockered ride of the v14 and trims 0.3 oz from the men's weight (10.4 oz to 10.1 oz). Its listed pros are soft cushioning, an accommodating fit and wide sizes. Its listed cons are the premium price and a lack of versatility for faster running.
+The 880 v15 grew up in this version. RunRepeat measured its heel 6.7 mm taller than the v14's, and it gained 1.3 oz. It suits the same easy days and long runs as the 1080.
 
-Runners who do most of their mileage slowly, or who want a soft landing on long runs, get the most from it. Our guide on [max cushion shoes](/rundown/max-cushion-running-shoes-who-they-help) covers who benefits and who it slows down.
+It is also the more popular shoe in our data, with a popularity score of 73 against 54 for the 1080. Its outsole is thinner than the v14's in RunRepeat's lab.
 
-## Women's sizes flip the weight
+The older 880 v14 is $140 and 9.2 oz, with a 33 mm stack and an 8 mm drop. Look for it on sale if you want a lower, lighter 880.
 
-In women's sizes the 880 is the lighter shoe at 8.3 oz against 9.0 oz for the 1080, a 0.7 oz gap. If weight matters to you, check the size you'll buy before you decide.
+## The 880 v16 is out, and it changes little
 
-Neither shoe suits tempo runs or races. For those, the [Shoe Finder](/tools/shoe-selector) can filter for speed-oriented trainers, and the [Brooks Ghost vs Glycerin guide](/rundown/brooks-ghost-vs-glycerin) covers the same standard-or-plush choice in another lineup.
+The [880 v16](/shoes/new-balance-fresh-foam-x-880-v16) went on sale in December 2026 at $155. It keeps the Fresh Foam X midsole, the 6 mm drop and the 10.5 oz weight. That makes the v15 the one to look for on sale, and the 1080 is still the lighter shoe.
+
+## Width won't decide it
+
+Both shoes come in narrow, standard, wide and extra wide. That is more choice than most brands offer, so if one fits you, the other should come close.
+
+## Pick by budget, then by weight
+
+- Long runs and most of your weekly miles: 1080 v15.
+- A $150 ceiling: 880 v15.
+- Tempo runs or races: neither. The [lightweight trainers guide](/rundown/lightweight-trainers-for-faster-days) covers those.
+
+The [Shoe Finder](/tools/shoe-selector) can put both against your feet and your runs, and the [Brooks Ghost vs Glycerin guide](/rundown/brooks-ghost-vs-glycerin) covers a similar $25 choice in another lineup.

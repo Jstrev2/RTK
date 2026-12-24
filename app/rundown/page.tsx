@@ -1,23 +1,27 @@
 import Link from "next/link";
 import JsonLd from "@/components/json-ld";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
-import { getGuides, photoChoices, toCards, topicChips } from "@/lib/guides";
+import { getGuides, toRow } from "@/lib/guides";
+import { GUIDE_HUBS, hubSections } from "@/lib/guide-hubs";
 import { PHOTOS } from "@/lib/photos";
+import GuideRows from "./guide-rows";
+import GuideSearch from "./guide-search";
+import RaceBibs from "./race-bibs";
 import RaceReports from "./race-reports";
-import GuideBrowser from "./guide-browser";
 
 export const revalidate = 86400; // the guide sync refreshes it on publish
 
 export const metadata = pageMetadata({
   title: "Runner Guides: Shoes, Fuel, Music and Race Day",
   description:
-    "Short answers for runners: how many gels to take, which shoes to buy, what cadence to run. Each guide opens with the answer, with prices and specs from our database.",
+    "Short guides for runners, sorted by race and by topic. How many gels to take, which shoes to buy, what pace to hold. Each one opens with the answer.",
   path: "/rundown",
 });
 
 export default async function RundownPage() {
   const guides = await getGuides();
   const photo = PHOTOS.guides();
+  const bySlug = new Map(guides.map((guide) => [guide.slug, guide]));
 
   return (
     <div>
@@ -41,28 +45,50 @@ export default async function RundownPage() {
           <img src={photo.src} alt={photo.alt} fetchPriority="high" />
         </div>
         <div className="container">
-          <span className="eyebrow" style={{ color: "var(--volt)" }}>Runner Guides</span>
-          <h1>Short answers for runners.</h1>
-          <p className="page-hero-sub">Shoes, fuel, music and race day. Every guide starts with the answer.</p>
+          <h1>Got a running question?</h1>
+          <p className="page-hero-sub">Pick your race or your topic. Every guide opens with the answer, so you can stop reading there.</p>
         </div>
         <span className="photo-credit">
           Photo: <a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.author}</a>, {photo.license}
         </span>
       </section>
 
-      <section className="container">
-        {guides.length ? (
-          <GuideBrowser guides={toCards(guides)} topics={topicChips(guides)} photos={photoChoices()} />
-        ) : (
-          <div className="empty" style={{ margin: "8px 0 72px" }}>
-            <p style={{ margin: "0 0 12px" }}>
-              <strong>Guides are on the way.</strong>
-            </p>
-            <Link className="btn btn-sm" href="/tools/shoe-selector">Find my shoes</Link>
-          </div>
-        )}
+      <div className="container rd-index">
+        <GuideSearch guides={guides.map(toRow)}>
+          <section aria-labelledby="by-race">
+            <h2 id="by-race">Training for one of these?</h2>
+            <RaceBibs />
+          </section>
+
+          <section aria-labelledby="by-topic">
+            <h2 id="by-topic">Or start with a topic</h2>
+            <div className="rd-hubs">
+              {GUIDE_HUBS.map((hub) => {
+                const total = new Set(hubSections(hub, guides).flatMap((section) => section.guides.map((guide) => guide.slug))).size;
+                const start = hub.start.map((slug) => bySlug.get(slug)).filter((guide) => guide !== undefined);
+                return (
+                  <div key={hub.slug} className="panel rd-hub">
+                    <h3><Link href={`/rundown/tag/${hub.slug}`}>{hub.label}</Link></h3>
+                    <p>{hub.blurb}</p>
+                    <ul>
+                      {start.map((guide) => (
+                        <li key={guide.slug}><Link href={`/rundown/${guide.slug}`}>{guide.title}</Link></li>
+                      ))}
+                    </ul>
+                    <Link className="btn btn-sm" href={`/rundown/tag/${hub.slug}`} aria-label={`All ${total} guides: ${hub.label}`}>See all {total}</Link>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          <section aria-labelledby="newest">
+            <h2 id="newest">Newest</h2>
+            <GuideRows guides={guides.slice(0, 6).map(toRow)} topics />
+          </section>
+        </GuideSearch>
         <RaceReports />
-      </section>
+      </div>
     </div>
   );
 }

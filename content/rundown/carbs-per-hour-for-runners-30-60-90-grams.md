@@ -11,7 +11,7 @@ photo: race-kit-flatlay
 
 ## 30 to 60 grams is the range for most runners
 
-Burke and colleagues' 2011 review in the Journal of Sports Sciences gives 30 to 60 grams an hour as the target for longer events, with up to 90 grams for events over 2.5 hours. Jeukendrup's 2014 review in Sports Medicine puts the ceiling for a single sugar at about 60 grams an hour, and about 90 grams with mixed sugars in ultra-endurance events. Both are reviews, and the 2014 advice is written for well-trained athletes.
+Burke and colleagues' 2011 review in the Journal of Sports Sciences gives 30 to 60 grams an hour as the target for longer events, with up to 90 grams for events over 2.5 hours. Jeukendrup's 2014 review in Sports Medicine puts the ceiling for a single sugar at about 60 grams an hour, and about 90 grams with mixed sugars in ultra-endurance events. Both are reviews. The 2014 one says the advice doesn't depend on body weight or training, but it comes down if you run at a low effort.
 
 Start at 30 if you have never fueled on the run. Treat 60 as the target for a long run or marathon, not a starting point.
 

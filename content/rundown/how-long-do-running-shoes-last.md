@@ -28,9 +28,9 @@ Pain that keeps coming back is a question for a doctor or physical therapist, no
 
 ## Soft shoes wear out sooner than firm ones
 
-A firm shoe feels about the same at mile 1 and mile 300. A soft one changes more, because the foam is the ride. The [Nike Winflo 12](/shoes/nike-winflo-12) is firm with a durable outsole and ages well. The [Hoka Clifton 11](/shoes/hoka-clifton-11) is 42 mm of soft EVA, and you'll feel it go flat.
+A firm shoe feels about the same at mile 1 and mile 300. A soft one changes more, because the foam is the ride. The [ASICS Versablast 4](/shoes/asics-versablast-4) is a plain $80 trainer, and RunRepeat measured less outsole wear on it than average. The [Hoka Clifton 11](/shoes/hoka-clifton-11) is 42 mm of soft EVA, and you'll feel it go flat.
 
-Daily trainers built for mileage, like the [Nike Pegasus 42](/shoes/nike-pegasus-42), list durability as a strength in our data.
+Outsole wear varies a lot between shoes. Where RunRepeat has measured it, the result is on our shoe pages: the [ASICS GT-1000 15](/shoes/asics-gt-1000-15) wore less than half as much as average, and the [Gel-Cumulus 28](/shoes/asics-gel-cumulus-28) more than twice as much.
 
 ## Two pairs last longer than one
 

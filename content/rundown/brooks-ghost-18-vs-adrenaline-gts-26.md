@@ -28,7 +28,7 @@ The weight gap is 0.6 oz in men's sizes and 0.4 oz in women's. Over a 60-minute 
 
 GuideRails sit along both sides of the heel and only engage when your stride wanders. Most runners don't need them (see [stability shoes vs neutral](/rundown/stability-shoes-vs-neutral-do-you-need-support)).
 
-The Ghost 18's listed pros are a dependable ride, a fit that suits most feet and a durable outsole. Its cons are that it plays it safe, with little energy return. The Adrenaline's pros are proven support, wide sizes and a smoother ride than the 25. Its cons are a heavier feel and a structure that is dull at pace.
+The rest is shared. Both use DNA Loft v3 foam, and both come in four widths, from narrow to extra wide. The Adrenaline is tuned differently to work with the rails, and at 10.8 oz it is the heaviest Adrenaline we list.
 
 ## Buy the Adrenaline if one of these applies
 
@@ -41,7 +41,7 @@ Everyone else should start with the Ghost. If it feels fine, the extra structure
 
 ## Last year's models save nothing in our data
 
-The Ghost 17 lists at $150, the same as the 18. The Adrenaline GTS 25 lists at $155, the same as the 26. The 25 has a 12 mm drop and a 37 mm stack, so the 26 is a 2 mm lower drop.
+The Ghost 17 lists at $150, the same as the 18. The Adrenaline GTS 25 lists at $155, the same as the 26. The 25 weighs 10.6 oz and has the same 10 mm drop, with 1 mm more stack.
 
 The older Ghost 16 and Adrenaline GTS 24 both list at $140, with a 12 mm drop. Take them only if a retailer discounts them well below the current models.
 

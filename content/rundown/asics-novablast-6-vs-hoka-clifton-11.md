@@ -11,20 +11,20 @@ photo: jogging-pair-legs
 
 ## The specs are close except weight
 
-- [ASICS Novablast 6](/shoes/asics-novablast-6): $155, 9.0 oz (men's), 7.9 oz (women's), 41 mm stack, 8 mm drop. Released July 2026.
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz (men's), 8.0 oz (women's), 42 mm stack, 8 mm drop. Released July 2026.
+- [ASICS Novablast 6](/shoes/asics-novablast-6): $155, 8.9 oz (men's), 7.6 oz (women's), 41.5 mm stack, 8 mm drop. Released July 2026.
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.5 oz (men's), 8.3 oz (women's), 42 mm stack, 8 mm drop. Released July 2026.
 
-Both are neutral road shoes with maximum cushion in our data. The gap is 0.7 oz for men and 0.1 oz for women, and 1 mm of stack. Our [comparison page](/shoes/compare/asics-novablast-6-vs-hoka-clifton-11) lists every field side by side.
+Both are neutral road shoes with maximum cushion in our data. The Novablast is 0.6 oz lighter for men and 0.7 oz lighter for women, with 0.5 mm less stack. Our [comparison page](/shoes/compare/asics-novablast-6-vs-hoka-clifton-11) lists every field side by side.
 
 ## The Novablast 6 is the one-shoe pick
 
-Our data lists the Novablast 6 for daily training and long runs. It keeps the tall, bouncy FF Blast Max midsole of the Novablast 5 and is light for its cushion. Its listed cons are a platform that is not the most stable and an incremental update over the 5.
+Our data lists the Novablast 6 for daily training and long runs. It keeps the tall FF Blast Max midsole of the Novablast 5 and adds a piece of FF Turbo Squared foam under the forefoot. RunRepeat measured more grip than on the 5, and a narrower base.
 
 Our data lists the Novablast 6 for runners at low, average and high cadence, so it isn't tied to one running style.
 
 ## The Clifton 11 is the easy-day shoe
 
-Our data lists the Clifton 11 for daily training and recovery runs. The ride is soft, rockered and plain, and the pros we list include walking and standing all day. The listed cons are that it is not versatile at faster paces and that the midsole is ordinary EVA at this price.
+Our data lists the Clifton 11 for daily training and recovery runs. The ride is soft, rockered and plain, and the midsole is the same EVA as the Clifton 10's. Men's sizes go up to 4E, while the Novablast stops at 2E.
 
 If most of your miles are slow, or you are on your feet at work, that softness is the point. Our [guide to Clifton alternatives](/rundown/hoka-clifton-alternatives) covers shoes with a similar feel for less money.
 

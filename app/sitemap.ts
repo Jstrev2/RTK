@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
-import { GUIDE_TOPICS } from "@/lib/guides";
+import { GUIDE_HUBS, RACE_HUBS } from "@/lib/guide-hubs";
+import mergedGuides from "@/lib/guide-redirects.json";
 import { getShoeContentSitemapEntries } from "@/lib/content/shoes";
 import { getMusicContentSitemapEntries } from "@/lib/content/music";
 import { getFuelContentSitemapEntries } from "@/lib/content/fuel";
@@ -78,11 +79,11 @@ export default async function sitemap(): Promise<Entries> {
 
   const loadGuidePages = async (): Promise<Entries> => {
     if (!supabase) return [];
-    const rows: { slug: string; published_at: string; updated_at: string | null; tags: string[] }[] = [];
+    const rows: { slug: string; published_at: string; updated_at: string | null }[] = [];
     for (let from = 0; ; from += 1000) {
       const { data, error } = (await supabase
         .from("articles")
-        .select("slug, published_at, updated_at, tags")
+        .select("slug, published_at, updated_at")
         .eq("is_published", true)
         .order("published_at", { ascending: false })
         .range(from, from + 999)) as { data: typeof rows | null; error: { message: string } | null };
@@ -90,18 +91,17 @@ export default async function sitemap(): Promise<Entries> {
       rows.push(...(data ?? []));
       if (!data || data.length < 1000) break;
     }
-    const usedTags = new Set(rows.flatMap((row) => row.tags.map((tag) => tag.toLowerCase())));
     return [
-      ...rows.map((article) => ({
+      ...rows.filter((row) => !(row.slug in mergedGuides)).map((article) => ({
         url: `${baseUrl}/rundown/${article.slug}`,
         lastModified: new Date(article.updated_at ?? article.published_at),
         changeFrequency: "monthly" as const,
         priority: 0.7,
       })),
-      ...GUIDE_TOPICS.filter((topic) => usedTags.has(topic.tag)).map((topic) => ({
-        url: `${baseUrl}/rundown/tag/${topic.tag}`,
-        changeFrequency: "daily" as const,
-        priority: 0.6,
+      ...[...GUIDE_HUBS.map((hub) => `/rundown/tag/${hub.slug}`), ...RACE_HUBS.map((race) => `/rundown/race/${race.slug}`)].map((path) => ({
+        url: `${baseUrl}${path}`,
+        changeFrequency: "weekly" as const,
+        priority: 0.7,
       })),
     ];
   };

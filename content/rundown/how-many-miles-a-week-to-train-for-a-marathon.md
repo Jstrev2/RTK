@@ -24,7 +24,7 @@ Faster goals ask for more running at moderate effort, which means more weekly mi
 - 4:00 to 3:30: 35 to 45 miles, 5 runs.
 - Under 3:30: 45 to 55 miles, 5 to 6 runs.
 
-Pick the row from your goal on the [pace calculator](/tools/pace-calculator), not from a friend's mileage.
+Pick the row from your own goal, not from a friend's mileage. If you have no goal yet, put a recent race into the [race time predictor](/tools/race-time-predictor), or look up the [average marathon time](/pace-chart/average-marathon-time) for your age.
 
 ## Build by about 10% a week, with a lighter week every fourth
 

@@ -9,40 +9,40 @@ photo: legs-grass-trail
 ---
 **Short answer:** Brooks is the safe, firmer choice with a 10 mm drop. Hoka is the tallest and softest, ASICS is the middle option at 8 mm drop, and each brand's flagship daily trainer costs $145 to $155.
 
-## The three flagships cost within $10 and weigh within 1 oz
+## The three flagships cost within $10 and weigh within 1.1 oz
 
 Each brand has one daily trainer it is best known for. Numbers are from our shoe data, men's sizes.
 
 - [Brooks Ghost 18](/shoes/brooks-ghost-18): $150, 10.2 oz, 36 mm stack, 10 mm drop
-- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.7 oz, 42 mm stack, 8 mm drop
-- [ASICS Gel-Cumulus 28](/shoes/asics-gel-cumulus-28): $145, 9.2 oz, 38 mm stack, 8 mm drop
+- [Hoka Clifton 11](/shoes/hoka-clifton-11): $155, 9.5 oz, 42 mm stack, 8 mm drop
+- [ASICS Gel-Cumulus 28](/shoes/asics-gel-cumulus-28): $145, 9.1 oz, 38.5 mm stack, 8 mm drop
 
 Price and weight do not separate them. Stack and drop do.
 
 ## Brooks is the firmest and highest drop
 
-The Ghost 18 has the shortest stack of the three and a 10 mm drop. Our data lists it as dependable, durable and a fit for most feet, with wide sizes available. Its weakness is little energy return.
+The Ghost 18 has the shortest stack of the three and a 10 mm drop. It comes in four widths for men and women, and our data rates its cushion as moderate.
 
-The plush Brooks is the Glycerin 23 at $175 and 10.1 oz, with a 10 mm drop. Stability runners get the Adrenaline GTS 26 at $155.
+The plush Brooks is the Glycerin 23 at $175 and 10.6 oz, with an 8 mm drop. Stability runners get the Adrenaline GTS 26 at $155.
 
 ## Hoka is the tallest and softest
 
 The Clifton 11 stands 42 mm tall with a rocker shape, and the Bondi 9 goes to 43 mm at $175 and 10.6 oz. Hoka drops are lower: 8 mm on the Clifton and 5 mm on the Bondi.
 
-The cost is versatility. Both are heavy and sluggish above easy pace. The lighter Hoka is the [Mach 7](/shoes/hoka-mach-7) at $145 and 8.3 oz, a daily trainer that handles tempo runs.
+The cost is versatility. Both are built for easy pace. The lighter Hoka is the [Mach 7](/shoes/hoka-mach-7) at $145 and 7.9 oz, a daily trainer that handles tempo runs.
 
 ## ASICS sits in the middle and runs 8 mm across the range
 
 The Cumulus 28, the [Novablast 6](/shoes/asics-novablast-6) and the Gel-Nimbus 29 all have an 8 mm drop. That makes switching between ASICS models easy on the calves.
 
-- Cumulus 28: the plain daily trainer, light for its cushion
-- Novablast 6: $155, 9.0 oz, 41 mm stack, the bouncy one
-- Nimbus 29: $170, 9.8 oz, 43 mm stack, the plush one
+- Cumulus 28: the plain daily trainer
+- Novablast 6: $155, 8.9 oz, 41.5 mm stack, the bouncy one
+- Nimbus 29: $170, 9.8 oz, 43.5 mm stack, the plush one
 
 ## Pick by drop and softness
 
 Buy Brooks if you want a firm, protective trainer and run fine at 10 mm drop. Buy Hoka if softness and standing comfort matter most. Buy ASICS if you want a lighter shoe or plan to own more than one model.
 
-Skip Brooks if you want a soft, tall ride. Skip Hoka if one shoe has to handle workouts too. Skip ASICS if you need a roomy toe box, since most of its range is standard width.
+Skip Brooks if you want a soft, tall ride. Skip Hoka if one shoe has to handle workouts too. Skip ASICS if you need a roomy toe box, since our data rates no ASICS toe box as wide.
 
 Our [heel drop guide](/rundown/heel-drop-explained-4mm-vs-10mm) covers switching between drops, and the [Shoe Finder](/tools/shoe-selector) filters all three brands by cushion and fit.

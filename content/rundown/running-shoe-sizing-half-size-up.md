@@ -32,7 +32,7 @@ Width matters as much as length. A shoe that is the right length but too narrow 
 
 ## Some models need a different size
 
-Sizing varies by model. Our data says the [Endorphin Speed 6](/shoes/saucony-endorphin-speed-6) fits slightly short and suggests going up. The [Brooks Ghost 18](/shoes/brooks-ghost-18) is listed as fitting most feet, with wide sizes available. Check the model page before you order, and use the [shoe selector](/tools/shoe-selector) to narrow the list.
+Sizing varies by model. RunRepeat found the [ASICS GT-1000 14](/shoes/asics-gt-1000-14) runs slightly small, for example. Width varies too: the [Brooks Ghost 18](/shoes/brooks-ghost-18) comes in four widths and the [Vaporfly 4](/shoes/nike-vaporfly-4) in one. Check the model page before you order, and use the [shoe selector](/tools/shoe-selector) to narrow the list.
 
 ## Who should not size up
 

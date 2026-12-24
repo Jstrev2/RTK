@@ -26,11 +26,11 @@ In week two, run 2 minutes and walk 2 minutes, six times. Keep the three days. T
 
 Repeat a week as often as you need. A plan that takes 6 weeks to reach 20 continuous minutes works as well as one that takes 3.
 
-Buist and colleagues tested pacing in 2008 in the British Journal of Sports Medicine. They randomized 532 novice runners to a standard 8-week program or a slower 13-week one, and the slower one did not lower injury rates (one trial, one 4-mile event). A slower build is fine, but it is not a guarantee. See a doctor or physical therapist for pain that lasts.
+Buist and colleagues tested pacing in 2008 in the American Journal of Sports Medicine. They randomized 532 novice runners to a standard 8-week program or a slower 13-week one, and the slower one did not lower injury rates (one trial, one 4-mile event). A slower build is fine, but it is not a guarantee. See a doctor or physical therapist for pain that lasts.
 
 ## Shoes are the one purchase worth making
 
-Any comfortable trainer works for the first two weeks. If you are buying, a neutral daily trainer that fits is the safe pick. The [Nike Winflo 12](/shoes/nike-winflo-12) is $110 and 11.4 oz in a men's US 10, and the [Brooks Ghost 18](/shoes/brooks-ghost-18) is $150 and 10.2 oz.
+Any comfortable trainer works for the first two weeks. If you are buying, a neutral daily trainer that fits is the safe pick. The [Nike Winflo 12](/shoes/nike-winflo-12) is $110 and 10.5 oz, and the [Brooks Ghost 18](/shoes/brooks-ghost-18) is $150 and 10.2 oz.
 
 The [Shoe Finder](/tools/shoe-selector) narrows the list by your foot and budget.
 

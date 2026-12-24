@@ -1,39 +1,54 @@
 ---
 slug: running-shoes-for-rain
 title: Running Shoes for Rain: Grip on Wet Roads Matters Most
-excerpt: Buy for outsole grip, not the upper. The Puma Velocity Nitro 5 is $140 and 8.6 oz, and our notes say it has great grip in the wet.
+excerpt: Buy for outsole grip first: RunRepeat measured excellent wet grip on the $170 ASICS Gel-Nimbus 28. Several popular trainers also come in a waterproof version.
 tags: shoes, gear
 author: Runner Toolkit
 published_at: 2026-11-27T23:05:32Z
 photo: shoe-fitting
 ---
-**Short answer:** Buy a shoe with proven wet-road grip. The Puma Velocity Nitro 5 is $140 and 8.6 oz, and our notes list "great grip in the wet".
+**Short answer:** Buy a shoe with proven wet-road grip. The ASICS Gel-Nimbus 28 is $170 and 9.9 oz, and RunRepeat's lab measured excellent wet grip.
 
 ## Wet grip is a rubber question
 
-Our data records traction notes shoe by shoe, and the difference in the wet is clear. Three shoes are flagged as good in the wet, and four are flagged as weak. Check this before you buy, because wet roads are where weak rubber shows.
+RunRepeat tests outsole rubber on a wet surface, and our shoe pages carry its results. The gap is wide, even inside one brand: ASICS has some of the best and some of the worst. Check this before you buy, because wet roads are where weak rubber shows.
 
-## Three shoes our notes flag as good in the wet
+## Four shoes that tested well in the wet
 
-- [Puma Velocity Nitro 5](/shoes/puma-velocity-nitro-5): $140, 8.6 oz, 35 mm, 8 mm drop. "Great grip in the wet" and "light, versatile trainer".
-- [New Balance Ellipse](/shoes/new-balance-ellipse): $145, 9.6 oz, 38 mm, 8 mm. "Good wet-road traction".
-- [Craft Nordlite Tempo](/shoes/craft-nordlite-tempo): $180, 9.5 oz, 40 mm, 6 mm. "Excellent wet-road grip", with Vittoria-designed rubber. The fit runs narrow and slightly small.
+- [ASICS Gel-Nimbus 28](/shoes/asics-gel-nimbus-28): $170, 9.9 oz, 43.5 mm. Excellent wet grip.
+- [ASICS Gel-Kayano 33](/shoes/asics-gel-kayano-33): $170, 10.5 oz, 39 mm. Well above average, in a stability shoe.
+- [Adidas Supernova Rise 3](/shoes/adidas-supernova-rise-3): $140, 9.3 oz, 36 mm. Far better than the Rise 2.
+- [ASICS Gel-Excite 11](/shoes/asics-gel-excite-11): $90, 10.2 oz, 38 mm. Above average, and the cheapest here.
 
-## The Velocity Nitro 5 is the default
+## The Nimbus 28 is the default
 
-It is the lightest and cheapest of the three, and its 35 mm stack suits easy and steady runs. The New Balance Ellipse is \$5 more with a 38 mm stack and is heavier at 9.6 oz. The Nordlite Tempo costs $40 more and is heavier, so pick it only for the extra stack or its tempo-ready ride.
+It has the best result of the four and suits easy days and long runs. The Nimbus 29 replaced it in December 2026, so look for the 28 on sale.
+
+Take the Supernova Rise 3 if you want a lower, lighter shoe for $30 less. Take the Kayano 33 if you already run in a stability shoe.
 
 ## Four shoes to skip on wet roads
 
-- ASICS Gel-Cumulus 26: "outsole grip average in wet".
-- Reebok Floatzig 2: "wet traction issues from open Zig outsole".
-- Salomon Aero Blaze 3: "wet grip is mediocre in the forefoot".
-- Topo Athletic Cyclone 3: "limited wet-surface traction".
+- [ASICS Versablast 4](/shoes/asics-versablast-4): below average wet grip.
+- [ASICS GT-1000 13](/shoes/asics-gt-1000-13): poor wet grip. The GT-1000 14 tested better.
+- Brooks Trace 3: poor grip on wet ground.
+- Adidas Supernova Rise 2: below average.
 
-These are fine on dry roads, and the Cumulus 26 and Floatzig 2 are budget-friendly at \$140 and \$120. The Salomon Aero Blaze 3 is \$140 and 7.9 oz, and the Cyclone 3 is a light speed shoe at \$155. If you already own one, run it on the [treadmill](/rundown/treadmill-running-shoes) or save it for sunny days.
+These are fine on dry roads. If you already own one, run it on the [treadmill](/rundown/treadmill-running-shoes) or save it for sunny days.
+
+## Waterproof versions help in steady rain
+
+Several popular trainers are also sold with a waterproof upper, and 52 shoes in our data have one:
+
+- Brooks Ghost 18 GTX
+- Nike Pegasus 42 GTX
+- Hoka Clifton 11 GTX
+- ASICS Novablast 6 GTX
+- Puma Velocity Nitro 5 GORE-TEX
+
+A waterproof upper keeps out drizzle, puddle splash and slush. In a downpour, water runs in at the ankle and stays there. It also runs warmer, so it earns its price in cold rain more than in summer rain.
 
 ## A few rainy runs a year don't need new shoes
 
-If you only run in rain a few times a year, keep your current daily trainer, since the difference only shows on wet pavement. Our data lists no waterproof shoe, so wet feet are likely in any of these.
+If you only run in rain a few times a year, keep your current daily trainer. Slow down for painted lines, metal covers and wet leaves, where no rubber grips well.
 
 Filter by price and fit with the [Shoe Finder](/tools/shoe-selector).

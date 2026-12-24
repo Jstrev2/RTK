@@ -27,9 +27,9 @@ Do the second run at least a week before the race, so a problem can be fixed. Ke
 
 ## Race shoes burn out on a short clock
 
-Our data flags durability for the top models. The [Nike Alphafly 4](/shoes/nike-alphafly-4) is "not durable enough for regular training". The [Nike Vaporfly 4](/shoes/nike-vaporfly-4) lists "outsole durability is limited". The Adidas Adizero Adios Pro Evo 3 ($500) is listed as single-race durability.
+Lab tests flag wear on the top models. RunRepeat measured the heel rubber on the [Nike Vaporfly 4](/shoes/nike-vaporfly-4) wearing fast. It found the foam in the [Adidas Adizero Adios Pro 4](/shoes/adidas-adizero-adios-pro-4) wears faster than the Pro 3's. At $250 and up, each training mile is an expensive one.
 
-A cheaper plated model, like the [ASICS Magic Speed 4](/shoes/asics-magic-speed-4) ($160), lists "durable enough for regular workouts" and can take more training miles.
+A cheaper plated model can take more training miles. The [Nike Zoom Fly 6](/shoes/nike-zoom-fly-6) is $180 with a full carbon plate, and RunRepeat measured little outsole wear.
 
 ## Training in them counts; a new pair days out does not
 

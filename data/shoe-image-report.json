@@ -2596,6 +2596,790 @@
       "title": "Women's On Cloudspark",
       "page": "https://www.runnersplus.com/products/womens-on-cloudspark",
       "bytes": 15852
+    },
+    "adidas-adizero-adios-8": {
+      "name": "Adidas Adizero Adios 8",
+      "source": "shopify",
+      "title": "Women's Adidas Adizero Adios 8",
+      "page": "https://www.pacersrunning.com/products/womens-adidas-adizero-adios-8",
+      "bytes": 40642
+    },
+    "adidas-adizero-prime-x-2-strung": {
+      "name": "Adidas Adizero Prime X 2 Strung",
+      "source": "shopify",
+      "title": "Unisex Adidas Adizero Prime X 2 Strung",
+      "page": "https://www.runnersplus.com/products/unisex-adidas-adizero-prime-x-2-strung",
+      "bytes": 36896
+    },
+    "adidas-supernova-prima-3": {
+      "name": "Adidas Supernova Prima 3",
+      "source": "shopify",
+      "title": "Women's Supernova Prima 3 Running Shoe - Crystal White/Glow Blue/Silver Metallic - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-supernova-prima-3-b-crystal-white-glow-blue-silver-metallic",
+      "bytes": 29094
+    },
+    "adidas-ultraboost-22": {
+      "name": "Adidas Ultraboost 22",
+      "source": "shopify",
+      "title": "Women's adidas UltraBOOST 22",
+      "page": "https://www.runnersplus.com/products/womens-adidas-ultraboost-24",
+      "bytes": 31056
+    },
+    "adidas-ultraboost-light": {
+      "name": "Adidas Ultraboost Light",
+      "source": "shopify",
+      "title": "Men's Adidas Ultraboost Light",
+      "page": "https://www.runnersplus.com/products/mens-adidas-ultraboost-light",
+      "bytes": 41872
+    },
+    "altra-rivera-3": {
+      "name": "Altra Rivera 3",
+      "source": "shopify",
+      "title": "Rivera 3",
+      "page": "https://www.sportsbasement.com/products/rivera-3",
+      "bytes": 24938
+    },
+    "altra-torin-7": {
+      "name": "Altra Torin 7",
+      "source": "shopify",
+      "title": "Men's Altra Torin 7",
+      "page": "https://www.runnersplus.com/products/mens-altra-torin-7",
+      "bytes": 17628
+    },
+    "altra-via-olympus-2": {
+      "name": "Altra VIA Olympus 2",
+      "source": "shopify",
+      "title": "Women's Via Olympus 2",
+      "page": "https://www.sportsbasement.com/products/w-via-olympus-2",
+      "bytes": 40180
+    },
+    "asics-gel-cumulus-25": {
+      "name": "ASICS Gel-Cumulus 25",
+      "source": "shopify",
+      "title": "Men's ASICS Cumulus 25",
+      "page": "https://www.runnersplus.com/products/mens-asics-cumulus-25",
+      "bytes": 55388
+    },
+    "asics-gel-kayano-29": {
+      "name": "ASICS Gel-Kayano 29",
+      "source": "shopify",
+      "title": "Men's ASICS Kayano 29",
+      "page": "https://www.runnersplus.com/products/mens-asics-kayano-29",
+      "bytes": 36428
+    },
+    "asics-gel-kayano-30": {
+      "name": "ASICS Gel-Kayano 30",
+      "source": "shopify",
+      "title": "Men's ASICS Kayano 30",
+      "page": "https://www.runnersplus.com/products/mens-asics-kayano-30",
+      "bytes": 52966
+    },
+    "asics-gel-nimbus-25": {
+      "name": "ASICS Gel-Nimbus 25",
+      "source": "shopify",
+      "title": "Women's Gel-Nimbus 25",
+      "page": "https://www.sportsbasement.com/products/w-nimbus-26",
+      "bytes": 63748
+    },
+    "asics-gt-2000-11": {
+      "name": "ASICS GT-2000 11",
+      "source": "shopify",
+      "title": "Men's ASICS GT-2000 11",
+      "page": "https://www.runnersplus.com/products/mens-asics-gt-2000-11",
+      "bytes": 54700
+    },
+    "asics-gt-2000-12": {
+      "name": "ASICS GT-2000 12",
+      "source": "shopify",
+      "title": "Men's ASICS GT-2000 12",
+      "page": "https://www.runnersplus.com/products/mens-asics-gt-2000-12",
+      "bytes": 44694
+    },
+    "asics-novablast-3": {
+      "name": "ASICS Novablast 3",
+      "source": "shopify",
+      "title": "Women's ASICS Novablast 3",
+      "page": "https://www.runnersplus.com/products/womens-asics-novablast-3",
+      "bytes": 63478
+    },
+    "asics-novablast-4": {
+      "name": "ASICS Novablast 4",
+      "source": "shopify",
+      "title": "Men's ASICS Novablast 4",
+      "page": "https://www.runnersplus.com/products/mens-asics-novablast-4",
+      "bytes": 23570
+    },
+    "brooks-adrenaline-gts-22": {
+      "name": "Brooks Adrenaline GTS 22",
+      "source": "shopify",
+      "title": "Women's Brooks Adrenaline GTS 22",
+      "page": "https://www.runnersplus.com/products/womens-brooks-adrenaline-gts-22",
+      "bytes": 25694
+    },
+    "brooks-adrenaline-gts-23": {
+      "name": "Brooks Adrenaline GTS 23",
+      "source": "shopify",
+      "title": "Men's Brooks Adrenaline GTS 23",
+      "page": "https://www.runnersplus.com/products/mens-brooks-adrenaline-gts-23",
+      "bytes": 31000
+    },
+    "brooks-ariel-gts-23": {
+      "name": "Brooks Ariel GTS 23",
+      "source": "shopify",
+      "title": "Women's Brooks Ariel GTS 23",
+      "page": "https://www.runnersplus.com/products/womens-brooks-ariel-gts-23",
+      "bytes": 35116
+    },
+    "brooks-beast-gts-23": {
+      "name": "Brooks Beast GTS 23",
+      "source": "shopify",
+      "title": "Men's Brooks Beast GTS 23",
+      "page": "https://www.runnersplus.com/products/mens-brooks-beast-gts-23",
+      "bytes": 28898
+    },
+    "brooks-ghost-14": {
+      "name": "Brooks Ghost 14",
+      "source": "shopify",
+      "title": "Men's Brooks Ghost 14",
+      "page": "https://www.runnersplus.com/products/mens-brooks-ghost-14",
+      "bytes": 58398
+    },
+    "brooks-ghost-15": {
+      "name": "Brooks Ghost 15",
+      "source": "shopify",
+      "title": "Men's Brooks Ghost 15",
+      "page": "https://www.runnersplus.com/products/mens-brooks-ghost-15",
+      "bytes": 40624
+    },
+    "brooks-ghost-max": {
+      "name": "Brooks Ghost Max",
+      "source": "shopify",
+      "title": "Men's Brooks Ghost Max",
+      "page": "https://www.runnersplus.com/products/mens-brooks-ghost-max",
+      "bytes": 22022
+    },
+    "brooks-glycerin-20": {
+      "name": "Brooks Glycerin 20",
+      "source": "shopify",
+      "title": "Men's Brooks Glycerin 20",
+      "page": "https://www.runnersplus.com/products/mens-brooks-glycerin-20",
+      "bytes": 58872
+    },
+    "brooks-glycerin-20-gts": {
+      "name": "Brooks Glycerin 20 GTS",
+      "source": "shopify",
+      "title": "Men's Brooks Glycerin GTS 20",
+      "page": "https://www.runnersplus.com/products/mens-brooks-glycerin-gts-20",
+      "bytes": 50062
+    },
+    "brooks-glycerin-21": {
+      "name": "Brooks Glycerin 21",
+      "source": "shopify",
+      "title": "Men's Brooks Glycerin 21",
+      "page": "https://www.runnersplus.com/products/mens-brooks-glycerin-21",
+      "bytes": 20882
+    },
+    "brooks-glycerin-21-gts": {
+      "name": "Brooks Glycerin 21 GTS",
+      "source": "shopify",
+      "title": "Women's Brooks Glycerin GTS 21",
+      "page": "https://www.runnersplus.com/products/womens-brooks-glycerin-gts-21",
+      "bytes": 38920
+    },
+    "brooks-glycerin-stealthfit-21": {
+      "name": "Brooks Glycerin StealthFit 21",
+      "source": "shopify",
+      "title": "Women's Glycerin Stealthfit 21",
+      "page": "https://www.sportsbasement.com/products/w-glycerin-stealthfit-21",
+      "bytes": 55546
+    },
+    "brooks-glycerin-stealthfit-22": {
+      "name": "Brooks Glycerin StealthFit 22",
+      "source": "shopify",
+      "title": "Women's Brooks Glycerin StealthFit 22",
+      "page": "https://www.runnersplus.com/products/womens-brooks-glycerin-stealthfit-22",
+      "bytes": 39854
+    },
+    "brooks-hyperion": {
+      "name": "Brooks Hyperion",
+      "source": "shopify",
+      "title": "Women's Brooks Hyperion",
+      "page": "https://www.runnersplus.com/products/womens-brooks-hyperion",
+      "bytes": 31726
+    },
+    "brooks-hyperion-max": {
+      "name": "Brooks Hyperion Max",
+      "source": "shopify",
+      "title": "Men's Brooks Hyperion Max",
+      "page": "https://www.runnersplus.com/products/mens-brooks-hyperion-max",
+      "bytes": 51896
+    },
+    "brooks-launch-10": {
+      "name": "Brooks Launch 10",
+      "source": "shopify",
+      "title": "Men's Brooks Launch 10",
+      "page": "https://www.pacersrunning.com/products/mens-brooks-launch-10-iris-ballad-blue-sulphur",
+      "bytes": 52894
+    },
+    "brooks-launch-9": {
+      "name": "Brooks Launch 9",
+      "source": "shopify",
+      "title": "Men's Brooks Launch 9",
+      "page": "https://www.runnersplus.com/products/mens-brooks-launch-9",
+      "bytes": 40724
+    },
+    "craft-ctm-ultra-3": {
+      "name": "Craft CTM Ultra 3",
+      "source": "shopify",
+      "title": "Men's Craft CTM Ultra 3",
+      "page": "https://www.pacersrunning.com/products/mens-craft-ctm-ultra-3-black-heat",
+      "bytes": 34980
+    },
+    "diadora-equipe-nucleo": {
+      "name": "Diadora Equipe Nucleo",
+      "source": "shopify",
+      "title": "Men's Diadora Equipe Nucleo",
+      "page": "https://www.runnersplus.com/products/mens-diadora-equipe-nucleo",
+      "bytes": 49504
+    },
+    "diadora-vigore-4": {
+      "name": "Diadora Vigore 4",
+      "source": "shopify",
+      "title": "Women's Mythos Blushield Vigore 4 Running Shoe - Buttercream/Minced Quince - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-mythos-blushield-vigore-4-b-buttercream-minced-quince",
+      "bytes": 33682
+    },
+    "hoka-arahi-6": {
+      "name": "Hoka Arahi 6",
+      "source": "shopify",
+      "title": "Women's Hoka Arahi 6",
+      "page": "https://www.runnersplus.com/products/womens-hoka-arahi-6",
+      "bytes": 58744
+    },
+    "hoka-bondi-7": {
+      "name": "Hoka Bondi 7",
+      "source": "shopify",
+      "title": "Men's Hoka Bondi 7",
+      "page": "https://www.runnersplus.com/products/mens-hoka-bondi-7",
+      "bytes": 44234
+    },
+    "hoka-bondi-8": {
+      "name": "Hoka Bondi 8",
+      "source": "shopify",
+      "title": "Men's HOKA Bondi 8 (Wide)",
+      "page": "https://www.runnersplus.com/products/mens-hoka-bondi-8-wide",
+      "bytes": 43260
+    },
+    "hoka-bondi-x": {
+      "name": "Hoka Bondi X",
+      "source": "shopify",
+      "title": "Men's Hoka Bondi X",
+      "page": "https://www.runnersplus.com/products/mens-hoka-bondi-x",
+      "bytes": 39244
+    },
+    "hoka-carbon-x-3": {
+      "name": "Hoka Carbon X 3",
+      "source": "shopify",
+      "title": "Women's Hoka Carbon X 3",
+      "page": "https://www.runnersplus.com/products/womens-hoka-carbon-x-3",
+      "bytes": 54086
+    },
+    "hoka-clifton-8": {
+      "name": "Hoka Clifton 8",
+      "source": "shopify",
+      "title": "Men's HOKA Clifton 8",
+      "page": "https://www.runnersplus.com/products/mens-hoka-clifton-8",
+      "bytes": 24550
+    },
+    "hoka-clifton-9": {
+      "name": "Hoka Clifton 9",
+      "source": "shopify",
+      "title": "HOKA Clifton 9 Men's Black/Multi",
+      "page": "https://www.holabirdsports.com/products/hoka-clifton-9-mens-black-multi",
+      "bytes": 38188
+    },
+    "hoka-gaviota-5": {
+      "name": "Hoka Gaviota 5",
+      "source": "shopify",
+      "title": "Men's HOKA Gaviota 5",
+      "page": "https://www.runnersplus.com/products/mens-hoka-gaviota-5",
+      "bytes": 58680
+    },
+    "hoka-kawana": {
+      "name": "Hoka Kawana",
+      "source": "shopify",
+      "title": "Men's Hoka Kawana",
+      "page": "https://www.runnersplus.com/products/mens-hoka-kawana",
+      "bytes": 40480
+    },
+    "hoka-mach-x": {
+      "name": "Hoka Mach X",
+      "source": "shopify",
+      "title": "Men's HOKA Mach X",
+      "page": "https://www.runnersplus.com/products/mens-hoka-mach-x",
+      "bytes": 50356
+    },
+    "hoka-rincon-3": {
+      "name": "Hoka Rincon 3",
+      "source": "shopify",
+      "title": "Men's Hoka Rincon 3",
+      "page": "https://www.runnersplus.com/products/mens-hoka-rincon-3",
+      "bytes": 40494
+    },
+    "hoka-rocket-x-2": {
+      "name": "Hoka Rocket X 2",
+      "source": "shopify",
+      "title": "Rocket X 2",
+      "page": "https://www.sportsbasement.com/products/rocket-x-3",
+      "bytes": 43456
+    },
+    "hoka-solimar": {
+      "name": "Hoka Solimar",
+      "source": "shopify",
+      "title": "Womens HOKA Solimar",
+      "page": "https://www.runnersplus.com/products/womens-hoka-solimar",
+      "bytes": 37374
+    },
+    "hoka-solimar-2": {
+      "name": "Hoka Solimar 2",
+      "source": "shopify",
+      "title": "HOKA MEN'S SOLIMAR 2",
+      "page": "https://www.lukeslocker.com/products/solimar-2",
+      "bytes": 35106
+    },
+    "hoka-transport-x": {
+      "name": "Hoka Transport X",
+      "source": "shopify",
+      "title": "Unisex HOKA Transport X",
+      "page": "https://www.runnersplus.com/products/unisex-hoka-transport-x",
+      "bytes": 26318
+    },
+    "mizuno-neo-zen-3": {
+      "name": "Mizuno Neo Zen 3",
+      "source": "shopify",
+      "title": "Mizuno Neo Zen 3 Men's Suba Blue/Majolica Blue",
+      "page": "https://www.holabirdsports.com/products/mizuno-neo-zen-3-mens-suba-blue-majolica-blue",
+      "bytes": 48728
+    },
+    "mizuno-wave-inspire-19": {
+      "name": "Mizuno Wave Inspire 19",
+      "source": "shopify",
+      "title": "Men's Mizuno Wave Inspire 19",
+      "page": "https://www.runnersplus.com/products/mens-mizuno-wave-inspire-19",
+      "bytes": 50774
+    },
+    "mizuno-wave-prophecy-13": {
+      "name": "Mizuno Wave Prophecy 13",
+      "source": "shopify",
+      "title": "Men's Mizuno Wave Prophecy 13",
+      "page": "https://www.runnersplus.com/products/mens-mizuno-wave-prophecy-13",
+      "bytes": 40752
+    },
+    "mizuno-wave-rider-27": {
+      "name": "Mizuno Wave Rider 27",
+      "source": "shopify",
+      "title": "Men's Mizuno Wave Rider 27",
+      "page": "https://www.runnersplus.com/products/mens-mizuno-wave-rider-27",
+      "bytes": 58960
+    },
+    "mizuno-wave-sky-7": {
+      "name": "Mizuno Wave Sky 7",
+      "source": "shopify",
+      "title": "Men's Mizuno Wave Sky 7",
+      "page": "https://www.pacersrunning.com/products/mens-mizuno-wave-sky-7-granite-green-nimbus-cloud",
+      "bytes": 51066
+    },
+    "new-balance-fresh-foam-1240-v1": {
+      "name": "New Balance Fresh Foam 1240 v1",
+      "source": "shopify",
+      "title": "New Balance Fresh Foam 1240v1 Men's Navy Blue/Yellow",
+      "page": "https://www.holabirdsports.com/products/new-balance-fresh-foam-1240-v1-mens-navy-blue-yellow",
+      "bytes": 41728
+    },
+    "new-balance-fresh-foam-x-1080-v12": {
+      "name": "New Balance Fresh Foam X 1080 v12",
+      "source": "shopify",
+      "title": "Men's New Balance 1080v12",
+      "page": "https://www.runnersplus.com/products/mens-new-balance-1080v12",
+      "bytes": 61986
+    },
+    "new-balance-fresh-foam-x-1080-v13": {
+      "name": "New Balance Fresh Foam X 1080 v13",
+      "source": "shopify",
+      "title": "Men's New Balance 1080v13",
+      "page": "https://www.runnersplus.com/products/mens-new-balance-1080v13",
+      "bytes": 19274
+    },
+    "new-balance-fresh-foam-x-1540-v4": {
+      "name": "New Balance Fresh Foam X 1540 v4",
+      "source": "shopify",
+      "title": "Women's Fresh Foam X 1540 v4 Running Shoe - Turtledove/Silver Moss - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-fresh-foam-x-1540-v4-b-turtledove-silver-moss",
+      "bytes": 37000
+    },
+    "new-balance-fresh-foam-x-840-v1": {
+      "name": "New Balance Fresh Foam X 840 v1",
+      "source": "shopify",
+      "title": "Men's New Balance Fresh Foam X 840v1",
+      "page": "https://www.runnersplus.com/products/mens-new-balance-fresh-foam-x-840v1",
+      "bytes": 23144
+    },
+    "new-balance-fresh-foam-x-860-v13": {
+      "name": "New Balance Fresh Foam X 860 v13",
+      "source": "shopify",
+      "title": "Men's New Balance 860v13",
+      "page": "https://www.runnersplus.com/products/mens-new-balance-860v13",
+      "bytes": 50672
+    },
+    "new-balance-fresh-foam-x-880-v13": {
+      "name": "New Balance Fresh Foam X 880 v13",
+      "source": "shopify",
+      "title": "Men's New Balance 880v13",
+      "page": "https://www.runnersplus.com/products/mens-new-balance-880v13",
+      "bytes": 32108
+    },
+    "new-balance-fresh-foam-x-880-v16": {
+      "name": "New Balance Fresh Foam X 880 v16",
+      "source": "shopify",
+      "title": "Men's New Balance 880v16",
+      "page": "https://www.runnersplus.com/products/mens-new-balance-880v16",
+      "bytes": 45414
+    },
+    "new-balance-sc-elite-v3": {
+      "name": "New Balance SC Elite v3",
+      "source": "shopify",
+      "title": "Men's FuelCell SuperComp Elite v3",
+      "page": "https://www.sportsbasement.com/products/fuelcell-sc-elite-v3-1",
+      "bytes": 43506
+    },
+    "nike-infinityrn-4": {
+      "name": "Nike InfinityRN 4",
+      "source": "shopify",
+      "title": "Men's Nike InfinityRN 4",
+      "page": "https://www.pacersrunning.com/products/mens-nike-infinityrn-4-white-black-bright-crimson-total-orange",
+      "bytes": 31018
+    },
+    "nike-invincible-3": {
+      "name": "Nike Invincible 3",
+      "source": "shopify",
+      "title": "Men's Nike Invincible 3",
+      "page": "https://www.runnersplus.com/products/mens-nike-invincible-3",
+      "bytes": 47990
+    },
+    "nike-pegasus-38": {
+      "name": "Nike Pegasus 38",
+      "source": "shopify",
+      "title": "Women's Nike Air Zoom Pegasus 38",
+      "page": "https://www.runnersplus.com/products/womens-nike-air-zoom-pegasus-38",
+      "bytes": 25190
+    },
+    "nike-pegasus-39": {
+      "name": "Nike Pegasus 39",
+      "source": "shopify",
+      "title": "Men's Nike Air Zoom Pegasus 39",
+      "page": "https://www.runnersplus.com/products/mens-nike-air-zoom-pegasus-39",
+      "bytes": 31206
+    },
+    "nike-pegasus-40": {
+      "name": "Nike Pegasus 40",
+      "source": "shopify",
+      "title": "Men's Nike Pegasus 40",
+      "page": "https://www.runnersplus.com/products/mens-nike-pegasus-40",
+      "bytes": 37752
+    },
+    "nike-pegasus-turbo-next-nature": {
+      "name": "Nike Pegasus Turbo Next Nature",
+      "source": "shopify",
+      "title": "Men's Nike Pegasus Turbo Next Nature",
+      "page": "https://www.runnersplus.com/products/mens-nike-pegasus-turbo-next-nature",
+      "bytes": 45128
+    },
+    "nike-structure-25": {
+      "name": "Nike Structure 25",
+      "source": "shopify",
+      "title": "Men's Nike Structure 25",
+      "page": "https://www.pacersrunning.com/products/mens-nike-structure-25-black-white-iron-grey",
+      "bytes": 40570
+    },
+    "nike-vaporfly-3": {
+      "name": "Nike Vaporfly 3",
+      "source": "shopify",
+      "title": "Men's Nike Vaporfly 3",
+      "page": "https://www.runnersplus.com/products/mens-nike-vaporfly-3",
+      "bytes": 48642
+    },
+    "nike-vomero-16": {
+      "name": "Nike Vomero 16",
+      "source": "shopify",
+      "title": "Women's Nike  Air Zoom Vomero 16",
+      "page": "https://www.runnersplus.com/products/womens-nike-air-zoom-vomero-16",
+      "bytes": 26290
+    },
+    "nike-vomero-17": {
+      "name": "Nike Vomero 17",
+      "source": "shopify",
+      "title": "Men's Nike Vomero 17",
+      "page": "https://www.runnersplus.com/products/mens-nike-vomero-17",
+      "bytes": 46564
+    },
+    "nike-zoom-fly-5": {
+      "name": "Nike Zoom Fly 5",
+      "source": "shopify",
+      "title": "Men's Nike Zoom Fly 5",
+      "page": "https://www.runnersplus.com/products/mens-nike-zoom-fly-5",
+      "bytes": 43846
+    },
+    "on-cloudboom-echo-3": {
+      "name": "On Cloudboom Echo 3",
+      "source": "shopify",
+      "title": "Men's On Cloudboom Echo 3",
+      "page": "https://www.runnersplus.com/products/mens-on-cloudboom-echo-3",
+      "bytes": 17788
+    },
+    "on-cloudflyer-5": {
+      "name": "On Cloudflyer 5",
+      "source": "shopify",
+      "title": "Women's On Cloudflyer 5",
+      "page": "https://www.runnersplus.com/products/womens-on-cloudflyer-5",
+      "bytes": 26288
+    },
+    "on-cloudgo": {
+      "name": "On Cloudgo",
+      "source": "shopify",
+      "title": "Men's On Cloudgo",
+      "page": "https://www.runnersplus.com/products/mens-on-cloudgo",
+      "bytes": 56644
+    },
+    "on-cloudmonster": {
+      "name": "On Cloudmonster",
+      "source": "shopify",
+      "title": "Women's On Cloudmonster",
+      "page": "https://www.runnersplus.com/products/womens-on-cloudmonster",
+      "bytes": 27100
+    },
+    "on-cloudrunner": {
+      "name": "On Cloudrunner",
+      "source": "shopify",
+      "title": "Men's On Cloudrunner",
+      "page": "https://www.runnersplus.com/products/mens-on-cloudrunner",
+      "bytes": 22166
+    },
+    "on-cloudsurfer": {
+      "name": "On Cloudsurfer",
+      "source": "shopify",
+      "title": "Men's On Cloudsurfer",
+      "page": "https://www.runnersplus.com/products/mens-on-cloudsurfer",
+      "bytes": 21076
+    },
+    "puma-deviate-nitro-2": {
+      "name": "Puma Deviate Nitro 2",
+      "source": "shopify",
+      "title": "Men's Puma Deviate Nitro 2",
+      "page": "https://www.runnersplus.com/products/mens-puma-deviate-nitro-2",
+      "bytes": 33714
+    },
+    "puma-foreverrun-nitro": {
+      "name": "Puma ForeverRun Nitro",
+      "source": "shopify",
+      "title": "Men's Puma ForeverRun Nitro",
+      "page": "https://www.runnersplus.com/products/mens-puma-foreverrun-nitro",
+      "bytes": 23244
+    },
+    "rad-mallow": {
+      "name": "R.A.D Mallow",
+      "source": "shopify",
+      "title": "R.A.D MALLOW Unisex",
+      "page": "https://www.holabirdsports.com/products/r-a-d-mallow-unisex",
+      "bytes": 37024
+    },
+    "rad-synth": {
+      "name": "R.A.D Synth",
+      "source": "shopify",
+      "title": "R.A.D SYNTH Unisex",
+      "page": "https://www.holabirdsports.com/products/r-a-d-synth-unisex",
+      "bytes": 29784
+    },
+    "rad-ufo": {
+      "name": "R.A.D UFO",
+      "source": "shopify",
+      "title": "R.A.D UFO Unisex",
+      "page": "https://www.holabirdsports.com/products/r-a-d-ufo-unisex",
+      "bytes": 33178
+    },
+    "reebok-floatzig-double": {
+      "name": "Reebok FloatZig Double",
+      "source": "brand",
+      "title": "Men's FloatZig Double Running Shoes",
+      "page": "https://www.reebok.com/products/reebok-mens-floatzig-double-running-shoes-black-black-grey-146118",
+      "bytes": 34352
+    },
+    "reebok-floatzig-tread": {
+      "name": "Reebok FloatZig Tread",
+      "source": "brand",
+      "title": "Men's FloatZig Tread Running Shoes",
+      "page": "https://www.reebok.com/products/reebok-mens-floatzig-tread-running-shoes-black-grey-black-146214",
+      "bytes": 34624
+    },
+    "reebok-speedshifter": {
+      "name": "Reebok SpeedShifter",
+      "source": "brand",
+      "title": "SpeedShifter Running Shoes",
+      "page": "https://www.reebok.com/products/reebok-speedshifter-running-shoes-white-black-146120",
+      "bytes": 41544
+    },
+    "reebok-zignition": {
+      "name": "Reebok Zignition",
+      "source": "brand",
+      "title": "Men's Zignition Running Shoes",
+      "page": "https://www.reebok.com/products/reebok-mens-zignition-running-shoes-grey-white-168223",
+      "bytes": 46642
+    },
+    "saucony-echelon-10": {
+      "name": "Saucony Echelon 10",
+      "source": "shopify",
+      "title": "Men's Saucony Echelon 10",
+      "page": "https://www.runnersplus.com/products/mens-echelon-10",
+      "bytes": 42728
+    },
+    "saucony-echelon-9": {
+      "name": "Saucony Echelon 9",
+      "source": "shopify",
+      "title": "Women's Saucony Echelon 9",
+      "page": "https://www.runnersplus.com/products/womens-saucony-echelon-9",
+      "bytes": 56348
+    },
+    "saucony-endorphin-elite": {
+      "name": "Saucony Endorphin Elite",
+      "source": "shopify",
+      "title": "Men's Saucony Endorphin Elite",
+      "page": "https://www.runnersplus.com/products/mens-saucony-endorphin-elite",
+      "bytes": 48938
+    },
+    "saucony-endorphin-shift-3": {
+      "name": "Saucony Endorphin Shift 3",
+      "source": "shopify",
+      "title": "Women's Saucony Endorphin Shift 3",
+      "page": "https://www.runnersplus.com/products/womens-saucony-endorphin-shift-3",
+      "bytes": 43128
+    },
+    "saucony-endorphin-speed-3": {
+      "name": "Saucony Endorphin Speed 3",
+      "source": "shopify",
+      "title": "Women's Saucony Endorphin Speed 3",
+      "page": "https://www.runnersplus.com/products/womens-saucony-endorphin-speed-3",
+      "bytes": 40526
+    },
+    "saucony-guide-16": {
+      "name": "Saucony Guide 16",
+      "source": "shopify",
+      "title": "Women's Saucony Guide 16",
+      "page": "https://www.runnersplus.com/products/womens-saucony-guide-17",
+      "bytes": 43456
+    },
+    "saucony-kinvara-14": {
+      "name": "Saucony Kinvara 14",
+      "source": "shopify",
+      "title": "Women's Saucony Kinvara 14",
+      "page": "https://www.runnersplus.com/products/womens-saucony-kinvara-14",
+      "bytes": 46076
+    },
+    "saucony-kinvara-pro": {
+      "name": "Saucony Kinvara Pro",
+      "source": "shopify",
+      "title": "Men's Saucony Kinvara Pro",
+      "page": "https://www.runnersplus.com/products/mens-saucony-kinvara-pro",
+      "bytes": 48254
+    },
+    "saucony-ride-15": {
+      "name": "Saucony Ride 15",
+      "source": "shopify",
+      "title": "Men's Saucony Ride 15 (Wide)",
+      "page": "https://www.runnersplus.com/products/mens-saucony-ride-15-wide",
+      "bytes": 50136
+    },
+    "saucony-ride-16": {
+      "name": "Saucony Ride 16",
+      "source": "shopify",
+      "title": "Women's Saucony Ride 16 (Wide)",
+      "page": "https://www.runnersplus.com/products/womens-saucony-ride-16-wide",
+      "bytes": 43652
+    },
+    "saucony-triumph-20": {
+      "name": "Saucony Triumph 20",
+      "source": "shopify",
+      "title": "Men's Saucony Triumph 20",
+      "page": "https://www.runnersplus.com/products/mens-saucony-triumph-20",
+      "bytes": 50592
+    },
+    "saucony-triumph-21": {
+      "name": "Saucony Triumph 21",
+      "source": "shopify",
+      "title": "Women's Triumph 21",
+      "page": "https://www.sportsbasement.com/products/w-triumph-21",
+      "bytes": 41320
+    },
+    "saucony-triumph-rfg": {
+      "name": "Saucony Triumph RFG",
+      "source": "shopify",
+      "title": "Men's Saucony Triumph RFG",
+      "page": "https://www.pacersrunning.com/products/mens-saucony-triumph-rfg-navy",
+      "bytes": 65162
+    },
+    "topo-athletic-atmos": {
+      "name": "Topo Athletic Atmos",
+      "source": "shopify",
+      "title": "Women's Atmos Running Shoe - Dusty Rose/White - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-atmos-b-dusty-rose-white",
+      "bytes": 55062
+    },
+    "topo-athletic-aura": {
+      "name": "Topo Athletic Aura",
+      "source": "shopify",
+      "title": "Women's Aura Running Shoe - Purple/Lilac - Regular (B)",
+      "page": "https://www.gazellesports.com/products/w-aura-b-purple-lilac",
+      "bytes": 41564
+    },
+    "topo-athletic-phantom-3": {
+      "name": "Topo Athletic Phantom 3",
+      "source": "shopify",
+      "title": "Men's Phantom 3",
+      "page": "https://www.sportsbasement.com/products/phantom-6",
+      "bytes": 46366
+    },
+    "topo-athletic-ultrafly-5": {
+      "name": "Topo Athletic Ultrafly 5",
+      "source": "shopify",
+      "title": "Men's Ultrafly 5 Running Shoe - Black/Charcoal - Regular (D)",
+      "page": "https://www.gazellesports.com/products/ultrafly-5-d-black-charcoal",
+      "bytes": 29982
+    },
+    "veja-condor-3": {
+      "name": "VEJA Condor 3",
+      "source": "shopify",
+      "title": "VEJA Condor 3 Women's White/Gradient",
+      "page": "https://www.holabirdsports.com/products/veja-condor-3-womens-white-gradient",
+      "bytes": 33896
+    },
+    "vibram-fivefingers-v-run": {
+      "name": "Vibram FiveFingers V-Run",
+      "source": "shopify",
+      "title": "Men's Vibram V-Run",
+      "page": "https://www.runnersplus.com/products/mens-vibram-v-run",
+      "bytes": 26816
+    },
+    "xero-shoes-hfs-2": {
+      "name": "Xero Shoes HFS II",
+      "source": "shopify",
+      "title": "Men's Xero HFS II",
+      "page": "https://www.runnersplus.com/products/mens-xero-hfs-ii",
+      "bytes": 61186
+    },
+    "xero-shoes-prio": {
+      "name": "Xero Shoes Prio",
+      "source": "shopify",
+      "title": "Women's Xero Prio",
+      "page": "https://www.runnersplus.com/products/womens-xero-prio",
+      "bytes": 22980
     }
   },
   "missing": {
@@ -2675,6 +3459,2174 @@
         "6pm"
       ],
       "at": "2026-12-18T18:33:33.747Z"
+    },
+    "361-degrees-centauri": {
+      "name": "361 Degrees Centauri",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:57:03.203Z"
+    },
+    "361-degrees-centauri-3": {
+      "name": "361 Degrees Centauri 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:57:12.540Z"
+    },
+    "361-degrees-eleos": {
+      "name": "361 Degrees Eleos",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:57:21.825Z"
+    },
+    "361-degrees-eleos-2": {
+      "name": "361 Degrees Eleos 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:57:31.314Z"
+    },
+    "361-degrees-flame-4": {
+      "name": "361 Degrees Flame 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:57:40.737Z"
+    },
+    "361-degrees-flame-5": {
+      "name": "361 Degrees Flame 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:57:49.935Z"
+    },
+    "361-degrees-furious-future": {
+      "name": "361 Degrees Furious Future",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:57:59.329Z"
+    },
+    "361-degrees-furious-future-2": {
+      "name": "361 Degrees Furious Future 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:58:08.525Z"
+    },
+    "361-degrees-kairos-2": {
+      "name": "361 Degrees Kairos 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:58:17.654Z"
+    },
+    "361-degrees-kairos-3": {
+      "name": "361 Degrees Kairos 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:58:27.117Z"
+    },
+    "361-degrees-kairos-4": {
+      "name": "361 Degrees Kairos 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:58:36.469Z"
+    },
+    "361-degrees-mega-3-pro": {
+      "name": "361 Degrees Mega 3 Pro",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:58:45.811Z"
+    },
+    "361-degrees-miro-nude-2": {
+      "name": "361 Degrees Miro Nude 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:58:55.053Z"
+    },
+    "361-degrees-miro-nude-st": {
+      "name": "361 Degrees Miro Nude ST",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:59:04.469Z"
+    },
+    "361-degrees-phoenix-2": {
+      "name": "361 Degrees Phoenix 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:59:13.654Z"
+    },
+    "361-degrees-ventus": {
+      "name": "361 Degrees Ventus",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:59:22.740Z"
+    },
+    "act-c1": {
+      "name": "ACT C1",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:59:34.049Z"
+    },
+    "adidas-4dfwd-3": {
+      "name": "Adidas 4DFWD 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:59:43.638Z"
+    },
+    "adidas-4dfwd-4": {
+      "name": "Adidas 4DFWD 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T15:59:53.391Z"
+    },
+    "adidas-adistar-2": {
+      "name": "Adidas Adistar 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:00:03.198Z"
+    },
+    "adidas-adistar-3": {
+      "name": "Adidas Adistar 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:00:12.766Z"
+    },
+    "adidas-adistar-cs-2": {
+      "name": "Adidas Adistar CS 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:00:22.455Z"
+    },
+    "adidas-adizero-adios-pro-evo-1": {
+      "name": "Adidas Adizero Adios Pro Evo 1",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:00:45.050Z"
+    },
+    "adidas-adizero-boston-12": {
+      "name": "Adidas Adizero Boston 12",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:00:54.532Z"
+    },
+    "adidas-adizero-pacer": {
+      "name": "Adidas Adizero Pacer",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:01:03.991Z"
+    },
+    "adidas-adizero-takumi-sen-9": {
+      "name": "Adidas Adizero Takumi Sen 9",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:01:24.614Z"
+    },
+    "adidas-duramo-10": {
+      "name": "Adidas Duramo 10",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:01:34.083Z"
+    },
+    "adidas-duramo-rc": {
+      "name": "Adidas Duramo RC",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:01:43.466Z"
+    },
+    "adidas-duramo-sl": {
+      "name": "Adidas Duramo SL",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:01:52.974Z"
+    },
+    "adidas-duramo-sl-2": {
+      "name": "Adidas Duramo SL 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:02:02.474Z"
+    },
+    "adidas-galaxy-6": {
+      "name": "Adidas Galaxy 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:02:11.954Z"
+    },
+    "adidas-galaxy-7": {
+      "name": "Adidas Galaxy 7",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:02:21.297Z"
+    },
+    "adidas-pureboost-23": {
+      "name": "Adidas Pureboost 23",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:02:30.628Z"
+    },
+    "adidas-pureboost-5": {
+      "name": "Adidas Pureboost 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:02:40.133Z"
+    },
+    "adidas-questar-3": {
+      "name": "Adidas Questar 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:02:49.580Z"
+    },
+    "adidas-questar-4": {
+      "name": "Adidas Questar 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:02:58.905Z"
+    },
+    "adidas-response-pace": {
+      "name": "Adidas Response Pace",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:03:08.431Z"
+    },
+    "adidas-runfalcon-3": {
+      "name": "Adidas Runfalcon 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:03:17.901Z"
+    },
+    "adidas-runfalcon-5": {
+      "name": "Adidas Runfalcon 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:03:27.644Z"
+    },
+    "adidas-runfalcon-6": {
+      "name": "Adidas Runfalcon 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:03:37.246Z"
+    },
+    "adidas-solarboost-5": {
+      "name": "Adidas Solarboost 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:03:49.268Z"
+    },
+    "adidas-solarglide-6": {
+      "name": "Adidas Solarglide 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:04:01.150Z"
+    },
+    "adidas-supernova-3": {
+      "name": "Adidas Supernova 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:04:10.665Z"
+    },
+    "adidas-supernova-ease-2": {
+      "name": "Adidas Supernova Ease 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:04:20.339Z"
+    },
+    "adidas-supernova-glide": {
+      "name": "Adidas Supernova Glide",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:04:30.316Z"
+    },
+    "adidas-switch-fwd": {
+      "name": "Adidas Switch FWD",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:04:45.467Z"
+    },
+    "adidas-switch-move": {
+      "name": "Adidas Switch Move",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:04:55.081Z"
+    },
+    "adidas-ultrabounce": {
+      "name": "Adidas Ultrabounce",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:05:19.922Z"
+    },
+    "adidas-ultrarun-5": {
+      "name": "Adidas Ultrarun 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:05:30.330Z"
+    },
+    "allbirds-tree-flyer-2": {
+      "name": "Allbirds Tree Flyer 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:05:40.411Z"
+    },
+    "allswifit-active5k": {
+      "name": "ALLSWIFIT Active5K",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:05:50.547Z"
+    },
+    "allswifit-activerise-plus": {
+      "name": "ALLSWIFIT ActiveRise+",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:06:00.708Z"
+    },
+    "altra-provision-7": {
+      "name": "Altra Provision 7",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:06:10.631Z"
+    },
+    "altra-provision-8": {
+      "name": "Altra Provision 8",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:06:20.365Z"
+    },
+    "altra-rivera-4": {
+      "name": "Altra Rivera 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:06:45.743Z"
+    },
+    "anta-c202-5-gt": {
+      "name": "ANTA C202 5 GT",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:07:23.059Z"
+    },
+    "anta-c202-7": {
+      "name": "ANTA C202 7",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:07:33.213Z"
+    },
+    "anta-pg7-3": {
+      "name": "ANTA PG7 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:07:43.353Z"
+    },
+    "anta-zone-2-90": {
+      "name": "ANTA Zone 2 90",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:07:53.549Z"
+    },
+    "asics-dynablast-3": {
+      "name": "ASICS Dynablast 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:08:03.619Z"
+    },
+    "asics-dynablast-4": {
+      "name": "ASICS Dynablast 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:08:13.953Z"
+    },
+    "asics-evoride-speed": {
+      "name": "ASICS EvoRide Speed",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:08:23.856Z"
+    },
+    "asics-evoride-speed-2": {
+      "name": "ASICS EvoRide Speed 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:08:34.388Z"
+    },
+    "asics-gel-contend-10": {
+      "name": "ASICS Gel-Contend 10",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:08:44.411Z"
+    },
+    "asics-gel-contend-8": {
+      "name": "ASICS Gel-Contend 8",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:08:54.407Z"
+    },
+    "asics-gel-contend-9": {
+      "name": "ASICS Gel-Contend 9",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:09:04.601Z"
+    },
+    "asics-gel-excite-10": {
+      "name": "ASICS Gel-Excite 10",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:09:25.635Z"
+    },
+    "asics-gel-kayano-28": {
+      "name": "ASICS Gel-Kayano 28",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:09:35.716Z"
+    },
+    "asics-gel-nimbus-23": {
+      "name": "ASICS Gel-Nimbus 23",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:10:07.339Z"
+    },
+    "asics-gel-nimbus-24": {
+      "name": "ASICS Gel-Nimbus 24",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:10:17.625Z"
+    },
+    "asics-gel-pulse-14": {
+      "name": "ASICS Gel-Pulse 14",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:10:40.181Z"
+    },
+    "asics-gel-pulse-15": {
+      "name": "ASICS Gel-Pulse 15",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:10:50.260Z"
+    },
+    "asics-gel-pulse-16": {
+      "name": "ASICS Gel-Pulse 16",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:11:00.212Z"
+    },
+    "asics-gt-1000-12": {
+      "name": "ASICS GT-1000 12",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:11:10.469Z"
+    },
+    "asics-jolt-4": {
+      "name": "ASICS Jolt 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:11:43.106Z"
+    },
+    "asics-jolt-5": {
+      "name": "ASICS Jolt 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:11:53.249Z"
+    },
+    "asics-magic-speed-3": {
+      "name": "ASICS Magic Speed 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:12:03.090Z"
+    },
+    "asics-metasleek": {
+      "name": "ASICS Metasleek",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:12:13.325Z"
+    },
+    "asics-nimbus-mirai-2": {
+      "name": "ASICS Nimbus Mirai 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:12:23.454Z"
+    },
+    "asics-superblast": {
+      "name": "ASICS Superblast",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:12:56.199Z"
+    },
+    "atreyu-daily-trainer": {
+      "name": "Atreyu Daily Trainer",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:13:06.571Z"
+    },
+    "atreyu-daily-trainer-2": {
+      "name": "Atreyu Daily Trainer 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:13:16.952Z"
+    },
+    "atreyu-race-model": {
+      "name": "Atreyu Race Model",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:13:26.886Z"
+    },
+    "brooks-adrenaline-gts-18": {
+      "name": "Brooks Adrenaline GTS 18",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:13:38.132Z"
+    },
+    "brooks-adrenaline-gts-20": {
+      "name": "Brooks Adrenaline GTS 20",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:13:48.304Z"
+    },
+    "brooks-adrenaline-gts-21": {
+      "name": "Brooks Adrenaline GTS 21",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:13:58.653Z"
+    },
+    "brooks-anthem-6": {
+      "name": "Brooks Anthem 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:14:32.253Z"
+    },
+    "brooks-anthem-7": {
+      "name": "Brooks Anthem 7",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:14:43.412Z"
+    },
+    "brooks-defyance-max": {
+      "name": "Brooks Defyance Max",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:15:16.215Z"
+    },
+    "brooks-ghost-10": {
+      "name": "Brooks Ghost 10",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:15:26.361Z"
+    },
+    "brooks-ghost-11": {
+      "name": "Brooks Ghost 11",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:15:36.408Z"
+    },
+    "brooks-ghost-12": {
+      "name": "Brooks Ghost 12",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:15:46.513Z"
+    },
+    "brooks-ghost-13": {
+      "name": "Brooks Ghost 13",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:15:56.473Z"
+    },
+    "brooks-ghost-9": {
+      "name": "Brooks Ghost 9",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:16:29.108Z"
+    },
+    "brooks-glycerin-19": {
+      "name": "Brooks Glycerin 19",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:16:51.088Z"
+    },
+    "brooks-glycerin-stealthfit-20": {
+      "name": "Brooks Glycerin StealthFit 20",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:17:38.471Z"
+    },
+    "brooks-glycerin-stealthfit-gts-21": {
+      "name": "Brooks Glycerin StealthFit GTS 21",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:18:08.245Z"
+    },
+    "brooks-hyperion-gts": {
+      "name": "Brooks Hyperion GTS",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:18:29.867Z"
+    },
+    "brooks-hyperion-gts-2": {
+      "name": "Brooks Hyperion GTS 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:18:40.200Z"
+    },
+    "brooks-revel-6": {
+      "name": "Brooks Revel 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:19:21.986Z"
+    },
+    "brooks-revel-max": {
+      "name": "Brooks Revel Max",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:19:31.935Z"
+    },
+    "brooks-trace-3": {
+      "name": "Brooks Trace 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:19:41.708Z"
+    },
+    "craft-endurance-2": {
+      "name": "Craft Endurance 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:20:01.192Z"
+    },
+    "craft-endurance-3": {
+      "name": "Craft Endurance 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:20:11.053Z"
+    },
+    "craft-nordlite-speed": {
+      "name": "Craft Nordlite Speed",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:20:20.789Z"
+    },
+    "craft-nordlite-speed-2": {
+      "name": "Craft Nordlite Speed 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:20:30.827Z"
+    },
+    "craft-pacer-2": {
+      "name": "Craft Pacer 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:20:40.800Z"
+    },
+    "diadora-equipe-corsa-3": {
+      "name": "Diadora Equipe Corsa 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:20:50.589Z"
+    },
+    "diadora-volo-5": {
+      "name": "Diadora Volo 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:21:16.618Z"
+    },
+    "diadora-volo-6": {
+      "name": "Diadora Volo 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:21:26.180Z"
+    },
+    "dynafish-xiaonian": {
+      "name": "Dynafish Xiaonian",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:21:36.280Z"
+    },
+    "enda-iten": {
+      "name": "Enda Iten",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:21:46.365Z"
+    },
+    "enda-lapatet": {
+      "name": "Enda New Lapatet",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:21:56.541Z"
+    },
+    "hettas-alma-cruise": {
+      "name": "Hettas Alma Cruise",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:22:06.842Z"
+    },
+    "hettas-alma-speed": {
+      "name": "Hettas Alma Speed",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:22:17.912Z"
+    },
+    "hettas-alma-tempo": {
+      "name": "Hettas Alma Tempo",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:22:28.206Z"
+    },
+    "hettas-cambie": {
+      "name": "Hettas Cambie",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:22:38.587Z"
+    },
+    "hilma-everywhere": {
+      "name": "Hilma Everywhere",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:22:48.732Z"
+    },
+    "hoka-bondi-6": {
+      "name": "Hoka Bondi 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:23:11.830Z"
+    },
+    "hoka-carbon-x": {
+      "name": "Hoka Carbon X",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:23:57.057Z"
+    },
+    "hoka-carbon-x-2": {
+      "name": "Hoka Carbon X 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:24:07.361Z"
+    },
+    "hoka-cielo-road": {
+      "name": "Hoka Cielo Road",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:24:30.384Z"
+    },
+    "hoka-clifton": {
+      "name": "Hoka Clifton",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:24:40.816Z"
+    },
+    "hoka-clifton-4": {
+      "name": "Hoka Clifton 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:24:51.063Z"
+    },
+    "hoka-clifton-7": {
+      "name": "Hoka Clifton 7",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:25:01.328Z"
+    },
+    "hoka-gaviota-4": {
+      "name": "Hoka Gaviota 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:25:34.168Z"
+    },
+    "hoka-mach-4": {
+      "name": "Hoka Mach 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:26:08.178Z"
+    },
+    "hoka-mach-5": {
+      "name": "Hoka Mach 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:26:18.578Z"
+    },
+    "hylo-axis": {
+      "name": "Hylo Axis",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:27:29.836Z"
+    },
+    "hylo-impact": {
+      "name": "Hylo Impact",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:27:39.998Z"
+    },
+    "hylo-impact-2": {
+      "name": "Hylo Impact 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:27:49.977Z"
+    },
+    "inov8-roadfly": {
+      "name": "INOV8 Roadfly",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:27:59.808Z"
+    },
+    "inov8-roadfly-max": {
+      "name": "INOV8 Roadfly Max",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:28:09.557Z"
+    },
+    "inov8-roadfly-zero": {
+      "name": "INOV8 Roadfly Zero",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:28:19.630Z"
+    },
+    "january-scignal": {
+      "name": "JANUARY Scignal",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:28:29.697Z"
+    },
+    "k-swiss-shadx": {
+      "name": "K-Swiss ShadX",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:28:40.033Z"
+    },
+    "karhu-fusion-4": {
+      "name": "Karhu Fusion 4.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:28:49.802Z"
+    },
+    "karhu-fusion-5": {
+      "name": "Karhu Fusion 5.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:28:59.680Z"
+    },
+    "karhu-ikoni-3": {
+      "name": "Karhu Ikoni 3.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:29:09.874Z"
+    },
+    "karhu-mestari-run-1-5": {
+      "name": "Karhu Mestari Run 1.5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:29:19.509Z"
+    },
+    "kiprun-kipride": {
+      "name": "KIPRUN Kipride",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:29:29.046Z"
+    },
+    "kiprun-kipride-max": {
+      "name": "KIPRUN Kipride Max",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:29:38.957Z"
+    },
+    "kiprun-kipstorm-elite": {
+      "name": "KIPRUN Kipstorm Elite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:29:48.596Z"
+    },
+    "kiprun-kipstorm-lab": {
+      "name": "KIPRUN Kipstorm Lab",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:29:58.598Z"
+    },
+    "kiprun-kipstorm-tempo": {
+      "name": "KIPRUN Kipstorm Tempo",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:30:08.349Z"
+    },
+    "kizik-freedom-run": {
+      "name": "Kizik Freedom Run",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:30:18.896Z"
+    },
+    "lems-zenspeed-lite": {
+      "name": "Lems ZENSPEED Lite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:30:29.250Z"
+    },
+    "lems-zenspeed-plus": {
+      "name": "Lems ZENSPEED+",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:30:39.338Z"
+    },
+    "li-ning-chaoying-pro": {
+      "name": "Li-Ning Chaoying Pro",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:30:49.560Z"
+    },
+    "li-ning-feidian-6-elite": {
+      "name": "Li-Ning Feidian 6 Elite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:31:00.174Z"
+    },
+    "li-ning-feidian-6-ultra": {
+      "name": "Li-Ning Feidian 6 Ultra",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:31:10.844Z"
+    },
+    "li-ning-red-hare-9-pro": {
+      "name": "Li-Ning Red Hare 9 Pro",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:31:21.374Z"
+    },
+    "li-ning-red-hare-9-ultra": {
+      "name": "Li-Ning Red Hare 9 Ultra",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:31:31.774Z"
+    },
+    "lululemon-beyondfeel": {
+      "name": "lululemon beyondfeel",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:31:41.262Z"
+    },
+    "lululemon-blissfeel-2": {
+      "name": "lululemon blissfeel 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:31:50.349Z"
+    },
+    "mizuno-hyperwarp-96": {
+      "name": "Mizuno Hyperwarp 96",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:31:59.583Z"
+    },
+    "mizuno-wave-horizon-7": {
+      "name": "Mizuno Wave Horizon 7",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:32:24.601Z"
+    },
+    "mizuno-wave-horizon-8": {
+      "name": "Mizuno Wave Horizon 8",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:32:34.484Z"
+    },
+    "mizuno-wave-prophecy-14": {
+      "name": "Mizuno Wave Prophecy 14",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:33:10.672Z"
+    },
+    "mizuno-wave-rebellion-flash": {
+      "name": "Mizuno Wave Rebellion Flash",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:33:20.374Z"
+    },
+    "mizuno-wave-rebellion-pro": {
+      "name": "Mizuno Wave Rebellion Pro",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:33:29.708Z"
+    },
+    "new-balance-460-v4": {
+      "name": "New Balance 460 v4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:34:00.707Z"
+    },
+    "new-balance-fresh-foam-520-v9": {
+      "name": "New Balance Fresh Foam 520 v9",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:34:22.014Z"
+    },
+    "new-balance-fresh-foam-roav-v2": {
+      "name": "New Balance Fresh Foam Roav v2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:34:31.910Z"
+    },
+    "new-balance-fresh-foam-x-1440-v1": {
+      "name": "New Balance Fresh Foam X 1440 v1",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:35:03.996Z"
+    },
+    "new-balance-fresh-foam-x-kaiha-road": {
+      "name": "New Balance Fresh Foam X Kaiha Road",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:36:08.680Z"
+    },
+    "new-balance-fuelcell-propel-v4": {
+      "name": "New Balance FuelCell Propel v4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:36:18.565Z"
+    },
+    "new-balance-sc-trainer-v2": {
+      "name": "New Balance SC Trainer v2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:36:44.621Z"
+    },
+    "newton-gravity-13": {
+      "name": "Newton Gravity 13",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:36:54.166Z"
+    },
+    "nike-alphafly-2": {
+      "name": "Nike Alphafly 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:37:03.880Z"
+    },
+    "nike-free-rn-nn": {
+      "name": "Nike Free RN NN",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:37:13.204Z"
+    },
+    "nike-free-run-5-0": {
+      "name": "Nike Free Run 5.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:37:22.704Z"
+    },
+    "nike-pegasus-34": {
+      "name": "Nike Pegasus 34",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:37:52.307Z"
+    },
+    "nike-pegasus-35": {
+      "name": "Nike Pegasus 35",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:38:01.826Z"
+    },
+    "nike-pegasus-36": {
+      "name": "Nike Pegasus 36",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:38:11.338Z"
+    },
+    "nike-pegasus-37": {
+      "name": "Nike Pegasus 37",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:38:20.716Z"
+    },
+    "nike-quest-5": {
+      "name": "Nike Quest 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:39:14.089Z"
+    },
+    "nike-rival-fly-4": {
+      "name": "Nike Rival Fly 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:39:23.724Z"
+    },
+    "nike-winflo-10": {
+      "name": "Nike Winflo 10",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:40:08.176Z"
+    },
+    "nike-zoom-fly-4": {
+      "name": "Nike Zoom Fly 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:40:17.660Z"
+    },
+    "nobull-journey-2": {
+      "name": "NOBULL Journey 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:40:37.865Z"
+    },
+    "on-cloudboom-zone": {
+      "name": "On Cloudboom Zone",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:40:50.691Z"
+    },
+    "on-cloudflow-4": {
+      "name": "On Cloudflow 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:41:00.338Z"
+    },
+    "on-cloudrise-cyclon": {
+      "name": "On Cloudrise Cyclon",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:41:36.434Z"
+    },
+    "on-cloudswift-3": {
+      "name": "On Cloudswift 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:42:08.338Z"
+    },
+    "puma-deviate-nitro-elite-2": {
+      "name": "Puma Deviate Nitro Elite 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:42:21.364Z"
+    },
+    "puma-electrify-nitro-3": {
+      "name": "Puma Electrify Nitro 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:42:30.902Z"
+    },
+    "puma-fast-fwd-nitro-elite": {
+      "name": "Puma Fast-FWD Nitro Elite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:42:40.692Z"
+    },
+    "puma-fast-rb-nitro-elite": {
+      "name": "Puma Fast-RB Nitro Elite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:42:50.361Z"
+    },
+    "puma-liberate-nitro-2": {
+      "name": "Puma Liberate Nitro 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:43:03.042Z"
+    },
+    "rabbit-dream-chaser": {
+      "name": "rabbit Dream Chaser",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:43:12.490Z"
+    },
+    "rabbit-ez-chaser": {
+      "name": "rabbit EZ Chaser",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:43:21.861Z"
+    },
+    "rabbit-pace-chaser": {
+      "name": "rabbit Pace Chaser",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:43:31.257Z"
+    },
+    "reebok-floatride-energy-5": {
+      "name": "Reebok Floatride Energy 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:44:20.136Z"
+    },
+    "reebok-zig-dynamica-5": {
+      "name": "Reebok Zig Dynamica 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:44:41.812Z"
+    },
+    "runsifly-flare-elite": {
+      "name": "Runsifly Flare Elite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:44:54.973Z"
+    },
+    "salomon-aero-blaze": {
+      "name": "Salomon Aero Blaze",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:45:04.615Z"
+    },
+    "salomon-aero-blaze-2": {
+      "name": "Salomon Aero Blaze 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:45:14.215Z"
+    },
+    "salomon-aero-glide": {
+      "name": "Salomon Aero Glide",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:45:23.654Z"
+    },
+    "salomon-aero-volt": {
+      "name": "Salomon Aero Volt",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:45:33.052Z"
+    },
+    "salomon-drx-bliss": {
+      "name": "Salomon DRX Bliss",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:45:42.575Z"
+    },
+    "salomon-index-02": {
+      "name": "Salomon Index.02",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:45:52.237Z"
+    },
+    "salomon-index-03": {
+      "name": "Salomon Index.03",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:46:01.781Z"
+    },
+    "saucony-axon-3": {
+      "name": "Saucony Axon 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:46:11.449Z"
+    },
+    "saucony-cohesion-13": {
+      "name": "Saucony Cohesion 13",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:46:21.366Z"
+    },
+    "saucony-cohesion-16": {
+      "name": "Saucony Cohesion 16",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:46:31.413Z"
+    },
+    "saucony-cohesion-17": {
+      "name": "Saucony Cohesion 17",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:46:41.571Z"
+    },
+    "saucony-cohesion-18": {
+      "name": "Saucony Cohesion 18",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:46:51.269Z"
+    },
+    "saucony-endorphin-pro-3": {
+      "name": "Saucony Endorphin Pro 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:47:19.525Z"
+    },
+    "saucony-endorphin-speed-2": {
+      "name": "Saucony Endorphin Speed 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:47:42.205Z"
+    },
+    "saucony-ride-rfg": {
+      "name": "Saucony Ride RFG",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:48:36.888Z"
+    },
+    "saucony-sinister": {
+      "name": "Saucony Sinister",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:48:47.154Z"
+    },
+    "saysh-felix-runner": {
+      "name": "Saysh Felix Runner",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:49:36.130Z"
+    },
+    "scott-pursuit-ride": {
+      "name": "Scott Pursuit Ride",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:49:45.985Z"
+    },
+    "scott-pursuit-ride-2": {
+      "name": "Scott Pursuit Ride 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:49:55.775Z"
+    },
+    "skechers-aero-pulse": {
+      "name": "Skechers Aero Pulse",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:50:05.332Z"
+    },
+    "skechers-glide-step-vortex": {
+      "name": "Skechers Glide-Step Vortex",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:50:14.844Z"
+    },
+    "skechers-go-run-consistent-2": {
+      "name": "Skechers GO RUN Consistent 2.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:50:25.567Z"
+    },
+    "skechers-go-run-consistent-pro": {
+      "name": "Skechers GO RUN Consistent Pro",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:50:35.388Z"
+    },
+    "skechers-go-run-elevate-2": {
+      "name": "Skechers GO RUN Elevate 2.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:50:45.116Z"
+    },
+    "skechers-go-run-glide-step-arch-fit": {
+      "name": "Skechers GO RUN Glide-Step Arch Fit",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:50:55.283Z"
+    },
+    "skechers-go-run-max-road-6": {
+      "name": "Skechers GO RUN Max Road 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:51:05.152Z"
+    },
+    "skechers-go-run-ride-11": {
+      "name": "Skechers GO RUN Ride 11",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:51:15.067Z"
+    },
+    "skechers-go-run-speed-beast": {
+      "name": "Skechers GO RUN Speed Beast",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:51:25.221Z"
+    },
+    "skechers-max-cushioning-arch-fit-2": {
+      "name": "Skechers Max Cushioning Arch Fit 2.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:51:35.032Z"
+    },
+    "skechers-max-cushioning-elite-2": {
+      "name": "Skechers Max Cushioning Elite 2.0",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:51:45.248Z"
+    },
+    "skechers-max-cushioning-elite-3": {
+      "name": "Skechers Max Cushioning Elite 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:51:55.111Z"
+    },
+    "skechers-max-cushioning-endeavour": {
+      "name": "Skechers Max Cushioning Endeavour",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:52:05.370Z"
+    },
+    "skechers-max-cushioning-premier-3": {
+      "name": "Skechers Max Cushioning Premier 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:52:15.816Z"
+    },
+    "skechers-max-flex": {
+      "name": "Skechers Max Flex",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:52:25.171Z"
+    },
+    "skechers-max-run": {
+      "name": "Skechers Max Run",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:52:35.188Z"
+    },
+    "speedland-rx": {
+      "name": "Speedland RX",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:52:44.400Z"
+    },
+    "topo-athletic-cyclone-2": {
+      "name": "Topo Athletic Cyclone 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:53:04.290Z"
+    },
+    "topo-athletic-fli-lyte-5": {
+      "name": "Topo Athletic Fli-Lyte 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:53:14.123Z"
+    },
+    "topo-athletic-st-5": {
+      "name": "Topo Athletic ST-5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:53:40.739Z"
+    },
+    "tyr-maverick-v1": {
+      "name": "TYR Maverick V1",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:53:55.096Z"
+    },
+    "tyr-valkyrie-elite": {
+      "name": "TYR Valkyrie Elite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:54:04.549Z"
+    },
+    "tyr-valkyrie-elite-v2": {
+      "name": "TYR Valkyrie Elite V2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:54:14.054Z"
+    },
+    "tyr-valkyrie-speedworks": {
+      "name": "TYR Valkyrie Speedworks",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:54:23.280Z"
+    },
+    "under-armour-ascend": {
+      "name": "Under Armour Ascend",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:54:32.995Z"
+    },
+    "under-armour-charged-assert-10": {
+      "name": "Under Armour Charged Assert 10",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:54:42.497Z"
+    },
+    "under-armour-charged-assert-11": {
+      "name": "Under Armour Charged Assert 11",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:54:52.114Z"
+    },
+    "under-armour-charged-pursuit-4": {
+      "name": "Under Armour Charged Pursuit 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:55:01.752Z"
+    },
+    "under-armour-hb-racer": {
+      "name": "Under Armour HB Racer",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:55:11.274Z"
+    },
+    "under-armour-hb-runner": {
+      "name": "Under Armour HB Runner",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:55:21.053Z"
+    },
+    "under-armour-hb-runner-2": {
+      "name": "Under Armour HB Runner 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:55:30.628Z"
+    },
+    "under-armour-hovr-infinite-5": {
+      "name": "Under Armour HOVR Infinite 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:55:40.058Z"
+    },
+    "under-armour-infinite": {
+      "name": "Under Armour Infinite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:55:49.528Z"
+    },
+    "under-armour-rogue-4": {
+      "name": "Under Armour Rogue 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:55:59.111Z"
+    },
+    "under-armour-rogue-6": {
+      "name": "Under Armour Rogue 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:56:08.705Z"
+    },
+    "under-armour-sonic-6": {
+      "name": "Under Armour Sonic 6",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:56:18.331Z"
+    },
+    "under-armour-speed-swift": {
+      "name": "Under Armour Speed Swift",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:56:27.976Z"
+    },
+    "under-armour-surge-4": {
+      "name": "Under Armour Surge 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:56:37.586Z"
+    },
+    "under-armour-surge-5": {
+      "name": "Under Armour Surge 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:56:47.327Z"
+    },
+    "under-armour-turbulence-2": {
+      "name": "Under Armour Turbulence 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:56:56.827Z"
+    },
+    "under-armour-turbulence-3": {
+      "name": "Under Armour Turbulence 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:57:06.671Z"
+    },
+    "under-armour-velociti-3": {
+      "name": "Under Armour Velociti 3",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:57:16.507Z"
+    },
+    "under-armour-velociti-4": {
+      "name": "Under Armour Velociti 4",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:57:26.591Z"
+    },
+    "under-armour-velociti-distance": {
+      "name": "Under Armour Velociti Distance",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:57:36.501Z"
+    },
+    "under-armour-velociti-distance-2": {
+      "name": "Under Armour Velociti Distance 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:57:46.554Z"
+    },
+    "under-armour-velociti-elite": {
+      "name": "Under Armour Velociti Elite",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:57:56.124Z"
+    },
+    "under-armour-velociti-pace": {
+      "name": "Under Armour Velociti Pace",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:58:05.790Z"
+    },
+    "under-armour-velociti-pace-2": {
+      "name": "Under Armour Velociti Pace 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:58:15.299Z"
+    },
+    "under-armour-velociti-pro-2": {
+      "name": "Under Armour Velociti Pro 2",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:58:24.978Z"
+    },
+    "under-armour-velociti-spd-5": {
+      "name": "Under Armour Velociti SPD 5",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:58:34.781Z"
+    },
+    "veloci-ascent": {
+      "name": "Veloci Ascent",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:58:55.303Z"
+    },
+    "veloci-ascent-ii": {
+      "name": "Veloci Ascent II",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:59:05.100Z"
+    },
+    "veloci-featherweight": {
+      "name": "Veloci Featherweight",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:59:15.043Z"
+    },
+    "veloci-mesa": {
+      "name": "Veloci Mesa",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:59:24.759Z"
+    },
+    "vivobarefoot-primus-flow": {
+      "name": "Vivobarefoot Primus Flow",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:59:38.004Z"
+    },
+    "xero-shoes-speed-force-2": {
+      "name": "Xero Shoes Speed Force II",
+      "tried": [
+        "shopify",
+        "sitemaps"
+      ],
+      "at": "2026-12-24T16:59:55.792Z"
     }
   },
   "summary": {

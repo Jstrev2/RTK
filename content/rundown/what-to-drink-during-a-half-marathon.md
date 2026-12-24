@@ -1,19 +1,19 @@
 ---
 slug: what-to-drink-during-a-half-marathon
 title: What to Drink During a Half Marathon: Water or Drink Mix
-excerpt: Drink water to thirst at aid stations and take your carbs from two gels or one bottle of drink mix. Under 1:20, water alone is enough.
+excerpt: Drink water to thirst at aid stations and take your carbs from gels, a bottle of drink mix or both. Under 1:15, water alone is enough.
 tags: fueling, race-day
 author: Runner Toolkit
 published_at: 2026-12-18T11:05:00Z
 photo: marine-water-cups-autumn
 ---
-**Short answer:** Drink water at aid stations when you're thirsty, and take 30 to 60 grams of carbs an hour from gels or a drink mix. Under 1:20, water alone is enough.
+**Short answer:** Drink water at aid stations when you're thirsty, and take 30 to 60 grams of carbs an hour from gels or a drink mix. Under 1:15, water alone is enough.
 
-## Water alone covers a half marathon under 1:20
+## Water alone covers a half marathon under 1:15
 
-Our [half marathon gel guide](/rundown/how-many-gels-for-a-half-marathon) skips fuel for runners under 1:20, and the same goes for drink mix. Sip water at the stations and carry nothing.
+Our [half marathon gel guide](/rundown/how-many-gels-for-a-half-marathon) skips fuel for runners under 1:15, and the same goes for drink mix. Sip water at the stations and carry nothing.
 
-Past 1:20 you want carbs as well. The usual guidance for races of one to two and a half hours is 30 to 60 grams an hour, and a half marathon falls inside it for nearly everyone.
+Past 1:15 you want carbs as well. The usual guidance for races of one to two and a half hours is 30 to 60 grams an hour, and a half marathon falls inside it for nearly everyone.
 
 ## Let thirst set how much you drink
 

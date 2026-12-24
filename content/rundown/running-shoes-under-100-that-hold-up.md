@@ -7,26 +7,26 @@ author: Runner Toolkit
 published_at: 2026-11-28T23:05:00Z
 photo: shoes-drying-line
 ---
-**Short answer:** The New Balance Fresh Foam 680 v9 ($85, 9.1 oz) is the default under $100. It's soft for the price, and the 680 line is the one our data calls durable.
+**Short answer:** The New Balance Fresh Foam 680 v9 ($85, 9.7 oz) is the default under $100. RunRepeat measured softer foam than in the 680 v8, and it comes in three widths.
 
 ## Under $100 the foam is firm and the miles are short
 
-Most shoes at $100 or less share a plain EVA midsole. They run firm, with 30 to 35 mm of stack. Cons that repeat across them: "not built for long runs", "basic cushioning", "firm for long distances".
+Most shoes at $100 or less share a plain EVA midsole. They run firm, with less spring than a $150 trainer.
 
 Treat these as 3 to 6 mile shoes unless the data says otherwise. A shoe that feels fine for 30 minutes can feel flat at 90. The full list is on [running shoes under $100](/shoes/best/running-shoes-under-100).
 
 ## Four that hold up best
 
-- [New Balance Fresh Foam 680 v9](/shoes/new-balance-fresh-foam-680-v9), $85, 9.1 oz, 30 mm stack, 8 mm drop. Soft for the price. The 680 v8 before it is listed as "exceptionally durable".
-- [ASICS GT-1000 13](/shoes/asics-gt-1000-13), $100, 9.5 oz, 35 mm stack. An older stability option. Check the size first. The GT-1000 15 lists for $115.
-- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 9.5 oz. Quick and flexible for easy runs and the gym. Firm over long distances.
-- Adidas Duramo Speed 2, $90, 9.1 oz, 6.5 mm drop. Light and ordinary underfoot.
+- [New Balance Fresh Foam 680 v9](/shoes/new-balance-fresh-foam-680-v9), $85, 9.7 oz, 33.2 mm stack, 8 mm drop. Soft for the price, in standard, wide and extra wide.
+- [ASICS Versablast 4](/shoes/asics-versablast-4), $80, 9.2 oz, 36 mm stack. RunRepeat measured less outsole wear than average. The toe box is narrow and wet grip is weak.
+- [Brooks Revel 9](/shoes/brooks-revel-9), $100, 9.5 oz, 32 mm stack. For short easy runs and the gym.
+- Adidas Duramo Speed 2, $90, 9.5 oz, 35 mm stack. Solid grip on wet and dry ground, with flat foam.
 
-The lightest option is the [ASICS Hyper Speed 6](/shoes/asics-hyper-speed-6), $95 and 7.8 oz. It's a fast-day shoe with modest cushioning, so it's a second pair, not a first.
+For fast days, the [ASICS Hyper Speed 5](/shoes/asics-hyper-speed-5) is $100 and 7.4 oz. It's a second pair, not a first. The Hyper Speed 6 that replaced it is $110.
 
-## Skip the $75 to $80 shoes built for walking
+## Keep the $75 and $80 Nikes for short runs
 
-The [Nike Revolution 8](/shoes/nike-revolution-8) ($75) lists "not built for long runs or speed work". The Nike Downshifter 14 ($80) lists "durability and cushioning limits for real training". Both work for a mile or two and for the gym.
+The [Nike Revolution 8](/shoes/nike-revolution-8) is $75 and the Nike Downshifter 14 is $80. RunRepeat measured a firm midsole on both, and the Downshifter weighs 11.1 oz. Both work for a mile or two and for the gym.
 
 ## When under $100 is the wrong plan
 
