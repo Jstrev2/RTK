@@ -63,6 +63,7 @@ export type FindOptions = {
 /* ------------------------------------------------------------------ */
 
 const BRAND_TOKENS: Record<string, string[][]> = {
+  "361 degrees": [["361", "degrees"], ["361"]],
   adidas: [["adidas"]],
   altra: [["altra"]],
   asics: [["asics"]],
@@ -70,19 +71,30 @@ const BRAND_TOKENS: Record<string, string[][]> = {
   craft: [["craft"]],
   diadora: [["diadora"]],
   hoka: [["hoka"], ["hoka", "one", "one"]],
+  inov8: [["inov8"], ["inov", "8"]],
+  karhu: [["karhu"]],
+  kiprun: [["kiprun"], ["decathlon", "kiprun"]],
+  lululemon: [["lululemon"]],
   mizuno: [["mizuno"]],
   "mount to coast": [["mount", "to", "coast"]],
   "new balance": [["new", "balance"]],
   nike: [["nike"]],
+  nobull: [["nobull"]],
   on: [["on"], ["on", "running"]],
   puma: [["puma"]],
+  rabbit: [["rabbit"]],
   reebok: [["reebok"]],
   salomon: [["salomon"]],
   saucony: [["saucony"]],
   skechers: [["skechers"], ["skechers", "performance"]],
+  speedland: [["speedland"]],
   "topo athletic": [["topo", "athletic"], ["topo"]],
   tracksmith: [["tracksmith"]],
-  "under armour": [["under", "armour"], ["ua"]]
+  tyr: [["tyr"]],
+  "under armour": [["under", "armour"], ["ua"]],
+  veja: [["veja"]],
+  "vibram fivefingers": [["vibram", "fivefingers"], ["vibram"]],
+  "xero shoes": [["xero", "shoes"], ["xero"]]
 };
 
 // Words retailers add or drop without naming a different shoe.
@@ -167,16 +179,20 @@ export const sameModel = (ours: ShoeForImage, theirName: string) => {
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
+/** How long one request may take: 20 seconds, or what is left before the deadline. */
+const requestMs = (deadline?: number) => Math.max(0, Math.min(20000, (deadline ?? Infinity) - Date.now()));
+
 async function getText(url: string, opts: FindOptions): Promise<string | null> {
   const cache = opts.cache;
   if (cache?.has(url)) return cache.get(url) ?? null;
-  if (opts.deadline && Date.now() > opts.deadline) return null;
+  const ms = requestMs(opts.deadline);
+  if (!ms) return null;
   let text: string | null = null;
   try {
     const response = await fetch(url, {
       headers: { "User-Agent": USER_AGENT, Accept: "text/html,application/json;q=0.9,*/*;q=0.8" },
       redirect: "follow",
-      signal: AbortSignal.timeout(20000)
+      signal: AbortSignal.timeout(ms)
     });
     if (response.ok) text = await response.text();
   } catch {
@@ -588,9 +604,11 @@ export async function toCardWebp(input: Buffer): Promise<Buffer> {
     .toBuffer();
 }
 
-async function download(url: string, referer: string): Promise<Buffer | null> {
+async function download(url: string, referer: string, deadline?: number): Promise<Buffer | null> {
+  const ms = requestMs(deadline);
+  if (!ms) return null;
   try {
-    const response = await fetch(url, { headers: { "User-Agent": USER_AGENT, Referer: referer }, signal: AbortSignal.timeout(20000) });
+    const response = await fetch(url, { headers: { "User-Agent": USER_AGENT, Referer: referer }, signal: AbortSignal.timeout(ms) });
     if (!response.ok || !(response.headers.get("content-type") ?? "").startsWith("image/")) return null;
     const buffer = Buffer.from(await response.arrayBuffer());
     return buffer.length >= 4000 ? buffer : null;
@@ -604,11 +622,11 @@ async function download(url: string, referer: string): Promise<Buffer | null> {
  * and its alternates; failing that, any photo on a plain backdrop; failing
  * that, the main photo.
  */
-export async function pickPhoto(hit: ImageCandidate): Promise<{ buffer: Buffer; url: string; check: PhotoCheck } | null> {
+export async function pickPhoto(hit: ImageCandidate, deadline?: number): Promise<{ buffer: Buffer; url: string; check: PhotoCheck } | null> {
   const urls = [hit.imageUrl, ...(hit.alternates ?? [])].filter((url, i, all) => url && all.indexOf(url) === i).slice(0, 7);
   let fallback: { buffer: Buffer; url: string; check: PhotoCheck } | null = null;
   for (const url of urls) {
-    const buffer = await download(url, hit.sourceUrl);
+    const buffer = await download(url, hit.sourceUrl, deadline);
     if (!buffer) continue;
     const check = await checkPhoto(buffer).catch(() => null);
     if (!check) continue;
@@ -638,8 +656,8 @@ export async function ensureImageBucket(supabase: StorageDb) {
 export const shoeImageAlt = (shoe: ShoeForImage) => `${shoe.name} running shoe, side view`;
 
 /** Downloads the photo, converts it and points the row at the stored copy. */
-export async function storeShoeImage(supabase: StorageDb, shoe: ShoeForImage, hit: ImageCandidate) {
-  const photo = await pickPhoto(hit);
+export async function storeShoeImage(supabase: StorageDb, shoe: ShoeForImage, hit: ImageCandidate, deadline?: number) {
+  const photo = await pickPhoto(hit, deadline);
   if (!photo) throw new Error("no photo could be downloaded");
   const webp = await toCardWebp(photo.buffer);
 
@@ -689,8 +707,9 @@ export async function fillMissingShoeImages(
     .select("item_key,name,brand,release_date")
     .eq("is_active", true)
     .is("image_url", null)
+    .order("popularity", { ascending: false })
     .order("release_date", { ascending: false, nullsFirst: false })
-    .limit(limit * 4);
+    .order("item_key");
   if (error) {
     result.errors.push({ item_key: "*", error: error.message });
     return result;
@@ -699,9 +718,12 @@ export async function fillMissingShoeImages(
   if (!shoes.length) return result;
   await ensureImageBucket(supabase);
   const cache = new Map<string, string | null>();
-  // Rotate through the queue so one shoe that never matches can't block it.
-  const offset = new Date().getUTCDate() % shoes.length;
-  const queue = [...shoes.slice(offset), ...shoes.slice(0, offset)].slice(0, limit);
+  // Move on by `limit` shoes a day, most popular first, so the ones no store
+  // has a photo of can't hold up the rest. Each time around starts one shoe
+  // later: on a slow night only the first few get a try.
+  const turn = Math.floor(Date.now() / 86_400_000) * limit;
+  const start = (turn + Math.floor(turn / shoes.length)) % shoes.length;
+  const queue = [...shoes.slice(start), ...shoes.slice(0, start)].slice(0, limit);
   for (const shoe of queue) {
     if (Date.now() > deadline) break;
     result.checked++;
@@ -717,7 +739,7 @@ export async function fillMissingShoeImages(
         result.missed.push(shoe.item_key);
         continue;
       }
-      await storeShoeImage(supabase, shoe, hit);
+      await storeShoeImage(supabase, shoe, hit, deadline);
       result.stored.push(shoe.item_key);
     } catch (err) {
       result.errors.push({ item_key: shoe.item_key, error: (err as Error).message });

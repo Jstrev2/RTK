@@ -18,8 +18,14 @@ export type ShoeCard = {
   support: string;
   toeBox: string;
   wideOption?: boolean;
-  /** The sizes wider than standard we have read on a store page. Missing means not checked. */
+  /** The sizes wider than standard we have read on a store page. Missing means none read; `widthsRead` says whether we looked. */
   wide?: { men: string[]; women: string[] };
+  /** We have read which widths it comes in, wide or not, for men and for women. */
+  widthsRead?: boolean;
+  /** Made in women's sizes only. */
+  womenOnly?: boolean;
+  /** Set when `stack` can't be set against a normal height: "bare" leaves out the insole, "disputed" is far from a lab's figure. */
+  heightBasis?: "bare" | "disputed";
   drop: number | null;
   stack: number | null;
   weight: number | null;
@@ -64,7 +70,7 @@ export const SUPPORT_LABEL: Record<string, string> = {
 
 /** "Daily · Max cushion · Neutral": the one-line description under a card title. */
 export const cardLine = (shoe: ShoeCard) =>
-  [USE_LABEL[shoe.uses[0]] ?? null, CUSHION_LABEL[shoe.cushion], SUPPORT_LABEL[shoe.support], shoe.wideOption ? "Wide option" : null].filter(Boolean).join(" · ");
+  [shoe.womenOnly ? "Women\u2019s only" : null, USE_LABEL[shoe.uses[0]] ?? null, CUSHION_LABEL[shoe.cushion], SUPPORT_LABEL[shoe.support], shoe.wideOption ? "Wide option" : null].filter(Boolean).join(" · ");
 
 /**
  * Family key for grouping shoe versions: "Hoka Bondi 9" and "Hoka Bondi 10" share one.
@@ -83,7 +89,13 @@ const LINE_ALIASES: Record<string, string> = {
   "asics metaspeed sky tokyo": "asics metaspeed sky",
   "asics metaspeed edge paris": "asics metaspeed edge",
   "asics metaspeed edge tokyo": "asics metaspeed edge",
-  "brooks hyperion elite pb": "brooks hyperion elite"
+  "brooks hyperion elite pb": "brooks hyperion elite",
+  "diadora vigore v": "diadora vigore",
+  "salomon index.02": "salomon index",
+  "salomon index.03": "salomon index",
+  "saucony omni st": "saucony omni",
+  "under armour velociti spd": "under armour velociti",
+  "veloci ascent ii": "veloci ascent"
 };
 
 /**

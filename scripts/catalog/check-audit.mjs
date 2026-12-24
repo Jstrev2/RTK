@@ -5,8 +5,9 @@
 //
 //   node scripts/catalog/check-audit.mjs --base base.json --head data/shoe-models-authored.json
 //
-// The limits mirror lib/catalog-sync.ts, which enforces them again before
-// anything is written to the database.
+// lib/catalog-sync.ts enforces limits again before anything is written to the
+// database. Its limit on additions is higher (300), for a large release that a
+// person approved: check one of those with --max-added 300. The routine never does.
 import { readFileSync } from "node:fs";
 
 const arg = (flag) => {
@@ -22,7 +23,7 @@ if (!basePath || !headPath) {
 
 const MIN_ROWS = 250;
 const MAX_REMOVED = 8;
-const MAX_ADDED = 40;
+const MAX_ADDED = Number(arg("--max-added") ?? 40);
 const REQUIRED = ["item_key", "name", "brand", "price", "usage_types", "cushion", "stability", "description", "release_date", "release_year"];
 
 const problems = [];

@@ -18,12 +18,24 @@ for (const shoe of shoes) {
   const entry = { id: shoe.item_key, name: shoe.name, brand: shoe.brand };
   const { exact, search } = s.shopLinks(entry);
   if (exact.length) exactCount++;
-  assert.ok(exact.length + search.length >= 3, shoe.name);
+  // A brand our stores don't sell gets its own shop and Amazon, not searches that come up empty.
+  const carried = Object.keys(links).some((id) => id.startsWith(`${shoe.brand.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-`));
+  if (carried) assert.ok(exact.length + search.length >= 3, shoe.name);
+  else assert.ok(search.length >= 1 && search.every((link) => ["amazon", "dicks"].includes(link.retailer)), shoe.name);
   const urls = [...exact, ...search].map((link) => link.url);
   assert.equal(new Set(urls).size, urls.length, `${shoe.name}: the same link twice`);
   for (const link of exact) {
     assert.match(link.url, /^https:\/\//, shoe.name);
     assert.doesNotMatch(link.url, /[?&](q|k|searchtext|searchTerm)=/, `${shoe.name}: a search passed off as the shoe's page`);
+    if (link.retailer === "brand") {
+      assert.doesNotMatch(link.url, /\/\/(corp|press|news|about|in|uk)\.|\.co\.uk|\/(blog|press|stories)\/|press-release|newsroom|\/(?!en[-_]us\/)[a-z]{2}[-_][a-z]{2}\//i, `${shoe.name}: not a US shop page`);
+      assert.doesNotMatch(link.url, /\/c\/|\/men-|regular_fit|saucony\.com\/en\/[^/]+\/$/, `${shoe.name}: a list of shoes, not the shoe`);
+      if (!/wide/i.test(link.label)) assert.doesNotMatch(link.url, /wide|narrow/, `${shoe.name}: opens one width only and doesn't say so`);
+      // Whose sizes it opens, when the address says.
+      const word = link.url.match(/(?<![a-z])(wo)?mens?(?![a-z])/);
+      if (word) assert.equal(link.size, word[1] ? "women" : "men", `${shoe.name}: ${link.url} is not labelled ${word[0]}`);
+      if (/ANA_101[12]/.test(link.url)) assert.equal(link.size, link.url.includes("ANA_1012") ? "women" : "men", `${shoe.name}: ${link.url}`);
+    }
     if (/fleetfeet|zappos/.test(link.url)) {
       assert.ok(!seen.has(link.url) || seen.get(link.url) === shoe.item_key, `${link.url} is on ${shoe.name} and ${seen.get(link.url)}`);
       seen.set(link.url, shoe.item_key);
@@ -37,7 +49,7 @@ for (const shoe of shoes) {
   if (exact.some((link) => link.retailer === "fleet_feet")) assert.ok(!search.some((link) => link.retailer === "fleet_feet"), shoe.name);
   for (const count of [2, 3]) {
     const top = s.topShopLinks(entry, count);
-    assert.equal(top.length, count, shoe.name);
+    assert.equal(top.length, Math.min(count, exact.length + search.length), shoe.name);
     if (exact.length) assert.ok(top[0].exact, shoe.name);
   }
 }

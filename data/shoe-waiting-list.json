@@ -1,0 +1,2444 @@
+{
+ "note": "Shoes that belong in the list but are not in it yet. `needs`: details nobody could find on December 24, 2026. `named`: models we know of without enough facts to start a row. `upcoming`: announced, not on sale. `row` and `facts` hold everything found so far. scripts/catalog/ROUTINE-shoes.md works through both.",
+ "needs": [
+  {
+   "item_key": "361-degrees-ventus-2",
+   "name": "361 Degrees Ventus 2",
+   "needs": [
+    "plate",
+    "weight_womens",
+    "widths"
+   ],
+   "row": {
+    "item_key": "361-degrees-ventus-2",
+    "name": "361 Degrees Ventus 2",
+    "brand": "361 Degrees",
+    "price": 160,
+    "usage_types": [
+     "daily_trainer",
+     "long_run"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": 35,
+    "drop": 8,
+    "weight_mens": 8.8,
+    "weight_womens": null,
+    "description": "The second Ventus keeps the two-foam midsole of Primo and CQT Extrem3 (PEBA), the 35 mm heel, the 8 mm drop and the $160 price. One Road Trail Run tester called it the best daily trainer 361 has made. It suits daily miles and long runs.",
+    "pros": [
+     "Same $160 price as the first Ventus",
+     "Part of the midsole is PEBA foam"
+    ],
+    "cons": [
+     "Road Trail Run found the upper warm",
+     "One Road Trail Run tester found it too soft at slow paces"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-08-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "checked": "2026-12-24",
+     "forefoot": 27,
+     "midsole": "Primo and CQT Extrem3 (PEBA)",
+     "sources": {
+      "weight": "https://www.roadtrailrun.com/2026/08/361-usa-ventus-2-review-with-3.html",
+      "stack": "https://www.roadtrailrun.com/2026/08/361-usa-ventus-2-review-with-3.html",
+      "midsole": "https://www.roadtrailrun.com/2026/08/361-usa-ventus-2-review-with-3.html",
+      "price": "https://www.roadtrailrun.com/2026/08/361-usa-ventus-2-review-with-3.html",
+      "release": "https://www.roadtrailrun.com/2026/08/361-usa-ventus-2-review-with-3.html"
+     },
+     "approx": [
+      "release"
+     ]
+    },
+    "changes": {
+     "from": "361-degrees-ventus",
+     "items": [
+      {
+       "part": "midsole",
+       "text": "Road Trail Run found a livelier ride than the first Ventus.",
+       "source": "https://www.roadtrailrun.com/2026/08/361usa-ventus-2-multi-tester-review.html",
+       "checked": "2026-12-24"
+      }
+     ]
+    },
+    "missing": {
+     "plate": "Road Trail Run's two reviews do not say whether it has one.",
+     "weight_womens": "Road Trail Run gives the men's weight only, and Hardloop's women's page states none.",
+     "widths": "Road Trail Run and Hardloop name no width."
+    }
+   }
+  },
+  {
+   "item_key": "anta-bellero-4-plus",
+   "name": "ANTA Bellero 4 Plus",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot",
+    "plate"
+   ],
+   "row": {
+    "item_key": "anta-bellero-4-plus",
+    "name": "ANTA Bellero 4 Plus",
+    "brand": "ANTA",
+    "price": 140,
+    "usage_types": [
+     "daily_trainer",
+     "long_run"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The Bellero 4 Plus is a high-cushion ANTA trainer for easy and longer road runs, with a curved sole that rolls the foot forward. ANTA's US store has sold it since January 2026 at a $140 list price and publishes no weight or stack height.",
+    "pros": [
+     "Curved sole rolls the foot forward",
+     "Sold in men's and women's sizes"
+    ],
+    "cons": [
+     "$140 list price",
+     "One width only"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-01-05",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "sources": {
+      "price": "https://anta.com/products/anta-bellero-4-plus",
+      "release": "https://anta.com/products/anta-bellero-4-plus",
+      "midsole": "https://anta.com/products/anta-bellero-4-plus"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24",
+     "midsole": "Supercritical foam with PG7 Ultra"
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://anta.com/products/anta-bellero-4-plus",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "anta-c202-6",
+   "name": "ANTA C202 6",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot"
+   ],
+   "row": {
+    "item_key": "anta-c202-6",
+    "name": "ANTA C202 6",
+    "brand": "ANTA",
+    "price": 130,
+    "usage_types": [
+     "race_day",
+     "speed_work"
+    ],
+    "foot_strike": [
+     "midfoot",
+     "forefoot"
+    ],
+    "cadence": [
+     "average",
+     "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The C202 6 is a carbon-plated marathon shoe that ANTA's US store lists at $130. The foam is ANTA's first nitrogen-infused type. ANTA's US page publishes no weight or stack height for it.",
+    "pros": [
+     "Carbon plate for $130",
+     "Nitrogen-infused foam"
+    ],
+    "cons": [
+     "ANTA's US store has few men's sizes left",
+     "Replaced by the C202 7"
+    ],
+    "popularity": 0,
+    "release_year": 2024,
+    "release_date": "2024-11-06",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Nitrogen Technology supercritical foam",
+     "plate": "Carbon",
+     "sources": {
+      "midsole": "https://strideindex.com/shoes/anta-c202-6/",
+      "price": "https://anta.com/products/mens-anta-c202-6",
+      "release": "https://anta.com/products/mens-anta-c202-6"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24"
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://strideindex.com/shoes/anta-c202-6/",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "anta-c202-6-pro",
+   "name": "ANTA C202 6 Pro",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "forefoot"
+   ],
+   "row": {
+    "item_key": "anta-c202-6-pro",
+    "name": "ANTA C202 6 Pro",
+    "brand": "ANTA",
+    "price": 280,
+    "usage_types": [
+     "race_day",
+     "speed_work"
+    ],
+    "foot_strike": [
+     "midfoot",
+     "forefoot"
+    ],
+    "cadence": [
+     "average",
+     "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": null,
+    "drop": 4,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The C202 6 Pro is a marathon shoe with a carbon plate and two layers of ANTA's upgraded nitrogen-infused foam and a 4 mm drop. ANTA's US store lists it at $280 and sells it for less than half that now.",
+    "pros": [
+     "Carbon plate and two layers of race foam",
+     "4 mm drop suits midfoot and forefoot strikers"
+    ],
+    "cons": [
+     "$280 list price",
+     "A 4 mm drop asks more of the calves"
+    ],
+    "popularity": 0,
+    "release_year": 2024,
+    "release_date": "2024-11-07",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Nitrogen Technology PRO supercritical foam",
+     "plate": "Carbon",
+     "sources": {
+      "midsole": "https://strideindex.com/shoes/anta-c202-6-pro/",
+      "price": "https://anta.com/products/anta-c202-6-pro",
+      "release": "https://anta.com/products/anta-c202-6-pro"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24"
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://strideindex.com/shoes/anta-c202-6-pro/",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "anta-c202-g9-2",
+   "name": "ANTA C202 G9 2",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot"
+   ],
+   "row": {
+    "item_key": "anta-c202-g9-2",
+    "name": "ANTA C202 G9 2",
+    "brand": "ANTA",
+    "price": 200,
+    "usage_types": [
+     "race_day",
+     "speed_work"
+    ],
+    "foot_strike": [
+     "midfoot",
+     "forefoot"
+    ],
+    "cadence": [
+     "average",
+     "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The C202 G9 2 is an ANTA marathon shoe built for speed, sold in the US since April 2026. It pairs an extra-large carbon plate with the brand's lightest foam, Nitrogen 90. The US list price is $200.",
+    "pros": [
+     "Extra-large carbon plate",
+     "ANTA's lightest race foam, Nitrogen 90"
+    ],
+    "cons": [
+     "$200 list price",
+     "One color in ANTA's US store"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-04-15",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Nitrogen 90 supercritical foam",
+     "plate": "Carbon",
+     "sources": {
+      "midsole": "https://strideindex.com/shoes/anta-c202-g9-2/",
+      "price": "https://anta.com/products/anta-c202-g9-2",
+      "release": "https://anta.com/products/anta-c202-g9-2"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24"
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://strideindex.com/shoes/anta-c202-g9-2/",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "anta-pg7",
+   "name": "ANTA PG7",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot",
+    "plate"
+   ],
+   "row": {
+    "item_key": "anta-pg7",
+    "name": "ANTA PG7",
+    "brand": "ANTA",
+    "price": 100,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The PG7 is ANTA's everyday trainer for easy runs, walking and commuting, sold in the US since April 2025. ANTA's US page publishes no weight or stack height for it. The PG7 3 followed in May 2026.",
+    "pros": [
+     "$100 list price",
+     "Sold in men's and women's sizes"
+    ],
+    "cons": [
+     "One width only",
+     "Replaced by the PG7 3"
+    ],
+    "popularity": 0,
+    "release_year": 2025,
+    "release_date": "2025-04-10",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "sources": {
+      "price": "https://anta.com/products/mens-anta-pg7",
+      "release": "https://anta.com/products/mens-anta-pg7",
+      "midsole": "https://anta.com/products/mens-anta-pg7"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24",
+     "midsole": "PG7 foam"
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://anta.com/products/mens-anta-pg7",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "anta-pg7-3-5",
+   "name": "ANTA PG7 3.5",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot",
+    "plate",
+    "changes"
+   ],
+   "row": {
+    "item_key": "anta-pg7-3-5",
+    "name": "ANTA PG7 3.5",
+    "brand": "ANTA",
+    "price": 110,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The PG7 3.5 is a December 2026 update to ANTA's everyday trainer, for easy runs, walking and commuting. It costs $10 more than the PG7 3. ANTA's US page publishes no weight or stack height for it yet.",
+    "pros": [
+     "$110 list price",
+     "On sale in the US since December 2026"
+    ],
+    "cons": [
+     "Men's sizes only in ANTA's US store so far",
+     "$10 more than the PG7 3"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "sources": {
+      "price": "https://anta.com/products/mens-anta-pg7-3-5",
+      "release": "https://anta.com/products/mens-anta-pg7-3-5",
+      "midsole": "https://anta.com/products/mens-anta-pg7-3-5"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24",
+     "midsole": "PG7 foam"
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://strideindex.com/shoes/anta-pg7-3-5/",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "newton-motion-13",
+   "name": "Newton Motion 13",
+   "needs": [
+    "heights, and a release date of its own (the one we have is from a Gravity 13 review)"
+   ],
+   "row": {
+    "item_key": "newton-motion-13",
+    "name": "Newton Motion 13",
+    "brand": "Newton",
+    "price": 185,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "midfoot",
+     "forefoot"
+    ],
+    "cadence": [
+     "average",
+     "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "minimal",
+    "stability": "mild",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": null,
+    "drop": 3,
+    "weight_mens": 8.2,
+    "weight_womens": 7,
+    "description": "The Motion 13 is Newton's stability trainer, for runners whose feet roll inward. It has the brand's raised forefoot lugs and a 3 mm drop, and the men's shoe weighs 8.2 oz. The full price is $185.",
+    "pros": [
+     "Stability shoe at 8.2 oz men's and 7.0 oz women's",
+     "3 mm drop suits midfoot and forefoot strikers"
+    ],
+    "cons": [
+     "Forefoot lugs take practice to get used to",
+     "$185, against a $158 average in RunRepeat's list"
+    ],
+    "popularity": 0,
+    "release_year": 2024,
+    "release_date": "2024-05-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "sources": {
+      "weight": "https://www.newtonrunning.com/products/mens-motion-13",
+      "price": "https://www.newtonrunning.com/collections/shoes",
+      "midsole": "https://www.zappos.com/product/9965213/color/190587",
+      "release": "https://www.doctorsofrunning.com/newton-gravity-13-review-2024"
+     },
+     "checked": "2026-12-24",
+     "midsole": "Newtonium-T",
+     "approx": [
+      "release"
+     ]
+    },
+    "missing": {
+     "stack": "Newton's listing and RunDreamAchieve give no stack height, and Zappos gives only an outside heel height in inches.",
+     "forefoot": "Newton's listing and RunDreamAchieve give no stack height, and Zappos gives only an outside heel height in inches.",
+     "plate": "Newton's listing, Zappos and RunDreamAchieve do not say whether it has a plate.",
+     "widths": "No page we read says which widths it comes in. We looked at Newton's listing, Zappos and RunDreamAchieve."
+    }
+   }
+  },
+  {
+   "item_key": "reebok-energen-lux",
+   "name": "Reebok Energen Lux",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot",
+    "plate",
+    "widths",
+    "source page for release"
+   ],
+   "row": {
+    "item_key": "reebok-energen-lux",
+    "name": "Reebok Energen Lux",
+    "brand": "Reebok",
+    "price": 55,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "Reebok's $55 entry running shoe, with a one-piece EVA midsole, a mesh upper and a rubber outsole. It suits people starting with short runs who want the same shoe for walking and errands.",
+    "pros": [
+     "Costs $55, less than any FloatZig",
+     "Rubber outsole under a one-piece midsole"
+    ],
+    "cons": [
+     "Plain EVA foam, not the SuperFloat+ of the FloatZig 2",
+     "The stores we read give no weight, drop or height"
+    ],
+    "popularity": 0,
+    "release_year": 2023,
+    "release_date": "2023-05-18",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "EVA",
+     "sources": {
+      "midsole": "https://www.shopwss.com/products/100033639-reebok-energen-lux-mens-black-grey-white",
+      "price": "https://www.shopwss.com/products/100033639-reebok-energen-lux-mens-black-grey-white"
+     },
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "reebok-energen-run-3",
+   "name": "Reebok Energen Run 3",
+   "needs": [
+    "price",
+    "stack",
+    "forefoot",
+    "plate",
+    "widths",
+    "source page for price",
+    "source page for release"
+   ],
+   "row": {
+    "item_key": "reebok-energen-run-3",
+    "name": "Reebok Energen Run 3",
+    "brand": "Reebok",
+    "price": null,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": 6,
+    "weight_mens": 10.5,
+    "weight_womens": 8.8,
+    "description": "A low-price Reebok trainer from 2023, with a full-length FuelFoam midsole, a textile upper and a rubber outsole. It has a 6 mm drop. It suits newer runners doing short, easy runs on the road.",
+    "pros": [
+     "Full-length FuelFoam midsole",
+     "Low 6 mm drop",
+     "Padded collar and tongue"
+    ],
+    "cons": [
+     "Replaced by the Energen Run 4",
+     "Weighs 10.5 oz for men"
+    ],
+    "popularity": 0,
+    "release_year": 2023,
+    "release_date": "2023-08-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "FuelFoam",
+     "sources": {
+      "weight": "https://www.runnea.com/zapatillas-running/reebok/energen-run-3/1018193/",
+      "midsole": "https://www.runnea.com/zapatillas-running/reebok/energen-run-3/1018193/"
+     },
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "reebok-energen-run-4",
+   "name": "Reebok Energen Run 4",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot",
+    "plate",
+    "source page for release",
+    "changes"
+   ],
+   "row": {
+    "item_key": "reebok-energen-run-4",
+    "name": "Reebok Energen Run 4",
+    "brand": "Reebok",
+    "price": 60,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "Reebok's $60 neutral trainer, with a FuelFoam midsole, a mesh upper and a rubber outsole. It is one of the cheapest Reebok running shoes sold in US stores. It suits newer runners doing short, easy runs.",
+    "pros": [
+     "Costs $60, half the price of the FloatZig 2",
+     "FuelFoam midsole and a rubber outsole"
+    ],
+    "cons": [
+     "Sold in one width",
+     "The stores we read give no weight, drop or height"
+    ],
+    "popularity": 0,
+    "release_year": 2024,
+    "release_date": "2024-12-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "FuelFoam",
+     "sources": {
+      "midsole": "https://www.hibbett.com/reebok-energen-run-4-black-black-white-mens-running-shoe/0012M.html",
+      "price": "https://www.hibbett.com/reebok-energen-run-4-black-black-white-mens-running-shoe/0012M.html"
+     },
+     "checked": "2026-12-24"
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://www.hibbett.com/reebok-energen-run-4-black-black-white-mens-running-shoe/0012M.html",
+     "womenSource": "https://www.hibbett.com/reebok-energen-run-4-black-white-gum-womens-running-shoe/0076M.html",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "reebok-zig-dynamica-6",
+   "name": "Reebok Zig Dynamica 6",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack",
+    "drop",
+    "forefoot",
+    "plate",
+    "widths",
+    "changes"
+   ],
+   "row": {
+    "item_key": "reebok-zig-dynamica-6",
+    "name": "Reebok Zig Dynamica 6",
+    "brand": "Reebok",
+    "price": 90,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The 2026 version of Reebok's $90 zigzag-soled trainer, with a Floatride FuelFoam EVA midsole, an engineered mesh upper and a rubber outsole. The shoe store WSS suggests it for short runs and daily training. It suits runners on a budget who also want a shoe for casual wear.",
+    "pros": [
+     "Costs $90, $30 less than the FloatZig 2",
+     "Engineered mesh upper"
+    ],
+    "cons": [
+     "The stores we read give no weight, drop or height",
+     "EVA-based foam, not the SuperFloat+ of the FloatZig 2"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-01-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Floatride FuelFoam EVA",
+     "approx": [
+      "release"
+     ],
+     "sources": {
+      "midsole": "https://www.shopwss.com/products/100225490-reebok-zig-dynamica-6-mens-core-black-grey-6",
+      "price": "https://www.shopwss.com/products/100225490-reebok-zig-dynamica-6-mens-core-black-grey-6",
+      "release": "https://www.shopwss.com/products/100225490-reebok-zig-dynamica-6-mens-core-black-grey-6"
+     },
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "saysh-evelyn-runner",
+   "name": "Saysh Evelyn Runner",
+   "needs": [
+    "stack",
+    "drop",
+    "forefoot"
+   ],
+   "row": {
+    "item_key": "saysh-evelyn-runner",
+    "name": "Saysh Evelyn Runner",
+    "brand": "Saysh",
+    "price": 185,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "lightweight",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": 8.3,
+    "description": "The Evelyn Runner is the lighter of the two women's running shoes from Saysh, Allyson Felix's brand. It weighs 8.3 oz, nearly two ounces less than the Felix Runner, and also uses supercritical foam under a knit upper. Saysh says it fits true to size.",
+    "pros": [
+     "8.3 oz, nearly 2 oz less than the Felix Runner",
+     "Built on a women's last"
+    ],
+    "cons": [
+     "$185, $20 more than the Felix Runner",
+     "No wide widths, by Saysh's FAQ"
+    ],
+    "popularity": 0,
+    "release_year": 2024,
+    "release_date": "2024-11-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Supercritical foam",
+     "sources": {
+      "weight": "https://saysh.com/products/the-evelyn-runner-duck-fat",
+      "midsole": "https://saysh.com/products/the-evelyn-runner-duck-fat",
+      "price": "https://saysh.com/products/the-evelyn-runner-duck-fat",
+      "release": "https://saysh.com/products/the-evelyn-runner-big-sur"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24",
+     "plate": "None",
+     "only": "women"
+    },
+    "widths": {
+     "women": [
+      "Standard"
+     ],
+     "source": "https://saysh.com/products/the-evelyn-runner-duck-fat",
+     "checked": "2026-12-24"
+    }
+   }
+  },
+  {
+   "item_key": "skechers-go-run-ascend",
+   "name": "Skechers GO RUN Ascend",
+   "needs": [
+    "drop"
+   ],
+   "row": {
+    "item_key": "skechers-go-run-ascend",
+    "name": "Skechers GO RUN Ascend",
+    "brand": "Skechers",
+    "price": 85,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The GO RUN Ascend is an $85 Skechers trainer for short runs and the gym, with Ultra Go foam, a two-tone mesh upper and a rubber outsole. It comes with laces or as a slip-in, and wide sizes are made for men and women.",
+    "pros": [
+     "Wide sizes for men and women",
+     "Sold with laces or as a slip-in"
+    ],
+    "cons": [
+     "Skechers gives no weight, drop or stack height",
+     "$10 more than the Consistent 3"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-06-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Ultra Go with Soft Stride",
+     "plate": "None",
+     "sources": {
+      "midsole": "https://www.skechers.com/go-run-ascend---spike/221061.html",
+      "price": "https://www.skechers.com/go-run-ascend---spike/221061.html",
+      "release": "https://www.skechers.com/go-run-ascend---spike/221061.html"
+     },
+     "checked": "2026-12-24",
+     "approx": [
+      "release"
+     ]
+    },
+    "widths": {
+     "men": [
+      "Standard",
+      "Extra wide"
+     ],
+     "women": [
+      "Standard",
+      "Wide"
+     ],
+     "source": "https://www.skechers.com/go-run-ascend---spike/221061.html",
+     "checked": "2026-12-24"
+    },
+    "missing": {
+     "stack": "Skechers gives only an outside heel height in inches. Runnea has no page for the shoe, and SportsShoes states none.",
+     "forefoot": "Skechers gives only an outside heel height in inches. Runnea has no page for the shoe, and SportsShoes states none.",
+     "weight_mens": "Skechers states no weight on the lace-up or slip-in pages. Runnea has no page for the shoe, and SportsShoes states none.",
+     "weight_womens": "Skechers states no weight on the lace-up or slip-in pages. Runnea has no page for the shoe, and SportsShoes states none."
+    }
+   }
+  },
+  {
+   "item_key": "skechers-go-run-consistent-3",
+   "name": "Skechers GO RUN Consistent 3",
+   "needs": [
+    "drop"
+   ],
+   "row": {
+    "item_key": "skechers-go-run-consistent-3",
+    "name": "Skechers GO RUN Consistent 3",
+    "brand": "Skechers",
+    "price": 75,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": 11.2,
+    "weight_womens": 8.7,
+    "description": "The GO RUN Consistent 3 is Skechers' $75 trainer for short runs, walks and the gym. A layer of softer Soft Stride foam now sits over the Ultra Light midsole. It comes with laces, as a slip-in and in a waterproof version, with wide sizes in each.",
+    "pros": [
+     "Wide sizes for men and women",
+     "$75 list price",
+     "A waterproof version is made"
+    ],
+    "cons": [
+     "11.2 oz in the men's shoe",
+     "Skechers gives no drop or stack height"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-06-23",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Ultra Light with Soft Stride",
+     "plate": "None",
+     "sources": {
+      "weight": "https://www.skechers.com/go-run-consistent-3---rushline/129052.html",
+      "midsole": "https://www.skechers.com/go-run-consistent-3---core-track/221263.html",
+      "price": "https://www.skechers.com/go-run-consistent-3---core-track/221263.html",
+      "release": "https://www.shoebacca.com/products/go-run-consistent-3-running-shoes-221260-blk"
+     },
+     "checked": "2026-12-24",
+     "approx": [
+      "release",
+      "weight"
+     ]
+    },
+    "widths": {
+     "men": [
+      "Standard",
+      "Extra wide"
+     ],
+     "women": [
+      "Standard",
+      "Wide"
+     ],
+     "source": "https://www.skechers.com/go-run-consistent-3---core-track/221263.html",
+     "checked": "2026-12-24"
+    },
+    "changes": {
+     "from": "skechers-go-run-consistent-2",
+     "items": [
+      {
+       "part": "midsole",
+       "text": "A layer of Soft Stride foam is added over the Ultra Light midsole.",
+       "source": "https://www.skechers.com/go-run-consistent-3---rushline/129052.html",
+       "checked": "2026-12-24"
+      },
+      {
+       "part": "upper",
+       "text": "Sold in mesh and leather, or in a two-tone mesh with no leather.",
+       "source": "https://www.skechers.com/go-run-consistent-3---core-track/221263.html",
+       "checked": "2026-12-24"
+      }
+     ]
+    },
+    "waterproof": {
+     "name": "Skechers Waterproof GO RUN Consistent 3 Streamhaven",
+     "source": "https://www.skechers.com/waterproof-go-run-consistent-3---streamhaven/221266.html",
+     "checked": "2026-12-24"
+    },
+    "missing": {
+     "stack": "Skechers gives only an outside heel height in inches. SportsShoes gives a 32 mm heel for the waterproof version alone, and Shoebacca states none.",
+     "forefoot": "Skechers gives only an outside heel height in inches. SportsShoes gives a 32 mm heel for the waterproof version alone, and Shoebacca states none."
+    }
+   }
+  },
+  {
+   "item_key": "skechers-max-cushioning-premier-2",
+   "name": "Skechers Max Cushioning Premier 2.0",
+   "needs": [
+    "weight_mens",
+    "weight_womens",
+    "stack"
+   ],
+   "row": {
+    "item_key": "skechers-max-cushioning-premier-2",
+    "name": "Skechers Max Cushioning Premier 2.0",
+    "brand": "Skechers",
+    "price": 120,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "maximum",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": 6,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The Max Cushioning Premier 2.0 is a trainer for easy runs, walks and days on your feet, with a thick Ultra Go midsole and a Goodyear rubber outsole. Skechers still sells it as a slip-in. The Premier 3 replaced it in 2026.",
+    "pros": [
+     "Goodyear rubber outsole",
+     "6 mm drop"
+    ],
+    "cons": [
+     "Skechers states no weight",
+     "Replaced by the Premier 3, so sizes are running out"
+    ],
+    "popularity": 0,
+    "release_year": 2023,
+    "release_date": "2023-03-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Ultra Go",
+     "plate": "None",
+     "sources": {
+      "stack": "https://www.runnea.co.uk/running-shoes/skechers/max-cushioning-premier-2.0/1021991/",
+      "midsole": "https://www.skechers.com/skechers-slip-ins-max-cushioning-premier-2.0/220839.html",
+      "price": "https://www.skechers.com/skechers-slip-ins-max-cushioning-premier-2.0/220839.html",
+      "release": "https://www.runnea.co.uk/running-shoes/skechers/max-cushioning-premier-2.0/1021991/"
+     },
+     "approx": [
+      "release"
+     ],
+     "checked": "2026-12-24"
+    },
+    "widths": {
+     "men": [
+      "Extra wide"
+     ],
+     "women": [],
+     "source": "https://www.skechers.com/skechers-slip-ins-max-cushioning-premier-2.0/220839.html",
+     "checked": "2026-12-24"
+    },
+    "missing": {
+     "weight_mens": "Skechers' page states no weight. Runnea gives 235 g without a size, too light for this shoe, and SportsShoes does not list it.",
+     "weight_womens": "Skechers' page states no weight. Runnea gives 235 g without a size, too light for this shoe, and SportsShoes does not list it.",
+     "stack": "Skechers gives only an outside heel height in inches. Runnea gives only the drop, and SportsShoes does not list the shoe.",
+     "forefoot": "Skechers gives only an outside heel height in inches. Runnea gives only the drop, and SportsShoes does not list the shoe."
+    }
+   }
+  },
+  {
+   "item_key": "under-armour-charged-decoy",
+   "name": "Under Armour Charged Decoy",
+   "needs": [
+    "stack",
+    "weight_womens",
+    "widths"
+   ],
+   "row": {
+    "item_key": "under-armour-charged-decoy",
+    "name": "Under Armour Charged Decoy",
+    "brand": "Under Armour",
+    "price": 85,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": 8,
+    "weight_mens": 8.7,
+    "weight_womens": null,
+    "description": "The Charged Decoy is an $85 neutral road trainer from 2023 with a molded Charged foam midsole, leather panels at the midfoot and an 8 mm drop. It is an everyday shoe, now found mostly at outlets and discount stores.",
+    "pros": [
+     "Leather panels hold the midfoot",
+     "8 mm drop"
+    ],
+    "cons": [
+     "Basic Charged foam",
+     "No longer on Under Armour's own site"
+    ],
+    "popularity": 0,
+    "release_year": 2023,
+    "release_date": "2023-07-19",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Charged Cushioning",
+     "plate": "None",
+     "sources": {
+      "midsole": "https://www.underarmour.co.uk/en-gb/p/running/mens_ua_charged_decoy_running_shoes/3026681.html",
+      "price": "https://www.6pm.com/amp/product/9882638",
+      "release": "https://www.goat.com/en-au/sneakers/charged-decoy-black-white-3026681-001",
+      "weight": "https://www.runnea.co.uk/running-shoes/under-armour/charged-decoy/1021331/"
+     },
+     "checked": "2026-12-24",
+     "approx": [
+      "weight",
+      "release"
+     ]
+    },
+    "missing": {
+     "stack": "Looked at Under Armour, Runnea and GOAT: they give the 8 mm drop and no height.",
+     "forefoot": "Looked at Under Armour, Runnea and GOAT: they give the 8 mm drop and no height.",
+     "weight_womens": "Looked at Under Armour's British store, Runnea and GOAT: one figure only, for the men's shoe.",
+     "widths": "Looked at Under Armour's British store, Runnea and GOAT: none names a width."
+    }
+   }
+  },
+  {
+   "item_key": "under-armour-chase",
+   "name": "Under Armour Chase",
+   "needs": [
+    "stack",
+    "weight_mens",
+    "weight_womens"
+   ],
+   "row": {
+    "item_key": "under-armour-chase",
+    "name": "Under Armour Chase",
+    "brand": "Under Armour",
+    "price": 80,
+    "usage_types": [
+     "daily_trainer",
+     "recovery_runs"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": 8,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The Chase, sold as the Charged+ Chase, is an $80 road trainer that sits between the Ascend and the Rogue in Under Armour's budget range. It has Charged+ foam, a mesh upper with leather overlays and an 8 mm drop.",
+    "pros": [
+     "Leather overlays hold the midfoot",
+     "8 mm drop"
+    ],
+    "cons": [
+     "Under Armour states no weight",
+     "Same foam as the $75 Ascend"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-03-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Charged+",
+     "plate": "None",
+     "sources": {
+      "midsole": "https://www.underarmour.com/en-us/p/ua_charged%2B_chase_mens_running_shoes/6014417.html",
+      "price": "https://www.underarmour.com/en-us/p/ua_charged%2B_chase_mens_running_shoes/6014417.html",
+      "release": "https://www.underarmour.com/en-us/p/ua_charged%2B_chase_mens_running_shoes/6014417.html"
+     },
+     "checked": "2026-12-24",
+     "approx": [
+      "release"
+     ]
+    },
+    "widths": {
+     "men": [
+      "D"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://www.underarmour.com/en-us/p/ua_charged%2B_chase_mens_running_shoes/6014417.html",
+     "checked": "2026-12-24"
+    },
+    "missing": {
+     "stack": "Looked at Under Armour, Runnea and the SportsShoes listing: they give the 8 mm drop and no height.",
+     "forefoot": "Looked at Under Armour, Runnea and the SportsShoes listing: they give the 8 mm drop and no height.",
+     "weight_mens": "Looked at Under Armour, Runnea and the SportsShoes listing: none states a weight.",
+     "weight_womens": "Looked at Under Armour, Runnea and the SportsShoes listing: none states a weight."
+    }
+   }
+  },
+  {
+   "item_key": "under-armour-hb-racer-2",
+   "name": "Under Armour HB Racer 2",
+   "needs": [
+    "stack",
+    "weight_mens",
+    "weight_womens"
+   ],
+   "row": {
+    "item_key": "under-armour-hb-racer-2",
+    "name": "Under Armour HB Racer 2",
+    "brand": "Under Armour",
+    "price": 180,
+    "usage_types": [
+     "speed_work",
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "midfoot",
+     "forefoot"
+    ],
+    "cadence": [
+     "average",
+     "high"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": 5,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The HB Racer 2, also called the Halo Racer 2, is the faster of the two shoes built on Under Armour's logo-shaped midsole. It has a TPU plate and a mesh upper, and keeps a 5 mm drop.",
+    "pros": [
+     "TPU plate in a shoe with a curved sole",
+     "Mesh upper with more openings for air"
+    ],
+    "cons": [
+     "$180, more than the plated Velociti Pro 2",
+     "Under Armour states no stack height"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-07-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "HOVR+",
+     "sources": {
+      "midsole": "https://strideindex.com/shoes/under-armour-hb-racer-2/",
+      "price": "https://www.underarmour.com/en-us/p/ua_hb_racer_2_mens_running_shoes/6010214.html",
+      "release": "https://www.underarmour.com/en-us/p/ua_hb_racer_2_mens_running_shoes/6010214.html"
+     },
+     "checked": "2026-12-24",
+     "plate": "TPU",
+     "approx": [
+      "release"
+     ]
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://www.underarmour.com/en-us/p/ua_hb_racer_2_mens_running_shoes/6010214.html",
+     "checked": "2026-12-24"
+    },
+    "changes": {
+     "from": "under-armour-hb-racer",
+     "items": [
+      {
+       "part": "upper",
+       "text": "A mesh upper with more open areas for air.",
+       "source": "https://www.underarmour.com/en-us/p/ua_hb_racer_2_mens_running_shoes/6010214.html",
+       "checked": "2026-12-24"
+      },
+      {
+       "part": "midsole",
+       "text": "The plate is now TPU. The first version had a nylon one.",
+       "source": "https://strideindex.com/shoes/under-armour-hb-racer-2/",
+       "checked": "2026-12-24"
+      }
+     ]
+    },
+    "missing": {
+     "stack": "Looked at Under Armour, StrideIndex and Runnea: they give the 5 mm drop and no height.",
+     "forefoot": "Looked at Under Armour, StrideIndex and Runnea: they give the 5 mm drop and no height.",
+     "weight_mens": "Under Armour gives 9.8 oz on the women's page alone, where it often repeats the men's figure. StrideIndex copies it and Runnea gives none.",
+     "weight_womens": "Under Armour gives 9.8 oz on the women's page alone, where it often repeats the men's figure. StrideIndex copies it and Runnea gives none."
+    }
+   }
+  },
+  {
+   "item_key": "under-armour-rogue-5",
+   "name": "Under Armour Rogue 5",
+   "needs": [
+    "stack",
+    "weight_mens",
+    "weight_womens"
+   ],
+   "row": {
+    "item_key": "under-armour-rogue-5",
+    "name": "Under Armour Rogue 5",
+    "brand": "Under Armour",
+    "price": 85,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": 8,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The Rogue 5 is an $85 neutral road trainer with Charged Cushioning foam, an engineered mesh upper and an 8 mm drop. It is an everyday shoe for short and middle runs. The Charged+ Rogue 6 replaced it in early 2026.",
+    "pros": [
+     "8 mm drop",
+     "Rubber where the foot lands and pushes off"
+    ],
+    "cons": [
+     "Under Armour states no weight",
+     "Older Charged foam, changed in the Rogue 6"
+    ],
+    "popularity": 0,
+    "release_year": 2025,
+    "release_date": "2025-01-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Charged Cushioning",
+     "plate": "None",
+     "sources": {
+      "midsole": "https://www.underarmour.com/en-us/p/ua_rogue_5_mens_running_shoes/3028256.html",
+      "price": "https://www.underarmour.com/en-us/p/ua_rogue_5_mens_running_shoes/3028256.html",
+      "release": "https://www.runnea.co.uk/running-shoes/under-armour/rogue-5/1045295/"
+     },
+     "checked": "2026-12-24",
+     "approx": [
+      "release"
+     ]
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://www.underarmour.com/en-us/p/ua_rogue_5_mens_running_shoes/3028256.html",
+     "checked": "2026-12-24"
+    },
+    "changes": {
+     "from": "under-armour-rogue-4",
+     "items": [
+      {
+       "part": "midsole",
+       "text": "Same Charged Cushioning foam as before.",
+       "source": "https://www.underarmour.com/en-us/p/ua_rogue_5_mens_running_shoes/3028256.html",
+       "checked": "2026-12-24"
+      },
+      {
+       "part": "upper",
+       "text": "Still a full-length engineered mesh upper.",
+       "source": "https://www.underarmour.com/en-us/p/ua_rogue_5_mens_running_shoes/3028256.html",
+       "checked": "2026-12-24"
+      }
+     ]
+    },
+    "missing": {
+     "stack": "Looked at Under Armour, Runnea, SportsShoes and Sportano: they give the 8 mm drop and no height.",
+     "forefoot": "Looked at Under Armour, Runnea, SportsShoes and Sportano: they give the 8 mm drop and no height.",
+     "weight_mens": "Under Armour, Runnea and SportsShoes state no weight. Sportano lists 333 g, far above the Rogue 4 and 6, so it was not used.",
+     "weight_womens": "Under Armour, Runnea and SportsShoes state no weight. Sportano lists 333 g, far above the Rogue 4 and 6, so it was not used."
+    }
+   }
+  },
+  {
+   "item_key": "under-armour-rogue-7",
+   "name": "Under Armour Rogue 7",
+   "needs": [
+    "drop"
+   ],
+   "row": {
+    "item_key": "under-armour-rogue-7",
+    "name": "Under Armour Rogue 7",
+    "brand": "Under Armour",
+    "price": 85,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": null,
+    "weight_mens": 10.5,
+    "weight_womens": 8.7,
+    "description": "The Rogue 7 is the newest version of Under Armour's $85 everyday road trainer. It keeps Charged+ foam and a rubber outsole and gets a textured mesh upper. The men's shoe is listed at 10.5 oz and comes in 2E as well.",
+    "pros": [
+     "Men's 2E width",
+     "Same $85 price as the Rogue 6"
+    ],
+    "cons": [
+     "10.5 oz, about 0.8 oz heavier than the Rogue 6",
+     "Under Armour states no drop or height"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "Charged+",
+     "plate": "None",
+     "sources": {
+      "weight": "https://www.underarmour.com/en-us/p/ua_rogue_7_mens_running_shoes/6014415.html",
+      "midsole": "https://www.underarmour.com/en-us/p/ua_rogue_7_mens_running_shoes/6014415.html",
+      "price": "https://www.underarmour.com/en-us/p/ua_rogue_7_mens_running_shoes/6014415.html",
+      "release": "https://www.underarmour.com/en-us/p/ua_rogue_7_mens_running_shoes/6014415.html"
+     },
+     "checked": "2026-12-24",
+     "approx": [
+      "release"
+     ]
+    },
+    "widths": {
+     "men": [
+      "D",
+      "2E"
+     ],
+     "women": [
+      "B"
+     ],
+     "source": "https://www.underarmour.com/en-us/p/ua_rogue_7_mens_running_shoes/6014415.html",
+     "checked": "2026-12-24"
+    },
+    "changes": {
+     "from": "under-armour-rogue-6",
+     "items": [
+      {
+       "part": "upper",
+       "text": "A textured mesh upper. The Rogue 6 used engineered mesh with TPU overlays.",
+       "source": "https://www.underarmour.com/en-us/p/ua_rogue_7_mens_running_shoes/6014415.html",
+       "checked": "2026-12-24"
+      },
+      {
+       "part": "midsole",
+       "text": "Same Charged+ foam as before.",
+       "source": "https://www.underarmour.com/en-us/p/ua_rogue_7_mens_running_shoes/6014415.html",
+       "checked": "2026-12-24"
+      }
+     ]
+    },
+    "missing": {
+     "stack": "Under Armour states no height. New this month, so Runnea, StrideIndex and SportsShoes do not list it yet.",
+     "forefoot": "Under Armour states no height. New this month, so Runnea, StrideIndex and SportsShoes do not list it yet."
+    }
+   }
+  },
+  {
+   "item_key": "under-armour-velociti-sport",
+   "name": "Under Armour Velociti Sport",
+   "needs": [
+    "stack",
+    "weight_mens",
+    "weight_womens"
+   ],
+   "row": {
+    "item_key": "under-armour-velociti-sport",
+    "name": "Under Armour Velociti Sport",
+    "brand": "Under Armour",
+    "price": 100,
+    "usage_types": [
+     "daily_trainer"
+    ],
+    "foot_strike": [
+     "heel",
+     "midfoot"
+    ],
+    "cadence": [
+     "low",
+     "average"
+    ],
+    "toe_box": "standard",
+    "cushion": "moderate",
+    "stability": "neutral",
+    "surfaces": [
+     "road"
+    ],
+    "weight_range": "all",
+    "stack": null,
+    "drop": 8,
+    "weight_mens": null,
+    "weight_womens": null,
+    "description": "The Velociti Sport is a new $100 road trainer with HOVR foam, a knit upper, a full-length rubber outsole and an 8 mm drop. On paper it reads like the 2024 Infinite under the Velociti name, at $10 less.",
+    "pros": [
+     "Full-length rubber outsole",
+     "$10 less than the Velociti Pace 2"
+    ],
+    "cons": [
+     "Under Armour gives no weight or height",
+     "Older HOVR foam, not HOVR+"
+    ],
+    "popularity": 0,
+    "release_year": 2026,
+    "release_date": "2026-12-01",
+    "product_url": null
+   },
+   "facts": {
+    "specs": {
+     "midsole": "HOVR",
+     "plate": "None",
+     "sources": {
+      "midsole": "https://www.underarmour.com/en-us/p/ua_velociti_sport_mens_running_shoes/6014708.html",
+      "price": "https://www.underarmour.com/en-us/p/ua_velociti_sport_mens_running_shoes/6014708.html",
+      "release": "https://www.underarmour.com/en-us/p/ua_velociti_sport_mens_running_shoes/6014708.html"
+     },
+     "checked": "2026-12-24",
+     "approx": [
+      "release"
+     ]
+    },
+    "widths": {
+     "men": [
+      "Standard"
+     ],
+     "women": [
+      "Standard"
+     ],
+     "source": "https://www.underarmour.com/en-us/p/ua_velociti_sport_mens_running_shoes/6014708.html",
+     "checked": "2026-12-24"
+    },
+    "missing": {
+     "stack": "Under Armour states no height. New this month, so StrideIndex, Runnea and SportsShoes do not list it yet.",
+     "forefoot": "Under Armour states no height. New this month, so StrideIndex, Runnea and SportsShoes do not list it yet.",
+     "weight_mens": "Under Armour states no weight. New this month, so StrideIndex, Runnea and SportsShoes do not list it yet.",
+     "weight_womens": "Under Armour states no weight. New this month, so StrideIndex, Runnea and SportsShoes do not list it yet."
+    }
+   }
+  }
+ ],
+ "named": [
+  {
+   "name": "361 Degrees Centauri 2, Meraki 6, Meraki 7, Spire 6, Strata 5",
+   "why": "Sold in Europe or by small US shops. A US price or a release date is missing for each."
+  },
+  {
+   "name": "361 Degrees Furious 2.0",
+   "why": "$200, 7 mm drop, carbon plate (Fueled by Lolz, January 2025). No weight or stack height found."
+  },
+  {
+   "name": "361 Degrees Mega 3, Mega 3 Ultra, Boundai 6, Fierce 6, Flame 4.5, Flame 5.5, Furious Future 2.5, Miro SL",
+   "why": "Sold in US dollars by the brand's web store. We found no US review and too few specs."
+  },
+  {
+   "name": "361 Degrees Miro Nude (first version)",
+   "why": "2024 racer, $219 and 4.3 oz in a men's 10. No stack height published."
+  },
+  {
+   "name": "361 Degrees Phoenix (first version)",
+   "why": "$150, 9.8 oz, 34 and 26 mm, moderate stability (Gritr Outdoors). No release date found."
+  },
+  {
+   "name": "Adidas Adistar 5",
+   "why": "No US listing found; searches of Adidas US return only the Adistar Control 5"
+  },
+  {
+   "name": "Adidas Adistar BYD",
+   "why": "RunRepeat shows $180, but the only listings found are in the UK, Finland, Ireland and New Zealand"
+  },
+  {
+   "name": "Adidas Adizero Evo SL 2 Exo",
+   "why": "One Zappos title and nothing else; no price, weight or date"
+  },
+  {
+   "name": "Adidas Adizero Evo SL Zip",
+   "why": "Zip-up version of the Evo SL; no US price found"
+  },
+  {
+   "name": "Adidas Adizero RC 5",
+   "why": "Adidas US listed it at $100 and Runnea first listed it in March 2023, but no page gives a heel height and the two weights found disagree (202 g and 230 g)"
+  },
+  {
+   "name": "Adidas Boost Run M",
+   "why": "$100 at adidas.com in December 2026 and 9.5 oz. Drop, stack height and release date are missing."
+  },
+  {
+   "name": "Adidas Moveboost",
+   "why": "No US store or US price found in five US store catalogs or on Runnea"
+  },
+  {
+   "name": "Adidas Pureboost 6",
+   "why": "Switched off in our own database with a March 2026 date; not looked up, so US sale is not shown"
+  },
+  {
+   "name": "Adidas Response",
+   "why": "No US store or US price found in five US store catalogs or on Runnea"
+  },
+  {
+   "name": "Adidas Supernova Stride 2",
+   "why": "Only Oman and Kuwait listings found; no US listing or US price"
+  },
+  {
+   "name": "Adidas Switch Run",
+   "why": "No US store or US price found in five US store catalogs or on Runnea"
+  },
+  {
+   "name": "Adidas Ultrarun 6",
+   "why": "$80 at Champs Sports. One European store gives 255 g and a 31 mm heel; the foam and release date are missing."
+  },
+  {
+   "name": "Altra Motiv FLX",
+   "why": "A road and walking shoe on sale at $125, but no page gives the women's weight, the size behind the 302 g figure or a US release date"
+  },
+  {
+   "name": "Altra Motiv Flex",
+   "why": "Zappos's spelling of the Motiv FLX: a road and walking shoe on sale at $125, but no page gives the women's weight, the size behind the 302 g figure or a US release date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) Euphoria",
+   "why": "APL's store files it under running, but we have not found a stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) Streamline",
+   "why": "Not in the part of APL's store we could read, and we have not found a price, stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) TechLoom Breeze",
+   "why": "APL files it under running and calls it a running shoe ($245, 6.8 oz, 8 mm drop), but no page we could open gives a stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) TechLoom Dream",
+   "why": "APL's store files it under running, but we have not found a stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) TechLoom Pro",
+   "why": "APL's store files it under running, but we have not found a stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) TechLoom Wave",
+   "why": "APL's store files it under running, but we have not found a stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) TechLoom Zipline",
+   "why": "APL's store files it under running, but we have not found a stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) Techloom Bliss",
+   "why": "APL files it under both running and lifestyle ($245), but no page we could open gives a stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) Techloom Phantom",
+   "why": "Not in the part of APL's store we could read, and we have not found a price, stack height or launch date"
+  },
+  {
+   "name": "Athletic Propulsion Labs (APL) Veil",
+   "why": "APL's store files it under running, but we have not found a stack height or launch date"
+  },
+  {
+   "name": "Atreyu Daily Trainer 1.2",
+   "why": "The April 2024 update of the Daily Trainer ($115); we found its price and date but not its weight or height"
+  },
+  {
+   "name": "Avia 5000",
+   "why": "About 9,900 searches a month. Avia's own US store does not list it and Walmart's Avia page showed no Avia shoes to us, so the price, weight, heights and launch date are all missing"
+  },
+  {
+   "name": "Avia Avi-Run Swift",
+   "why": "Avia's US store sells it for running at $79.98 men's and $69.98 women's, listed November 2023, but gives no weight, stack height or drop"
+  },
+  {
+   "name": "Avia Hypersonic",
+   "why": "About 1,300 searches a month. Avia's own US store does not list it, and no page we could open gives its price, weight, heights or launch date"
+  },
+  {
+   "name": "Brand: Champion",
+   "why": "We did not get to its store; none of the review sites we read covers a current road running shoe from it"
+  },
+  {
+   "name": "Brand: Fila",
+   "why": "We could not read a US store page for it, and none of the review sites we read covers a current road running shoe from it"
+  },
+  {
+   "name": "Brand: Hiruko",
+   "why": "The only web address we could guess does not allow automated visits"
+  },
+  {
+   "name": "Brand: Joma",
+   "why": "We could not read a US store page for it, and none of the review sites we read covers a current road running shoe from it"
+  },
+  {
+   "name": "Brand: Lane Eight, Holo and Avelo",
+   "why": "We could not open a store for any of them"
+  },
+  {
+   "name": "Brand: Tarkine",
+   "why": "An Australian brand whose site refuses automated visits; we found no US store"
+  },
+  {
+   "name": "CHARLY Mikado",
+   "why": "A Mexican brand's running shoe; Charly's store cannot be read without a browser, and we found no US price, weight or height"
+  },
+  {
+   "name": "Diadora Atomo V7000 and V7000-2",
+   "why": "260 g and a 5 mm drop. Diadora's US store shows only special editions, at $240 and $250; the price of the plain shoe and its heights are not found"
+  },
+  {
+   "name": "Diadora Equipe Corsa 2",
+   "why": "Still in Diadora's US outlet, $155 list, 210 g, 10 mm drop, men only. No page gives a launch date"
+  },
+  {
+   "name": "Diadora Mythos Blushield Vigore 2",
+   "why": "Sold at Marathon Sports. Runnea gives 325 g and an 11 mm drop; no page gives a US price, the heights or a US date"
+  },
+  {
+   "name": "Diadora Mythos Blushield Vigore 3",
+   "why": "In Diadora's US comparison table (330 g and 270 g) and sold at Marathon Sports. No page gives a US price or the heights"
+  },
+  {
+   "name": "Diadora Mythos Blushield Volo 3",
+   "why": "Runnea lists it; no page read gives a US price, a date or specs"
+  },
+  {
+   "name": "Diadora Mythos Blushield Volo 4",
+   "why": "In Diadora's US comparison table (285 g and 225 g) and sold at Marathon Sports. No page gives a US price or the heights"
+  },
+  {
+   "name": "HIRACER HIWINGS PRO",
+   "why": "Sold only through its Chinese maker's own web store, with no US shop or running-store stock that we could find"
+  },
+  {
+   "name": "Karhu Ikoni 2.0, Mestari Control",
+   "why": "No page we could open gives a date or figures"
+  },
+  {
+   "name": "Karhu Mestari Run, Mestari Run 2.0, Fusion 3.5, Fusion 4.5, Ikoni 2.5, Synchron 1.5",
+   "why": "Runnea has weights, drops and heights for them, but no page gives a US price or a US release"
+  },
+  {
+   "name": "Li-Ning Feidian 7 Elite",
+   "why": "RTINGS tested it in November 2026. No US price or stack height found."
+  },
+  {
+   "name": "New Balance FuelCell 2190",
+   "why": "Seen only as a name in Zappos's list; the number follows New Balance's lifestyle models, and no page we read sells it for road running"
+  },
+  {
+   "name": "New Balance SC Trainer 4",
+   "why": "Only in our own switched-off rows; no store or brand page we read shows a version after the v3"
+  },
+  {
+   "name": "New Balance Supercomp Pacer 3",
+   "why": "Only in our own switched-off rows; no store or brand page we read shows a version after the v2"
+  },
+  {
+   "name": "Newton Distance 12",
+   "why": "Older Newton road shoes, sold out at Fit2Run; we could not date them or check whether Newton still sells them"
+  },
+  {
+   "name": "Newton Distance S 12",
+   "why": "Older Newton road shoes, sold out at Fit2Run; we could not date them or check whether Newton still sells them"
+  },
+  {
+   "name": "Newton Fate 10",
+   "why": "On sale at Newton's US store for $149, but the site refuses automated visits and we found no weight or height"
+  },
+  {
+   "name": "Newton Fate 9",
+   "why": "Older Newton road shoes, sold out at Fit2Run; we could not date them or check whether Newton still sells them"
+  },
+  {
+   "name": "Newton Kismet 9",
+   "why": "Older Newton road shoes, sold out at Fit2Run; we could not date them or check whether Newton still sells them"
+  },
+  {
+   "name": "On Cloudace 3",
+   "why": "Listed by one US store at $200; no release date or spec page could be opened"
+  },
+  {
+   "name": "Puma Darter Pro 2",
+   "why": "On Zappos's best seller list, so it belongs. No page gives its weight, heights or US list price"
+  },
+  {
+   "name": "Puma Electrify Nitro 4",
+   "why": "Belongs if a US price page is found: Puma's US page is gone, and only a search result showed $100 at Zappos. No page gives the heights"
+  },
+  {
+   "name": "Puma Electrify Nitro 5",
+   "why": "On Zappos's best seller list, so it belongs. No page gives a launch date, or a men's weight: Puma's UK women's page says 230 g without a size"
+  },
+  {
+   "name": "Puma Run XX Nitro 2",
+   "why": "Women's shoe from 2023 on Runnea (235 g, 8 mm drop); no sign of a US sale found yet"
+  },
+  {
+   "name": "Reebok Next Mile",
+   "why": "On sale at $80, but no drop, weight or release date found; not in our search data"
+  },
+  {
+   "name": "Reebok Swiftstrike",
+   "why": "On sale at $65, but no drop, weight or release date found; not in our search data"
+  },
+  {
+   "name": "Reebok Zig Dynamica 4",
+   "why": "Runnea files it under 2023, but no US price, weight, drop or height was found, and version 5 and 6 are in"
+  },
+  {
+   "name": "SKECHERS Hands Free Slip-ins Go Run Now - Starfuse Sneaker",
+   "why": "A version of the GO RUN Now; see that line"
+  },
+  {
+   "name": "SKECHERS Hands Free Slip-ins Max Cushioning Glide-Step - Advert Sneaker",
+   "why": "A version of the Max Cushioning Glide-Step; see that line"
+  },
+  {
+   "name": "SKECHERS Max Cushioning Glide Step Caledonia Hands Free Slip-Ins",
+   "why": "A version of the Max Cushioning Glide-Step; see that line"
+  },
+  {
+   "name": "SKECHERS Max Cushioning Glide Step Hartford Hands Free Slip-Ins",
+   "why": "A version of the Max Cushioning Glide-Step; see that line"
+  },
+  {
+   "name": "Salomon Aero Volt 2",
+   "why": "Zappos has a listing, but no US price was found and stores disagree on the weight (190 to 229 g)"
+  },
+  {
+   "name": "Salomon DRX Bliss 2",
+   "why": "No US listing found; the stores seen are in Europe"
+  },
+  {
+   "name": "Salomon Spectur 3",
+   "why": "No US listing or dollar price found"
+  },
+  {
+   "name": "Saucony Lancer 3",
+   "why": "Sold in the US at $80, but no page found gives a US release date, and the heel height comes only from Saucony Taiwan (23.5 and 15.5 mm). Known: 8 mm drop, 285 g in a men's, 223 g in a women's at Sport Chek."
+  },
+  {
+   "name": "Scott Pursuit",
+   "why": "Listed in Scott's US sitemap, but its site does not allow automated visits and we found no other page with a US price or figures"
+  },
+  {
+   "name": "Scott Pursuit Explore",
+   "why": "Listed in Scott's US sitemap, but its site does not allow automated visits and we found no other page with a US price or figures"
+  },
+  {
+   "name": "Scott Speed Carbon RC",
+   "why": "Listed in Scott's US sitemap, but its site does not allow automated visits and we found no other page with a US price or figures"
+  },
+  {
+   "name": "Skechers GO RUN 400 V.2, Steady Ride, Arch Fit GO RUN Anywhere",
+   "why": "On Skechers' US site. We have no weight, stack height or release date."
+  },
+  {
+   "name": "Skechers GO RUN Now",
+   "why": "On sale at Skechers for $75, but no page gives a weight or a drop"
+  },
+  {
+   "name": "Skechers GO RUN Supersonic Max",
+   "why": "Women's road shoe from May 2024 (8.6 oz in a 7, 6 mm drop, width B at SportsShoes); no US list price found and Skechers' US site does not list it"
+  },
+  {
+   "name": "Skechers Max Cushioning Glide-Step",
+   "why": "Skechers files it under running ($90 to $115), but no page gives a weight or a drop"
+  },
+  {
+   "name": "Skechers Max Cushioning Glide-Step Arch Fit",
+   "why": "Skechers files it under running ($135), but no page gives a weight or a drop"
+  },
+  {
+   "name": "Skechers Max Cushioning Hyper Craze 2.0",
+   "why": "Skechers files it under running ($135), but no page gives a weight or a drop"
+  },
+  {
+   "name": "TYR SR-1 Tempo Runner, Techknit RNR-1",
+   "why": "Road shoes; the Tempo Runner is from August 2023 (7.6 oz), and no page we could open gives a height or drop for either"
+  },
+  {
+   "name": "The North Face Altamesa 300 RD and 500 RD",
+   "why": "Road versions of the Altamesa named by one shoe database; we could not show that either is sold in the US"
+  },
+  {
+   "name": "Under Armour HOVR Machina 3 Clone",
+   "why": "Running Shoes Guru reviewed it on December 30, 2023 (11.7 oz, 33/25 mm, $150), but it lists no plate where the plain Machina 3 has one, and nothing gives a release date"
+  },
+  {
+   "name": "Under Armour HOVR Mega 3",
+   "why": "Running Shoes Guru reviewed it on December 30, 2023 (11.5 oz, 8 mm, $140) and doubts Under Armour's weight; no height or release date"
+  },
+  {
+   "name": "Under Armour Versurge, Shift, Charged Verssert 2, Charged Escape 4, Charged Breeze 2",
+   "why": "2023 and 2024 shoes on Runnea's list; no US price read, because underarmour.com does not allow automated visits"
+  },
+  {
+   "name": "VEJA Condor 3 Advanced",
+   "why": "Zappos sells it for women ($210); Runnea gives 276 g, an 8 mm drop and April 2025, and no page gives a height, foam or width"
+  },
+  {
+   "name": "Vimazi Z20",
+   "why": "A road shoe from early 2023 that Vimazi no longer sells, and we found no page with its weight and drop"
+  },
+  {
+   "name": "Vimazi Z30",
+   "why": "A road shoe from early 2023 that Vimazi no longer sells, and we found no page with its weight and drop"
+  },
+  {
+   "name": "Vimazi Z40",
+   "why": "A road shoe from early 2023 that Vimazi no longer sells, and we found no page with its weight and drop"
+  },
+  {
+   "name": "Vimazi Z50",
+   "why": "A road shoe from early 2023 that Vimazi no longer sells, and we found no page with its weight and drop"
+  },
+  {
+   "name": "Vimazi Z70",
+   "why": "A road shoe from early 2023 that Vimazi no longer sells, and we found no page with its weight and drop"
+  },
+  {
+   "name": "Xtep 160X, 260X and 360X lines",
+   "why": "RTINGS tested them and links the 260X 3.0 to Dick's Sporting Goods. We could not confirm a US price."
+  },
+  {
+   "name": "adidas AdizeroEVO SL 2 EXO Running Shoes",
+   "why": "Same as Adidas Adizero Evo SL 2 Exo above"
+  }
+ ],
+ "upcoming": [
+  {
+   "name": "Adidas Adizero Adios 10",
+   "due": "2027-01",
+   "price": 140,
+   "source": "https://www.runningwarehouse.com/adidas_adizero_Adios_10/descpage-AAD10M0.html"
+  },
+  {
+   "name": "Adidas Adizero Boston 14",
+   "due": null,
+   "price": null,
+   "source": "https://www.runnea.co.uk/running-shoes/adidas/adizero-boston-14/1066857/"
+  },
+  {
+   "name": "Adidas Adizero Prime X 4",
+   "due": null,
+   "price": null,
+   "source": "https://www.runnea.co.uk/running-shoes/adidas/adizero-prime-x-4/1066863/"
+  },
+  {
+   "name": "Adidas Adizero Takumi Sen 12",
+   "due": null,
+   "price": null,
+   "source": "https://www.runnea.co.uk/running-shoes/adidas/takumi-sen-12/1064562/"
+  },
+  {
+   "name": "Adidas Adizero Evo SL 2 Elite",
+   "due": null,
+   "price": null,
+   "source": "https://www.runnea.co.uk/running-shoes/adidas/adizero-evo-sl-2-elite/1066912/"
+  },
+  {
+   "name": "ASICS Gel-Cumulus 29",
+   "due": "2027-01-01",
+   "price": 150,
+   "source": "https://corp.asics.com/en/press/article/introducing-a-new-generation-of-comfort-asics-launches-the-new-gel-cumulustm-29-shoe"
+  },
+  {
+   "name": "Brooks Glycerin 24",
+   "due": "2027-02",
+   "price": 175,
+   "source": "https://strideindex.com/shoes/brooks-glycerin-24/"
+  },
+  {
+   "name": "Brooks Glycerin 24 GTS",
+   "due": "2027-02",
+   "price": 180,
+   "source": "https://strideindex.com/shoes/brooks-glycerin-gts-24/"
+  },
+  {
+   "name": "Brooks Glycerin Flex 2",
+   "due": "2027-02",
+   "price": null,
+   "source": "https://strideindex.com/shoes/brooks-glycerin-flex-2/"
+  },
+  {
+   "name": "Brooks Ghost 19",
+   "due": "2027-05",
+   "price": 155,
+   "source": "https://strideindex.com/shoes/brooks-ghost-19/"
+  },
+  {
+   "name": "Brooks Ghost Max 5",
+   "due": "2027-08",
+   "price": 165,
+   "source": "https://strideindex.com/shoes/brooks-ghost-max-5/"
+  },
+  {
+   "name": "Hoka Bondi 10",
+   "due": "2027-01-14",
+   "price": 180,
+   "source": "https://www.gearpatrol.com/footwear/hoka-bondi-10-release-specs-price/"
+  },
+  {
+   "name": "Hoka Cielo Speed X",
+   "due": "2027-01-25",
+   "price": 160,
+   "source": "https://fatmarathoner.com/new-running-shoe-releases/"
+  },
+  {
+   "name": "Hoka Clifton 12",
+   "due": "2027-07",
+   "price": 160,
+   "source": "https://www.stridematch.io/en/blog/hoka-2027-lineup-new-shoes"
+  },
+  {
+   "name": "Hoka Mach 8",
+   "due": "2027-08",
+   "price": 150,
+   "source": "https://www.stridematch.io/en/blog/hoka-2027-lineup-new-shoes"
+  },
+  {
+   "name": "Mizuno Sky 10",
+   "due": "Spring/Summer 2027",
+   "price": 170,
+   "source": "https://usa.mizuno.com/running-sky-10-mens"
+  },
+  {
+   "name": "Salomon S/Lab SLR Max",
+   "due": "2027-01",
+   "price": 230,
+   "source": "https://www.supwell.com/supbeat/our-thoughts-on-the-salomon-s-lab-slr-max-overview-and-review"
+  },
+  {
+   "name": "Veloci Mesa II",
+   "due": "not dated (coming soon)",
+   "price": null,
+   "source": "https://velocirunning.com/blogs/informational/veloci-running-shoes-review"
+  },
+  {
+   "name": "Hylo Challenge",
+   "due": "2027-02",
+   "price": "£165 (no US price)",
+   "source": "https://hyloathletics.com/products/mens-hylo-challenge-stone"
+  },
+  {
+   "name": "New Balance Rebel Run v6",
+   "due": "2027-02-04",
+   "price": 150,
+   "source": "https://newbalance.newsmarket.com/latest-news/new-balance-introduces-the-rebel-run-v6/s/785b8b1d-6f86-4c02-aab7-bea3bc7830d4"
+  },
+  {
+   "name": "Nike Apex",
+   "due": "2027-01",
+   "price": null,
+   "source": "https://about.nike.com/en/newsroom/releases/nike-debuts-a-race-day-system-of-speed-designed-for-every-runner"
+  },
+  {
+   "name": "Nike Swooshfly",
+   "due": "2027-02",
+   "price": null,
+   "source": "https://about.nike.com/en/newsroom/releases/nike-debuts-a-race-day-system-of-speed-designed-for-every-runner"
+  },
+  {
+   "name": "Nike Vomero 19",
+   "due": "2027-03",
+   "price": null,
+   "source": "https://about.nike.com/en/newsroom/releases/nike-vomero-19-and-vaporfly-5-deliver-innovation-for-everday-miles-and-race-day-performance"
+  },
+  {
+   "name": "Nike Vaporfly 5",
+   "due": "2027-09",
+   "price": null,
+   "source": "https://about.nike.com/en/newsroom/releases/nike-vomero-19-and-vaporfly-5-deliver-innovation-for-everday-miles-and-race-day-performance"
+  },
+  {
+   "name": "On Cloudflow 6",
+   "due": "2027-03",
+   "price": 180,
+   "source": "https://meta-endurance.com/on-2027-line-up-preview-new-foams-across-road-and-trail/"
+  },
+  {
+   "name": "On Cloudsurfer Max 2",
+   "due": "2027-04",
+   "price": 190,
+   "source": "https://meta-endurance.com/on-2027-line-up-preview-new-foams-across-road-and-trail/"
+  },
+  {
+   "name": "On Cloudrunner 4",
+   "due": "2027-07",
+   "price": 160,
+   "source": "https://meta-endurance.com/on-2027-line-up-preview-new-foams-across-road-and-trail/"
+  },
+  {
+   "name": "On LightSpray Cloudsurfer Hyper",
+   "due": "2027-09",
+   "price": 220,
+   "source": "https://meta-endurance.com/on-2027-line-up-preview-new-foams-across-road-and-trail/"
+  },
+  {
+   "name": "On Cloudmonster 4",
+   "due": "2027-10",
+   "price": 190,
+   "source": "https://meta-endurance.com/on-2027-line-up-preview-new-foams-across-road-and-trail/"
+  },
+  {
+   "name": "Puma Magnify Nitro 4",
+   "due": "2027-01",
+   "price": null,
+   "source": "https://www.runnea.co.uk/running-shoes/puma/magnify-nitro-4/1078813/"
+  },
+  {
+   "name": "Topo Athletic Phantom Plus",
+   "due": "2027-03",
+   "price": null,
+   "source": "https://www.runnea.co.uk/running-shoes/topo-athletic/phantom-plus/1078446/"
+  },
+  {
+   "name": "Topo Athletic Atmos Max",
+   "due": "2027-03",
+   "price": null,
+   "source": "https://www.runnea.co.uk/running-shoes/topo-athletic/atmos-max/1078453/"
+  },
+  {
+   "name": "Saucony Ride 20",
+   "due": "2027-01",
+   "price": 150,
+   "source": "https://www.runningwarehouse.com/Saucony_Ride_20/descpage-SR20M00.html"
+  },
+  {
+   "name": "Saucony Endorphin Zenith",
+   "due": "2027-02",
+   "price": 400,
+   "source": "https://meta-endurance.com/saucony-2027-line-up-preview-ten-new-shoes-from-the-400-zenith-to-the-peregrine-17/"
+  },
+  {
+   "name": "Saucony Guide 20",
+   "due": "2027-03",
+   "price": 150,
+   "source": "https://meta-endurance.com/saucony-2027-line-up-preview-ten-new-shoes-from-the-400-zenith-to-the-peregrine-17/"
+  },
+  {
+   "name": "Saucony Triumph 25",
+   "due": "autumn or winter 2027",
+   "price": 170,
+   "source": "https://meta-endurance.com/saucony-2027-line-up-preview-ten-new-shoes-from-the-400-zenith-to-the-peregrine-17/"
+  },
+  {
+   "name": "Saucony Hurricane 27",
+   "due": "autumn or winter 2027",
+   "price": 170,
+   "source": "https://meta-endurance.com/saucony-2027-line-up-preview-ten-new-shoes-from-the-400-zenith-to-the-peregrine-17/"
+  },
+  {
+   "name": "Saucony Endorphin Pro 6",
+   "due": "autumn or winter 2027",
+   "price": 250,
+   "source": "https://meta-endurance.com/saucony-2027-line-up-preview-ten-new-shoes-from-the-400-zenith-to-the-peregrine-17/"
+  },
+  {
+   "name": "Saucony Endorphin Azura Max",
+   "due": "autumn or winter 2027",
+   "price": 225,
+   "source": "https://meta-endurance.com/saucony-2027-line-up-preview-ten-new-shoes-from-the-400-zenith-to-the-peregrine-17/"
+  },
+  {
+   "name": "Saucony Endorphin Azura 2",
+   "due": "autumn or winter 2027",
+   "price": 150,
+   "source": "https://meta-endurance.com/saucony-2027-line-up-preview-ten-new-shoes-from-the-400-zenith-to-the-peregrine-17/"
+  },
+  {
+   "name": "KIPRUN Kipstorm Challenger 2",
+   "due": "2027-01",
+   "price": "$159.95",
+   "source": "https://www.runningwarehouse.com/catpage-MRSKIPRUN.html"
+  },
+  {
+   "name": "KIPRUN Kipstorm Pro",
+   "due": "2027-01",
+   "price": "$219.95",
+   "source": "https://www.runningwarehouse.com/catpage-MRSKIPRUN.html"
+  },
+  {
+   "name": "KIPRUN Kipstorm Tempo 2",
+   "due": "not dated (Coming Soon)",
+   "price": "$169.95",
+   "source": "https://www.runningwarehouse.com/catpage-WRSKIPRUN.html"
+  },
+  {
+   "name": "Under Armour Velociti Fresh",
+   "due": "2027",
+   "price": "not stated",
+   "source": "https://www.runnea.co.uk/running-shoes/under-armour/velociti-fresh/1089366/"
+  },
+  {
+   "name": "Skechers Aero Razor Float",
+   "due": "2027",
+   "price": "not stated",
+   "source": "https://www.runnea.co.uk/running-shoes/skechers/aero-razor-float/1089398/"
+  },
+  {
+   "name": "INOV8 Roadfly Pro",
+   "due": "2027",
+   "price": "not stated",
+   "source": "https://www.runnea.co.uk/running-shoes/inov-8/roadfly-pro/1089214/"
+  },
+  {
+   "name": "INOV8 Roadfly Pro Adapter",
+   "due": "2027",
+   "price": "not stated",
+   "source": "https://www.runnea.co.uk/running-shoes/inov-8/roadfly-pro-adapter/1089206/"
+  }
+ ]
+}

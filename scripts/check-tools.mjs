@@ -30,6 +30,7 @@ const steps = [
   { id: "logic", name: "Comparisons, lists and shoe names", args: ["scripts/check-shoe-pages.mjs"] },
   { id: "logic", name: "Store links", args: ["scripts/check-store-links.mjs"] },
   { id: "logic", name: "Version change facts", args: ["scripts/catalog/check-facts.mjs"] },
+  { id: "logic", name: "Every shoe finished", args: ["scripts/catalog/check-complete.mjs"] },
   { id: "logic", name: "Spotify export logic", args: ["scripts/check-spotify-export.mjs"] },
   { id: "catalog", name: "Catalog, shoe, compare, music, fuel and pace pages on production", args: ["scripts/check-live.mjs", origin] },
   { id: "ui", name: "Tools in Chrome on production", args: ["scripts/check-tools-ui.mjs", origin] },

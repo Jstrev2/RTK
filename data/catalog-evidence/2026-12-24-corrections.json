@@ -1,0 +1,5312 @@
+{
+ "note": "Values changed on December 24, 2026 on shoes that were already listed, with the page behind each. The pages behind every current figure are in data/shoe-facts.json.",
+ "shoes": {
+  "adidas-adistar-4": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "No named support part, and RunRepeat files it as neutral."
+   },
+   "weight_mens": {
+    "was": 9.4,
+    "now": 9.6,
+    "why": "RunRepeat gives the brand weight as 272 g and Runnea lists the same; 9.4 was Running Shoes Guru's figure.",
+    "source": "https://runrepeat.com/adidas-adistar-4"
+   },
+   "weight_womens": {
+    "was": null,
+    "now": 8.3,
+    "why": "Brand figure of 235 g, women's US 7.",
+    "source": "https://runrepeat.com/adidas-adistar-4"
+   }
+  },
+  "adidas-adizero-adios-9": {
+   "stack": {
+    "was": 27,
+    "now": 28,
+    "why": "Three sources give 28/21 mm. Adidas Australia prints 27/20 mm, the same 7 mm drop.",
+    "source": "https://runrepeat.com/adidas-adizero-adios-9"
+   },
+   "release_date": {
+    "was": "2025-04-01",
+    "now": "2025-01-01",
+    "why": "Supwell says January 2025, and Running Shoes Guru reviewed a bought pair on March 1, 2025, before the old April date.",
+    "source": "https://www.supwell.com/shoes/adidas-adios-9"
+   }
+  },
+  "adidas-adizero-adios-pro-evo-2": {
+   "weight_mens": {
+    "was": 4.8,
+    "now": 4.9,
+    "why": "138 g is 4.9 oz.",
+    "source": "https://runrepeat.com/adidas-adizero-adios-pro-evo-2"
+   },
+   "weight_womens": {
+    "was": 4.8,
+    "now": 3.9,
+    "why": "The old figure repeated the men's weight. RunRepeat lists 110 g for women.",
+    "source": "https://runrepeat.com/adidas-adizero-adios-pro-evo-2"
+   }
+  },
+  "adidas-adizero-adios-pro-evo-3": {
+   "weight_womens": {
+    "was": 3.4,
+    "now": null,
+    "why": "The old figure repeated the men's 97 g. No source states a women's weight.",
+    "source": "https://www.t3.com/active/running/adidas-adizero-adios-pro-evo-3-launch-0426"
+   }
+  },
+  "adidas-adizero-boston-13": {
+   "release_date": {
+    "was": "2025-05-06",
+    "now": "2025-05-05",
+    "why": "T3's launch report says the first colorway went on sale May 5, 2025.",
+    "source": "https://www.t3.com/active/running/adidas-adizero-boston-13-is-softer-faster-and-finally-feels-like-a-proper-trainer"
+   }
+  },
+  "adidas-adizero-evo-sl": {
+   "stack": {
+    "was": 39,
+    "now": 38.5,
+    "why": "RunRepeat quotes Adidas at 38.5/32 mm, which is what the 6.5 mm drop needs; 39 was rounded up. Pro:Direct prints the same.",
+    "source": "https://runrepeat.com/adidas-adizero-evo-sl"
+   },
+   "release_date": {
+    "was": "2025-02-01",
+    "now": "2024-10-25",
+    "why": "WearTesters lists October 25, 2024 at $150; T3 says first drops from October 15, 2024. No page gives February 1, 2025.",
+    "source": "https://weartesters.com/adidas-evo-sl-performance-review/"
+   }
+  },
+  "adidas-adizero-evo-sl-exo": {
+   "stack": {
+    "was": 39,
+    "now": 38.5,
+    "why": "Same midsole as the Evo SL, which Adidas lists at 38.5/32 mm. Stores print only the drop, so it is marked About.",
+    "source": "https://www.holabirdsports.com/products/adidas-adizero-evo-sl-exo-mens-khaki-carbon-khaki"
+   },
+   "release_date": {
+    "was": "2026-04-01",
+    "now": "2026-03-01",
+    "why": "Supwell says March 2026; KicksOnFire's search listing says March 5 and GOAT's March 1.",
+    "source": "https://www.supwell.com/shoes/adidas-evo-sl-exo"
+   }
+  },
+  "adidas-adizero-evo-sl-woven": {
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2025-12-01",
+    "why": "Supwell says December 2025, and Sports Basement created its listing on December 10, 2025.",
+    "source": "https://www.supwell.com/shoes/adidas-adizero-evo-sl-woven"
+   }
+  },
+  "adidas-adizero-prime-x-3-strung": {
+   "release_date": {
+    "was": "2025-07-01",
+    "now": "2025-06-01",
+    "why": "The page already cited for the release says June 2025, not July.",
+    "source": "https://www.supwell.com/shoes/adidas-prime-x3-strung"
+   }
+  },
+  "adidas-adizero-prime-x-evo": {
+   "price": {
+    "was": 300,
+    "now": 500,
+    "why": "$300 was the Prime X Strung's price.",
+    "source": "https://www.t3.com/active/running/adidas-prime-x-evo-launch"
+   },
+   "weight_mens": {
+    "was": 9.5,
+    "now": 5.3,
+    "why": "T3: 146 g in a US 8.5, so 5.3 oz in a US 9. Supwell: 5.4 oz.",
+    "source": "https://www.t3.com/active/running/adidas-prime-x-evo-launch"
+   },
+   "weight_womens": {
+    "was": 8.5,
+    "now": null,
+    "why": "The old figure can't be right for a 5.3 oz shoe, and no reliable women's weight was found.",
+    "source": "https://www.t3.com/active/running/adidas-prime-x-evo-launch"
+   },
+   "release_date": {
+    "was": "2026-02-26",
+    "now": "2025-11-20",
+    "why": "First sale was November 20, 2025, in small numbers. Supwell says March 2026, probably a second drop.",
+    "source": "https://www.t3.com/active/running/adidas-prime-x-evo-launch"
+   }
+  },
+  "adidas-adizero-sl2": {
+   "drop": {
+    "was": 10,
+    "now": 9,
+    "why": "35 mm heel, 26 mm forefoot.",
+    "source": "https://runrepeat.com/adidas-adizero-sl2"
+   },
+   "stack": {
+    "was": 36,
+    "now": 35,
+    "why": "Adidas UK, RunRepeat and Supwell all give 35/26 mm.",
+    "source": "https://runrepeat.com/adidas-adizero-sl2"
+   }
+  },
+  "adidas-adizero-takumi-sen-10": {
+   "weight_mens": {
+    "was": 6.6,
+    "now": 6.9,
+    "why": "196 g brand weight; 6.6 oz belonged to the Sen 9.",
+    "source": "https://runrepeat.com/adidas-adizero-takumi-sen-10"
+   },
+   "weight_womens": {
+    "was": 5.6,
+    "now": 5.9,
+    "why": "167 g brand weight.",
+    "source": "https://runrepeat.com/adidas-adizero-takumi-sen-10"
+   },
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2024-01-01",
+    "why": "T3 says January 1, 2024, and Running Shoes Guru reviewed a bought pair on January 4.",
+    "source": "https://www.t3.com/reviews/adidas-adizero-takumi-sen-10-review"
+   }
+  },
+  "adidas-adizero-takumi-sen-11": {
+   "stack": {
+    "was": 33,
+    "now": 32,
+    "why": "Three sources give 32/25 mm.",
+    "source": "https://runrepeat.com/adidas-adizero-takumi-sen-11"
+   },
+   "release_date": {
+    "was": "2025-08-01",
+    "now": "2025-07-01",
+    "why": "The page already cited for the release says July 2025, not August.",
+    "source": "https://www.supwell.com/shoes/adidas-takumi-sen-11"
+   }
+  },
+  "adidas-duramo-speed": {
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2023-07-01",
+    "why": "Runnea lists it as a 2023 shoe, first listed July 19, 2023. No page gives February 2024. Marked About.",
+    "source": "https://www.runnea.co.uk/running-shoes/adidas/duramo-speed/1021299/"
+   }
+  },
+  "adidas-duramo-speed-2": {
+   "stack": {
+    "was": 33,
+    "now": 35,
+    "why": "RunRepeat quotes the brand at 34.9/28.4 mm.",
+    "source": "https://runrepeat.com/adidas-duramo-speed-2"
+   },
+   "weight_mens": {
+    "was": 9.1,
+    "now": 9.5,
+    "why": "270 g brand weight, the same basis as the women's 7.9 oz. RunRepeat's own pair weighed 9.1 oz.",
+    "source": "https://runrepeat.com/adidas-duramo-speed-2"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2024-12-01",
+    "why": "Runnea lists it as a 2024 shoe, first listed December 5, 2024. No page gives January 2026. Marked About.",
+    "source": "https://www.runnea.co.uk/running-shoes/adidas/duramo-speed-2/1043970/"
+   }
+  },
+  "adidas-hyperboost-run": {
+   "weight_mens": {
+    "was": 8.6,
+    "now": 8.7,
+    "why": "248 g brand weight.",
+    "source": "https://runrepeat.com/adidas-hyperboost-run"
+   },
+   "weight_womens": {
+    "was": 7.4,
+    "now": 7.8,
+    "why": "222 g brand weight; 7.4 oz was the Edge's.",
+    "source": "https://runrepeat.com/adidas-hyperboost-run"
+   },
+   "release_date": {
+    "was": "2026-10-13",
+    "now": "2026-08-01",
+    "why": "T3 reports an August 1 launch. October 13 was the day Holabird listed it.",
+    "source": "https://www.t3.com/active/running/adidas-hyperboost-run-launch-0726"
+   }
+  },
+  "adidas-supernova-prima": {
+   "drop": {
+    "was": 10,
+    "now": 8,
+    "why": "All sources give 8 mm.",
+    "source": "https://www.t3.com/news/adidas-supernova-prima-running-shoes-launch-0624"
+   },
+   "stack": {
+    "was": 39,
+    "now": 37,
+    "why": "37/29 mm; T3 prints 37.5/29.5 mm.",
+    "source": "https://www.t3.com/news/adidas-supernova-prima-running-shoes-launch-0624"
+   },
+   "weight_mens": {
+    "was": 10.6,
+    "now": 10,
+    "why": "RunRepeat's brand figure is 10.0 oz and it weighed 9.9. T3 quotes 10.3 oz.",
+    "source": "https://runrepeat.com/adidas-supernova-prima"
+   },
+   "weight_womens": {
+    "was": 9.6,
+    "now": 8.5,
+    "why": "242 g brand weight.",
+    "source": "https://runrepeat.com/adidas-supernova-prima"
+   },
+   "release_date": {
+    "was": "2024-10-01",
+    "now": "2024-06-04",
+    "why": "T3: on sale in stores worldwide June 4, 2024, $160.",
+    "source": "https://www.t3.com/news/adidas-supernova-prima-running-shoes-launch-0624"
+   }
+  },
+  "adidas-supernova-prima-2": {
+   "stability": {
+    "was": "neutral",
+    "now": "mild",
+    "why": "It has named support rods like the Prima, and Supwell files it as mild stability."
+   },
+   "weight_mens": {
+    "was": 9.3,
+    "now": 10,
+    "why": "Brand figure of 10.0 oz, the same basis as the women's 8.7. Supwell says 9.8 oz; RunRepeat's own pair weighed 9.3.",
+    "source": "https://runrepeat.com/adidas-supernova-prima-2"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2025-05-01",
+    "why": "Supwell says May 2025 and Runnea first listed it on May 22, 2025. RunRepeat prints January 2026.",
+    "source": "https://www.supwell.com/shoes/adidas-supernova-prima-2"
+   }
+  },
+  "adidas-supernova-rise": {
+   "stability": {
+    "was": "neutral",
+    "now": "mild",
+    "why": "It has the same named support rods as the Rise 2 and 3, which we file as mild."
+   },
+   "weight_mens": {
+    "was": 9.6,
+    "now": 9.8,
+    "why": "277 to 278 g in three places.",
+    "source": "https://runrepeat.com/adidas-supernova-rise"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 8.3,
+    "why": "Brand figure, women's US 7.",
+    "source": "https://runrepeat.com/adidas-supernova-rise"
+   },
+   "release_date": {
+    "was": "2024-01-01",
+    "now": "2023-12-01",
+    "why": "T3: on sale from December 1, 2023 at Adidas US, $140.",
+    "source": "https://www.t3.com/news/adidas-supernova-rise-launch-2023"
+   }
+  },
+  "adidas-supernova-rise-3": {
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2025-12-04",
+    "why": "T3: both the Rise 3 and the Glide launched December 4, 2025.",
+    "source": "https://www.t3.com/active/running/adidas-supernova-rise-3-glide-launch-2025"
+   }
+  },
+  "adidas-supernova-solution": {
+   "price": {
+    "was": 150,
+    "now": 140,
+    "why": "Both give $140.",
+    "source": "https://www.runningshoesguru.com/reviews/road/adidas-supernova-solution-review/"
+   },
+   "weight_mens": {
+    "was": 10.4,
+    "now": 9.8,
+    "why": "Brand figure 9.8 oz, and RunRepeat's pair weighed the same. Running Shoes Guru says 10.3.",
+    "source": "https://runrepeat.com/adidas-supernova-solution"
+   },
+   "weight_womens": {
+    "was": 9.4,
+    "now": 8.5,
+    "why": "Brand figure, women's US 7.",
+    "source": "https://runrepeat.com/adidas-supernova-solution"
+   },
+   "release_date": {
+    "was": "2024-03-01",
+    "now": "2024-02-22",
+    "why": "T3: the Solution and Stride go on sale from February 22, 2024.",
+    "source": "https://www.t3.com/news/adidas-supernova-rise-launch-2023"
+   }
+  },
+  "adidas-supernova-solution-2": {
+   "stack": {
+    "was": 32,
+    "now": 36,
+    "why": "Both give 36/26 mm; 32 mm was a lab measurement.",
+    "source": "https://runrepeat.com/adidas-supernova-solution-2"
+   },
+   "weight_mens": {
+    "was": 9.2,
+    "now": 9.4,
+    "why": "9.2 oz was RunRepeat's own scale; the brand figure is 9.4.",
+    "source": "https://runrepeat.com/adidas-supernova-solution-2"
+   }
+  },
+  "adidas-supernova-solution-3": {
+   "stack": {
+    "was": 35,
+    "now": 36,
+    "why": "Both give 36/28 mm.",
+    "source": "https://runrepeat.com/adidas-supernova-solution-3"
+   },
+   "weight_mens": {
+    "was": 9.9,
+    "now": 10.4,
+    "why": "296 g brand weight, the same basis as the women's 9.0. RunRepeat's own pair weighed 9.9.",
+    "source": "https://runrepeat.com/adidas-supernova-solution-3"
+   }
+  },
+  "adidas-supernova-stride": {
+   "weight_womens": {
+    "was": 8,
+    "now": 7.9,
+    "why": "Adidas lists 225 g for a UK 5.5, the women's US 7. Read in a search preview.",
+    "source": "https://www.adidas.com/qa/en/supernova-stride-running-shoes/ID0329.html"
+   },
+   "release_date": {
+    "was": "2024-03-01",
+    "now": "2024-02-22",
+    "why": "T3: the Solution and Stride go on sale from February 22, 2024.",
+    "source": "https://www.t3.com/news/adidas-supernova-rise-launch-2023"
+   }
+  },
+  "adidas-ultraboost-5": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "39 mm heel, taller than the Ultraboost 5X, which is filed as maximum."
+   },
+   "stack": {
+    "was": 32,
+    "now": 39,
+    "why": "All three give 39/29 mm.",
+    "source": "https://www.t3.com/reviews/adidas-ultraboost-5-review"
+   },
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10.3,
+    "why": "Runnea prints 292 g and RunRepeat weighed 10.3 oz. The 11.4 oz RunRepeat quotes as the brand's is an ounce over every scale.",
+    "source": "https://www.runnea.co.uk/running-shoes/adidas/ultraboost-5/1039017/"
+   },
+   "weight_womens": {
+    "was": 9.9,
+    "now": 8.7,
+    "why": "Runnea's figure, from the same table as the men's.",
+    "source": "https://www.runnea.co.uk/running-shoes/adidas/ultraboost-5/1039017/"
+   },
+   "release_date": {
+    "was": "2024-08-01",
+    "now": "2024-07-18",
+    "why": "T3 gives July 18, 2024, with early access from July 11; Runnea first listed it in July 2024.",
+    "source": "https://www.t3.com/reviews/adidas-ultraboost-5-review"
+   }
+  },
+  "adidas-ultraboost-5x": {
+   "weight_womens": {
+    "was": 8.2,
+    "now": 8.4,
+    "why": "237 g in both.",
+    "source": "https://runrepeat.com/adidas-ultraboost-5-x"
+   },
+   "release_date": {
+    "was": "2024-08-01",
+    "now": "2024-07-11",
+    "why": "WearTesters lists July 11, 2024; Runnea first listed it the same day.",
+    "source": "https://weartesters.com/adidas-ultraboost-5x-performance-review/"
+   }
+  },
+  "altra-escalante-4": {
+   "weight_mens": {
+    "was": 9.5,
+    "now": 8.6,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 8.6 oz, RunRepeat 8.4 oz) and sit about an ounce under Altra's 9.5. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Escalante_4/descpage-AWE04W2.html"
+   },
+   "weight_womens": {
+    "was": 7.5,
+    "now": 7.2,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 8.6 oz, RunRepeat 8.4 oz) and sit about an ounce under Altra's 9.5. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Escalante_4/descpage-AWE04W2.html"
+   }
+  },
+  "altra-escalante-5": {
+   "weight_mens": {
+    "was": 9.7,
+    "now": 9.3,
+    "why": "Put on the same scale as the Escalante 4: Running Warehouse's men's US 9 and women's US 8. RunRepeat's lab weighed 9.5 oz; Altra states 9.7.",
+    "source": "https://www.runningwarehouse.com/Altra_Escalante_5/descpage-AESC5M5.html"
+   },
+   "weight_womens": {
+    "was": 7.8,
+    "now": 8.1,
+    "why": "Put on the same scale as the Escalante 4: Running Warehouse's men's US 9 and women's US 8. RunRepeat's lab weighed 9.5 oz; Altra states 9.7.",
+    "source": "https://www.runningwarehouse.com/Altra_Escalante_5/descpage-AESC5M5.html"
+   }
+  },
+  "altra-escalante-racer-2": {
+   "stack": {
+    "was": 22,
+    "now": 24,
+    "why": "RunRepeat lists Altra's 24 mm heel and forefoot, and a search preview of Running Warehouse's page gives the same; 22 had no source.",
+    "source": "https://runrepeat.com/altra-escalante-racer-2"
+   },
+   "weight_womens": {
+    "was": 6.7,
+    "now": 6.9,
+    "why": "RunRepeat lists Altra's women's weight as 6.9 oz; 6.7 had no source.",
+    "source": "https://runrepeat.com/altra-escalante-racer-2"
+   }
+  },
+  "altra-experience-flow-2": {
+   "weight_mens": {
+    "was": 8.2,
+    "now": 8.4,
+    "why": "All three Experience Flows now use figures for a men's US 9 and women's US 8 off a scale (Running Warehouse 8.4 and 7.3 oz; RunRepeat's lab 8.3).",
+    "source": "https://www.runningwarehouse.com/reviews/Altra-Shoe-Reviews/altra-experience-flow-2.html"
+   },
+   "weight_womens": {
+    "was": 7,
+    "now": 7.3,
+    "why": "All three Experience Flows now use figures for a men's US 9 and women's US 8 off a scale (Running Warehouse 8.4 and 7.3 oz; RunRepeat's lab 8.3).",
+    "source": "https://www.runningwarehouse.com/reviews/Altra-Shoe-Reviews/altra-experience-flow-2.html"
+   },
+   "release_date": {
+    "was": "2025-07-01",
+    "now": "2025-06-01",
+    "why": "Runner's Plus listed it May 28, 2025 and Running Warehouse reviewed it June 4, 2025, so July was too late.",
+    "source": "https://www.runningwarehouse.com/reviews/Altra-Shoe-Reviews/altra-experience-flow-2.html"
+   }
+  },
+  "altra-experience-flow-3": {
+   "weight_mens": {
+    "was": 9,
+    "now": 8.3,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 8.3 oz, RunRepeat 8.5) and are at least half an ounce under Altra's 9.0. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Experience_Flow_3/descpage-AEF3M03.html"
+   },
+   "weight_womens": {
+    "was": 7.5,
+    "now": 7.6,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 8.3 oz, RunRepeat 8.5) and are at least half an ounce under Altra's 9.0. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Experience_Flow_3/descpage-AEF3M03.html"
+   },
+   "release_date": {
+    "was": "2026-01-29",
+    "now": "2026-02-01",
+    "why": "Altra's press release says February 2026. January 29 came from a store listing.",
+    "source": "https://outdoorindustry.org/press-release/altra-builds-super-feet-in-the-era-of-super-shoes/"
+   }
+  },
+  "altra-experience-form": {
+   "release_date": {
+    "was": "2024-05-01",
+    "now": "2024-08-01",
+    "why": "No page gives a date. The first review found is Running Shoes Guru's, August 30, 2024; May had no source.",
+    "source": "https://www.runningshoesguru.com/reviews/road/altra-experience-form-review/"
+   }
+  },
+  "altra-fwd-experience": {
+   "stack": {
+    "was": 29,
+    "now": 32,
+    "why": "iRunFar and Running Shoes Guru both give 32 mm heel and 28 mm forefoot for the men's shoe; 29 had no source.",
+    "source": "https://www.irunfar.com/altra-launches-low-drop-shoe-altrafwd-experience"
+   },
+   "weight_mens": {
+    "was": 9.8,
+    "now": 8.5,
+    "why": "iRunFar and Running Shoes Guru both give 8.5 oz; 9.8 had no source.",
+    "source": "https://www.irunfar.com/altra-launches-low-drop-shoe-altrafwd-experience"
+   },
+   "weight_womens": {
+    "was": 8.7,
+    "now": 7.1,
+    "why": "iRunFar and Believe in the Run both give 7.1 oz; 8.7 had no source.",
+    "source": "https://www.irunfar.com/altra-launches-low-drop-shoe-altrafwd-experience"
+   }
+  },
+  "altra-fwd-via": {
+   "weight_mens": {
+    "was": 9.5,
+    "now": 9,
+    "why": "Two scales agree on a men's US 9 (RunRepeat 9.0 oz, Running Warehouse 9.1) and sit about half an ounce under Altra's 9.5.",
+    "source": "https://runrepeat.com/altra-fwd-via"
+   }
+  },
+  "altra-paradigm-7": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "Same 30 mm heel as the Paradigm 8, and both are Altra's most cushioned support shoe."
+   },
+   "weight_mens": {
+    "was": 10.6,
+    "now": 9.3,
+    "why": "Two scales agree on a men's US 9 (RunRepeat and Running Warehouse, 9.3 oz each); 10.6 had no source.",
+    "source": "https://runrepeat.com/altra-paradigm-7"
+   },
+   "weight_womens": {
+    "was": 9.5,
+    "now": 8,
+    "why": "RunRepeat and Running Warehouse both give 8.0 oz for women; 9.5 had no source.",
+    "source": "https://runrepeat.com/altra-paradigm-7"
+   },
+   "release_date": {
+    "was": "2023-08-01",
+    "now": "2023-07-01",
+    "why": "Gazelle Sports, a Michigan running store, put the men's and women's shoes on sale July 6, 2023; August had no source.",
+    "source": "https://gazellesports.com/products/paradigm-7-d-black"
+   }
+  },
+  "altra-torin-8": {
+   "weight_mens": {
+    "was": 10.2,
+    "now": 9.5,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 9.5 oz, RunRepeat 9.7) and sit about half an ounce under Altra's 10.1. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Torin_8/descpage-ALT8OM7.html"
+   },
+   "weight_womens": {
+    "was": 8.4,
+    "now": 8.1,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 9.5 oz, RunRepeat 9.7) and sit about half an ounce under Altra's 10.1. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Torin_8/descpage-ALT8OM7.html"
+   },
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-02-01",
+    "why": "Gazelle Sports put the women's shoe on sale February 5, 2025; March had no source. RunRepeat's review followed in April.",
+    "source": "https://gazellesports.com/products/w-torin-8-b-black-white"
+   }
+  },
+  "altra-torin-9": {
+   "weight_mens": {
+    "was": 9.8,
+    "now": 9.2,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 9.2 oz, RunRepeat 9.3) and sit about half an ounce under Altra's 9.8. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Torin_9/descpage-ATOR9M3.html"
+   },
+   "weight_womens": {
+    "was": 8.1,
+    "now": 7.8,
+    "why": "Two scales agree on a men's US 9 (Running Warehouse 9.2 oz, RunRepeat 9.3) and sit about half an ounce under Altra's 9.8. Women's is Running Warehouse's US 8.",
+    "source": "https://www.runningwarehouse.com/Altra_Torin_9/descpage-ATOR9M3.html"
+   }
+  },
+  "altra-torin-st": {
+   "weight_womens": {
+    "was": 8.4,
+    "now": 8.6,
+    "why": "Running Warehouse gives 8.6 oz for a women's US 8 and Holabird lists 8.55.",
+    "source": "https://www.runningwarehouse.com/Altra_Torin_ST/descpage-ATRSTM5.html"
+   }
+  },
+  "altra-vanish-carbon-2": {
+   "stack": {
+    "was": 34,
+    "now": 36,
+    "why": "Altra states 36 mm heel and forefoot, up from 33; RunRepeat and Doctors of Running both list it. 34 is Running Warehouse's own measurement.",
+    "source": "https://runrepeat.com/altra-vanish-carbon-2"
+   },
+   "weight_mens": {
+    "was": 7.7,
+    "now": 7.6,
+    "why": "Believe in the Run weighed 7.6 oz for a men's US 9 and RunRepeat 7.4, against Altra's 8.1.",
+    "source": "https://believeintherun.com/shoe-reviews/altra-vanish-carbon-2-review"
+   },
+   "weight_womens": {
+    "was": 6.7,
+    "now": 6.5,
+    "why": "Believe in the Run weighed 6.5 oz for a women's US 8, on the same scale as the men's shoe; Running Warehouse also gives 6.5.",
+    "source": "https://believeintherun.com/shoe-reviews/altra-vanish-carbon-2-review"
+   },
+   "release_date": {
+    "was": "2024-03-27",
+    "now": "2024-04-01",
+    "why": "Gazelle Sports put it on sale April 2, 2024 and the first review found is from April 2024; March 27 had no source.",
+    "source": "https://gazellesports.com/products/w-vanish-carbon-2-b-white-coral"
+   }
+  },
+  "altra-vanish-carbon-3": {
+   "weight_mens": {
+    "was": 7.7,
+    "now": 8.2,
+    "why": "Three scales agree on a men's US 9 (Running Warehouse 8.2 oz, Believe in the Run 8.2, RTINGS 8.3). Altra's 7.7 is half an ounce lower.",
+    "source": "https://www.runningwarehouse.com/reviews/altra-shoe-reviews/altra-vanish-carbon-3.html"
+   },
+   "weight_womens": {
+    "was": 6.7,
+    "now": 7.3,
+    "why": "Running Warehouse's women's US 8, on the same scale as the men's shoe.",
+    "source": "https://www.runningwarehouse.com/reviews/altra-shoe-reviews/altra-vanish-carbon-3.html"
+   }
+  },
+  "asics-dynablast-5": {
+   "weight_womens": {
+    "was": 7.8,
+    "now": 8.3,
+    "why": "ASICS lists 235 g for the women's shoe.",
+    "source": "https://www.asics.com/ie/en-ie/dynablast-5/p/1011B983-404.html"
+   },
+   "release_date": {
+    "was": "2025-08-01",
+    "now": "2025-01-01",
+    "why": "Supwell gives January 2025, and KicksOnFire dates the first US colors to January 27, 2025. August was a later color.",
+    "source": "https://www.supwell.com/shoes/asics-dynablast-5"
+   }
+  },
+  "asics-gel-cumulus-26": {
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-02-23",
+    "why": "GOAT dates the first colorway February 23, 2024, and Running Shoes Guru had reviewed it by March 26, 2024.",
+    "source": "https://www.goat.com/en-gb/sneakers/gel-cumulus-26-cool-grey-safety-yellow-1011b792-021"
+   }
+  },
+  "asics-gel-cumulus-27": {
+   "stack": {
+    "was": 38,
+    "now": 38.5,
+    "why": "ASICS states 38.5/30.5 for men (37.5/29.5 for women).",
+    "source": "https://runrepeat.com/asics-gel-cumulus-27"
+   },
+   "weight_womens": {
+    "was": 8.2,
+    "now": 8.1,
+    "why": "ASICS lists 230 g.",
+    "source": "https://www.asics.com/us/en-us/gel-cumulus--27/p/ANA_1011B960-101.html"
+   },
+   "release_date": {
+    "was": "2025-05-01",
+    "now": "2025-02-01",
+    "why": "ASICS US gives February 1, 2025 (seen in search results); GOAT dates the first colorways January 31 and February 1.",
+    "source": "https://goat.com/en-ae/sneakers/gel-cumulus-27-wave-teal-1011b960-400"
+   }
+  },
+  "asics-gel-cumulus-28": {
+   "stack": {
+    "was": 38,
+    "now": 38.5,
+    "why": "ASICS and Holabird both state 38.5/30.5.",
+    "source": "https://www.asics.com/nz/en-nz/gel-cumulus-28-mens-1011c143-003"
+   }
+  },
+  "asics-gel-excite-11": {
+   "weight_womens": {
+    "was": 9,
+    "now": 8.8,
+    "why": "ASICS lists 250 g.",
+    "source": "https://www.asics.com/ca/en-ca/gel-excite-11-1011c080-001"
+   },
+   "release_date": {
+    "was": "2025-12-01",
+    "now": "2025-06-01",
+    "why": "GOAT dates several first colorways June 1, 2025. The December date was RunRepeat's review.",
+    "source": "https://www.goat.com/en-gb/sneakers/gel-excite-11-white-orange-glow-1011c080-100"
+   }
+  },
+  "asics-gel-kayano-31": {
+   "weight_mens": {
+    "was": 11,
+    "now": 10.8,
+    "why": "ASICS lists 305 g.",
+    "source": "https://www.asics.com/nz/en-nz/gel-kayano-31-2e-mens-1011b869-403"
+   },
+   "weight_womens": {
+    "was": 9.2,
+    "now": 9.3,
+    "why": "ASICS lists 265 g.",
+    "source": "https://www.asics.com/nz/en-nz/gel-kayano-31-2e-mens-1011b869-403"
+   },
+   "release_date": {
+    "was": "2024-07-01",
+    "now": "2024-06-01",
+    "why": "ASICS says June 1, 2024; Tom's Guide says June 2024.",
+    "source": "https://corp.asics.com/en/press/article/experience-stability-and-advanced-comfort-in-every-step-with-asics%27-gel-kayanotm-31-shoe"
+   }
+  },
+  "asics-gel-kayano-32": {
+   "weight_mens": {
+    "was": 10.7,
+    "now": 10.6,
+    "why": "ASICS lists 300 g; now on the same basis as the 31 and 33.",
+    "source": "https://www.asics.com/us/en-us/gel-kayano-32/p/ANA_1011C052-001.html"
+   },
+   "weight_womens": {
+    "was": 9,
+    "now": 9.2,
+    "why": "ASICS lists 260 g for women; 9.0 was a US 7.5 figure.",
+    "source": "https://www.asics.com/us/en-us/gel-kayano-32/p/ANA_1011C052-001.html"
+   }
+  },
+  "asics-gel-kayano-33": {
+   "stack": {
+    "was": 40,
+    "now": 39,
+    "why": "ASICS's men's figure is 39/31 in both. RunRepeat also measured it 3 mm lower than the Gel-Kayano 32, which is 40/32.",
+    "source": "https://runrepeat.com/asics-gel-kayano-33"
+   },
+   "weight_mens": {
+    "was": 10.6,
+    "now": 10.5,
+    "why": "ASICS lists 298 g; Holabird and RunRepeat agree.",
+    "source": "https://www.asics.com/us/en-us/gel-kayano-33/p/ANA_1011C167-002.html"
+   },
+   "weight_womens": {
+    "was": 9.4,
+    "now": 9.1,
+    "why": "ASICS lists 259 g; Holabird lists 9.1 oz.",
+    "source": "https://www.asics.com/us/en-us/gel-kayano-33/p/ANA_1011C167-002.html"
+   }
+  },
+  "asics-gel-kinsei-max": {
+   "stack": {
+    "was": 38,
+    "now": 41,
+    "why": "ASICS states 41/33 for men and 40/32 for women.",
+    "source": "https://www.asics.com/au/en-au/gel-kinsei-max/p/AOP_1011B696-400.html"
+   },
+   "release_date": {
+    "was": "2023-10-01",
+    "now": "2023-07-07",
+    "why": "GOAT dates the first colorway July 7, 2023; nothing supports October.",
+    "source": "https://www.goat.com/en-gb/sneakers/gel-kinsei-max-black-1011b696-001"
+   }
+  },
+  "asics-gel-nimbus-26": {
+   "release_date": {
+    "was": "2024-01-08",
+    "now": "2024-01-01",
+    "why": "ASICS US gives January 1, 2024 as the US release date; its press release says January 2024.",
+    "source": "https://www.asics.com/us/en-us/gel-nimbus-26/c/aa50124570/men/shoes/"
+   }
+  },
+  "asics-gel-pulse-17": {
+   "stack": {
+    "was": 41.5,
+    "now": 38,
+    "why": "ASICS states 38/30; RunRepeat measured 39.3 mm.",
+    "source": "https://www.asics.com/nz/en-nz/gel-pulse-17-mens-1011c153-400"
+   },
+   "weight_mens": {
+    "was": 9.7,
+    "now": 9.6,
+    "why": "ASICS lists 271 g.",
+    "source": "https://www.asics.com/ca/en-ca/gel-pulse-17-1012b930-001"
+   },
+   "weight_womens": {
+    "was": 8.4,
+    "now": 8.3,
+    "why": "ASICS lists 235 g.",
+    "source": "https://www.asics.com/ca/en-ca/gel-pulse-17-1012b930-001"
+   },
+   "release_date": {
+    "was": "2026-07-01",
+    "now": "2026-01-01",
+    "why": "July was our estimate. Kicks On Fire dates the first colorways from early January 2026; no official date found.",
+    "source": "https://www.kicksonfire.com/asics-gel-pulse-17-black-graphite-grey"
+   }
+  },
+  "asics-gel-slowcush": {
+   "weight_mens": {
+    "was": 10.5,
+    "now": 10.1,
+    "why": "Running Warehouse and Road Trail Run both weighed a US 9 at about 286 g, under ASICS's 298 g.",
+    "source": "https://www.trainingplan.dev/blog/posts/asics-gel-slowcush-review"
+   }
+  },
+  "asics-glideride-max": {
+   "weight_womens": {
+    "was": 8.8,
+    "now": 8.9,
+    "why": "ASICS lists 251 g; RunRepeat and WearTesters give 8.9 oz.",
+    "source": "https://www.asics.com/us/en-us/glideride-max/p/ANA_1011B891-001.html"
+   }
+  },
+  "asics-glideride-max-2": {
+   "stack": {
+    "was": 46,
+    "now": 42,
+    "why": "ASICS states 42/36, Holabird lists 41.5/35.5 and RunRepeat measured 42.1. The 46/40 at Running Warehouse is on another basis than the 44/38 we show for the first version.",
+    "source": "https://www.asics.com/nz/en-nz/glideride-max-2-mens-1011c156-400"
+   }
+  },
+  "asics-gt-1000-13": {
+   "price": {
+    "was": 100,
+    "now": 110,
+    "why": "Both list $110, $10 more than the GT-1000 12.",
+    "source": "https://www.runningshoesguru.com/reviews/road/asics-gt-1000-13-review/"
+   },
+   "stack": {
+    "was": 35,
+    "now": 36,
+    "why": "Both list 36/28 as ASICS's figures; no source found for 35. RunRepeat's own reading was 33.7/25.0.",
+    "source": "https://runrepeat.com/asics-gt-1000-13"
+   },
+   "weight_womens": {
+    "was": 8.4,
+    "now": 8.3,
+    "why": "ASICS lists 235 g.",
+    "source": "https://www.asics.com/au/en-au/gt-1000-13/p/AOP_1011B858-004.html"
+   }
+  },
+  "asics-gt-1000-14": {
+   "release_date": {
+    "was": "2025-08-01",
+    "now": "2025-06-01",
+    "why": "GOAT dates five first colorways June 1, 2025.",
+    "source": "https://www.goat.com/en-gb/sneakers/gt-1000-14-black-white-1011c077-002"
+   }
+  },
+  "asics-gt-1000-15": {
+   "stack": {
+    "was": 35,
+    "now": 34.5,
+    "why": "ASICS states 34.5/26.5, the same basis as the GT-1000 14. (Running Warehouse and RunRepeat list 36/28; RunRepeat measured 35.0.)",
+    "source": "https://www.asics.com/nz/en-nz/gt-1000-15-2e-wide-mens-1011c232-001"
+   }
+  },
+  "asics-gt-2000-13": {
+   "stack": {
+    "was": 39,
+    "now": 36.5,
+    "why": "ASICS states 36.5/28.5; RunRepeat measured 36.6; Running Warehouse lists 36/28.",
+    "source": "https://www.asics.com/nz/en-nz/gt-2000-13-2e-mens-1011b862-022"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 8.3,
+    "why": "ASICS lists 235 g.",
+    "source": "https://corp.asics.com/en/press/article/discover-remarkable-stability-and-comfort-with-the-new-gt-2000tm-13-"
+   },
+   "release_date": {
+    "was": "2024-10-01",
+    "now": "2024-09-01",
+    "why": "ASICS's press release says September 1, 2024.",
+    "source": "https://corp.asics.com/en/press/article/discover-remarkable-stability-and-comfort-with-the-new-gt-2000tm-13-"
+   }
+  },
+  "asics-gt-2000-14": {
+   "weight_mens": {
+    "was": 9.4,
+    "now": 9.5,
+    "why": "ASICS US lists 270 g; Holabird lists 9.5 oz.",
+    "source": "https://www.asics.com/us/en-us/gt-2000-14/p/ANA_1011C056-100.html"
+   },
+   "weight_womens": {
+    "was": 8.3,
+    "now": 8.5,
+    "why": "ASICS US and Canada list 240 g.",
+    "source": "https://www.asics.com/us/en-us/gt-2000-14/p/ANA_1011C056-100.html"
+   },
+   "release_date": {
+    "was": "2025-09-04",
+    "now": "2025-09-01",
+    "why": "First US store listing we hold is September 1, 2025 (ASICS gave August 1 as the global date).",
+    "source": "https://www.runnersplus.com/products/mens-asics-gt-2000-14"
+   }
+  },
+  "asics-gt-2000-15": {
+   "stack": {
+    "was": 39,
+    "now": 38,
+    "why": "ASICS states 38/30, the same basis as the 13 and 14.",
+    "source": "https://www.asics.com/nz/en-nz/gt-2000-15-2e-wide-mens-1011c236-003"
+   },
+   "weight_mens": {
+    "was": 9.1,
+    "now": 8.9,
+    "why": "ASICS states 252 g for a men's 9, and RunRepeat's scale read 252 g.",
+    "source": "https://www.asics.com/us/en-us/blog/gt-2000-everything-you-need-to-know/"
+   }
+  },
+  "asics-gt-4000-4": {
+   "weight_womens": {
+    "was": 8.6,
+    "now": 9.7,
+    "why": "ASICS lists 275 g for women; 8.6 was Holabird's figure for a women's 7.",
+    "source": "https://www.asics.com/us/en-us/gt-4000-4/p/ANA_1011B871-400.html"
+   }
+  },
+  "asics-gt-4000-5": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "41 mm heel. We call every shoe from 40 mm up maximum."
+   },
+   "stack": {
+    "was": 39,
+    "now": 41,
+    "why": "ASICS says the sole is 2 mm taller than the GT-4000 4, which ASICS lists at 39/31. The 39 was carried over.",
+    "source": "https://www.asics.com/fi/en-fi/gt-4000-5/p/1012C079-001.html"
+   },
+   "weight_mens": {
+    "was": 9.8,
+    "now": 11.4,
+    "why": "The 277 g we had is ASICS's women's shoe (1012C079). ASICS lists 322 g for the men's; Holabird lists 11.3 oz.",
+    "source": "https://www.asics.com/de/en-de/gt-4000-5-wide/p/1011C324-001.html"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 9.8,
+    "why": "ASICS lists 277 g for style 1012C079, the women's shoe; Holabird lists 9.7 oz; 8.6 was carried over from the GT-4000 4.",
+    "source": "https://www.asics.com/de/en-de/gt-4000-5-wide/p/1011C324-001.html"
+   }
+  },
+  "asics-hyper-speed-3": {
+   "drop": {
+    "was": 5,
+    "now": 7,
+    "why": "ASICS and Running Shoes Guru both list 7 mm.",
+    "source": "https://www.asics.com/au/en-au/hyperspeed-3/p/AOP_1011B701-600.html"
+   },
+   "stack": {
+    "was": 33,
+    "now": 32,
+    "why": "ASICS lists 32 mm at the heel and 25 mm at the forefoot.",
+    "source": "https://www.asics.com/au/en-au/hyperspeed-3/p/AOP_1011B701-600.html"
+   },
+   "weight_mens": {
+    "was": 6.7,
+    "now": 6.8,
+    "why": "ASICS lists 192 g; Running Shoes Guru lists 6.8 oz for a US 9.",
+    "source": "https://www.asics.com/us/en-us/hyper-speed-3/p/ANA_1012B517-400.html"
+   },
+   "weight_womens": {
+    "was": 5.7,
+    "now": 5.5,
+    "why": "ASICS lists 155 g for the women's shoe.",
+    "source": "https://www.asics.com/us/en-us/hyper-speed-3/p/ANA_1012B517-400.html"
+   },
+   "release_date": {
+    "was": "2023-03-01",
+    "now": "2023-06-01",
+    "why": "No page supports March. Running Shoes Guru reviewed it on June 28, 2023, and Runnea expected it mid 2023. The month is an estimate.",
+    "source": "https://www.runningshoesguru.com/reviews/road/asics-hyper-speed-3-review/"
+   }
+  },
+  "asics-hyper-speed-4": {
+   "stack": {
+    "was": 30,
+    "now": 32,
+    "why": "Running Shoes Guru lists 32 and 25 mm, the same as ASICS's figures for versions 3 and 5.",
+    "source": "https://www.runningshoesguru.com/reviews/road/asics-hyper-speed-4-review/"
+   },
+   "weight_womens": {
+    "was": 6.5,
+    "now": 6.3,
+    "why": "ASICS lists 180 g for the women's shoe.",
+    "source": "https://lecoureur.com/en/collections/running-10off/products/asics-hyper-speed-4"
+   }
+  },
+  "asics-hyper-speed-5": {
+   "weight_mens": {
+    "was": 7.5,
+    "now": 7.4,
+    "why": "ASICS lists 210 g for the men's shoe.",
+    "source": "https://www.asics.com/ca/en-ca/hyper-speed-5-1011c084-300"
+   },
+   "weight_womens": {
+    "was": 6.4,
+    "now": 6.3,
+    "why": "ASICS lists 180 g for the women's shoe.",
+    "source": "https://www.asics.com/ca/en-ca/hyper-speed-5-1011c084-300"
+   }
+  },
+  "asics-hyper-speed-6": {
+   "price": {
+    "was": 95,
+    "now": 110,
+    "why": "ASICS's US site lists $110, and shuichi-running.com gives the same US price.",
+    "source": "https://shuichi-running.com/en/asics-hyperspeed-6-review/"
+   }
+  },
+  "asics-magic-speed-4": {
+   "price": {
+    "was": 160,
+    "now": 170,
+    "why": "ASICS's US site, Running Warehouse and RunRepeat all list $170.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/asics-magic-speed-4.html"
+   },
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "43.5 mm heel. We call every racing shoe from 39 mm up maximum."
+   }
+  },
+  "asics-magic-speed-5": {
+   "stack": {
+    "was": 39,
+    "now": 37.5,
+    "why": "RunRepeat gives ASICS's figures as 37.5 and 30.5 mm; Running Warehouse lists 36 and 29 mm. Nobody lists 39.",
+    "source": "https://runrepeat.com/asics-magic-speed-5"
+   }
+  },
+  "asics-megablast": {
+   "stack": {
+    "was": 46,
+    "now": 45,
+    "why": "ASICS, RunRepeat and Running Warehouse all list 45 mm at the heel and 37 mm at the forefoot.",
+    "source": "https://www.asics.com/nz/en-nz/megablast-unisex-1013a170-001"
+   },
+   "release_date": {
+    "was": "2025-09-04",
+    "now": "2025-09-01",
+    "why": "SportsShoes and Runner's Plus both put it on sale on September 1, 2025.",
+    "source": "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-asics-megablast"
+   }
+  },
+  "asics-metaspeed-edge-paris": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "39.5 mm heel. We call every racing shoe from 39 mm up maximum."
+   },
+   "drop": {
+    "was": 8,
+    "now": 5,
+    "why": "8 mm was the drop of the older Edge+. ASICS, Outside and Running Warehouse list 5 mm for the Paris.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/metaspeed-edge-paris.html"
+   },
+   "stack": {
+    "was": 39,
+    "now": 39.5,
+    "why": "Outside and Running Warehouse list 39.5 mm at the heel and 34.5 mm at the forefoot.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/metaspeed-edge-paris.html"
+   },
+   "weight_mens": {
+    "was": 6.4,
+    "now": 6.5,
+    "why": "Running Warehouse and Outside both list 6.5 oz for a men's US 9.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/metaspeed-edge-paris.html"
+   },
+   "weight_womens": {
+    "was": 5.4,
+    "now": 5.3,
+    "why": "Outside gives 5.3 oz for a women's US 8, the only figure found for that size.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/metaspeed-edge-paris.html"
+   },
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-03-04",
+    "why": "ASICS's press release and Outside both give March 4, 2024.",
+    "source": "https://corp.asics.com/en/press/article/asics-launches-metaspeedtm-sky-paris-and-metaspeedtm-edge-paris-helping-elite-runners-achieve-new-level-of-performance"
+   }
+  },
+  "asics-metaspeed-edge-tokyo": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "39.5 mm heel. We call every racing shoe from 39 mm up maximum."
+   },
+   "drop": {
+    "was": 8,
+    "now": 5,
+    "why": "ASICS, RunRepeat and Running Warehouse all list 5 mm.",
+    "source": "https://www.asics.com/nz/en-nz/media/wysiwyg/pdf/AS-0558_TechSheets_AW25_Performance_Run_Interactive.pdf"
+   },
+   "stack": {
+    "was": 39,
+    "now": 39.5,
+    "why": "ASICS's tech sheet lists 39.5 mm at the heel and 34.5 mm at the forefoot.",
+    "source": "https://www.asics.com/nz/en-nz/media/wysiwyg/pdf/AS-0558_TechSheets_AW25_Performance_Run_Interactive.pdf"
+   },
+   "weight_mens": {
+    "was": 6.1,
+    "now": 5.6,
+    "why": "RunRepeat and Running Warehouse both weighed a US 9 at 5.6 oz, under ASICS's 6.0 oz.",
+    "source": "https://runrepeat.com/asics-metaspeed-edge-tokyo"
+   },
+   "weight_womens": {
+    "was": 5.1,
+    "now": 4.8,
+    "why": "RunRepeat gives ASICS's women's figure as 135 g.",
+    "source": "https://runrepeat.com/asics-metaspeed-edge-tokyo"
+   }
+  },
+  "asics-metaspeed-ray": {
+   "weight_mens": {
+    "was": 4.5,
+    "now": 4.6,
+    "why": "ASICS states 129 g, which is 4.55 oz and rounds to 4.6. RunRepeat's scale read 129 g too.",
+    "source": "https://news-emea.asics.com/latest-news/feel-speed--find-confidence--asics-unveils-their-latest-pinnacle-metaspeed--series/s/dcf7702b-5dfd-41c8-878f-902fa2b041a8"
+   },
+   "weight_womens": {
+    "was": 3.8,
+    "now": 4,
+    "why": "RunRepeat gives ASICS's women's figure as 112 g.",
+    "source": "https://news-emea.asics.com/latest-news/feel-speed--find-confidence--asics-unveils-their-latest-pinnacle-metaspeed--series/s/dcf7702b-5dfd-41c8-878f-902fa2b041a8"
+   }
+  },
+  "asics-metaspeed-sky-paris": {
+   "stack": {
+    "was": 39,
+    "now": 39.5,
+    "why": "ASICS, Outside and Running Warehouse list 39.5 mm at the heel and 34.5 mm at the forefoot.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/metaspeed-sky-paris.html"
+   },
+   "weight_womens": {
+    "was": 5.5,
+    "now": 5.2,
+    "why": "Outside gives 5.2 oz for a women's US 8, the only figure found for that size.",
+    "source": "https://www.asics.com/au/en-au/metaspeed-sky-paris/p/AOP_1013A123-400.html"
+   },
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-03-04",
+    "why": "ASICS's press release and Outside both give March 4, 2024.",
+    "source": "https://corp.asics.com/en/press/article/asics-launches-metaspeedtm-sky-paris-and-metaspeedtm-edge-paris-helping-elite-runners-achieve-new-level-of-performance"
+   }
+  },
+  "asics-metaspeed-sky-tokyo": {
+   "stack": {
+    "was": 39,
+    "now": 39.5,
+    "why": "ASICS's tech sheet lists 39.5 mm at the heel and 34.5 mm at the forefoot.",
+    "source": "https://www.asics.com/nz/en-nz/media/wysiwyg/pdf/AS-0558_TechSheets_AW25_Performance_Run_Interactive.pdf"
+   },
+   "weight_mens": {
+    "was": 6.2,
+    "now": 5.7,
+    "why": "RunRepeat (5.7 oz) and Running Warehouse (5.6 oz) both weighed a US 9 under ASICS's 6.0 oz.",
+    "source": "https://runrepeat.com/asics-metaspeed-sky-tokyo"
+   },
+   "weight_womens": {
+    "was": 5.2,
+    "now": 5.1,
+    "why": "RunRepeat gives ASICS's women's figure as 145 g.",
+    "source": "https://runrepeat.com/asics-metaspeed-sky-tokyo"
+   }
+  },
+  "asics-nimbus-mirai": {
+   "weight_mens": {
+    "was": 10.2,
+    "now": 10.1,
+    "why": "Fit2Run lists 285 g, which matches ASICS's 248 g for the Mirai 2 plus the 37 g it says it saved.",
+    "source": "https://www.fit2run.com/products/asics-nimbus-mirai"
+   },
+   "weight_womens": {
+    "was": 8.9,
+    "now": null,
+    "why": "No page prints a women's weight for this unisex shoe.",
+    "source": "https://www.fit2run.com/products/asics-nimbus-mirai"
+   }
+  },
+  "asics-noosa-tri-15": {
+   "price": {
+    "was": 135,
+    "now": 130,
+    "why": "ASICS's press release and RunRepeat both give $130.",
+    "source": "https://corp.asics.com/en/press/article/catch-the-eye-and-conserve-your-energy-on-your-next-triathlon-with-the-asics-noosa-tritm-15-"
+   },
+   "stack": {
+    "was": 36,
+    "now": 34.5,
+    "why": "ASICS lists 34.5 mm at the heel and 29.5 mm at the forefoot; RunRepeat gives 34 and 29 mm.",
+    "source": "https://www.asics.com/au/en-au/noosa-tri-15/p/AOP_1012B429-700.html"
+   },
+   "weight_mens": {
+    "was": 7.9,
+    "now": 8,
+    "why": "ASICS lists 227 g for the men's shoe.",
+    "source": "https://www.asics.com/us/en-us/noosa-tri-15/p/ANA_1012B429-750.html"
+   },
+   "release_date": {
+    "was": "2023-08-01",
+    "now": "2023-06-01",
+    "why": "ASICS's press release says it went on sale June 1, 2023.",
+    "source": "https://corp.asics.com/en/press/article/catch-the-eye-and-conserve-your-energy-on-your-next-triathlon-with-the-asics-noosa-tritm-15-"
+   }
+  },
+  "asics-noosa-tri-16": {
+   "stack": {
+    "was": 36,
+    "now": 34.5,
+    "why": "RunRepeat gives ASICS's figures as 34.5 and 29.5 mm; REI lists the same.",
+    "source": "https://runrepeat.com/asics-noosa-tri-16"
+   },
+   "weight_mens": {
+    "was": 7.8,
+    "now": 7.6,
+    "why": "ASICS lists 215 g for the men's shoe.",
+    "source": "https://runrepeat.com/asics-noosa-tri-16"
+   },
+   "weight_womens": {
+    "was": 6.8,
+    "now": 6.5,
+    "why": "ASICS lists 185 g for the women's shoe.",
+    "source": "https://runrepeat.com/asics-noosa-tri-16"
+   }
+  },
+  "asics-novablast-5": {
+   "weight_mens": {
+    "was": 9.1,
+    "now": 9,
+    "why": "ASICS states 255 g (9.0 oz) for the men's shoe; RunRepeat's scale read 254 g.",
+    "source": "https://www.asics.com/ca/en-ca/novablast-5-1011b974-100"
+   },
+   "weight_womens": {
+    "was": 8,
+    "now": 7.9,
+    "why": "ASICS states 225 g (7.9 oz) for the women's shoe.",
+    "source": "https://www.asics.com/ca/en-ca/novablast-5-1011b974-100"
+   }
+  },
+  "asics-novablast-6": {
+   "weight_mens": {
+    "was": 8.8,
+    "now": 8.9,
+    "why": "ASICS states 253 g (8.9 oz) for the men's shoe. Same basis as the Novablast 5.",
+    "source": "https://www.asics.com/nz/en-nz/blog/article/novablast-6-vs-novablast-5-whats-changed-in-the-latest-update"
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": 7.6,
+    "why": "ASICS states 215 g (7.6 oz) for the women's shoe.",
+    "source": "https://www.asics.com/nz/en-nz/blog/article/novablast-6-vs-novablast-5-whats-changed-in-the-latest-update"
+   }
+  },
+  "asics-sonicblast": {
+   "weight_womens": {
+    "was": 7.9,
+    "now": 7.7,
+    "why": "Running Warehouse's figure for a women's US 8, to keep both Sonicblasts on the same scale.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/asics-sonicblast.html"
+   },
+   "release_date": {
+    "was": "2025-09-04",
+    "now": "2025-09-01",
+    "why": "SportsShoes and Runner's Plus both put it on sale on September 1, 2025.",
+    "source": "https://www.sportsshoes.com/advice/running-hub/kit-gear/review-asics-sonicblast"
+   }
+  },
+  "asics-sonicblast-2": {
+   "weight_mens": {
+    "was": 8.4,
+    "now": 7.9,
+    "why": "Running Warehouse (7.9 oz) and RunRepeat (8.1 oz) both weighed a US 9 well under ASICS's 8.5 oz.",
+    "source": "https://www.runningwarehouse.com/ASICS_SONICBLAST_2/descpage-ASSBM5.html"
+   },
+   "weight_womens": {
+    "was": 7.6,
+    "now": 7.1,
+    "why": "Running Warehouse's figure for a women's US 8, on the same scale as the men's weight.",
+    "source": "https://www.runningwarehouse.com/ASICS_SONICBLAST_2/descpage-ASSBM5.html"
+   },
+   "release_date": {
+    "was": "2026-09-01",
+    "now": "2026-08-24",
+    "why": "ASICS's press release gives the sale date as August 24, 2026.",
+    "source": "https://corp.asics.com/en/press/article/asics-introduces-the-rise-and-shinetm-collection-and-debuts-the-new-sonicblasttm-2-shoe"
+   }
+  },
+  "asics-superblast-2": {
+   "stack": {
+    "was": 45,
+    "now": 45.5,
+    "why": "ASICS's own tech sheet and product page say 45.5 to 37.5 mm.",
+    "source": "https://www.asics.com/nz/en-nz/media/wysiwyg/pdf/AS-0558_TechSheets_AW25_Performance_Run_Interactive.pdf"
+   },
+   "weight_mens": {
+    "was": 8.9,
+    "now": 8.8,
+    "why": "ASICS states 249 g for a US 9.",
+    "source": "https://www.asics.com/nz/en-nz/media/wysiwyg/pdf/AS-0558_TechSheets_AW25_Performance_Run_Interactive.pdf"
+   },
+   "release_date": {
+    "was": "2024-06-01",
+    "now": "2024-07-05",
+    "why": "ASICS's press release says sales begin July 5, 2024.",
+    "source": "https://corp.asics.com/en/press/article/unleash-the-responsive-power-asics-injects-ff-turbotm-plus-midsole-into-the-superblasttm-2-shoe"
+   }
+  },
+  "asics-versablast-4": {
+   "weight_womens": {
+    "was": 8.2,
+    "now": 8.5,
+    "why": "ASICS lists 240 g on every women's page found.",
+    "source": "https://www.asics.com/us/en-us/versablast-4/p/ANA_1011B984-001.html"
+   }
+  },
+  "asics-yogiri-speed": {
+   "weight_womens": {
+    "was": 6.6,
+    "now": null,
+    "why": "6.6 oz belongs to the older S4+ Yogiri. Nobody prints a women's weight for the Yogiri Speed.",
+    "source": "https://www.runningwarehouse.com/reviews/ASICS-shoe-reviews/asics-yogiri-speed.html"
+   }
+  },
+  "brooks-adrenaline-gts-24": {
+   "stack": {
+    "was": 36,
+    "now": 35.5,
+    "why": "35.5/23.5 mm on all three. RunRepeat and Running Shoes Guru list 39/27 (see todo).",
+    "source": "https://strideindex.com/shoes/brooks-adrenaline-gts-24/"
+   },
+   "weight_mens": {
+    "was": 10.3,
+    "now": 10,
+    "why": "Brooks's own page states this weight, and the other source agrees.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/adrenaline-gts-24/110437.html"
+   },
+   "release_date": {
+    "was": "2024-08-01",
+    "now": "2024-11-01",
+    "why": "Both say November 2024.",
+    "source": "https://strideindex.com/shoes/brooks-adrenaline-gts-24/"
+   }
+  },
+  "brooks-ariel-gts-24": {
+   "stack": {
+    "was": 38,
+    "now": 36,
+    "why": "The Beast and Ariel share a sole: 36/24 mm on both pages.",
+    "source": "https://runrepeat.com/brooks-beast-gts-24"
+   },
+   "release_date": {
+    "was": "2024-07-01",
+    "now": "2024-09-01",
+    "why": "Both say September 2024.",
+    "source": "https://strideindex.com/shoes/brooks-beast-gts-24/"
+   }
+  },
+  "brooks-ariel-gts-26": {
+   "stack": {
+    "was": 38,
+    "now": 36,
+    "why": "36/24 mm on both pages.",
+    "source": "https://runrepeat.com/brooks-beast-gts-26"
+   },
+   "release_date": {
+    "was": "2026-03-18",
+    "now": "2026-04-01",
+    "why": "April 2026 on all three; March 18 was one shop's listing date.",
+    "source": "https://runrepeat.com/brooks-beast-gts-26"
+   }
+  },
+  "brooks-beast-gts-24": {
+   "stack": {
+    "was": 38,
+    "now": 36,
+    "why": "36/24 mm on both pages.",
+    "source": "https://runrepeat.com/brooks-beast-gts-24"
+   },
+   "release_date": {
+    "was": "2024-07-01",
+    "now": "2024-09-01",
+    "why": "Both say September 2024.",
+    "source": "https://strideindex.com/shoes/brooks-beast-gts-24/"
+   }
+  },
+  "brooks-beast-gts-26": {
+   "stack": {
+    "was": 38,
+    "now": 36,
+    "why": "36/24 mm on both pages.",
+    "source": "https://runrepeat.com/brooks-beast-gts-26"
+   },
+   "release_date": {
+    "was": "2026-03-18",
+    "now": "2026-04-01",
+    "why": "April 2026 on all three; March 18 was one shop's listing date.",
+    "source": "https://runrepeat.com/brooks-beast-gts-26"
+   }
+  },
+  "brooks-ghost-16": {
+   "stack": {
+    "was": 35,
+    "now": 35.5,
+    "why": "Both list 35.5/23.5 mm (Running Shoe DB takes it from REI); RunRepeat and Running Shoes Guru show 36/24.",
+    "source": "https://strideindex.com/shoes/brooks-ghost-16/"
+   },
+   "weight_mens": {
+    "was": 9.8,
+    "now": 9.5,
+    "why": "Brooks lists 9.5 oz and RunRepeat weighed 9.4 oz; 9.8 oz is an early figure.",
+    "source": "https://www.brooksrunning.com/en_us/ghost-16/110418.html"
+   },
+   "weight_womens": {
+    "was": 8.8,
+    "now": 8.5,
+    "why": "Brooks lists 8.5 oz.",
+    "source": "https://www.brooksrunning.com/en_us/ghost-16/110418.html"
+   }
+  },
+  "brooks-ghost-max-2": {
+   "weight_womens": {
+    "was": 9.5,
+    "now": 9.7,
+    "why": "Brooks lists 9.7 oz; the men's 10.8 oz was already right.",
+    "source": "https://www.brooksrunning.com/en_us/ghost-max-2/1104312E431.090.html"
+   }
+  },
+  "brooks-ghost-max-3": {
+   "release_date": {
+    "was": "2025-07-01",
+    "now": "2025-08-01",
+    "why": "Four pages say August 2025.",
+    "source": "https://runrepeat.com/brooks-ghost-max-3"
+   }
+  },
+  "brooks-ghost-max-4": {
+   "stack": {
+    "was": 39,
+    "now": 40,
+    "why": "Both pages list 40/34 mm.",
+    "source": "https://strideindex.com/shoes/brooks-ghost-max-4/"
+   }
+  },
+  "brooks-glycerin-22-gts": {
+   "price": {
+    "was": 175,
+    "now": 165,
+    "why": "Launch price was $165, the same as the neutral 22.",
+    "source": "https://runrepeat.com/brooks-glycerin-gts-22"
+   }
+  },
+  "brooks-glycerin-flex": {
+   "weight_mens": {
+    "was": 8.8,
+    "now": 9.1,
+    "why": "Brooks's own page states this weight, and the other source agrees.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/glycerin-flex/110478.html"
+   }
+  },
+  "brooks-glycerin-max": {
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10.5,
+    "why": "Brooks's figure on three pages; RunRepeat's 10.9 is the outlier.",
+    "source": "https://weartesters.com/brooks-glycerin-max-performance-review/"
+   }
+  },
+  "brooks-glycerin-max-2": {
+   "weight_mens": {
+    "was": 11,
+    "now": 11.3,
+    "why": "Brooks's own page states this weight, and the other source agrees.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/glycerin-max-2/110479.html"
+   },
+   "weight_womens": {
+    "was": 9.9,
+    "now": 10.2,
+    "why": "Brooks lists 10.2 oz.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/glycerin-max-2/110479.html"
+   },
+   "release_date": {
+    "was": "2025-11-01",
+    "now": "2025-12-01",
+    "why": "Both say December 2025; RunRepeat says November.",
+    "source": "https://strideindex.com/shoes/brooks-glycerin-max-2/"
+   }
+  },
+  "brooks-hyperion-2": {
+   "stack": {
+    "was": 32,
+    "now": 31.5,
+    "why": "31.5/23.5 mm on both pages. Running Shoes Guru and Supwell list 34/26 (see todo).",
+    "source": "https://strideindex.com/shoes/brooks-hyperion-2/"
+   },
+   "weight_mens": {
+    "was": 7.2,
+    "now": 7.1,
+    "why": "7.1 oz on both pages.",
+    "source": "https://www.brooksrunning.com/en_us/womens/shoes/road-running-shoes/hyperion-2/1204211B487.095.html"
+   }
+  },
+  "brooks-hyperion-3": {
+   "cushion": {
+    "was": "minimal",
+    "now": "moderate",
+    "why": "36 mm heel, 4.5 mm more than the Hyperion 2, which is filed as moderate."
+   },
+   "stack": {
+    "was": 32,
+    "now": 36,
+    "why": "36/28 mm on all three; 32 mm was the Hyperion 2.",
+    "source": "https://runrepeat.com/brooks-hyperion-3"
+   },
+   "weight_mens": {
+    "was": 7.3,
+    "now": 8.2,
+    "why": "8.2 oz on Brooks's page and two others; RunRepeat weighed 8.6 oz.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/hyperion-3/110465.html"
+   },
+   "weight_womens": {
+    "was": 6.4,
+    "now": 7.3,
+    "why": "7.3 oz on Brooks's page.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/hyperion-3/110465.html"
+   }
+  },
+  "brooks-hyperion-elite-4": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "40 mm heel; the Elite 4 PB on the same sole was already maximum."
+   },
+   "weight_mens": {
+    "was": 7.2,
+    "now": 7.8,
+    "why": "Brooks lists 7.8 oz and RunRepeat weighed 7.8 oz; 7.2 oz belongs to the PB version.",
+    "source": "https://runrepeat.com/brooks-hyperion-elite-4"
+   },
+   "weight_womens": {
+    "was": 6.2,
+    "now": 6.6,
+    "why": "Women's figure from the same page as the men's.",
+    "source": "https://runrepeat.com/brooks-hyperion-elite-4"
+   }
+  },
+  "brooks-hyperion-elite-4-pb": {
+   "weight_mens": {
+    "was": 7.1,
+    "now": 7.2,
+    "why": "7.2 oz on Brooks's page and two others.",
+    "source": "https://weartesters.com/brooks-hyperion-elite-4-pb-performance-review/"
+   },
+   "weight_womens": {
+    "was": 6,
+    "now": 6.2,
+    "why": "6.2 oz on both.",
+    "source": "https://weartesters.com/brooks-hyperion-elite-4-pb-performance-review/"
+   }
+  },
+  "brooks-hyperion-elite-5": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "40 mm heel; the Elite 4 PB on the same sole was already maximum."
+   },
+   "weight_mens": {
+    "was": 7,
+    "now": 6.9,
+    "why": "6.9 oz on Brooks's page and in WearTesters' specs; RunRepeat lists 7.1.",
+    "source": "https://weartesters.com/brooks-hyperion-elite-5-performance-review/"
+   },
+   "weight_womens": {
+    "was": 6,
+    "now": 5.9,
+    "why": "5.9 oz on both.",
+    "source": "https://weartesters.com/brooks-hyperion-elite-5-performance-review/"
+   }
+  },
+  "brooks-hyperion-elite-6": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "40 mm heel; the Elite 4 PB on the same sole was already maximum."
+   },
+   "weight_mens": {
+    "was": 7,
+    "now": 6.8,
+    "why": "6.8 oz on both, and RunRepeat weighed 6.8 oz.",
+    "source": "https://runrepeat.com/brooks-hyperion-elite-6"
+   },
+   "weight_womens": {
+    "was": 6,
+    "now": 6.1,
+    "why": "6.1 oz.",
+    "source": "https://runrepeat.com/brooks-hyperion-elite-6"
+   }
+  },
+  "brooks-hyperion-max-2": {
+   "stack": {
+    "was": 36,
+    "now": 37,
+    "why": "37/31 mm on both; StrideIndex has 37.5/31.5.",
+    "source": "https://runrepeat.com/brooks-hyperion-max-2"
+   },
+   "weight_mens": {
+    "was": 9.2,
+    "now": 9.1,
+    "why": "Brooks's own page states this weight, and the other source agrees.",
+    "source": "https://www.brooksrunning.com/en_gb/mens/road-running-shoes/hyperion-max-2/110434.html"
+   },
+   "weight_womens": {
+    "was": 7.8,
+    "now": 8.1,
+    "why": "8.1 oz is Brooks's figure; RunRepeat lists 7.8.",
+    "source": "https://www.brooksrunning.com/en_gb/mens/road-running-shoes/hyperion-max-2/110434.html"
+   }
+  },
+  "brooks-hyperion-max-3": {
+   "stack": {
+    "was": 45,
+    "now": 46,
+    "why": "46/40 mm on all three.",
+    "source": "https://runrepeat.com/brooks-hyperion-max-3"
+   }
+  },
+  "brooks-launch-11": {
+   "stack": {
+    "was": 34,
+    "now": 35.5,
+    "why": "35.5/27.5 mm on all three; Running Shoes Guru rounds to 35/27.",
+    "source": "https://runrepeat.com/brooks-launch-11"
+   },
+   "weight_womens": {
+    "was": 6.5,
+    "now": 7.1,
+    "why": "7.1 oz on Brooks's page; 6.5 oz does not fit the men's weight.",
+    "source": "https://runrepeat.com/brooks-launch-11"
+   }
+  },
+  "brooks-launch-12": {
+   "stack": {
+    "was": 34,
+    "now": 35,
+    "why": "35/27 mm on both.",
+    "source": "https://runrepeat.com/brooks-launch-12"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2026-03-16",
+    "why": "First shop listing March 16, 2026; StrideIndex says April.",
+    "source": "https://www.runnersplus.com/products/mens-brooks-launch-12"
+   }
+  },
+  "brooks-launch-gts-10": {
+   "usage_types": {
+    "was": [
+     "speed_work",
+     "race_day",
+     "daily_trainer",
+     "long_run"
+    ],
+    "now": [
+     "daily_trainer",
+     "speed_work"
+    ],
+    "why": "Same shoe as the Launch 10 plus GuideRails; matches the Launch line."
+   }
+  },
+  "brooks-revel-7": {
+   "weight_womens": {
+    "was": 7.7,
+    "now": 8,
+    "why": "8.0 oz.",
+    "source": "https://runrepeat.com/brooks-revel-7"
+   }
+  },
+  "brooks-revel-8": {
+   "usage_types": {
+    "was": [
+     "daily_trainer",
+     "speed_work"
+    ],
+    "now": [
+     "daily_trainer"
+    ],
+    "why": "RunRepeat rates it for short easy runs; matches the Revel 7."
+   },
+   "stack": {
+    "was": 33,
+    "now": 32,
+    "why": "32/24 mm on both.",
+    "source": "https://runrepeat.com/brooks-revel-8"
+   },
+   "weight_mens": {
+    "was": 8.8,
+    "now": 9.1,
+    "why": "Brooks lists 9.1 oz; RunRepeat lists 8.7 (see todo).",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/revel-8/110468.html"
+   },
+   "weight_womens": {
+    "was": 7.8,
+    "now": 7.9,
+    "why": "Brooks lists 7.9 oz.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/revel-8/110468.html"
+   },
+   "release_date": {
+    "was": "2025-06-01",
+    "now": "2025-07-01",
+    "why": "July 2025 on both.",
+    "source": "https://strideindex.com/shoes/brooks-revel-8/"
+   }
+  },
+  "brooks-revel-9": {
+   "usage_types": {
+    "was": [
+     "daily_trainer",
+     "speed_work"
+    ],
+    "now": [
+     "daily_trainer"
+    ],
+    "why": "RunRepeat rates it for easy-paced runs; matches the Revel 7."
+   },
+   "stack": {
+    "was": 33,
+    "now": 32,
+    "why": "32/24 mm; the same sole height as the Revel 8.",
+    "source": "https://runrepeat.com/brooks-revel-9"
+   }
+  },
+  "brooks-revel-max-2": {
+   "weight_mens": {
+    "was": 10.5,
+    "now": 10.3,
+    "why": "Brooks's own page states this weight, and the other source agrees.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/revel-max-2/110518.html"
+   },
+   "weight_womens": {
+    "was": 9.5,
+    "now": 9.3,
+    "why": "Brooks's own page states this weight, and the other source agrees.",
+    "source": "https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/revel-max-2/110518.html"
+   }
+  },
+  "craft-kype-pro": {
+   "weight_womens": {
+    "was": 6,
+    "now": 6.1,
+    "why": "Craft states 174 g (6.1 oz) for a UK 5, a women's 7.",
+    "source": "https://www.craftsportswear.com/global/guides/kype-pro"
+   }
+  },
+  "craft-nordlite-tempo": {
+   "weight_mens": {
+    "was": 9.5,
+    "now": 9,
+    "why": "Craft states 256 g (9.0 oz) for a UK 8, a men's 9.",
+    "source": "https://www.craftsportswear.com/global/guides/nordlite-tempo"
+   },
+   "weight_womens": {
+    "was": 8.1,
+    "now": 7.7,
+    "why": "Craft states 217 g (7.7 oz) for a UK 5, a women's 7; Marathon Sports lists 7.65.",
+    "source": "https://www.craftsportswear.com/global/guides/nordlite-tempo"
+   }
+  },
+  "craft-pacer": {
+   "stack": {
+    "was": 36,
+    "now": 37,
+    "why": "Craft's own product page states 37 mm heel and 31 mm forefoot. No source had 36.",
+    "source": "https://www.craftsportswear.com/dk/pacer-w-female-white-1915026-900000"
+   },
+   "weight_mens": {
+    "was": 8.4,
+    "now": 8.5,
+    "why": "Craft states 240 g (8.5 oz) for a UK 8, a men's 9.",
+    "source": "https://www.craftsportswear.com/dk/pacer-m-male-black-black-1915025-999999"
+   },
+   "weight_womens": {
+    "was": 7.1,
+    "now": 7.4,
+    "why": "Craft states 210 g (7.4 oz) for a UK 5, a women's 7.",
+    "source": "https://www.craftsportswear.com/dk/pacer-m-male-black-black-1915025-999999"
+   }
+  },
+  "diadora-cellula": {
+   "price": {
+    "was": 170,
+    "now": 180,
+    "why": "The brand's current US list price, or the launch price when the shoe is no longer on the brand's site.",
+    "source": "https://www.diadora.com/en/us/cellula/101.180243_C3518.html"
+   },
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "A 38 mm heel or more is maximum in this catalog; the old row had the wrong stack."
+   },
+   "stack": {
+    "was": 33,
+    "now": 38,
+    "why": "Diadora lists 38 mm at the heel and 33 mm at the forefoot. The old row used the forefoot figure.",
+    "source": "https://www.diadora.com/en/us/cellula/101.180243_C3518.html"
+   },
+   "weight_mens": {
+    "was": 9.8,
+    "now": 9.4,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/cellula/101.180243_C3518.html"
+   },
+   "weight_womens": {
+    "was": 8.3,
+    "now": 8,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.diadora.com/en/us/cellula/101.180243_C3518.html"
+   },
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-02-01",
+    "why": "Runnea first listed the shoe on February 2, 2024. No page supports April.",
+    "source": "https://www.runnea.co.uk/running-shoes/diadora/cellula/1024769/"
+   }
+  },
+  "diadora-cellula-2": {
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10.2,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/cellula_2/101.182721_C0312.html"
+   },
+   "weight_womens": {
+    "was": 9.3,
+    "now": 8.5,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.diadora.com/en/us/cellula_2/101.182721_C0312.html"
+   }
+  },
+  "diadora-corsa": {
+   "toe_box": {
+    "was": "narrow",
+    "now": "standard",
+    "why": "Diadora says this last was made with a wider toe box, so narrow was wrong."
+   },
+   "weight_mens": {
+    "was": 8.1,
+    "now": 7.7,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/corsa/101.183760_D1464.html"
+   },
+   "release_date": {
+    "was": "2026-08-13",
+    "now": "2026-08-07",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://www.holabirdsports.com/products/diadora-corsa-mens-lucent-white-mediterranean-pink-fluorescent"
+   }
+  },
+  "diadora-frequenza": {
+   "weight_mens": {
+    "was": 8.2,
+    "now": 8.1,
+    "why": "Two Road Trail Run testers weighed 8.1 and 8.15 oz in a men's 9.",
+    "source": "https://www.roadtrailrun.com/2024/03/diadora-frequenza-multi-tester-review.html"
+   },
+   "weight_womens": {
+    "was": 7.2,
+    "now": 6.7,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.roadtrailrun.com/2024/03/diadora-frequenza-multi-tester-review.html"
+   }
+  },
+  "diadora-gara-carbon": {
+   "price": {
+    "was": 275,
+    "now": 310,
+    "why": "The brand's current US list price, or the launch price when the shoe is no longer on the brand's site.",
+    "source": "https://www.diadora.com/en/us/gara_carbon/101.180235_C2296.html"
+   },
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "A 38 mm heel or more is maximum in this catalog; the old row had the wrong stack."
+   },
+   "drop": {
+    "was": 8,
+    "now": 5,
+    "why": "The heel to toe drop stated on the source page.",
+    "source": "https://www.diadora.com/en/us/gara_carbon/101.180235_C2296.html"
+   },
+   "stack": {
+    "was": 38,
+    "now": 40,
+    "why": "The heel height the brand or the named store states. The old figure did not match it.",
+    "source": "https://www.diadora.com/en/us/gara_carbon/101.180235_C2296.html"
+   },
+   "weight_mens": {
+    "was": 8,
+    "now": 7.7,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/gara_carbon/101.180235_C2296.html"
+   },
+   "weight_womens": {
+    "was": 7,
+    "now": 6.1,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.diadora.com/en/us/gara_carbon/101.180235_C2296.html"
+   },
+   "release_date": {
+    "was": "2024-03-01",
+    "now": "2024-02-01",
+    "why": "Supwell gives February 2024.",
+    "source": "https://www.supwell.com/shoes/diadora-gara"
+   }
+  },
+  "diadora-gara-carbon-2": {
+   "price": {
+    "was": 300,
+    "now": 310,
+    "why": "The brand's current US list price, or the launch price when the shoe is no longer on the brand's site.",
+    "source": "https://www.diadora.com/en/us/gara_carbon_2/101.182068_D1243.html"
+   },
+   "weight_mens": {
+    "was": 7.8,
+    "now": 7.7,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/gara_carbon_2/101.182068_D1243.html"
+   },
+   "weight_womens": {
+    "was": 6.6,
+    "now": null,
+    "why": "A unisex shoe with one stated weight. No page gives the old 6.6 oz.",
+    "source": "https://www.diadora.com/en/us/gara_carbon_2/101.182068_D1243.html"
+   },
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-02-01",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://weartesters.com/diadora-gara-carbon-2-performance-review/"
+   }
+  },
+  "diadora-gara-carbon-3": {
+   "weight_mens": {
+    "was": 7,
+    "now": 6.9,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/gara_carbon_3/101.182724_C0380.html"
+   },
+   "weight_womens": {
+    "was": 6.6,
+    "now": null,
+    "why": "A unisex shoe with one stated weight. No page gives the old 6.6 oz.",
+    "source": "https://www.diadora.com/en/us/gara_carbon_3/101.182724_C0380.html"
+   }
+  },
+  "diadora-nucleo-2": {
+   "weight_mens": {
+    "was": 9.9,
+    "now": 9.4,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/nucleo_2/101.181846_D1204.html"
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": 8,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.diadora.com/en/us/nucleo_2/101.181846_D1204.html"
+   },
+   "release_date": {
+    "was": "2024-11-01",
+    "now": "2024-11-04",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://www.holabirdsports.com/products/diadora-equipe-nucleo-2-mens-silver-dd-steel-gray-black"
+   }
+  },
+  "diadora-nucleo-3": {
+   "weight_mens": {
+    "was": 9.5,
+    "now": 9,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.diadora.com/en/us/nucleo_3/101.183490_D0187.html"
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": 8,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.diadora.com/en/us/nucleo_3/101.183490_D0187.html"
+   }
+  },
+  "diadora-vigore-v": {
+   "drop": {
+    "was": 10,
+    "now": 11,
+    "why": "Doctors of Running and Run Oregon give 39 mm, 28 mm and an 11 mm drop. Diadora's page says 10 mm without the heights.",
+    "source": "https://runoregonblog.com/2026/02/24/stability-reinvented-the-diadora-mythos-blushield-vigore-v/"
+   },
+   "weight_womens": {
+    "was": 9.3,
+    "now": 8.9,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.diadora.com/en/us/mythos_blushield_vigore_v/101.182723_C0362.html"
+   }
+  },
+  "hoka-arahi-7": {
+   "weight_mens": {
+    "was": 9.9,
+    "now": 9.4,
+    "why": "9.9 was a men's 10 figure. RunRepeat (9.4) and RTINGS (9.23) agree for a 9.",
+    "source": "https://runrepeat.com/hoka-arahi-7"
+   }
+  },
+  "hoka-arahi-8": {
+   "weight_mens": {
+    "was": 9.8,
+    "now": 9.3,
+    "why": "Doctors of Running gives 9.3 oz and RTINGS 9.41 oz for a men's 9; Hoka's 9.8 is a men's 10.",
+    "source": "https://runrepeat.com/hoka-arahi-8"
+   }
+  },
+  "hoka-arahi-9": {
+   "weight_mens": {
+    "was": 10.1,
+    "now": 9.6,
+    "why": "Hoka states 10.1 oz for a men's 10, which is 9.6 oz in a 9. RTINGS weighed 9.55 oz.",
+    "source": "https://runrepeat.com/hoka-arahi-9"
+   }
+  },
+  "hoka-bondi-9": {
+   "weight_womens": {
+    "was": 9.4,
+    "now": 9.3,
+    "why": "Hoka states 9.3 oz for a women's 8.",
+    "source": "https://runrepeat.com/hoka-bondi-9"
+   },
+   "release_date": {
+    "was": "2025-01-01",
+    "now": "2025-01-15",
+    "why": "Hoka's own launch release is dated January 15, 2025; ours was a first-of-the-month placeholder.",
+    "source": "https://ir.deckers.com/news-events/press-releases/detail/233/hoka-unveils-the-newest-iteration-of-its-ultra-cushioned-fan-favorite-the-bondi-9"
+   }
+  },
+  "hoka-cielo-x1": {
+   "weight_mens": {
+    "was": 9.3,
+    "now": 8.8,
+    "why": "Hoka's 9.3 oz is a men's 10, 8.8 oz in a 9; RunRepeat also weighed 8.8.",
+    "source": "https://ir.deckers.com/news-events/press-releases/detail/618/hoka-announces-launch-of-the-cielo-x1-a-pinnacle-expression-of-pure-race-speed"
+   }
+  },
+  "hoka-cielo-x1-2-0": {
+   "stack": {
+    "was": 40,
+    "now": 39,
+    "why": "WearTesters and Believe in the Run give 39/32 mm, the same as the first Cielo X1.",
+    "source": "https://weartesters.com/hoka-cielo-x1-2-0-performance-review/"
+   },
+   "weight_mens": {
+    "was": 8,
+    "now": 7.3,
+    "why": "RunRepeat (7.3 oz) and RTINGS (7.22 oz) agree for a men's 9; Hoka's 8.1 oz is a men's 10.",
+    "source": "https://runrepeat.com/hoka-cielo-x-1-2-0"
+   },
+   "weight_womens": {
+    "was": 7,
+    "now": 6.8,
+    "why": "Hoka states 6.8 oz (193 g).",
+    "source": "https://runrepeat.com/hoka-cielo-x-1-2-0"
+   }
+  },
+  "hoka-cielo-x1-3-0": {
+   "weight_mens": {
+    "was": 7.5,
+    "now": 6.8,
+    "why": "RunRepeat (6.8 oz) and RTINGS (6.85 oz) agree for a men's 9; Hoka's 7.52 oz is a men's 10.",
+    "source": "https://runrepeat.com/hoka-cielo-x-1-3-0"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2026-01-29",
+    "why": "Hoka's press release and the first store listing are both dated January 29, 2026.",
+    "source": "https://ir.deckers.com/news-events/press-releases/detail/610/introducing-the-cielo-x1-3-0-a-propulsive-ride-built-for-race-day"
+   }
+  },
+  "hoka-clifton-10": {
+   "weight_mens": {
+    "was": 9.8,
+    "now": 9.7,
+    "why": "RunRepeat 9.7 oz and RTINGS 273 g (9.64 oz) agree for a men's 9; 9.8 was rounded from a larger size.",
+    "source": "https://runrepeat.com/hoka-clifton-10"
+   },
+   "weight_womens": {
+    "was": 8.1,
+    "now": 8,
+    "why": "Hoka's women's figure as Marathon Sports lists it.",
+    "source": "https://runrepeat.com/hoka-clifton-10"
+   },
+   "release_date": {
+    "was": "2025-04-01",
+    "now": "2025-04-15",
+    "why": "The review gives April 15; ours was a first-of-the-month placeholder.",
+    "source": "https://believeintherun.com/shoe-reviews/hoka-clifton-10-review/"
+   }
+  },
+  "hoka-clifton-11": {
+   "weight_mens": {
+    "was": 9.7,
+    "now": 9.5,
+    "why": "Hoka states 9.97 oz for a men's 10, which is 9.5 oz in a 9.",
+    "source": "https://www.marathonsports.com/products/hoka-mens-clifton-11"
+   },
+   "weight_womens": {
+    "was": 8,
+    "now": 8.3,
+    "why": "Hoka states 8.34 oz.",
+    "source": "https://www.marathonsports.com/products/hoka-mens-clifton-11"
+   },
+   "release_date": {
+    "was": "2026-07-01",
+    "now": "2026-07-16",
+    "why": "The review says it went on sale July 16.",
+    "source": "https://believeintherun.com/shoe-reviews/hoka-clifton-11-review/"
+   }
+  },
+  "hoka-clifton-pro": {
+   "weight_mens": {
+    "was": 9.9,
+    "now": 9.4,
+    "why": "RunRepeat (9.3 oz) and RTINGS (9.49 oz) agree for a men's 9. 9.9 was Hoka's 10.44 oz men's 10 figure turned into a 9.",
+    "source": "https://runrepeat.com/hoka-clifton-pro"
+   }
+  },
+  "hoka-gaviota-6": {
+   "weight_mens": {
+    "was": 10.3,
+    "now": 9.7,
+    "why": "10.3 was Hoka's 10.25 oz for a men's 10; that is 9.7 oz in a 9. RTINGS weighed 9.86 oz.",
+    "source": "https://www.marathonsports.com/products/hoka-mens-gaviota-6"
+   }
+  },
+  "hoka-kawana-2": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "Neither page names a support part or files it as a support shoe."
+   },
+   "stack": {
+    "was": 36,
+    "now": 30,
+    "why": "30/25 mm is Hoka's own figure, without the insole. 35/30 made the Kawana 3 look 3 mm taller, and RunRepeat measured the two about the same height.",
+    "source": "https://runrepeat.com/hoka-kawana-2"
+   },
+   "weight_mens": {
+    "was": 10.4,
+    "now": 10.5,
+    "why": "Hoka's 11.1 oz men's 10 is 10.5 oz in a 9; RunRepeat also weighed 10.5.",
+    "source": "https://runrepeat.com/hoka-kawana-2"
+   },
+   "weight_womens": {
+    "was": 9.2,
+    "now": 8.9,
+    "why": "Hoka states 8.9 oz.",
+    "source": "https://runrepeat.com/hoka-kawana-2"
+   },
+   "release_date": {
+    "was": "2024-03-01",
+    "now": "2024-02-15",
+    "why": "WearTesters gives February 15, 2024.",
+    "source": "https://weartesters.com/hoka-kawana-2-performance-review"
+   }
+  },
+  "hoka-kawana-3": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "The old text named a J-Frame; RunRepeat's page does not, and Hoka sells the Kawana as neutral."
+   },
+   "weight_mens": {
+    "was": 10,
+    "now": 10.9,
+    "why": "Hoka states 326 g (11.5 oz) for a men's 10, which is 10.9 oz in a 9. RunRepeat weighed 10.5.",
+    "source": "https://www.altitude-sports.com/p/hoka-kawana-3-training-shoes-mens-hoo-1171894"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 9.5,
+    "why": "Hoka states 269 g (9.5 oz).",
+    "source": "https://www.altitude-sports.com/p/hoka-kawana-3-training-shoes-mens-hoo-1171894"
+   }
+  },
+  "hoka-mach-6": {
+   "weight_womens": {
+    "was": 6.8,
+    "now": 6.7,
+    "why": "Hoka states 6.7 oz.",
+    "source": "https://weartesters.com/hoka-mach-6-performance-review"
+   },
+   "release_date": {
+    "was": "2024-03-01",
+    "now": "2024-02-01",
+    "why": "WearTesters gives February 2024; ours was a later colorway's date.",
+    "source": "https://weartesters.com/hoka-mach-6-performance-review"
+   }
+  },
+  "hoka-mach-7": {
+   "weight_mens": {
+    "was": 8.3,
+    "now": 7.9,
+    "why": "Hoka states 8.37 oz for a men's 10, which is 7.9 oz in a 9; RunRepeat also weighed 7.9.",
+    "source": "https://www.marathonsports.com/products/hoka-mens-mach-7"
+   },
+   "weight_womens": {
+    "was": 7,
+    "now": 7.2,
+    "why": "Hoka states 7.15 oz.",
+    "source": "https://www.marathonsports.com/products/hoka-mens-mach-7"
+   }
+  },
+  "hoka-mach-x-2": {
+   "weight_mens": {
+    "was": 8.9,
+    "now": 8.7,
+    "why": "Hoka states 9.2 oz for a men's 10, which is 8.7 oz in a 9; RunRepeat also weighed 8.7.",
+    "source": "https://weartesters.com/hoka-mach-x-2-performance-review"
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": 8,
+    "why": "Hoka states 8.0 oz.",
+    "source": "https://weartesters.com/hoka-mach-x-2-performance-review"
+   }
+  },
+  "hoka-mach-x-3": {
+   "weight_mens": {
+    "was": 9.3,
+    "now": 9.4,
+    "why": "RunRepeat 9.3 oz and RTINGS 9.44 oz for a men's 9.",
+    "source": "https://runrepeat.com/hoka-mach-x-3"
+   },
+   "weight_womens": {
+    "was": 7.9,
+    "now": 8.6,
+    "why": "Hoka states 8.6 oz (8.57).",
+    "source": "https://runrepeat.com/hoka-mach-x-3"
+   },
+   "release_date": {
+    "was": "2025-10-01",
+    "now": "2025-09-01",
+    "why": "WearTesters gives September 1, 2025; Runner's Plus listed it on August 25.",
+    "source": "https://weartesters.com/hoka-mach-x-3-performance-review"
+   }
+  },
+  "hoka-rincon-4": {
+   "stack": {
+    "was": 38,
+    "now": 36,
+    "why": "Running Shoes Guru, Believe in the Run and REI all give 36/31 mm.",
+    "source": "https://www.runningshoesguru.com/reviews/road/hoka-rincon-4-review/"
+   }
+  },
+  "hoka-rincon-5": {
+   "weight_mens": {
+    "was": 9.7,
+    "now": 9.2,
+    "why": "9.7 oz is Hoka's men's 10 figure, 9.2 oz in a 9. RTINGS weighed 9.08 oz.",
+    "source": "https://www.trainingplan.dev/blog/posts/hoka-rincon-5-review"
+   },
+   "release_date": {
+    "was": "2026-03-01",
+    "now": "2026-07-01",
+    "why": "Two pages say Hoka released it in July 2026; no page we read says March.",
+    "source": "https://thetriathlete.co.uk/equipment/hoka-rincon-5-review-2026/"
+   }
+  },
+  "hoka-rocket-x-3": {
+   "weight_mens": {
+    "was": 7.4,
+    "now": 7.6,
+    "why": "Hoka states 8.02 oz for a men's 10, which is 7.6 oz in a 9; RTINGS weighed 7.35 and RunRepeat 7.8.",
+    "source": "https://strideindex.com/shoes/hoka-rocket-x-3/"
+   },
+   "weight_womens": {
+    "was": 5.9,
+    "now": 6.1,
+    "why": "StrideIndex gives 172 g (6.1 oz) for a women's 7.5 and RunRepeat 5.9 oz.",
+    "source": "https://strideindex.com/shoes/hoka-rocket-x-3/"
+   },
+   "release_date": {
+    "was": "2025-08-01",
+    "now": "2025-07-01",
+    "why": "The store listed it on July 1, 2025.",
+    "source": "https://www.runnersplus.com/products/unisex-hoka-rocket-x-3"
+   }
+  },
+  "hoka-skyflow": {
+   "weight_mens": {
+    "was": 9.2,
+    "now": 9.5,
+    "why": "Hoka states 10.0 oz for a men's 10, which is 9.5 oz in a 9. RunRepeat weighed 9.9.",
+    "source": "https://runrepeat.com/hoka-skyflow"
+   },
+   "weight_womens": {
+    "was": 8,
+    "now": 8.6,
+    "why": "Hoka states 8.6 oz.",
+    "source": "https://runrepeat.com/hoka-skyflow"
+   },
+   "release_date": {
+    "was": "2024-08-01",
+    "now": "2024-07-15",
+    "why": "WearTesters gives July 15, 2024.",
+    "source": "https://weartesters.com/hoka-skyflow-performance-review"
+   }
+  },
+  "hoka-skyward-x": {
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-04-25",
+    "why": "Hoka's own launch release is dated April 25, 2024; ours was a first-of-the-month placeholder.",
+    "source": "https://ir.deckers.com/news-events/press-releases/detail/617/hoka-announces-the-launch-of-skyward-x-the-next-big-innovation-in-running"
+   }
+  },
+  "hoka-skyward-x-2": {
+   "weight_womens": {
+    "was": 9.1,
+    "now": 8.6,
+    "why": "Doctors of Running gives 8.6 oz for a women's 8 and Believe in the Run 8.4 for a 7.5; Hoka's 9.34 is well above both.",
+    "source": "https://www.doctorsofrunning.com/hoka-skyward-x-2-review-2026/"
+   }
+  },
+  "mizuno-hyperwarp-elite": {
+   "stack": {
+    "was": 39,
+    "now": 38,
+    "why": "Holabird lists 38/34.5 mm. Mizuno says version 2 (39/36) added 1 mm at the heel and 1.5 mm at the forefoot, which gives the same figures.",
+    "source": "https://www.holabirdsports.com/products/mizuno-hyperwarp-elite-unisex-lava-orange-black"
+   },
+   "weight_mens": {
+    "was": 6,
+    "now": 5.8,
+    "why": "Mizuno states 165 g (5.8 oz); Holabird lists 5.8 oz.",
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-elite/J1GC267101.html"
+   },
+   "weight_womens": {
+    "was": 5.1,
+    "now": null,
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-elite/J1GC267101.html"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2025-12-01",
+    "why": "Supwell and StrideIndex say December 2025.",
+    "source": "https://www.supwell.com/shoes/mizuno-hyperwarp-elite"
+   }
+  },
+  "mizuno-hyperwarp-elite-2": {
+   "price": {
+    "was": 275,
+    "now": 250,
+    "why": "Mizuno USA and Runner's Plus both sell it at $250; $275 was the first version's price.",
+    "source": "https://usa.mizuno.com/running-hyperwarp-elite-2-unisex"
+   },
+   "weight_womens": {
+    "was": 4.8,
+    "now": null,
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-elite-2/J1GU270131.html"
+   },
+   "release_date": {
+    "was": "2026-11-01",
+    "now": "2026-12-22",
+    "why": "Mizuno USA says available 12/22/2026 and Runner's Plus listed it that day. November 3 was the Europe and Japan date.",
+    "source": "https://usa.mizuno.com/running-hyperwarp-elite-2-unisex"
+   }
+  },
+  "mizuno-hyperwarp-pacer": {
+   "weight_womens": {
+    "was": 6,
+    "now": null,
+    "source": "https://www.holabirdsports.com/products/mizuno-hyperwarp-pacer-unisex-rinsing-rivulet-white"
+   },
+   "release_date": {
+    "was": "2026-11-01",
+    "now": "2026-12-22",
+    "why": "Mizuno USA says available 12/22/2026. The old date was the month of the first review.",
+    "source": "https://usa.mizuno.com/running-hyperwarp-pacer-unisex"
+   }
+  },
+  "mizuno-hyperwarp-pro": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "Mizuno names no support part and files it with its racers."
+   },
+   "stack": {
+    "was": 46,
+    "now": 39,
+    "why": "Holabird lists 39/33.5 mm, the same basis as the other Hyperwarps. 46 mm was the height under the midfoot.",
+    "source": "https://www.holabirdsports.com/products/mizuno-hyperwarp-pro-unisex-white-black"
+   },
+   "weight_mens": {
+    "was": 7,
+    "now": 7.1,
+    "why": "Mizuno states 200 g (7.1 oz); Holabird lists 7.1 oz.",
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-pro/J1GC267201.html"
+   },
+   "weight_womens": {
+    "was": 6,
+    "now": null,
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-pro/J1GC267201.html"
+   }
+  },
+  "mizuno-hyperwarp-pure": {
+   "drop": {
+    "was": 3.5,
+    "now": 3,
+    "why": "34.5 minus 31.5 mm.",
+    "source": "https://fatmarathoner.com/mizuno-hyperwarp-pure-2/"
+   },
+   "stack": {
+    "was": 33,
+    "now": 34.5,
+    "why": "Mizuno says the Pure 2 (38/35) added 3.5 mm at both ends, so the first Pure is 34.5/31.5. Fat Marathoner gives the same from Mizuno's press release.",
+    "source": "https://fatmarathoner.com/mizuno-hyperwarp-pure-2/"
+   },
+   "weight_mens": {
+    "was": 4.9,
+    "now": 4.8,
+    "why": "Mizuno states 137 g (4.8 oz).",
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-pure/J1GC267001.html"
+   },
+   "weight_womens": {
+    "was": 4.2,
+    "now": null,
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-pure/J1GC267001.html"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2025-12-01",
+    "why": "Supwell and StrideIndex say December 2025.",
+    "source": "https://www.supwell.com/shoes/mizuno-hyperwarp-pure"
+   }
+  },
+  "mizuno-hyperwarp-pure-2": {
+   "weight_womens": {
+    "was": 4.1,
+    "now": null,
+    "source": "https://emea.mizuno.com/eu/en-gb/hyperwarp-pure-2/J1GU270031.html"
+   },
+   "release_date": {
+    "was": "2026-11-01",
+    "now": "2026-12-04",
+    "why": "Mizuno USA listed it for December 4, 2026. November was the Japan and Europe date.",
+    "source": "https://fatmarathoner.com/mizuno-hyperwarp-pure-2/"
+   }
+  },
+  "mizuno-hyperwarp-racer": {
+   "weight_womens": {
+    "was": 6.1,
+    "now": null,
+    "source": "https://www.holabirdsports.com/products/mizuno-hyperwarp-racer-mens-rinsing-rivulet-black"
+   },
+   "release_date": {
+    "was": "2026-12-01",
+    "now": "2026-12-22",
+    "why": "Mizuno USA says available 12/22/2026.",
+    "source": "https://usa.mizuno.com/running-hyperwarp-racer"
+   }
+  },
+  "mizuno-neo-zen": {
+   "stack": {
+    "was": 39,
+    "now": 40,
+    "why": "Mizuno USA states 40/34 mm.",
+    "source": "https://usa.mizuno.com/running-mens-mizuno-neo-zen-running-shoe"
+   },
+   "weight_mens": {
+    "was": 8.9,
+    "now": 8.5,
+    "why": "Mizuno USA states 8.5 oz in a size 9; RunRepeat repeats it.",
+    "source": "https://usa.mizuno.com/running-mens-mizuno-neo-zen-running-shoe"
+   }
+  },
+  "mizuno-neo-zen-2": {
+   "stack": {
+    "was": 39,
+    "now": 40,
+    "why": "Mizuno USA says the heel is 40 mm; RunRepeat lists 40/34.",
+    "source": "https://runrepeat.com/mizuno-neo-zen-2"
+   },
+   "weight_mens": {
+    "was": 8.9,
+    "now": 8.5,
+    "why": "RunRepeat (Mizuno's figure) and Holabird say 8.5 oz; Mizuno Europe 245 g.",
+    "source": "https://runrepeat.com/mizuno-neo-zen-2"
+   },
+   "weight_womens": {
+    "was": 7.8,
+    "now": 7.4,
+    "why": "RunRepeat (Mizuno's figure) and Holabird say 7.4 oz.",
+    "source": "https://runrepeat.com/mizuno-neo-zen-2"
+   }
+  },
+  "mizuno-wave-creation-25-ssw": {
+   "release_date": {
+    "was": "2024-02-21",
+    "now": "2024-01-01",
+    "why": "StrideIndex says January 2024 and Runnea 2024. The old day, February 21, had no source.",
+    "source": "https://strideindex.com/shoes/mizuno-wave-creation-25/"
+   }
+  },
+  "mizuno-wave-inspire-20": {
+   "stack": {
+    "was": 38,
+    "now": 37.5,
+    "why": "Marathon Sports and RunRepeat (Mizuno's figure) say 37.5/25.5 mm.",
+    "source": "https://www.marathonsports.com/products/mens-mizuno-wave-inspire-20"
+   },
+   "weight_mens": {
+    "was": 10.7,
+    "now": 10.8,
+    "why": "Marathon Sports and RunRepeat (Mizuno's figure) say 10.8 oz.",
+    "source": "https://strideindex.com/shoes/mizuno-wave-inspire-20/"
+   },
+   "weight_womens": {
+    "was": 9.1,
+    "now": 8.6,
+    "why": "Mizuno Canada states 8.6 oz in a size 8 and StrideIndex 245 g. No page gives the old 9.1.",
+    "source": "https://strideindex.com/shoes/mizuno-wave-inspire-20/"
+   }
+  },
+  "mizuno-wave-inspire-21": {
+   "price": {
+    "was": 145,
+    "now": 140,
+    "why": "Mizuno USA and Marathon Sports show a $140 list price.",
+    "source": "https://usa.mizuno.com/running-mens-wave-inspire-21-running-shoe"
+   },
+   "weight_mens": {
+    "was": 10.4,
+    "now": 10.3,
+    "why": "Mizuno USA states 10.3 oz in a size 9.",
+    "source": "https://www.fleetfeet.com/products/womens-mizuno-wave-inspire-21"
+   },
+   "weight_womens": {
+    "was": 9.2,
+    "now": 8.8,
+    "why": "Fleet Feet lists 8.8 oz beside the 10.3 oz men's figure we use, and StrideIndex says 250 g. No page gives the old 9.2.",
+    "source": "https://www.fleetfeet.com/products/womens-mizuno-wave-inspire-21"
+   }
+  },
+  "mizuno-wave-inspire-22": {
+   "weight_mens": {
+    "was": 10.3,
+    "now": 10.4,
+    "why": "Holabird, Marathon Sports and RunRepeat (Mizuno's figure) say 10.4 oz.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-inspire-22-mens-black-quiet-shade"
+   },
+   "weight_womens": {
+    "was": 9.1,
+    "now": 8.8,
+    "why": "Holabird says 8.8 oz, which is the 250 g Mizuno Europe states. RunRepeat says 9.1.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-inspire-22-mens-black-quiet-shade"
+   }
+  },
+  "mizuno-wave-inspire-23": {
+   "stack": {
+    "was": 39,
+    "now": 38,
+    "why": "Holabird and Marathon Sports say 38/30 mm.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-inspire-23-mens-white-seaport"
+   },
+   "weight_mens": {
+    "was": 10.3,
+    "now": 10.4,
+    "why": "Holabird and Marathon Sports say 10.4 oz; Mizuno Europe 295 g.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-inspire-23-mens-white-seaport"
+   }
+  },
+  "mizuno-wave-prophecy-15": {
+   "price": {
+    "was": 300,
+    "now": 250,
+    "why": "Mizuno USA lists the men's and women's shoe at $250, and Zappos does too. $300 is one unisex special edition.",
+    "source": "https://usa.mizuno.com/running-wave-prophecy-15-mens"
+   },
+   "stability": {
+    "was": "motion_control",
+    "now": "neutral",
+    "why": "Mizuno files the Prophecy 14 as neutral, and Marathon Sports files the 13 as neutral. No support part is named."
+   }
+  },
+  "mizuno-wave-prophecy-16": {
+   "stability": {
+    "was": "motion_control",
+    "now": "neutral",
+    "why": "Holabird files it as neutral, as Mizuno does the Prophecy 14."
+   }
+  },
+  "mizuno-wave-rebellion-flash-2": {
+   "drop": {
+    "was": 8,
+    "now": 0.5,
+    "why": "Same.",
+    "source": "https://runrepeat.com/mizuno-wave-rebellion-flash-2"
+   },
+   "stack": {
+    "was": 36,
+    "now": 35,
+    "why": "RunRepeat gives Mizuno's figure as 35/34.5 mm, and Running Shoes Guru lists a drop of about zero. The old 36/8 belonged to the first Flash.",
+    "source": "https://runrepeat.com/mizuno-wave-rebellion-flash-2"
+   },
+   "weight_mens": {
+    "was": 8.3,
+    "now": 8.6,
+    "why": "RunRepeat (Mizuno's figure) and Running Shoes Guru say 8.6 oz.",
+    "source": "https://runrepeat.com/mizuno-wave-rebellion-flash-2"
+   },
+   "weight_womens": {
+    "was": 7.3,
+    "now": 7.5,
+    "why": "RunRepeat gives Mizuno's figure as 7.5 oz.",
+    "source": "https://runrepeat.com/mizuno-wave-rebellion-flash-2"
+   },
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-01-01",
+    "why": "Supwell and StrideIndex say January 2024, and Running Shoes Guru reviewed it on 15 February 2024.",
+    "source": "https://www.supwell.com/shoes/mizuno-wave-rebellion-flash-2"
+   }
+  },
+  "mizuno-wave-rebellion-flash-3": {
+   "drop": {
+    "was": 8,
+    "now": 3,
+    "why": "Holabird, WearTesters and Mizuno Europe say 3 mm.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-rebellion-flash-3-unisex-white-pink-tetra"
+   },
+   "stack": {
+    "was": 40,
+    "now": 37.5,
+    "why": "Holabird, WearTesters and RunRepeat (Mizuno's figure) say 37.5/34.5 mm; 40 was RunRepeat's own measurement.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-rebellion-flash-3-unisex-white-pink-tetra"
+   },
+   "weight_womens": {
+    "was": 7.3,
+    "now": 7.1,
+    "why": "Holabird says 7.1 oz (size 8).",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-rebellion-flash-3-unisex-white-pink-tetra"
+   }
+  },
+  "mizuno-wave-rebellion-pro-2": {
+   "weight_mens": {
+    "was": 7.4,
+    "now": 7.6,
+    "why": "RunRepeat (Mizuno's figure), Marathon Sports and Running Shoes Guru say 7.6 oz.",
+    "source": "https://runrepeat.com/mizuno-wave-rebellion-pro-2"
+   },
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2024-01-01",
+    "why": "Supwell says January 2024, and Running Shoes Guru reviewed it on 16 January 2024.",
+    "source": "https://www.supwell.com/shoes/mizuno-wave-rebellion-pro-2"
+   }
+  },
+  "mizuno-wave-rebellion-pro-3": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "40/36 mm, taller than version 2, which we call maximum."
+   },
+   "drop": {
+    "was": 3,
+    "now": 4,
+    "why": "Mizuno USA states 4 mm; Holabird agrees.",
+    "source": "https://usa.mizuno.com/running-unisex-wave-rebellion-pro-3-running-shoe"
+   },
+   "stack": {
+    "was": 39,
+    "now": 40,
+    "why": "Mizuno USA states 40/36 mm; Holabird agrees.",
+    "source": "https://usa.mizuno.com/running-unisex-wave-rebellion-pro-3-running-shoe"
+   },
+   "weight_mens": {
+    "was": 7.6,
+    "now": 7.9,
+    "why": "Mizuno USA states 7.9 oz in a size 9; Holabird says 7.8.",
+    "source": "https://usa.mizuno.com/running-unisex-wave-rebellion-pro-3-running-shoe"
+   },
+   "release_date": {
+    "was": "2025-02-01",
+    "now": "2025-01-01",
+    "why": "Running Shoes Guru reviewed it on 20 January 2025 (its pair was the Beta color, the same shoe) and StrideIndex says November 2024, so February was late.",
+    "source": "https://www.runningshoesguru.com/reviews/road/mizuno-wave-rebellion-pro-3-review/"
+   }
+  },
+  "mizuno-wave-rebellion-pro-3-low": {
+   "price": {
+    "was": 229,
+    "now": 230,
+    "why": "Mizuno USA's list price is $230.",
+    "source": "https://usa.mizuno.com/running-wave-rebellion-pro-3-lo-unisex"
+   },
+   "stack": {
+    "was": 45,
+    "now": 40,
+    "why": "StrideIndex lists 40/35.5 mm. The old 45 is the tallest point of the sole, which Supwell lists (45/40.5).",
+    "source": "https://strideindex.com/shoes/mizuno-wave-rebellion-pro-low/"
+   },
+   "weight_womens": {
+    "was": 6.5,
+    "now": null,
+    "why": "Unisex shoe; both pages state one weight.",
+    "source": "https://www.supwell.com/shoes/mizuno-wave-rebellion-pro-3-lo"
+   },
+   "release_date": {
+    "was": "2025-10-01",
+    "now": "2025-08-01",
+    "why": "Supwell says August 2025.",
+    "source": "https://www.supwell.com/shoes/mizuno-wave-rebellion-pro-3-lo"
+   }
+  },
+  "mizuno-wave-rider-28": {
+   "stack": {
+    "was": 39,
+    "now": 38,
+    "why": "Mizuno USA and Hibbett say 38/26 mm; Fleet Feet and Marathon Sports 38.5/26.5. 39 had no source.",
+    "source": "https://usa.mizuno.com/running-wave-rider-28-womens"
+   },
+   "weight_womens": {
+    "was": 8.2,
+    "now": 8.3,
+    "why": "Mizuno USA states 8.3 oz in a size 8, the same page basis as the 9.7 oz for men.",
+    "source": "https://runrepeat.com/mizuno-wave-rider-28"
+   }
+  },
+  "mizuno-wave-rider-30": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "42.5 mm heel. We call every shoe from 40 mm up maximum."
+   }
+  },
+  "mizuno-wave-sky-8": {
+   "weight_womens": {
+    "was": 8.2,
+    "now": 8.3,
+    "why": "Mizuno USA states 8.3 oz in a size 8.",
+    "source": "https://usa.mizuno.com/running-wave-sky-8-mens"
+   }
+  },
+  "mizuno-wave-sky-9": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "Mizuno names no support part and Holabird files it as neutral."
+   },
+   "drop": {
+    "was": 8,
+    "now": 6,
+    "why": "Holabird, WearTesters and Mizuno Europe say 6 mm.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-sky-9-mens-baritone-blue-citrus"
+   },
+   "stack": {
+    "was": 41,
+    "now": 44,
+    "why": "Holabird, WearTesters and RunRepeat (Mizuno's figure) say 44/38 mm. The old numbers were the Wave Sky 8's.",
+    "source": "https://www.holabirdsports.com/products/mizuno-wave-sky-9-mens-baritone-blue-citrus"
+   },
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10,
+    "why": "Holabird says 10.0 oz (size 9); Mizuno Europe 290 g.",
+    "source": "https://weartesters.com/mizuno-wave-sky-9-performance-review/"
+   },
+   "weight_womens": {
+    "was": 9.7,
+    "now": 8.4,
+    "why": "Holabird says 8.4 oz (size 8); an archived Mizuno USA page said the same.",
+    "source": "https://weartesters.com/mizuno-wave-sky-9-performance-review/"
+   },
+   "release_date": {
+    "was": "2025-08-01",
+    "now": "2025-07-28",
+    "why": "Mizuno USA's post of July 28, 2025 says it is available now; WearTesters says July 2025.",
+    "source": "https://usa.mizuno.com/blog/theinsider/2025/07/28/float-sky-introducing-wave-sky-9/"
+   }
+  },
+  "mizuno-wave-sky-prime": {
+   "release_date": {
+    "was": "2026-09-24",
+    "now": "2026-09-09",
+    "why": "Mizuno USA's post of September 9 describes it as on sale and Runner's Plus listed it on September 12, before the old date.",
+    "source": "https://usa.mizuno.com/blog/theinsider/2026/09/09/wave-sky-9-vs-sky-prime-cushioned-running-shoe-right/"
+   }
+  },
+  "mount-to-coast-h1": {
+   "weight_womens": {
+    "was": 7.9,
+    "now": 7.3,
+    "why": "Marathon Sports lists 7.3 oz and Runners Cove 7.2 oz for a women's 8.",
+    "source": "https://runnerscove.com/running-shoes/best-mount-to-coast-running-shoes/"
+   },
+   "release_date": {
+    "was": "2025-10-01",
+    "now": "2025-11-01",
+    "why": "No page stated October 1. The first dated review we found is from November 17, 2025.",
+    "source": "https://www.alastairrunning.com/mount-to-coast-h1-review/"
+   }
+  },
+  "mount-to-coast-p1": {
+   "weight_womens": {
+    "was": 8.4,
+    "now": 8.7,
+    "why": "No page stated 8.4. The page behind the men's 9.9 oz gives 8.7 for a women's 8.",
+    "source": "https://runnerscove.com/running-shoes/best-mount-to-coast-running-shoes/"
+   },
+   "release_date": {
+    "was": "2024-10-01",
+    "now": "2024-09-01",
+    "why": "Trail & Kale reviewed it on September 17, 2024, before our old October date.",
+    "source": "https://trailandkale.com/mount-to-coast-p1-review/"
+   }
+  },
+  "mount-to-coast-r1": {
+   "weight_womens": {
+    "was": 7.2,
+    "now": 6.9,
+    "why": "No page stated 7.2. The brand's figure is 6.9 oz for a women's 7, which Holabird also lists.",
+    "source": "https://runnerscove.com/running-shoes/best-mount-to-coast-running-shoes/"
+   }
+  },
+  "mount-to-coast-r1r": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "It is the R1 with a rubber outsole, no support part is named, and Doctors of Running calls the R1 neutral."
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": 7.4,
+    "why": "No page stated 7.7. Runners Cove gives the brand's 7.4 oz for a women's 7.",
+    "source": "https://runnerscove.com/running-shoe-compare/mount-to-coast-r1r-vs-mount-to-coast-r1/"
+   },
+   "release_date": {
+    "was": "2024-09-13",
+    "now": "2024-12-01",
+    "why": "No page stated September 13. The first dated review we found is from December 5, 2024.",
+    "source": "https://runoregonblog.com/2024/12/05/rubber-meets-the-road-mount-to-coasts-r1r-steps-up-quietly/"
+   }
+  },
+  "mount-to-coast-s1": {
+   "weight_mens": {
+    "was": 9,
+    "now": 9.4,
+    "why": "No page stated 9.0. Runners Cove gives the brand's 9.4 oz for a men's 9 and Trail & Kale weighed 9.3.",
+    "source": "https://runnerscove.com/running-shoe-compare/mount-to-coast-s1-vs-mount-to-coast-r1/"
+   },
+   "weight_womens": {
+    "was": 7.5,
+    "now": 7.7,
+    "why": "Runners Cove gives the brand's 7.7 oz for a women's 7; Believe in the Run weighed 7.5.",
+    "source": "https://runnerscove.com/running-shoe-compare/mount-to-coast-s1-vs-mount-to-coast-r1/"
+   }
+  },
+  "new-balance-ellipse": {
+   "stack": {
+    "was": 38,
+    "now": 37.8,
+    "why": "New Balance's exact figure",
+    "source": "https://www.t3.com/active/running/new-balance-ellipse-launch-0226"
+   },
+   "weight_mens": {
+    "was": 9.6,
+    "now": 9.2,
+    "why": "9.6 oz is a men's 9.5; Running Warehouse and RunRepeat both weighed a US 9 at 9.2 oz",
+    "source": "https://www.runningwarehouse.com/New_Balance_Ellipse_v1/descpage-NBEV1M5.html"
+   },
+   "weight_womens": {
+    "was": 7.6,
+    "now": 7.7,
+    "why": "New Balance's 218 g is 7.7 oz",
+    "source": "https://www.runningwarehouse.com/New_Balance_Ellipse_v1/descpage-NBEV1M5.html"
+   },
+   "release_date": {
+    "was": "2026-03-15",
+    "now": "2026-03-05",
+    "why": "New Balance's launch date",
+    "source": "https://www.t3.com/active/running/new-balance-ellipse-launch-0226"
+   }
+  },
+  "new-balance-fresh-foam-680-v8": {
+   "stack": {
+    "was": 35,
+    "now": 35.4,
+    "why": "RunRepeat's lab height; New Balance does not publish one. The v9 now uses the same lab so the two compare fairly",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-680-v8"
+   },
+   "weight_womens": {
+    "was": 7.8,
+    "now": 7.7,
+    "why": "brand figure is 218 g",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-680-v8"
+   }
+  },
+  "new-balance-fresh-foam-680-v9": {
+   "stack": {
+    "was": 30,
+    "now": 33.2,
+    "why": "RunRepeat's lab height, the only kind that also exists for the v8. New Balance's own figure is 30 and 22 mm",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-680-v9"
+   },
+   "weight_mens": {
+    "was": 9.1,
+    "now": 9.7,
+    "why": "New Balance lists 276 g; RunRepeat's lab weighed 258 g",
+    "source": "https://www.newbalance.com/pd/fresh-foam-680v9/M680V9_RU-FTW-802436.html"
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": 7.6,
+    "why": "New Balance lists 216 g",
+    "source": "https://www.newbalance.com/pd/fresh-foam-680v9/M680V9_RU-FTW-802436.html"
+   }
+  },
+  "new-balance-fresh-foam-arishi-v4": {
+   "drop": {
+    "was": 6,
+    "now": 8,
+    "why": "RunRepeat's lab measured 28.1 and 20.4 mm (7.7 mm drop); New Balance's own page says 6",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-arishi-v4"
+   },
+   "stack": {
+    "was": 28,
+    "now": 28.1,
+    "why": "RunRepeat's exact lab figure",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-arishi-v4"
+   },
+   "weight_mens": {
+    "was": 9.5,
+    "now": 8.7,
+    "why": "New Balance's page lists 268 g, but RunRepeat's lab weighed a US 9 at 8.5 oz and lists 8.7 as the brand figure",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-arishi-v4"
+   },
+   "weight_womens": {
+    "was": 6.8,
+    "now": 7.1,
+    "why": "same source as the men's figure",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-arishi-v4"
+   },
+   "release_date": {
+    "was": "2022-10-01",
+    "now": "2023-06-01",
+    "why": "nothing dates it to October 2022: Runnea first pictured it in June 2023 and the first color GOAT dates is July 2, 2023",
+    "source": "https://www.runnea.com/zapatillas-running/new-balance/fresh-foam-arishi-v4/1011967/"
+   }
+  },
+  "new-balance-fresh-foam-x-1080-v14": {
+   "weight_mens": {
+    "was": 10.4,
+    "now": 10.5,
+    "why": "Running Shoes Guru gives 298 g (10.5 oz) for a men's 9, and RunRepeat's brand figure is 10.5 oz",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-x-1080-v14"
+   }
+  },
+  "new-balance-fresh-foam-x-860-v14": {
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-05-01",
+    "why": "nothing dates it to April: Runnea listed it in May 2024, GOAT dates the first men's color May 13 and SportsShoes' first customer review is from May 30",
+    "source": "https://www.sportsshoes.com/product/new696252/new-balance-fresh-foam-x-860v14-women's-running-shoes"
+   }
+  },
+  "new-balance-fresh-foam-x-860-v15": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "a 40 mm heel is maximum cushion under the site's own rule"
+   }
+  },
+  "new-balance-fresh-foam-x-880-v14": {
+   "stack": {
+    "was": 36,
+    "now": 33,
+    "why": "Running Warehouse lists 33 and 25 mm and RunRepeat's lab measured the same; nobody gives 36",
+    "source": "https://www.runningwarehouse.com/reviews/New-Balance-Shoe-Reviews/new-balance-880-v14.html"
+   },
+   "weight_mens": {
+    "was": 8.8,
+    "now": 9.2,
+    "why": "Running Warehouse weighed a US 9 at 9.2 oz, on the same scale as the v13 at 10.2; New Balance's 9.5 oz is for a 9.5",
+    "source": "https://www.runningwarehouse.com/reviews/New-Balance-Shoe-Reviews/new-balance-880-v14.html"
+   }
+  },
+  "new-balance-fresh-foam-x-880-v15": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "a 40.5 mm heel is maximum cushion under the site's own rule"
+   },
+   "release_date": {
+    "was": "2025-01-01",
+    "now": "2025-02-01",
+    "why": "WearTesters gives February 2025; no page gives January",
+    "source": "https://weartesters.com/new-balance-880v15-performance-review/"
+   }
+  },
+  "new-balance-fresh-foam-x-balos": {
+   "price": {
+    "was": 160,
+    "now": 200,
+    "why": "every source gives $200",
+    "source": "https://www.runningwarehouse.com/reviews/New-Balance-Shoe-Reviews/new-balance-balos.html"
+   },
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "sold as neutral, with no support part"
+   },
+   "stack": {
+    "was": 42,
+    "now": 38.5,
+    "why": "brand figure is 38.5 and 32.5 mm",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-x-balos"
+   },
+   "weight_mens": {
+    "was": 10.5,
+    "now": 9.2,
+    "why": "brand figure; RunRepeat's lab weighed 8.7 oz",
+    "source": "https://weartesters.com/new-balance-balos-performance-review"
+   },
+   "weight_womens": {
+    "was": 9.5,
+    "now": 7.3,
+    "why": "brand figure",
+    "source": "https://weartesters.com/new-balance-balos-performance-review"
+   }
+  },
+  "new-balance-fresh-foam-x-kaiha-road-v2": {
+   "weight_womens": {
+    "was": 8.5,
+    "now": 8.4,
+    "why": "238 g is 8.4 oz",
+    "source": "https://www.newbalance.com/pd/kaiha-road-v2/MKAIRV2_RU-FTW-802434.html"
+   },
+   "release_date": {
+    "was": "2024-06-01",
+    "now": "2026-02-01",
+    "why": "New Balance shows it from February 2026, and Zappos numbered it beside the 680 v9 of the same month",
+    "source": "https://www.newbalance.com/pd/kaiha-road-v2/MKAIRV2_RU-FTW-802434.html"
+   }
+  },
+  "new-balance-fresh-foam-x-more-v5": {
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10.7,
+    "why": "both give 10.7 oz; 10.9 was RunRepeat's lab pair",
+    "source": "https://www.runningwarehouse.com/reviews/New-Balance-Shoe-Reviews/new-balance-fresh-foam-x-more-v5.html"
+   }
+  },
+  "new-balance-fresh-foam-x-more-v6": {
+   "stack": {
+    "was": 43,
+    "now": 44,
+    "why": "brand figure is 44 and 40 mm",
+    "source": "https://weartesters.com/new-balance-fresh-foam-x-more-v6-performance-review/"
+   },
+   "weight_mens": {
+    "was": 10.7,
+    "now": 10.8,
+    "why": "brand figure is 306 g",
+    "source": "https://weartesters.com/new-balance-fresh-foam-x-more-v6-performance-review/"
+   },
+   "release_date": {
+    "was": "2025-07-01",
+    "now": "2025-08-01",
+    "why": "release date from WearTesters, and a US store listed it the same day",
+    "source": "https://weartesters.com/new-balance-fresh-foam-x-more-v6-performance-review/"
+   }
+  },
+  "new-balance-fresh-foam-x-vongo-v6": {
+   "stack": {
+    "was": 37,
+    "now": 35.5,
+    "why": "RunRepeat and Running Warehouse give 35.5 and 29.5 mm (Fleet Feet says 38 and 32); nobody gives 37",
+    "source": "https://runrepeat.com/new-balance-fresh-foam-x-vongo-v-6"
+   },
+   "weight_mens": {
+    "was": 10.5,
+    "now": 10.7,
+    "why": "New Balance's 303 g is 10.7 oz",
+    "source": "https://www.runningshoesguru.com/reviews/road/new-balance-fresh-foam-x-vongo-v6-review/"
+   }
+  },
+  "new-balance-fuelcell-propel-v5": {
+   "price": {
+    "was": 110,
+    "now": 120,
+    "why": "$110 was the v4's price",
+    "source": "https://www.runningshoesguru.com/reviews/road/new-balance-fuelcell-propel-v5-review/"
+   },
+   "stack": {
+    "was": 34,
+    "now": 37,
+    "why": "both give 37 and 31 mm",
+    "source": "https://runrepeat.com/new-balance-fuelcell-propel-v5"
+   },
+   "weight_mens": {
+    "was": 9.3,
+    "now": 9.7,
+    "why": "both give 9.7 oz",
+    "source": "https://runrepeat.com/new-balance-fuelcell-propel-v5"
+   },
+   "weight_womens": {
+    "was": 8.3,
+    "now": 8.5,
+    "why": "RunRepeat's brand figure and Running Warehouse both give 8.5 oz",
+    "source": "https://runrepeat.com/new-balance-fuelcell-propel-v5"
+   }
+  },
+  "new-balance-fuelcell-rebel-v4": {
+   "weight_womens": {
+    "was": 6.3,
+    "now": 5.9,
+    "why": "Running Warehouse weighed a women's 8 at 5.9 oz; 6.3 is the v5's weight",
+    "source": "https://www.runningwarehouse.com/Reviews/New-Balance-Shoe-Reviews/new-balance-fuelcell-rebel-v4.html"
+   }
+  },
+  "new-balance-fuelcell-rebel-v5": {
+   "weight_mens": {
+    "was": 7.8,
+    "now": 7.9,
+    "why": "brand figure is 225 g, and Running Warehouse also weighed 7.9 oz",
+    "source": "https://runrepeat.com/new-balance-fuel-cell-rebel-v-5"
+   },
+   "release_date": {
+    "was": "2025-06-01",
+    "now": "2025-07-01",
+    "why": "WearTesters gives July 1, 2025, and a US store listed it on July 10",
+    "source": "https://weartesters.com/new-balance-fuelcell-rebel-v5-performance-review/"
+   }
+  },
+  "new-balance-sc-elite-6": {
+   "release_date": {
+    "was": "2026-07-27",
+    "now": "2026-08-06",
+    "why": "RunRepeat gives August 2026 and SportsShoes' first customer reviews are from August 6; one Boston store put it online on July 27",
+    "source": "https://runrepeat.com/new-balance-super-comp-elite-v-6"
+   }
+  },
+  "new-balance-sc-elite-v4": {
+   "weight_womens": {
+    "was": 6.9,
+    "now": 6.6,
+    "why": "New Balance's 188 g is 6.6 oz",
+    "source": "https://weartesters.com/new-balance-fuelcell-sc-elite-v4-performance-review/"
+   }
+  },
+  "new-balance-sc-elite-v5": {
+   "price": {
+    "was": 250,
+    "now": 265,
+    "why": "three pages give a $265 list price",
+    "source": "https://www.runnersplus.com/products/mens-new-balance-supercomp-elite-v5"
+   },
+   "release_date": {
+    "was": "2025-05-01",
+    "now": "2025-08-07",
+    "why": "New Balance's announcement says it goes on sale worldwide on August 7, 2025",
+    "source": "https://newbalance.newsmarket.com/latest-news/new-balance-announces-an-update-to-the-fuelcell-super-comp-elite-v5/s/07a9acb1-92ed-4385-850a-d7de9e6a4410"
+   }
+  },
+  "new-balance-sc-pacer-v2": {
+   "drop": {
+    "was": 6,
+    "now": 8,
+    "why": "both give 8 mm, and so does New Balance",
+    "source": "https://www.runningwarehouse.com/New_Balance_FuelCell_SuperComp_Pacer_v2/descpage-N2SCPM3.html"
+   },
+   "stack": {
+    "was": 34,
+    "now": 35,
+    "why": "both give 35 and 27 mm",
+    "source": "https://www.runningwarehouse.com/New_Balance_FuelCell_SuperComp_Pacer_v2/descpage-N2SCPM3.html"
+   },
+   "weight_mens": {
+    "was": 7,
+    "now": 7.4,
+    "why": "New Balance's 211 g is 7.4 oz",
+    "source": "https://www.runningwarehouse.com/New_Balance_FuelCell_SuperComp_Pacer_v2/descpage-N2SCPM3.html"
+   },
+   "weight_womens": {
+    "was": 6,
+    "now": 6.3,
+    "why": "New Balance's 180 g is 6.3 oz",
+    "source": "https://www.runningwarehouse.com/New_Balance_FuelCell_SuperComp_Pacer_v2/descpage-N2SCPM3.html"
+   }
+  },
+  "new-balance-sc-rebel-v1": {
+   "weight_mens": {
+    "was": 7.7,
+    "now": 7.5,
+    "why": "New Balance's 7.7 oz is for a men's 9.5; 7.5 is that figure at a US 9, the size used for the SC Elite v6",
+    "source": "https://newbalance.newsmarket.com/latest-news/new-balance-introduces-the-supercomp-elite-v6-and-supercomp-rebel--a-package-for-training-and-race-d/s/e6428fd7-e1be-4ceb-86b0-0053e841ba07"
+   },
+   "release_date": {
+    "was": "2026-08-20",
+    "now": "2026-08-06",
+    "why": "RunRepeat gives August 2026 and a US store listed it on August 4; August 6 is the day Believe in the Run gave",
+    "source": "https://runrepeat.com/new-balance-super-comp-rebel"
+   }
+  },
+  "new-balance-sc-trainer-v3": {
+   "price": {
+    "was": 180,
+    "now": 190,
+    "why": "launched at $180, but Heartbreak and Running Warehouse now show $190 as the list price",
+    "source": "https://heartbreak.run/products/new-balance-fuelcell-supercomp-trainer-v3-mens-shoes-2"
+   }
+  },
+  "nike-alphafly-3": {
+   "price": {
+    "was": 285,
+    "now": 295,
+    "why": "Launched at $285; Nike raised the list price to $295 in 2025 and stores sell it at that.",
+    "source": "https://www.runnersplus.com/products/mens-nike-alphafly-7"
+   },
+   "release_date": {
+    "was": "2024-01-01",
+    "now": "2024-01-04",
+    "why": "The row had the first of the month; the launch day was January 4.",
+    "source": "https://runrepeat.com/nike-alphafly-3"
+   }
+  },
+  "nike-alphafly-4": {
+   "stack": {
+    "was": 40,
+    "now": 39,
+    "why": "Nike states 39 mm in the heel and 31 mm in the forefoot.",
+    "source": "https://runrepeat.com/nike-alphafly-4"
+   },
+   "weight_womens": {
+    "was": 6,
+    "now": 5.9,
+    "why": "Nike's women's US 8 figure is 168 g.",
+    "source": "https://www.runnersplus.com/products/mens-nike-alphafly-11"
+   }
+  },
+  "nike-downshifter-13": {
+   "price": {
+    "was": 85,
+    "now": 75,
+    "why": "Nike's US list price is $75.",
+    "source": "https://runrepeat.com/nike-downshifter-13"
+   },
+   "cushion": {
+    "was": "minimal",
+    "now": "moderate",
+    "why": "32 mm heel. We keep minimal for shoes under 30 mm."
+   },
+   "stack": {
+    "was": 30,
+    "now": 32,
+    "why": "Nike's own figures are 32 mm heel and 22 mm forefoot, as RunRepeat lists them.",
+    "source": "https://runrepeat.com/nike-downshifter-13"
+   },
+   "weight_mens": {
+    "was": 9.4,
+    "now": 9.6,
+    "why": "Nike states 287 g in a men's US 10, which is 9.6 oz in a US 9.",
+    "source": "https://www.nike.com/t/downshifter-13-mens-road-running-shoes-4M0LNf/FD6454-106"
+   },
+   "weight_womens": {
+    "was": 8.1,
+    "now": 8.5,
+    "why": "Nike states 242 g in a women's US 8.",
+    "source": "https://www.nike.com/t/downshifter-13-mens-road-running-shoes-4M0LNf/FD6454-106"
+   },
+   "release_date": {
+    "was": "2024-06-01",
+    "now": "2024-01-08",
+    "why": "The first colors are dated January and February 2024.",
+    "source": "https://www.goat.com/en-it/sneakers/downshifter-13-anthracite-wolf-grey-fd6454-003"
+   }
+  },
+  "nike-downshifter-14": {
+   "cushion": {
+    "was": "minimal",
+    "now": "moderate",
+    "why": "34 mm heel. We keep minimal for shoes under 30 mm."
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2026-01-08",
+    "why": "The row had the first of the month.",
+    "source": "https://www.goat.com/en-au/sneakers/nike-downshifter-14-black-anthracite-ib1895-001"
+   }
+  },
+  "nike-flex-experience-run-12": {
+   "release_date": {
+    "was": "2023-12-01",
+    "now": "2023-12-17",
+    "why": "The row had the first of the month.",
+    "source": "https://www.goat.com/en-ca/sneakers/flex-experience-run-12-black-white-dv0740-004"
+   }
+  },
+  "nike-interact-run": {
+   "weight_mens": {
+    "was": 9.2,
+    "now": 8.7,
+    "why": "Nike's 9.2 oz is a men's US 10; that is 8.7 oz in a US 9. RunRepeat's scale agrees.",
+    "source": "https://www.nike.com/t/interact-run-mens-road-running-shoes-2pmmcR/FD2291-001"
+   }
+  },
+  "nike-journey-run": {
+   "stack": {
+    "was": 33,
+    "now": 34,
+    "why": "Nike's own figures are 34 mm heel and 24 mm forefoot, as RunRepeat lists them.",
+    "source": "https://runrepeat.com/nike-journey-run"
+   },
+   "release_date": {
+    "was": "2024-05-01",
+    "now": "2024-04-01",
+    "why": "The first two colors are dated April 1 and April 15, 2024.",
+    "source": "https://goat.com/en-ae/sneakers/journey-run-black-white-fn0228-001"
+   }
+  },
+  "nike-pegasus-41": {
+   "price": {
+    "was": 140,
+    "now": 145,
+    "why": "Launched at $140; Nike's list price rose to $145 in 2025.",
+    "source": "https://www.runnersplus.com/products/mens-nike-pegasus-42"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 8.9,
+    "why": "Nike states 251 g in a women's US 8.",
+    "source": "https://www.runnersplus.com/products/mens-nike-pegasus-42"
+   }
+  },
+  "nike-pegasus-plus": {
+   "stack": {
+    "was": 36,
+    "now": 34,
+    "why": "Nike's figures are 34 mm heel and 24 mm forefoot; Running Warehouse measured the same.",
+    "source": "https://runrepeat.com/nike-pegasus-plus"
+   },
+   "weight_mens": {
+    "was": 8.2,
+    "now": 8.5,
+    "why": "RunRepeat (8.6 oz) and RTINGS (8.5 oz) agree on a US 9, over 0.3 oz above Nike's 245 g US 10 figure.",
+    "source": "https://runrepeat.com/nike-pegasus-plus"
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": 7.2,
+    "why": "Nike states 205 g in a women's US 8; Running Warehouse weighed 7.3 oz.",
+    "source": "https://runrepeat.com/nike-pegasus-plus"
+   },
+   "release_date": {
+    "was": "2024-07-01",
+    "now": "2024-07-25",
+    "why": "Sneaker News lists July 25, 2024 at Nike.",
+    "source": "https://sneakernews.com/2024/04/27/nike-pegasus-plus-release-date/feed"
+   }
+  },
+  "nike-pegasus-plus-2": {
+   "stack": {
+    "was": 36,
+    "now": 38,
+    "why": "Nike's figures are 38 mm heel and 28 mm forefoot; Running Warehouse measured 39 and 29.",
+    "source": "https://runrepeat.com/nike-pegasus-plus-2"
+   }
+  },
+  "nike-pegasus-premium": {
+   "release_date": {
+    "was": "2025-01-01",
+    "now": "2025-01-30",
+    "why": "Nike's newsroom says it went on sale January 30, 2025.",
+    "source": "https://about.nike.com/en/newsroom/releases/nike-pegasus-premium-official-images"
+   }
+  },
+  "nike-quest-6": {
+   "price": {
+    "was": 80,
+    "now": 85,
+    "why": "RunRepeat lists $85, and Nike's US listings in search results show $85.",
+    "source": "https://runrepeat.com/nike-quest-6"
+   },
+   "cushion": {
+    "was": "minimal",
+    "now": "moderate",
+    "why": "35 mm heel. We keep minimal for shoes under 30 mm."
+   },
+   "drop": {
+    "was": 9,
+    "now": 12,
+    "why": "RunRepeat measured 12 mm; Nike states 10 mm. Kept with the measured heel and forefoot.",
+    "source": "https://runrepeat.com/nike-quest-6"
+   },
+   "stack": {
+    "was": 32,
+    "now": 35,
+    "why": "Nike publishes no heel height for any Quest, so all three rows use RunRepeat's measurement (35.2 mm).",
+    "source": "https://runrepeat.com/nike-quest-6"
+   },
+   "weight_mens": {
+    "was": 9.8,
+    "now": 9.9,
+    "why": "Nike states 295 g in a men's US 10, which is 9.9 oz in a US 9.",
+    "source": "https://runrepeat.com/nike-quest-6"
+   },
+   "weight_womens": {
+    "was": 8.5,
+    "now": 8.7,
+    "why": "Nike states 247 g in a women's US 8.",
+    "source": "https://runrepeat.com/nike-quest-6"
+   },
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2024-09-15",
+    "why": "The earliest color found is dated September 15, 2024. February 2024 had no source.",
+    "source": "https://www.goat.com/sneakers/quest-6-black-white-fd6033-001"
+   }
+  },
+  "nike-quest-7": {
+   "drop": {
+    "was": 10,
+    "now": 9,
+    "why": "Nike publishes no heel or forefoot height for any Quest, so all three rows use RunRepeat's measured heel, forefoot and drop.",
+    "source": "https://runrepeat.com/nike-quest-7"
+   },
+   "weight_mens": {
+    "was": 9.9,
+    "now": 9.4,
+    "why": "Nike states 280 g in a men's US 10, which is 9.4 oz in a US 9. RunRepeat weighed 8.7 oz.",
+    "source": "https://www.nike.com/t/quest-7-mens-road-running-shoes-UERlPGx7"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2026-07-01",
+    "why": "Cop First dates a women's color July 1, 2026 and Running Shoe DB says July 2026; RunRepeat reviewed it on October 21, 2026 as a new release. January had no source.",
+    "source": "https://copfirst.com/release/?id=IM9291-002"
+   }
+  },
+  "nike-revolution-7": {
+   "price": {
+    "was": 75,
+    "now": 70,
+    "why": "Both list Nike's US price as $70. No page seen gives $75.",
+    "source": "https://runrepeat.com/nike-revolution-7"
+   },
+   "cushion": {
+    "was": "minimal",
+    "now": "moderate",
+    "why": "31 mm heel. We keep minimal for shoes under 30 mm."
+   },
+   "stack": {
+    "was": 30,
+    "now": 31,
+    "why": "Nike's own figures are 31 mm heel and 21 mm forefoot, as RunRepeat lists them.",
+    "source": "https://runrepeat.com/nike-revolution-7"
+   },
+   "release_date": {
+    "was": "2024-01-01",
+    "now": "2023-09-25",
+    "why": "The first colors are dated September 25 and October 25, 2023.",
+    "source": "https://goat.com/en-ae/sneakers/revolution-7-black-white-fb2207-001"
+   }
+  },
+  "nike-revolution-8": {
+   "stack": {
+    "was": 32,
+    "now": 33,
+    "why": "Nike's own figures are 33 mm heel and 23 mm forefoot, as RunRepeat lists them.",
+    "source": "https://runrepeat.com/nike-revolution-8"
+   },
+   "weight_mens": {
+    "was": 9.3,
+    "now": 9.4,
+    "why": "Nike's 292 g US 10 works out at 9.8 oz, but RunRepeat (9.3 oz) and RTINGS (9.4 oz) agree on a US 9.",
+    "source": "https://runrepeat.com/nike-revolution-8"
+   },
+   "weight_womens": {
+    "was": 8.1,
+    "now": 8.3,
+    "why": "Nike states 236 g in a women's US 8.",
+    "source": "https://runrepeat.com/nike-revolution-8"
+   },
+   "release_date": {
+    "was": "2025-05-01",
+    "now": "2025-05-13",
+    "why": "The row had the first of the month.",
+    "source": "https://www.goat.com/en-gb/sneakers/revolution-8-deep-royal-blue-hj9198-401"
+   }
+  },
+  "nike-run-defy": {
+   "cushion": {
+    "was": "minimal",
+    "now": "moderate",
+    "why": "33 mm heel. We keep minimal for shoes under 30 mm."
+   },
+   "weight_mens": {
+    "was": 9.9,
+    "now": 9.4,
+    "why": "Nike states 281 g in a men's UK 9 (US 10), which is 9.4 oz in a US 9. RTINGS weighed 9.1 oz.",
+    "source": "https://www.nike.com/t/run-defy-womens-road-running-shoes-rdVJVc"
+   },
+   "release_date": {
+    "was": "2025-04-01",
+    "now": "2025-04-20",
+    "why": "The row had the first of the month.",
+    "source": "https://www.kicksonfire.com/nike-run-defy-wmns-black-wolf-grey"
+   }
+  },
+  "nike-run-swift-3": {
+   "weight_mens": {
+    "was": 10.8,
+    "now": 10.3,
+    "why": "Nike's 306 g is a men's US 10; that is 10.3 oz in a US 9.",
+    "source": "https://www.nike.com/t/run-swift-3-mens-road-running-shoes-extra-wide-SBE3UoK3/FZ9666-001"
+   },
+   "release_date": {
+    "was": "2023-02-01",
+    "now": "2023-10-01",
+    "why": "The earliest color found is dated October 1, 2023, and Running Shoe DB gives 2023. February 2023 had no source.",
+    "source": "https://www.goat.com/en-de/apparel/run-swift-3-midnight-navy-pure-platinum-dr2695-401"
+   }
+  },
+  "nike-streakfly-2": {
+   "weight_mens": {
+    "was": 4.9,
+    "now": 4.5,
+    "why": "RunRepeat and Running Warehouse both weighed a US 9 at 128 g; Nike's newsroom says 126 g. The old figure came from Nike's 145 g US 10 listing.",
+    "source": "https://runrepeat.com/nike-streakfly-2"
+   }
+  },
+  "nike-structure-26": {
+   "stack": {
+    "was": 37,
+    "now": 38,
+    "why": "Nike's figures are 38 mm heel and 28 mm forefoot.",
+    "source": "https://runrepeat.com/nike-structure-26"
+   },
+   "weight_mens": {
+    "was": 10.8,
+    "now": 10.4,
+    "why": "RunRepeat (296 g) and RTINGS (294 g) agree on a US 9, over 0.3 oz below Nike's 321 g US 10 figure.",
+    "source": "https://runrepeat.com/nike-structure-26"
+   },
+   "release_date": {
+    "was": "2025-09-01",
+    "now": "2025-07-24",
+    "why": "Nike's newsroom gives July 24, 2025 for North America.",
+    "source": "https://about.nike.com/en/newsroom/releases/nike-structure-26-official-images"
+   }
+  },
+  "nike-structure-plus": {
+   "stack": {
+    "was": 40,
+    "now": 42,
+    "why": "Nike states 42 mm in the heel and 32 mm in the forefoot.",
+    "source": "https://about.nike.com/en/newsroom/releases/nike-structure-plus-official-images"
+   },
+   "weight_womens": {
+    "was": 9.4,
+    "now": 8.7,
+    "why": "Nike states 248 g in a women's US 8; Running Warehouse weighed 249 g.",
+    "source": "https://www.runnersplus.com/products/mens-nike-structure-plus"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2026-01-08",
+    "why": "It reached running stores January 8, 2026 and nike.com February 5.",
+    "source": "https://about.nike.com/en/newsroom/releases/nike-structure-plus-official-images"
+   }
+  },
+  "nike-vaporfly-4": {
+   "weight_mens": {
+    "was": 6,
+    "now": 5.9,
+    "why": "Both weighed a US 9 at 5.9 oz, over 0.3 oz below Nike's 190 g US 10 figure.",
+    "source": "https://runrepeat.com/nike-vaporfly-4"
+   },
+   "weight_womens": {
+    "was": 5.1,
+    "now": 5.4,
+    "why": "Nike states 152 g in a women's US 8.",
+    "source": "https://runrepeat.com/nike-vaporfly-4"
+   },
+   "release_date": {
+    "was": "2025-02-01",
+    "now": "2025-03-01",
+    "why": "Nike's newsroom says March 2025.",
+    "source": "https://about.nike.com/en/newsroom/releases/vaporfly-4-streakfly-2-official-images"
+   }
+  },
+  "nike-vomero-18": {
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10.5,
+    "why": "Three scales weighed a US 9 at 10.5 oz, over 0.3 oz below Nike's 325 g US 10 figure.",
+    "source": "https://runrepeat.com/nike-vomero-18"
+   },
+   "release_date": {
+    "was": "2025-02-01",
+    "now": "2025-02-27",
+    "why": "Nike's newsroom gives February 27, 2025.",
+    "source": "https://about.nike.com/en/newsroom/releases/nike-vomero-18-official-images"
+   }
+  },
+  "nike-vomero-plus": {
+   "stack": {
+    "was": 46,
+    "now": 45,
+    "why": "Nike states a 45 mm heel.",
+    "source": "https://runrepeat.com/nike-vomero-plus"
+   },
+   "release_date": {
+    "was": "2025-07-01",
+    "now": "2025-08-07",
+    "why": "Nike's newsroom gives August 7, 2025.",
+    "source": "https://about.nike.com/en/newsroom/releases/nike-vomero-plus-vomero-premium-official-images"
+   }
+  },
+  "nike-vomero-premium": {
+   "weight_womens": {
+    "was": 10.3,
+    "now": 9.8,
+    "why": "Nike's women's figure is 278 g; Running Warehouse weighed 10.0 oz.",
+    "source": "https://www.runnersplus.com/products/mens-nike-vomero-premium"
+   },
+   "release_date": {
+    "was": "2025-05-01",
+    "now": "2025-10-02",
+    "why": "It reached stores October 2, 2025 and nike.com October 16.",
+    "source": "https://about.nike.com/en/newsroom/releases/nike-vomero-plus-vomero-premium-official-images"
+   }
+  },
+  "nike-winflo-11": {
+   "stack": {
+    "was": 36,
+    "now": 35,
+    "why": "Nike's own figures are 35 mm heel and 25 mm forefoot, as RunRepeat lists them.",
+    "source": "https://runrepeat.com/nike-winflo-11"
+   },
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10.5,
+    "why": "RunRepeat (10.4 oz) and RTINGS (10.5 oz) agree on a US 9, over 0.3 oz below Nike's 325 g US 10 figure.",
+    "source": "https://runrepeat.com/nike-winflo-11"
+   },
+   "release_date": {
+    "was": "2024-07-01",
+    "now": "2024-05-01",
+    "why": "Running Shoes Guru reviewed it on May 6, 2024 and RunRepeat on June 21, so July is too late.",
+    "source": "https://www.runningshoesguru.com/reviews/road/nike-winflo-11-review/"
+   }
+  },
+  "nike-winflo-12": {
+   "stack": {
+    "was": 41,
+    "now": 40,
+    "why": "Nike's own figures are 40 mm heel and 30 mm forefoot, as RunRepeat lists them. The old figure was RunRepeat's measurement.",
+    "source": "https://runrepeat.com/nike-winflo-12"
+   },
+   "weight_mens": {
+    "was": 10.8,
+    "now": 10.5,
+    "why": "Moved to the same basis as the Winflo 11: RunRepeat weighed 10.6 oz and RTINGS 10.5 oz.",
+    "source": "https://runrepeat.com/nike-winflo-12"
+   }
+  },
+  "nike-zoom-fly-6": {
+   "stack": {
+    "was": 42,
+    "now": 40,
+    "why": "Nike's figures are 40 mm heel and 32 mm forefoot; Running Warehouse lists the same.",
+    "source": "https://runrepeat.com/nike-zoom-fly-6"
+   }
+  },
+  "on-cloudboom-strike": {
+   "stack": {
+    "was": 40,
+    "now": 39.5,
+    "why": "On's press sheet gives 39.5 mm heel and 35.5 mm forefoot.",
+    "source": "https://press.on-running.com/cloudboom-strike"
+   },
+   "weight_mens": {
+    "was": 7.3,
+    "now": 7.5,
+    "why": "Running Warehouse gives 7.5 oz (men's US 9) and 6.1 oz (women's US 8). On's 210 g for a US 8.5 is 7.6 oz at US 9.",
+    "source": "https://www.runningwarehouse.com/On_Cloudboom_Strike/descpage-O1CBSM4.html"
+   },
+   "weight_womens": {
+    "was": 6.3,
+    "now": 6.1,
+    "why": "Running Warehouse gives 7.5 oz (men's US 9) and 6.1 oz (women's US 8). On's 210 g for a US 8.5 is 7.6 oz at US 9.",
+    "source": "https://www.runningwarehouse.com/On_Cloudboom_Strike/descpage-O1CBSM4.html"
+   },
+   "release_date": {
+    "was": "2024-07-01",
+    "now": "2024-07-11",
+    "why": "On's press sheet gives July 11, 2024.",
+    "source": "https://press.on-running.com/cloudboom-strike"
+   }
+  },
+  "on-cloudboom-strike-2": {
+   "weight_mens": {
+    "was": 7.1,
+    "now": 7,
+    "why": "Running Warehouse and Holabird both give 7.0 oz for a men's US 9.",
+    "source": "https://www.holabirdsports.com/products/on-cloudboom-strike-2-unisex-white-lime"
+   },
+   "weight_womens": {
+    "was": 6.1,
+    "now": null,
+    "source": "https://www.holabirdsports.com/products/on-cloudboom-strike-2-unisex-white-lime"
+   }
+  },
+  "on-cloudboom-strike-2-lightspray": {
+   "weight_mens": {
+    "was": 5.5,
+    "now": 5.7,
+    "why": "On states 158 g. Taken as its usual US 8.5 sample, that is 5.7 oz at US 9; RunRepeat's lab weighed 5.9.",
+    "source": "https://press.on-running.com/on-lightspray-cloudboom-strike-2"
+   },
+   "weight_womens": {
+    "was": 4.7,
+    "now": null,
+    "source": "https://press.on-running.com/on-lightspray-cloudboom-strike-2"
+   }
+  },
+  "on-cloudboom-strike-lightspray": {
+   "stack": {
+    "was": 40,
+    "now": 39.5,
+    "why": "It shares the Strike's midsole, which On's press sheet gives as 39.5 mm heel and 35.5 mm forefoot.",
+    "source": "https://press.on-running.com/cloudboom-strike"
+   },
+   "weight_mens": {
+    "was": 6,
+    "now": 6.2,
+    "why": "On states 170 g for a men's US 8.5, which is 6.2 oz at US 9.",
+    "source": "https://press.on-running.com/swiss-sportswear-brand-on-unveils-lightspray-a-new-high-performance-upper-technology-crafted-by-a-revolutionary-single-step-manufacturing-process-rvo865"
+   },
+   "weight_womens": {
+    "was": 5.5,
+    "now": 5.6,
+    "why": "On states 158 g for a women's US 7.",
+    "source": "https://press.on-running.com/swiss-sportswear-brand-on-unveils-lightspray-a-new-high-performance-upper-technology-crafted-by-a-revolutionary-single-step-manufacturing-process-rvo865"
+   },
+   "release_date": {
+    "was": "2024-10-01",
+    "now": "2024-10-30",
+    "why": "On's first US sale was October 30, 2024, in New York.",
+    "source": "https://press.on-running.com/on-drops-limited-edition-cloudboom-strike-ls-with-revolutionary-lightspray-technology"
+   }
+  },
+  "on-cloudboom-volt": {
+   "stack": {
+    "was": 38,
+    "now": 39.5,
+    "why": "On's press sheet and Fleet Feet (search preview) both give a 39.5 mm heel and a 4 mm drop.",
+    "source": "https://www.fleetfeet.com/products/mens-on-cloudboom-volt"
+   },
+   "weight_mens": {
+    "was": 7.4,
+    "now": 7.5,
+    "why": "Running Warehouse gives 7.5 oz (men's US 9) and 6.6 oz (women's US 8). On states 210 g and 182 g for smaller sizes; 5.9 fits neither.",
+    "source": "https://www.runningwarehouse.com/On_Cloudboom_Volt/descpage-ONCBNM1.html"
+   },
+   "weight_womens": {
+    "was": 5.9,
+    "now": 6.6,
+    "why": "Running Warehouse gives 7.5 oz (men's US 9) and 6.6 oz (women's US 8). On states 210 g and 182 g for smaller sizes; 5.9 fits neither.",
+    "source": "https://www.runningwarehouse.com/On_Cloudboom_Volt/descpage-ONCBNM1.html"
+   },
+   "release_date": {
+    "was": "2026-02-09",
+    "now": "2026-02-19",
+    "why": "On's press sheet gives February 19, 2026.",
+    "source": "https://press.on-running.com/cloudboom-volt"
+   }
+  },
+  "on-cloudeclipse": {
+   "weight_mens": {
+    "was": 9.9,
+    "now": 9.7,
+    "why": "RunRepeat (9.6 oz in its lab) and Running Warehouse (9.7) agree on a men's US 9; both list 8.5 oz for women.",
+    "source": "https://runrepeat.com/on-cloudeclipse"
+   },
+   "weight_womens": {
+    "was": 8.7,
+    "now": 8.5,
+    "why": "RunRepeat (9.6 oz in its lab) and Running Warehouse (9.7) agree on a men's US 9; both list 8.5 oz for women.",
+    "source": "https://runrepeat.com/on-cloudeclipse"
+   },
+   "release_date": {
+    "was": "2024-01-01",
+    "now": "2023-11-02",
+    "why": "On's press sheet gives November 2, 2023.",
+    "source": "https://press.on-running.com/cloudeclipse"
+   }
+  },
+  "on-cloudflow-5": {
+   "weight_mens": {
+    "was": 9.8,
+    "now": 9.6,
+    "why": "Running Warehouse and RunRepeat's lab both have 9.6 oz for a men's US 9. Women's is Running Warehouse's US 8; 7.8 is On's figure for a US 7.5.",
+    "source": "https://www.runningwarehouse.com/On_Cloudflow_5/descpage-ONCF5M1.html"
+   },
+   "weight_womens": {
+    "was": 7.8,
+    "now": 8.3,
+    "why": "Running Warehouse and RunRepeat's lab both have 9.6 oz for a men's US 9. Women's is Running Warehouse's US 8; 7.8 is On's figure for a US 7.5.",
+    "source": "https://www.runningwarehouse.com/On_Cloudflow_5/descpage-ONCF5M1.html"
+   }
+  },
+  "on-cloudmonster-2": {
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2024-02-22",
+    "why": "On's press sheet gives February 22, 2024.",
+    "source": "https://press.on-running.com/cloudmonster-2-r2uxbz"
+   }
+  },
+  "on-cloudmonster-3": {
+   "release_date": {
+    "was": "2026-03-01",
+    "now": "2026-03-05",
+    "why": "On's press release gives March 5, 2026.",
+    "source": "https://press.on-running.com/on-unveils-the-next-generation-of-the-cloudmonster-collection-with-the-cloudmonster-3-cloudmonster-3-hyper-and-lightspray-cloudmonster-3-hyper"
+   }
+  },
+  "on-cloudmonster-3-hyper": {
+   "stack": {
+    "was": 37,
+    "now": 39.5,
+    "why": "On's press release gives 39.5 mm heel and 33.5 mm forefoot.",
+    "source": "https://press.on-running.com/on-unveils-the-next-generation-of-the-cloudmonster-collection-with-the-cloudmonster-3-cloudmonster-3-hyper-and-lightspray-cloudmonster-3-hyper"
+   },
+   "weight_womens": {
+    "was": 7.6,
+    "now": 8.1,
+    "why": "Running Warehouse's women's US 8, on the same scale as the men's 9.3. 7.6 was On's US 7 figure.",
+    "source": "https://www.runningwarehouse.com/On_Cloudmonster_3_Hyper/descpage-O3CMHM8.html"
+   },
+   "release_date": {
+    "was": "2026-03-17",
+    "now": "2026-03-19",
+    "why": "On's press release gives March 19, 2026.",
+    "source": "https://press.on-running.com/on-unveils-the-next-generation-of-the-cloudmonster-collection-with-the-cloudmonster-3-cloudmonster-3-hyper-and-lightspray-cloudmonster-3-hyper"
+   }
+  },
+  "on-cloudmonster-3-hyper-lightspray": {
+   "price": {
+    "was": 250,
+    "now": 280,
+    "why": "On's US store and Runner's Plus both show $280. On's press release said $330.",
+    "source": "https://www.on.com/en-us/products/cloudmonster-3-hyper-ls-u-3ug1001/unisex"
+   },
+   "stack": {
+    "was": 35,
+    "now": 45,
+    "why": "On's press release gives 45 mm heel and 39 mm forefoot.",
+    "source": "https://press.on-running.com/on-unveils-the-next-generation-of-the-cloudmonster-collection-with-the-cloudmonster-3-cloudmonster-3-hyper-and-lightspray-cloudmonster-3-hyper"
+   },
+   "weight_mens": {
+    "was": 8,
+    "now": 7.4,
+    "why": "On states 205 g for a men's US 8.5, which is 7.4 oz at US 9; Holabird lists 7.3.",
+    "source": "https://press.on-running.com/on-unveils-the-next-generation-of-the-cloudmonster-collection-with-the-cloudmonster-3-cloudmonster-3-hyper-and-lightspray-cloudmonster-3-hyper"
+   },
+   "weight_womens": {
+    "was": 7,
+    "now": null,
+    "why": "The shoe comes in unisex sizes, and On's press release, On's store and Holabird give no women's weight; 7 had no source.",
+    "source": "https://press.on-running.com/on-unveils-the-next-generation-of-the-cloudmonster-collection-with-the-cloudmonster-3-cloudmonster-3-hyper-and-lightspray-cloudmonster-3-hyper"
+   },
+   "release_date": {
+    "was": "2026-03-01",
+    "now": "2026-03-05",
+    "why": "On's press release gives a March 5, 2026 release in North America.",
+    "source": "https://press.on-running.com/on-unveils-the-next-generation-of-the-cloudmonster-collection-with-the-cloudmonster-3-cloudmonster-3-hyper-and-lightspray-cloudmonster-3-hyper"
+   }
+  },
+  "on-cloudmonster-hyper": {
+   "stack": {
+    "was": 35,
+    "now": 37.5,
+    "why": "On's press sheet gives 37.5 mm heel and 31.5 mm forefoot.",
+    "source": "https://press.on-running.com/cloudmonster-hyper"
+   },
+   "weight_mens": {
+    "was": 8.8,
+    "now": 9,
+    "why": "RunRepeat (9.1 oz in its lab) and Running Warehouse (9.0) agree on a men's US 9.",
+    "source": "https://runrepeat.com/on-cloudmonster-hyper"
+   },
+   "release_date": {
+    "was": "2024-04-01",
+    "now": "2024-04-04",
+    "why": "On's press sheet gives April 4, 2024.",
+    "source": "https://press.on-running.com/cloudmonster-hyper"
+   }
+  },
+  "on-cloudrunner-2": {
+   "drop": {
+    "was": 9,
+    "now": 10,
+    "why": "WearTesters, Marathon Sports and RunRepeat all give 10 mm.",
+    "source": "https://www.fleetfeet.com/products/mens-on-cloudrunner-2"
+   },
+   "stack": {
+    "was": 32,
+    "now": 31,
+    "why": "Search previews of Fleet Feet and Believe in the Run both give 31 mm heel and 21 mm forefoot.",
+    "source": "https://www.fleetfeet.com/products/mens-on-cloudrunner-2"
+   },
+   "weight_mens": {
+    "was": 10.3,
+    "now": 9.7,
+    "why": "RunRepeat's lab and WearTesters both have 9.7 oz for the men's shoe; 10.3 had no source.",
+    "source": "https://weartesters.com/on-cloudrunner-2-performance-review"
+   },
+   "weight_womens": {
+    "was": 8.9,
+    "now": 8.1,
+    "why": "WearTesters and Marathon Sports both give 8.1 oz (230 g); 8.9 had no source.",
+    "source": "https://weartesters.com/on-cloudrunner-2-performance-review"
+   },
+   "release_date": {
+    "was": "2024-06-01",
+    "now": "2024-05-01",
+    "why": "WearTesters gives a May 2024 release.",
+    "source": "https://weartesters.com/on-cloudrunner-2-performance-review"
+   }
+  },
+  "on-cloudrunner-3": {
+   "weight_mens": {
+    "was": 10.6,
+    "now": 10.4,
+    "why": "Running Warehouse gives 10.4 oz for a men's US 9 and 9.0 for a women's US 8; RunRepeat lists 10.4 and weighed 10.5.",
+    "source": "https://www.runningwarehouse.com/On_Cloudrunner_3/descpage-ONCR3M1.html"
+   },
+   "weight_womens": {
+    "was": 9.1,
+    "now": 9,
+    "why": "Running Warehouse gives 10.4 oz for a men's US 9 and 9.0 for a women's US 8; RunRepeat lists 10.4 and weighed 10.5.",
+    "source": "https://www.runningwarehouse.com/On_Cloudrunner_3/descpage-ONCR3M1.html"
+   }
+  },
+  "on-cloudrunner-3-max": {
+   "release_date": {
+    "was": "2026-08-21",
+    "now": "2026-08-06",
+    "why": "SportsShoes gives August 6, 2026, the day Runner's Plus listed it.",
+    "source": "https://www.sportsshoes.com/advice/running-hub/kit-gear/first-look-on-cloudrunner-3-max"
+   }
+  },
+  "on-cloudspark": {
+   "stack": {
+    "was": 35,
+    "now": null,
+    "why": "No page that opens states a height. 35 mm had no source."
+   },
+   "weight_mens": {
+    "was": null,
+    "now": 10.2,
+    "why": "On lists 282 g for a men's US 8.5, 10.2 oz at US 9.",
+    "source": "https://www.on.com/en-us/products/cloudspark-w-3we1040"
+   },
+   "weight_womens": {
+    "was": 8,
+    "now": 8.3,
+    "why": "On lists 235 g for its women's sample. Trail & Kale has 8 oz for a women's US 7.5.",
+    "source": "https://www.on.com/en-us/products/cloudspark-w-3we1040"
+   },
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2024-07-01",
+    "why": "No page gives a date. The first review found is Trail & Kale's, July 12, 2024; February had no source.",
+    "source": "https://trailandkale.com/on-cloudspark-review/"
+   }
+  },
+  "on-cloudstratus-3": {
+   "stack": {
+    "was": 32,
+    "now": 37,
+    "why": "Full height. RunRepeat and Running Shoes Guru list 37 and 31 mm. RunRepeat puts part of the gap to On's 32 down to the insole.",
+    "source": "https://runrepeat.com/on-cloudstratus-3"
+   }
+  },
+  "on-cloudsurfer-2": {
+   "weight_mens": {
+    "was": 9.2,
+    "now": 9,
+    "why": "Running Warehouse and RunRepeat's lab both have 9.0 oz for a men's US 9 (Holabird 8.9). Women's is Running Warehouse's US 8; Holabird lists 7.7.",
+    "source": "https://www.runningwarehouse.com/On_Cloudsurfer_2/descpage-ONCS2M1.html"
+   },
+   "weight_womens": {
+    "was": 7.9,
+    "now": 7.8,
+    "why": "Running Warehouse and RunRepeat's lab both have 9.0 oz for a men's US 9 (Holabird 8.9). Women's is Running Warehouse's US 8; Holabird lists 7.7.",
+    "source": "https://www.runningwarehouse.com/On_Cloudsurfer_2/descpage-ONCS2M1.html"
+   }
+  },
+  "on-cloudsurfer-3": {
+   "weight_mens": {
+    "was": 10.1,
+    "now": 10.6,
+    "why": "Running Warehouse gives 10.6 oz (men's US 9) and 9.1 oz (women's US 8); Marathon Sports lists 10.6 and RunRepeat's lab weighed 10.7. The old figures were On's for smaller sizes.",
+    "source": "https://www.runningwarehouse.com/On_Cloudsurfer_3/descpage-OCS3OM1.html"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 9.1,
+    "why": "Running Warehouse gives 10.6 oz (men's US 9) and 9.1 oz (women's US 8); Marathon Sports lists 10.6 and RunRepeat's lab weighed 10.7. The old figures were On's for smaller sizes.",
+    "source": "https://www.runningwarehouse.com/On_Cloudsurfer_3/descpage-OCS3OM1.html"
+   }
+  },
+  "on-cloudsurfer-max": {
+   "stack": {
+    "was": 38,
+    "now": 37,
+    "why": "Full height. RunRepeat and Running Shoes Guru list 37 and 31 mm, and RunRepeat measured 37.3 and 29.4; On's sheet says 36 and 30.",
+    "source": "https://runrepeat.com/on-cloudsurfer-max"
+   }
+  },
+  "on-cloudsurfer-next": {
+   "stack": {
+    "was": 30,
+    "now": 37,
+    "why": "Full height. RunRepeat and Running Shoes Guru list 37 and 31 mm; On's sheet says 30 and 24. RunRepeat measured 33.8 and 29.3.",
+    "source": "https://runrepeat.com/on-cloudsurfer-next"
+   }
+  },
+  "on-cloudswift-4": {
+   "weight_mens": {
+    "was": 9.8,
+    "now": 10.2,
+    "why": "Holabird's 9.9 oz is for a US 8.5, which is 10.2 at US 9, and RunRepeat's lab weighed 10.3.",
+    "source": "https://www.holabirdsports.com/products/on-cloudswift-4-mens-black-eclipse"
+   },
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-03-12",
+    "why": "Holabird first listed it on March 12, 2025.",
+    "source": "https://www.holabirdsports.com/products/on-cloudswift-4-mens-black-eclipse"
+   }
+  },
+  "puma-deviate-nitro-4": {
+   "stack": {
+    "was": 39,
+    "now": 38,
+    "why": "The heel height the brand or the named store states. The old figure did not match it.",
+    "source": "https://mediahub.puma.com/articles/puma-unveils-new-levels-of-fast-with-deviate-nitro-4-deviate-nitro-elite-4"
+   },
+   "weight_womens": {
+    "was": 7.3,
+    "now": 7.2,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://mediahub.puma.com/articles/puma-unveils-new-levels-of-fast-with-deviate-nitro-4-deviate-nitro-elite-4"
+   }
+  },
+  "puma-deviate-nitro-elite-3": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "A 40 mm heel is maximum in this catalog."
+   },
+   "weight_mens": {
+    "was": 7,
+    "now": 6.8,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://about.puma.com/en/newsroom/product-and-brand-news/2024/03-06-2024-puma-drops-two-new-deviate-shoes-destined-deliver"
+   },
+   "weight_womens": {
+    "was": 6.2,
+    "now": 5.8,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://about.puma.com/en/newsroom/product-and-brand-news/2024/03-06-2024-puma-drops-two-new-deviate-shoes-destined-deliver"
+   }
+  },
+  "puma-deviate-nitro-elite-4": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "A 40 mm heel is maximum in this catalog."
+   },
+   "weight_womens": {
+    "was": 5,
+    "now": 4.9,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://mediahub.puma.com/articles/puma-unveils-new-levels-of-fast-with-deviate-nitro-4-deviate-nitro-elite-4"
+   },
+   "release_date": {
+    "was": "2026-02-01",
+    "now": "2026-02-26",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://mediahub.puma.com/articles/puma-unveils-new-levels-of-fast-with-deviate-nitro-4-deviate-nitro-elite-4"
+   }
+  },
+  "puma-deviate-pure-nitro": {
+   "weight_mens": {
+    "was": 7.6,
+    "now": 7.8,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://us.puma.com/us/en/pd/deviate-pure-nitro-mens-running-shoes/313904"
+   },
+   "weight_womens": {
+    "was": 6.5,
+    "now": 6.3,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://us.puma.com/us/en/pd/deviate-pure-nitro-mens-running-shoes/313904"
+   }
+  },
+  "puma-fast-fwd-nitro-elite-2": {
+   "stack": {
+    "was": 33,
+    "now": 31,
+    "why": "The heel height the brand or the named store states. The old figure did not match it.",
+    "source": "https://www.holabirdsports.com/products/puma-fast-fwd-nitro-elite-2-mens-white-heat-fire-black"
+   }
+  },
+  "puma-fast-r-nitro-elite-2": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "A 40 mm heel is maximum in this catalog."
+   },
+   "weight_womens": {
+    "was": 7.2,
+    "now": 7.4,
+    "why": "WearTesters gives 7.4 oz and SportsShoes 208.5 g for the women's shoe. The 191 g on RunRepeat is an outlier.",
+    "source": "https://us.puma.com/us/en/pd/tenis-de-running-hombre-fast-r-nitro-elite-2/310217"
+   },
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2024-02-22",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://about.puma.com/en/newsroom/news/make-your-fast-faster-ever-puma-fast-r-2-nitrotm-elite"
+   }
+  },
+  "puma-fast-r-nitro-elite-3": {
+   "weight_womens": {
+    "was": 5.5,
+    "now": 5.2,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://us.puma.com/us/en/pd/fast-r-nitro-elite-3-mens-road-running-shoes/312060"
+   },
+   "release_date": {
+    "was": "2025-04-01",
+    "now": "2025-04-25",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://about.puma.com/en/newsroom/product-and-brand-news/2025/17-04-2025-puma-reveals-fast-r-nitrotm-elite-3-super-shoe"
+   }
+  },
+  "puma-foreverrun-nitro-2": {
+   "weight_mens": {
+    "was": 10.1,
+    "now": 10.3,
+    "why": "WearTesters and Running Shoes Guru both give 10.3 oz (292 g), and RunRepeat's scale read 291 g.",
+    "source": "https://weartesters.com/puma-foreverrun-nitro-2-performance-review/"
+   },
+   "weight_womens": {
+    "was": 8.8,
+    "now": 8.9,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://weartesters.com/puma-foreverrun-nitro-2-performance-review/"
+   }
+  },
+  "puma-magmax-nitro": {
+   "stack": {
+    "was": 47,
+    "now": 46,
+    "why": "The heel height the brand or the named store states. The old figure did not match it.",
+    "source": "https://us.puma.com/us/en/pd/magmax-nitro-womens-road-running-shoes/310089"
+   },
+   "weight_mens": {
+    "was": 10.3,
+    "now": 10.2,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://us.puma.com/us/en/pd/magmax-nitro-womens-road-running-shoes/310089"
+   },
+   "weight_womens": {
+    "was": 8.8,
+    "now": 8.4,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://us.puma.com/us/en/pd/magmax-nitro-womens-road-running-shoes/310089"
+   },
+   "release_date": {
+    "was": "2024-08-01",
+    "now": "2024-08-12",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://about.puma.com/en/newsroom/product-and-brand-news/2024/09-08-2024-puma-brings-whole-new-meaning-max-cushion-all-new"
+   }
+  },
+  "puma-magnify-nitro-2": {
+   "drop": {
+    "was": 8,
+    "now": 10,
+    "why": "The heel to toe drop stated on the source page.",
+    "source": "https://runrepeat.com/puma-magnify-nitro-2"
+   },
+   "stack": {
+    "was": 38,
+    "now": 39,
+    "why": "The heel height the brand or the named store states. The old figure did not match it.",
+    "source": "https://runrepeat.com/puma-magnify-nitro-2"
+   },
+   "weight_mens": {
+    "was": 10.4,
+    "now": 10.1,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://runrepeat.com/puma-magnify-nitro-2"
+   },
+   "weight_womens": {
+    "was": 9,
+    "now": 7.9,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://runrepeat.com/puma-magnify-nitro-2"
+   },
+   "release_date": {
+    "was": "2023-05-01",
+    "now": "2023-07-01",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://weartesters.com/puma-magnify-nitro-2-performance-review"
+   }
+  },
+  "puma-magnify-nitro-3": {
+   "weight_womens": {
+    "was": 7.7,
+    "now": 7.6,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://us.puma.com/us/en/pd/magnify-nitro-3-mens-road-running-shoes/311046"
+   },
+   "release_date": {
+    "was": "2025-06-01",
+    "now": "2025-06-09",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://www.holabirdsports.com/products/puma-magnify-nitro-3-mens-puma-black-speed-blue"
+   }
+  },
+  "puma-velocity-nitro-3": {
+   "price": {
+    "was": 130,
+    "now": 135,
+    "why": "The brand's current US list price, or the launch price when the shoe is no longer on the brand's site.",
+    "source": "https://us.puma.com/us/en/pd/velocity-nitro-3-mens-running-shoes/377748"
+   },
+   "weight_mens": {
+    "was": 9.6,
+    "now": 9.3,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://about.puma.com/en/newsroom/news/puma-reveals-velocity-nitrotm-3-perfect-training-partner"
+   }
+  },
+  "puma-velocity-nitro-4": {
+   "weight_mens": {
+    "was": 8.6,
+    "now": 8,
+    "why": "Holabird, Running Shoes Guru and RunRepeat's scale all give about 8.0 oz for a men's 9, 0.6 oz under Puma's 245 g.",
+    "source": "https://www.holabirdsports.com/products/puma-velocity-nitro-4-mens-sea-glass-speed-blue"
+   },
+   "weight_womens": {
+    "was": 7.2,
+    "now": 6.9,
+    "why": "Holabird gives 6.9 oz for a women's 8, on the same basis as the new men's figure.",
+    "source": "https://www.holabirdsports.com/products/puma-velocity-nitro-4-mens-sea-glass-speed-blue"
+   },
+   "release_date": {
+    "was": "2025-08-01",
+    "now": "2025-07-17",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://about.puma.com/en/newsroom/product-and-brand-news/2025/08-07-2025-puma-unveils-velocity-nitrotm-4-encouraging-you"
+   }
+  },
+  "puma-velocity-nitro-5": {
+   "weight_mens": {
+    "was": 8.6,
+    "now": 8.1,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.holabirdsports.com/products/puma-velocity-nitro-5-mens-black-white"
+   },
+   "weight_womens": {
+    "was": 7.4,
+    "now": 6.7,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.holabirdsports.com/products/puma-velocity-nitro-5-mens-black-white"
+   },
+   "release_date": {
+    "was": "2026-07-03",
+    "now": "2026-07-01",
+    "why": "RunRepeat gives July 2026. July 3 was only the day a store listed it.",
+    "source": "https://runrepeat.com/puma-velocity-nitro-5"
+   }
+  },
+  "reebok-floatride-energy-6": {
+   "weight_mens": {
+    "was": 8.6,
+    "now": null,
+    "why": "no page gives 8.6 oz, and GearLab found this version slightly heavier than the Energy 5, which weighs 9.4 oz"
+   },
+   "weight_womens": {
+    "was": 7.9,
+    "now": null,
+    "why": "no page gives 7.9 oz; the only figure found is GearLab's 7.52 oz for a women's 6.5"
+   },
+   "release_date": {
+    "was": "2024-08-01",
+    "now": "2025-02-01",
+    "why": "August 2024 had no source. GearLab's review from February 2025 is the earliest dated page.",
+    "source": "https://www.outdoorgearlab.com/reviews/shoes-and-boots/running-shoes-womens/reebok-floatride-energy-6-womens"
+   }
+  },
+  "reebok-floatzig-1": {
+   "drop": {
+    "was": 8,
+    "now": 6,
+    "why": "both give 6 mm",
+    "source": "https://runrepeat.com/reebok-floatzig-1"
+   },
+   "stack": {
+    "was": 33,
+    "now": 31,
+    "why": "brand figure is 31 and 25 mm",
+    "source": "https://runrepeat.com/reebok-floatzig-1"
+   },
+   "weight_mens": {
+    "was": 8.9,
+    "now": 9.8,
+    "why": "Reebok's own figure is 9.8 oz, and RunRepeat's lab weighed 10.1",
+    "source": "https://runrepeat.com/reebok-floatzig-1"
+   },
+   "weight_womens": {
+    "was": 7.9,
+    "now": 8.3,
+    "why": "brand figure is 235 g",
+    "source": "https://runrepeat.com/reebok-floatzig-1"
+   }
+  },
+  "reebok-floatzig-symmetros": {
+   "weight_womens": {
+    "was": 9.2,
+    "now": null,
+    "why": "a unisex shoe with one stated weight, 307 g; no page gives 9.2 oz for women",
+    "source": "https://shop.reebok.com/p/100206637/floatzig-symmetros-shoes"
+   },
+   "release_date": {
+    "was": "2024-04-04",
+    "now": "2024-04-01",
+    "why": "went on sale the same day as the FloatZig 1, April 1 (search preview; the page is gone now)",
+    "source": "https://www.runnea.com/zapatillas-running/reebok/floatzig-symmetros/1023964/"
+   }
+  },
+  "reebok-floatzig-x1": {
+   "weight_womens": {
+    "was": 7.7,
+    "now": null,
+    "why": "sold as a unisex shoe with one stated weight, 9.1 oz; no page read gives the 7.7 oz the catalog had for women",
+    "source": "https://www.doctorsofrunning.com/reebok-floatzig-x1-review-2024"
+   }
+  },
+  "salomon-aero-blaze-3": {
+   "weight_mens": {
+    "was": 7.9,
+    "now": 8.1,
+    "why": "StrideIndex and Runnea say 230 g, and RTINGS weighed the same (8.12 oz). Supwell says 7.9.",
+    "source": "https://strideindex.com/shoes/salomon-aero-blaze-3/"
+   }
+  },
+  "salomon-aero-blaze-4": {
+   "stack": {
+    "was": 35,
+    "now": 36,
+    "why": "StrideIndex says 36/28 mm, and RTINGS measured 1 mm more heel than on the Aero Blaze 3. The old 35 was copied from version 3.",
+    "source": "https://strideindex.com/shoes/salomon-aero-blaze-4/"
+   },
+   "weight_mens": {
+    "was": 8.1,
+    "now": 8.5,
+    "why": "StrideIndex and Runnea say 240 g, and RTINGS weighed 239 g. Holabird alone says 8.1.",
+    "source": "https://strideindex.com/shoes/salomon-aero-blaze-4/"
+   },
+   "weight_womens": {
+    "was": 6.9,
+    "now": 7.2,
+    "why": "StrideIndex says 204 g. Holabird's 6.9 oz is for a women's 7.",
+    "source": "https://strideindex.com/shoes/salomon-aero-blaze-4/"
+   }
+  },
+  "salomon-aero-glide-2": {
+   "drop": {
+    "was": 11,
+    "now": 10,
+    "why": "Salomon and Runnea say 10 mm.",
+    "source": "https://www.salomon.com/en-us/shop/product/aero-glide-2-li5600.html"
+   },
+   "stack": {
+    "was": 36,
+    "now": 37.4,
+    "why": "Salomon's own page says 37.4/27.4 mm, as do Doctors of Running and Runnea. The 41/31 mm on RunRepeat and Running Shoes Guru is not Salomon's figure.",
+    "source": "https://www.salomon.com/en-us/shop/product/aero-glide-2-li5600.html"
+   }
+  },
+  "salomon-aero-glide-3": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "No support part is named; both call it a neutral daily trainer."
+   },
+   "drop": {
+    "was": 9,
+    "now": 8,
+    "why": "Both say 8 mm.",
+    "source": "https://weartesters.com/salomon-aero-glide-3-performance-review/"
+   },
+   "stack": {
+    "was": 39,
+    "now": 40,
+    "why": "WearTesters and RunRepeat (Salomon's figure) say 40/32 mm.",
+    "source": "https://weartesters.com/salomon-aero-glide-3-performance-review/"
+   },
+   "weight_mens": {
+    "was": 9.7,
+    "now": 8.6,
+    "why": "Both say 8.6 oz (245 g).",
+    "source": "https://weartesters.com/salomon-aero-glide-3-performance-review/"
+   },
+   "weight_womens": {
+    "was": 8.7,
+    "now": 7.2,
+    "why": "Both say 7.2 oz (205 g).",
+    "source": "https://weartesters.com/salomon-aero-glide-3-performance-review/"
+   }
+  },
+  "salomon-aero-glide-4": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "Holabird files it as neutral; no support part is named."
+   },
+   "drop": {
+    "was": 9,
+    "now": 8,
+    "why": "RunRepeat (Salomon's figure) and Holabird say 8 mm.",
+    "source": "https://runrepeat.com/salomon-aero-glide-4"
+   },
+   "stack": {
+    "was": 39,
+    "now": 41,
+    "why": "RunRepeat gives Salomon's figure as 41/33 mm. The old 39/9 was the previous version's estimate.",
+    "source": "https://runrepeat.com/salomon-aero-glide-4"
+   },
+   "weight_mens": {
+    "was": 9.6,
+    "now": 8.8,
+    "why": "Salomon's figure is 250 g on all three pages, the same basis as the 8.6 oz of the Aero Glide 3. RunRepeat's own scale read 9.0.",
+    "source": "https://runrepeat.com/salomon-aero-glide-4"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 8,
+    "why": "Holabird says 8.0 oz.",
+    "source": "https://runrepeat.com/salomon-aero-glide-4"
+   }
+  },
+  "salomon-s-lab-phantasm-2": {
+   "price": {
+    "was": 250,
+    "now": 275,
+    "why": "WearTesters and RunRepeat both list $275.",
+    "source": "https://weartesters.com/salomon-s-lab-phantasm-2-performance-review/"
+   },
+   "drop": {
+    "was": 8,
+    "now": 9,
+    "why": "RunRepeat (Salomon's figure) and WearTesters say 9 mm.",
+    "source": "https://runrepeat.com/salomon-s-lab-phantasm-2"
+   },
+   "weight_mens": {
+    "was": 7.3,
+    "now": 7.4,
+    "why": "RunRepeat (Salomon's figure) and WearTesters say 7.4 oz.",
+    "source": "https://runrepeat.com/salomon-s-lab-phantasm-2"
+   },
+   "weight_womens": {
+    "was": 6.3,
+    "now": 6.2,
+    "why": "RunRepeat (Salomon's figure, 177 g) and WearTesters say 6.2 oz.",
+    "source": "https://runrepeat.com/salomon-s-lab-phantasm-2"
+   },
+   "release_date": {
+    "was": "2023-09-01",
+    "now": "2023-10-01",
+    "why": "WearTesters states October 1, 2023. The old date was the day its early review came out.",
+    "source": "https://weartesters.com/salomon-s-lab-phantasm-2-performance-review/"
+   }
+  },
+  "salomon-s-lab-phantasm-3": {
+   "weight_mens": {
+    "was": 6.3,
+    "now": 7,
+    "why": "Marathons.com says 199 g (7.0 oz) and Holabird 7.0 oz.",
+    "source": "https://www.marathons.com/en/equipement/salomon-s-lab-phantasm-3-the-aerodynamic-shoe-built-to-break-records_zxd1"
+   },
+   "weight_womens": {
+    "was": 5.4,
+    "now": null,
+    "why": "Kept in step with the corrected men's weight; see todo.",
+    "source": "https://www.marathons.com/en/equipement/salomon-s-lab-phantasm-3-the-aerodynamic-shoe-built-to-break-records_zxd1"
+   },
+   "release_date": {
+    "was": "2026-02-01",
+    "now": "2026-01-15",
+    "why": "Marathons.com says available January 15, 2026.",
+    "source": "https://www.marathons.com/en/equipement/salomon-s-lab-phantasm-3-the-aerodynamic-shoe-built-to-break-records_zxd1"
+   }
+  },
+  "salomon-s-lab-phantasm-3-sc": {
+   "weight_mens": {
+    "was": 6,
+    "now": 6.1,
+    "why": "Holabird says 6.1 oz (men's 9); Believe in the Run says 6 oz.",
+    "source": "https://www.holabirdsports.com/products/salomon-s-lab-phantasm-3-sc-unisex-white-fiery-red"
+   },
+   "weight_womens": {
+    "was": 5.4,
+    "now": null,
+    "source": "https://www.holabirdsports.com/products/salomon-s-lab-phantasm-3-sc-unisex-white-fiery-red"
+   }
+  },
+  "salomon-s-lab-spectur": {
+   "stack": {
+    "was": 38,
+    "now": 38.5,
+    "why": "RunRepeat gives the official figure as 38.5 mm.",
+    "source": "https://runrepeat.com/salomon-s-lab-spectur"
+   },
+   "weight_womens": {
+    "was": 7.7,
+    "now": null,
+    "source": "https://runrepeat.com/salomon-s-lab-spectur"
+   }
+  },
+  "salomon-spectur-2": {
+   "weight_mens": {
+    "was": 9.1,
+    "now": 8.8,
+    "why": "StrideIndex and Runnea give Salomon's 250 g. 9.1 was RunRepeat's own scale.",
+    "source": "https://strideindex.com/shoes/salomon-spectur-2/"
+   },
+   "weight_womens": {
+    "was": 8,
+    "now": 7.5,
+    "why": "StrideIndex says 214 g. The old 8.0 had no source.",
+    "source": "https://strideindex.com/shoes/salomon-spectur-2/"
+   },
+   "release_date": {
+    "was": "2024-11-01",
+    "now": "2024-07-01",
+    "why": "StrideIndex says July 2024 and Runnea 2024. The old November had no source.",
+    "source": "https://strideindex.com/shoes/salomon-spectur-2/"
+   }
+  },
+  "saucony-echelon-11": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "40 mm heel. We call every shoe from 40 mm up maximum."
+   },
+   "release_date": {
+    "was": "2026-09-22",
+    "now": "2026-08-01",
+    "why": "Runner's Plus listed both the men's and women's shoe on August 1, 2026. The old date was only the day Holabird listed it.",
+    "source": "https://www.runnersplus.com/products/mens-saucony-echelon-11"
+   }
+  },
+  "saucony-endorphin-azura": {
+   "weight_womens": {
+    "was": 7.4,
+    "now": 7.5,
+    "why": "Saucony gives 212 g and Holabird 7.5 oz.",
+    "source": "https://www.holabirdsports.com/products/saucony-endorphin-azura-mens-silver-black"
+   }
+  },
+  "saucony-endorphin-elite-2": {
+   "stack": {
+    "was": 40,
+    "now": 39.5,
+    "why": "Saucony states 39.5/31.5 mm; the 40 was rounded.",
+    "source": "https://www.saucony.com/en/endorphin-elite-2/59824U.html"
+   },
+   "weight_mens": {
+    "was": 7.2,
+    "now": 7,
+    "why": "Saucony states 7.0 oz (199 g); RunRepeat's lab weighed 6.9 oz.",
+    "source": "https://www.saucony.com/en/endorphin-elite-2/59824U.html"
+   },
+   "weight_womens": {
+    "was": 6.2,
+    "now": 6.4,
+    "why": "Saucony states 6.4 oz (183 g).",
+    "source": "https://www.saucony.com/en/endorphin-elite-2/59824U.html"
+   },
+   "release_date": {
+    "was": "2025-02-01",
+    "now": "2025-03-01",
+    "why": "Saucony's press release: global launch March 1, 2025.",
+    "source": "https://ycharts.com/news/story/PRN-DE26085-20250225"
+   }
+  },
+  "saucony-endorphin-elite-3": {
+   "stack": {
+    "was": 40,
+    "now": 39.5,
+    "why": "Saucony states 39.5/31.5 mm; the 40 was rounded.",
+    "source": "https://www.saucony.com/en/blog-newsroom-elite-3-press-release/"
+   },
+   "weight_mens": {
+    "was": 7,
+    "now": 7.2,
+    "why": "Saucony states 7.2 oz; RunRepeat repeats it and weighed 7.4 oz.",
+    "source": "https://www.saucony.com/en/blog-newsroom-elite-3-press-release/"
+   }
+  },
+  "saucony-endorphin-pro-4": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "39.5 mm heel. We call every racing shoe from 39 mm up maximum."
+   },
+   "stack": {
+    "was": 38,
+    "now": 39.5,
+    "why": "Saucony states 39.5/31.5 mm. RunRepeat's lab got 38.1 mm, which is likely where the 38 came from.",
+    "source": "https://www.saucony.com/CA/en_CA/endorphin-pro-4/58850M.html"
+   },
+   "weight_womens": {
+    "was": 6.6,
+    "now": 6.5,
+    "why": "Saucony states 185 g, which is 6.5 oz.",
+    "source": "https://www.saucony.com/CA/en_CA/endorphin-pro-4/58850M.html"
+   },
+   "release_date": {
+    "was": "2024-02-01",
+    "now": "2024-02-29",
+    "why": "Saucony's press release: available February 29, 2024.",
+    "source": "https://seekingalpha.com/pr/19639917-saucony-unveils-updated-endorphin-speed-4"
+   }
+  },
+  "saucony-endorphin-pro-5": {
+   "stack": {
+    "was": 39,
+    "now": 39.5,
+    "why": "Saucony and Holabird state 39.5/31.5 mm.",
+    "source": "https://www.holabirdsports.com/products/saucony-endorphin-pro-5-mens-citron-black"
+   },
+   "weight_womens": {
+    "was": 6.4,
+    "now": 6.3,
+    "why": "Saucony states 178 g; Holabird and RunRepeat give 6.3 oz.",
+    "source": "https://www.holabirdsports.com/products/saucony-endorphin-pro-5-mens-citron-black"
+   }
+  },
+  "saucony-endorphin-speed-4": {
+   "release_date": {
+    "was": "2024-01-01",
+    "now": "2024-02-29",
+    "why": "Saucony's press release: available February 29, 2024.",
+    "source": "https://seekingalpha.com/pr/19639917-saucony-unveils-updated-endorphin-speed-4"
+   }
+  },
+  "saucony-endorphin-speed-5": {
+   "release_date": {
+    "was": "2025-07-01",
+    "now": "2025-06-16",
+    "why": "GOAT dates it June 16, 2025, and Runner's Plus listed it June 17.",
+    "source": "https://www.runnersplus.com/products/mens-saucony-endorphin-speed-5"
+   }
+  },
+  "saucony-endorphin-trainer": {
+   "price": {
+    "was": 180,
+    "now": 200,
+    "why": "Launched at $180; Saucony's US page and Fleet Feet now give $200 as the regular price.",
+    "source": "https://www.saucony.com/en/endorphin-trainer/59962W.html"
+   },
+   "stack": {
+    "was": 40,
+    "now": 41,
+    "why": "Saucony and Marathon Sports state 41/33 mm.",
+    "source": "https://www.marathonsports.com/products/saucony-mens-endorphin-trainer"
+   },
+   "weight_mens": {
+    "was": 10.7,
+    "now": 9.9,
+    "why": "Saucony states 280 g (9.9 oz). RunRepeat's lab got 10.1 oz; nobody supports 10.7.",
+    "source": "https://www.saucony.com/AD/en_AD/endorphin-trainer/59961M.html"
+   },
+   "weight_womens": {
+    "was": 9.3,
+    "now": 8.9,
+    "why": "Saucony states 8.9 oz.",
+    "source": "https://www.saucony.com/AD/en_AD/endorphin-trainer/59961M.html"
+   }
+  },
+  "saucony-guide-18": {
+   "price": {
+    "was": 140,
+    "now": 150,
+    "why": "Launched at $140; US stores now list $150 as the regular price.",
+    "source": "https://www.rei.com/product/C08594/saucony-guide-18-road-running-shoes-mens"
+   },
+   "weight_mens": {
+    "was": 9.5,
+    "now": 9.6,
+    "why": "Saucony states 272 g, which is 9.6 oz.",
+    "source": "https://runrepeat.com/saucony-guide-18"
+   },
+   "weight_womens": {
+    "was": 8.5,
+    "now": 8.6,
+    "why": "Saucony states 245 g, which is 8.6 oz.",
+    "source": "https://runrepeat.com/saucony-guide-18"
+   },
+   "release_date": {
+    "was": "2025-01-01",
+    "now": "2025-02-01",
+    "why": "WearTesters and Fleet Feet both give February 1, 2025.",
+    "source": "https://weartesters.com/saucony-guide-18-performance-review"
+   }
+  },
+  "saucony-guide-19": {
+   "stack": {
+    "was": 35,
+    "now": 39,
+    "why": "Saucony's buyer's guide and Holabird both give 39/33 mm. RunRepeat repeats an older 35/29 claim, but its lab measured 37.4/31.4.",
+    "source": "https://www.holabirdsports.com/products/saucony-guide-19-mens-fossil-navy"
+   }
+  },
+  "saucony-hurricane-25": {
+   "release_date": {
+    "was": "2025-11-01",
+    "now": "2025-07-01",
+    "why": "GOAT dates it July 1, 2025, and Runner's Plus listed it July 3.",
+    "source": "https://www.runnersplus.com/products/mens-saucony-hurricane-25"
+   }
+  },
+  "saucony-kinvara-15": {
+   "cushion": {
+    "was": "minimal",
+    "now": "moderate",
+    "why": "30 mm heel. We keep minimal for shoes under 30 mm."
+   },
+   "weight_mens": {
+    "was": 6.7,
+    "now": 7,
+    "why": "Saucony states 7.0 oz (200 g). The 6.7 came from RunRepeat's table; its lab got 6.8. The Kinvara 14 and 16 now use Saucony's figures too.",
+    "source": "https://www.saucony.com/EE/en_EE/kinvara-15/59520M.html"
+   },
+   "weight_womens": {
+    "was": 6,
+    "now": 6.2,
+    "why": "Saucony states 6.2 oz (177 g).",
+    "source": "https://www.saucony.com/EE/en_EE/kinvara-15/59520M.html"
+   }
+  },
+  "saucony-kinvara-16": {
+   "weight_mens": {
+    "was": 7,
+    "now": 7.3,
+    "why": "Saucony states 7.3 oz (206 g); Holabird and RunRepeat's lab agree.",
+    "source": "https://www.holabirdsports.com/products/saucony-kinvara-16-mens-black-white"
+   },
+   "release_date": {
+    "was": "2026-01-01",
+    "now": "2025-07-01",
+    "why": "GOAT and KicksOnFire both give July 1, 2025, and a September 2025 review had it on sale.",
+    "source": "https://www.kicksonfire.com/saucony-kinvara-16-black-white"
+   }
+  },
+  "saucony-omni-22": {
+   "price": {
+    "was": 140,
+    "now": 150,
+    "why": "Launched at $140; US stores now list $150 as the regular price.",
+    "source": "https://www.6pm.com/p/mens-saucony-omni-22/product/9921060"
+   },
+   "release_date": {
+    "was": "2024-03-01",
+    "now": "2024-01-01",
+    "why": "KicksOnFire and Supwell both give January 2024.",
+    "source": "https://www.kicksonfire.com/saucony-omni-22-black-white"
+   }
+  },
+  "saucony-omni-st-23": {
+   "stack": {
+    "was": 40,
+    "now": 38,
+    "why": "Holabird lists 38 and 30 mm, as do Fleet Feet and Running Shoe DB. Running Warehouse and Doctors of Running list 40 and 32 mm.",
+    "source": "https://www.holabirdsports.com/products/saucony-omni-23-st-mens-black-silver"
+   },
+   "weight_mens": {
+    "was": 10.1,
+    "now": 9.7,
+    "why": "Holabird and Fleet Feet list 9.7 oz beside a women's 8.9, and Running Shoe DB gives 277 g. The 10.1 oz is Running Warehouse's figure.",
+    "source": "https://www.holabirdsports.com/products/saucony-omni-23-st-mens-black-silver"
+   }
+  },
+  "saucony-ride-17": {
+   "release_date": {
+    "was": "2024-01-01",
+    "now": "2023-11-30",
+    "why": "GOAT and KicksOnFire both give November 30, 2023, and Coach says November 2023.",
+    "source": "https://www.kicksonfire.com/saucony-ride-17-triple-black"
+   }
+  },
+  "saucony-ride-18": {
+   "price": {
+    "was": 140,
+    "now": 145,
+    "why": "Launched at $140; the US list price is now $145.",
+    "source": "https://www.techradar.com/health-fitness/saucony-ride-18-review"
+   },
+   "weight_mens": {
+    "was": 9.4,
+    "now": 9.1,
+    "why": "Saucony states 9.1 oz (259 g); RunRepeat's lab got 9.0 oz.",
+    "source": "https://www.saucony.com/UK/en_GB/ride-18-wide/59944M.html"
+   },
+   "weight_womens": {
+    "was": 8.1,
+    "now": 8,
+    "why": "Saucony states 228 g, which is 8.0 oz.",
+    "source": "https://www.saucony.com/UK/en_GB/ride-18-wide/59944M.html"
+   }
+  },
+  "saucony-tempus-2": {
+   "stack": {
+    "was": 37,
+    "now": 38,
+    "why": "Supwell and Running Shoes Guru give 38/30 mm, and RTINGS measured 37.4 mm. Saucony's page says 33/25, which no measurement supports.",
+    "source": "https://www.supwell.com/shoes/saucony-tempus-2"
+   },
+   "weight_mens": {
+    "was": 8.9,
+    "now": 9.4,
+    "why": "Saucony states 9.4 oz (269 g); the 8.9 was the first Tempus.",
+    "source": "https://www.saucony.com/LT/en_LT/tempus-2/59570M.html"
+   },
+   "weight_womens": {
+    "was": 7.9,
+    "now": 8.2,
+    "why": "Saucony states 8.2 oz (233 g); the 7.9 was the first Tempus.",
+    "source": "https://www.saucony.com/LT/en_LT/tempus-2/59570M.html"
+   },
+   "release_date": {
+    "was": "2024-10-01",
+    "now": "2024-09-04",
+    "why": "GOAT gives September 3, 2024 and KicksOnFire September 4.",
+    "source": "https://kicksonfire.com/saucony-tempus-2-white-vo2"
+   }
+  },
+  "saucony-triumph-22": {
+   "release_date": {
+    "was": "2024-06-01",
+    "now": "2024-05-01",
+    "why": "Saucony's press release: available May 1, 2024.",
+    "source": "https://www.prnewswire.com/news-releases/saucony-launches-redesigned-triumph-22-302133117.html"
+   }
+  },
+  "saucony-triumph-23": {
+   "release_date": {
+    "was": "2025-07-01",
+    "now": "2025-06-01",
+    "why": "GOAT and KicksOnFire both give June 1, 2025.",
+    "source": "https://www.kicksonfire.com/saucony-triumph-23-white"
+   }
+  },
+  "skechers-aero-burst": {
+   "stack": {
+    "was": 38,
+    "now": 42,
+    "why": "Skechers' product page: 42 mm / 36 mm.",
+    "source": "https://www.skechers.com/skechers-aero-burst/246210.html"
+   },
+   "weight_mens": {
+    "was": 9,
+    "now": 10.9,
+    "why": "Skechers: 10.9 oz (309 g) in a men's 9.",
+    "source": "https://www.skechers.com/skechers-aero-burst/246210.html"
+   },
+   "weight_womens": {
+    "was": 8,
+    "now": 8.7,
+    "why": "Skechers: 8.7 oz (247 g) in a women's 7.",
+    "source": "https://www.skechers.com/skechers-aero-burst/246210.html"
+   },
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-05-07",
+    "why": "Skechers press release of May 7, 2025: available now in North America.",
+    "source": "https://about.skechers.com/press-release/skechers-aero-series-opens-new-chapter-of-technical-running-innovation-2"
+   }
+  },
+  "skechers-aero-razor": {
+   "weight_womens": {
+    "was": 6.4,
+    "now": 5.6,
+    "why": "Skechers: 5.6 oz (159 g) in a women's 7.",
+    "source": "https://www.skechers.com/skechers-aero-razor/246240.html"
+   },
+   "release_date": {
+    "was": "2026-02-01",
+    "now": "2026-02-17",
+    "why": "Skechers press release date.",
+    "source": "https://about.skechers.com/press-release/runners-get-race-ready-with-new-skechers-aero-razor"
+   }
+  },
+  "skechers-aero-spark": {
+   "stack": {
+    "was": 33,
+    "now": 36,
+    "why": "Skechers: 36 mm / 30 mm.",
+    "source": "https://www.skechers.com/skechers-aero-spark/246200.html"
+   },
+   "weight_mens": {
+    "was": 7.6,
+    "now": 9.7,
+    "why": "Skechers: 9.7 oz (275 g) in a men's 9.",
+    "source": "https://www.skechers.com/skechers-aero-spark/246200.html"
+   },
+   "weight_womens": {
+    "was": 6.6,
+    "now": 7.8,
+    "why": "Skechers: 7.8 oz (221 g) in a women's 7.",
+    "source": "https://www.skechers.com/skechers-aero-spark/246200.html"
+   },
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-05-07",
+    "why": "Same press release as the Aero Burst.",
+    "source": "https://about.skechers.com/press-release/skechers-aero-series-opens-new-chapter-of-technical-running-innovation-2"
+   }
+  },
+  "skechers-aero-tempo": {
+   "price": {
+    "was": 165,
+    "now": 170,
+    "why": "List price on Skechers' own page.",
+    "source": "https://www.skechers.com/skechers-aero-tempo/172091.html"
+   },
+   "drop": {
+    "was": 6,
+    "now": 4,
+    "why": "Skechers: offset 4 mm.",
+    "source": "https://www.skechers.com/skechers-aero-tempo/172091.html"
+   },
+   "stack": {
+    "was": 36,
+    "now": 37,
+    "why": "Skechers: 37 mm / 33 mm.",
+    "source": "https://www.skechers.com/skechers-aero-tempo/172091.html"
+   },
+   "weight_mens": {
+    "was": 8,
+    "now": 8.7,
+    "why": "Skechers' figure as RunRepeat quotes it.",
+    "source": "https://www.skechers.com/skechers-aero-tempo/172091.html"
+   },
+   "weight_womens": {
+    "was": 7,
+    "now": 7.6,
+    "why": "Skechers: 7.6 oz (215 g) in a women's 7.",
+    "source": "https://www.skechers.com/skechers-aero-tempo/172091.html"
+   },
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-06-15",
+    "why": "Skechers: mid-June 2025 in the United States.",
+    "source": "https://about.skechers.com/press-release/skechers-aero-series-opens-new-chapter-of-technical-running-innovation-2"
+   }
+  },
+  "skechers-gorun-razor-5": {
+   "stack": {
+    "was": 31,
+    "now": 30,
+    "why": "30 / 26 mm.",
+    "source": "https://runoregonblog.com/2024/11/29/sharp-moves-slicing-through-miles-with-was-the-skechers-go-run-razor-5/"
+   },
+   "weight_mens": {
+    "was": 8.6,
+    "now": 8,
+    "why": "WearTesters and Run Oregon both give 8 oz in a men's 9.",
+    "source": "https://weartesters.com/skechers-go-run-razor-5-performance-review/"
+   },
+   "weight_womens": {
+    "was": 7.2,
+    "now": 6.4,
+    "why": "Both give 6.4 oz in a women's 7.",
+    "source": "https://weartesters.com/skechers-go-run-razor-5-performance-review/"
+   },
+   "release_date": {
+    "was": "2024-12-01",
+    "now": "2024-11-01",
+    "why": "WearTesters: November 2024.",
+    "source": "https://weartesters.com/skechers-go-run-razor-5-performance-review/"
+   }
+  },
+  "topo-athletic-atmos-2": {
+   "weight_mens": {
+    "was": 10,
+    "now": 9.9,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.topoathletic.com/mens-atmos-2"
+   }
+  },
+  "topo-athletic-cyclone-3": {
+   "weight_womens": {
+    "was": 5.9,
+    "now": 5.5,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.topoathletic.com/mens-cyclone-3"
+   }
+  },
+  "topo-athletic-magnifly-5": {
+   "price": {
+    "was": 140,
+    "now": 135,
+    "why": "The brand's current US list price, or the launch price when the shoe is no longer on the brand's site.",
+    "source": "https://www.runningshoesguru.com/reviews/road/topo-athletic-magnifly-5-review/"
+   },
+   "stack": {
+    "was": 30,
+    "now": 25,
+    "why": "The shoe is 25 mm at the heel and the forefoot. The old 30 mm was wrong.",
+    "source": "https://www.runningshoesguru.com/reviews/road/topo-athletic-magnifly-5-review/"
+   },
+   "weight_mens": {
+    "was": 9.6,
+    "now": 8.7,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://weartesters.com/topo-magnifly-5-performance-review/"
+   },
+   "weight_womens": {
+    "was": 8.6,
+    "now": 7.2,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://weartesters.com/topo-magnifly-5-performance-review/"
+   }
+  },
+  "topo-athletic-phantom-4": {
+   "weight_mens": {
+    "was": 9.5,
+    "now": 9.3,
+    "why": "The stated weight for a men's US 9. Diadora weighs a men's US 10, so its figures are divided by 1.053.",
+    "source": "https://www.topoathletic.com/mens-phantom-4"
+   },
+   "release_date": {
+    "was": "2025-05-01",
+    "now": "2025-05-12",
+    "why": "The launch date the source gives, or the day the store first listed the shoe.",
+    "source": "https://weartesters.com/topo-phantom-4-performance-review/"
+   }
+  },
+  "topo-athletic-specter-2": {
+   "weight_womens": {
+    "was": 6.9,
+    "now": 7,
+    "why": "The stated weight for a women's US 8, or US 7 where the brand weighs that size. Diadora weighs a women's US 7.5, so its figures are multiplied by 1.026.",
+    "source": "https://www.topoathletic.com/mens-specter-2"
+   }
+  },
+  "topo-athletic-specter-3": {
+   "release_date": {
+    "was": "2026-07-15",
+    "now": "2026-07-01",
+    "why": "Run Oregon's review is dated July 6, 2026. The day was an estimate.",
+    "source": "https://runoregonblog.com/2026/07/06/topo-specter-3-a-new-era-for-topo-athletic/"
+   }
+  },
+  "topo-athletic-st-6": {
+   "release_date": {
+    "was": "2025-12-01",
+    "now": "2026-03-06",
+    "why": "Galaxus gives March 6, 2026. The December 2025 date had no source.",
+    "source": "https://www.galaxus.de/en/s3/product/topo-athletic-st-6-44-running-shoes-68117862"
+   }
+  },
+  "topo-athletic-ultrafly-6": {
+   "release_date": {
+    "was": "2026-03-01",
+    "now": "2026-02-01",
+    "why": "Run Oregon's review is dated February 20, 2026.",
+    "source": "https://runoregonblog.com/2026/02/20/flying-high-in-the-topo-ultrafly-6/"
+   }
+  },
+  "tracksmith-eliot-racer": {
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-03-14",
+    "why": "In Tracksmith stores March 14, 2025, online March 18; ours was a placeholder.",
+    "source": "https://hypebeast.com/2025/3/tracksmith-eliot-racer-sneaker-release-date"
+   }
+  },
+  "tracksmith-eliot-ryder": {
+   "weight_mens": {
+    "was": 9.6,
+    "now": 9.5,
+    "why": "Both give 9.5 oz.",
+    "source": "https://www.marathonsports.com/products/tracksmith-unisex-eliot-ryder"
+   }
+  },
+  "under-armour-infinite-elite": {
+   "stability": {
+    "was": "mild",
+    "now": "neutral",
+    "why": "No support part; Under Armour and RunRepeat both file it as neutral."
+   },
+   "weight_womens": {
+    "was": 9.5,
+    "now": 9.7,
+    "why": "Under Armour's own figure (275 g).",
+    "source": "https://runrepeat.com/under-armour-infinite-elite"
+   }
+  },
+  "under-armour-infinite-elite-2": {
+   "weight_womens": {
+    "was": 8.6,
+    "now": 8.4,
+    "why": "Under Armour states 8.4 oz (238 g).",
+    "source": "https://about.underarmour.com/en/stories/2025/01/under-armour-launches-infinite-elite-2-in-dubai.html"
+   },
+   "release_date": {
+    "was": "2025-01-01",
+    "now": "2025-01-17",
+    "why": "Under Armour: launched at retail worldwide on January 17, 2025.",
+    "source": "https://about.underarmour.com/en/stories/2025/01/under-armour-launches-infinite-elite-2-in-dubai.html"
+   }
+  },
+  "under-armour-infinite-mega": {
+   "toe_box": {
+    "was": "standard",
+    "now": "wide",
+    "why": "WearTesters found it wide enough for wide feet.",
+    "source": "https://weartesters.com/ua-x-speedland-infinite-mega-performance-review/"
+   },
+   "weight_mens": {
+    "was": 10.9,
+    "now": 10.8,
+    "why": "Both reviews give 10.8 oz.",
+    "source": "https://weartesters.com/ua-x-speedland-infinite-mega-performance-review/"
+   },
+   "weight_womens": {
+    "was": 9.5,
+    "now": null,
+    "source": "https://weartesters.com/ua-x-speedland-infinite-mega-performance-review/"
+   },
+   "release_date": {
+    "was": "2025-01-01",
+    "now": "2025-01-17",
+    "why": "Under Armour's January 17 story says it was on sale at that point.",
+    "source": "https://about.underarmour.com/en/stories/2025/01/under-armour-launches-infinite-elite-2-in-dubai.html"
+   }
+  },
+  "under-armour-infinite-pro": {
+   "price": {
+    "was": 140,
+    "now": 130,
+    "why": "List price on underarmour.com and in Coach's launch review.",
+    "source": "https://www.underarmour.com/en-us/p/ua_infinite_pro_mens_running_shoes/3027190.html"
+   },
+   "stack": {
+    "was": 35,
+    "now": 32,
+    "why": "See todo: only one page states it, on the same basis as the Pro 2.",
+    "source": "https://www.correrunamaraton.com/comparar/zapatillas-running/under-armour-infinite-pro/"
+   },
+   "weight_mens": {
+    "was": 9.9,
+    "now": 10.8,
+    "why": "Under Armour's launch figure, and RunRepeat's scale agrees.",
+    "source": "https://runrepeat.com/under-armour-infinite-pro"
+   },
+   "weight_womens": {
+    "was": 8.9,
+    "now": 9.7,
+    "why": "Same source and basis as the men's.",
+    "source": "https://runrepeat.com/under-armour-infinite-pro"
+   }
+  },
+  "under-armour-infinite-pro-2": {
+   "weight_womens": {
+    "was": 9.2,
+    "now": 9,
+    "why": "Under Armour's women's page.",
+    "source": "https://www.underarmour.com/en-us/p/running/ua_infinite_pro_2_mens_running_shoes/3028168.html"
+   },
+   "release_date": {
+    "was": "2025-03-01",
+    "now": "2025-01-17",
+    "why": "Under Armour's January 17 story lists it as already on sale worldwide.",
+    "source": "https://about.underarmour.com/en/stories/2025/01/under-armour-launches-infinite-elite-2-in-dubai.html"
+   }
+  },
+  "under-armour-sonic-7": {
+   "weight_womens": {
+    "was": 7.7,
+    "now": 7.5,
+    "why": "Under Armour's women's page.",
+    "source": "https://www.underarmour.com/en-us/p/ua_sonic_7_mens_running_shoes/3028002.html"
+   },
+   "release_date": {
+    "was": "2025-01-01",
+    "now": "2025-02-01",
+    "why": "First reviews on Under Armour's page are from February 1, 2025.",
+    "source": "https://www.underarmour.com/en-us/p/ua_sonic_7_mens_running_shoes/3028002.html"
+   }
+  },
+  "under-armour-velociti-elite-2": {
+   "cushion": {
+    "was": "moderate",
+    "now": "maximum",
+    "why": "The heel is 39.5 mm, and race shoes of 39 mm and up count as maximum cushion."
+   },
+   "drop": {
+    "was": 8,
+    "now": 2,
+    "why": "Same mix-up with the first version.",
+    "source": "https://marathonhandbook.com/review-under-armour-velociti-elite-2/"
+   },
+   "stack": {
+    "was": 36,
+    "now": 39.5,
+    "why": "36/28/8 was the first Velociti Elite's figure.",
+    "source": "https://marathonhandbook.com/review-under-armour-velociti-elite-2/"
+   },
+   "weight_mens": {
+    "was": 7.5,
+    "now": 8.2,
+    "why": "7.5 oz was the first version's weight.",
+    "source": "https://marathonhandbook.com/review-under-armour-velociti-elite-2/"
+   },
+   "weight_womens": {
+    "was": 6.5,
+    "now": 6.9,
+    "why": "Under Armour's figure as RunRepeat quotes it.",
+    "source": "https://marathonhandbook.com/review-under-armour-velociti-elite-2/"
+   }
+  },
+  "under-armour-velociti-elite-3": {
+   "stack": {
+    "was": 38,
+    "now": 37.5,
+    "why": "Under Armour's page states 37.5 mm.",
+    "source": "https://www.underarmour.com/en-us/p/ua_velociti_elite_3_unisex_running_shoes/6005377.html"
+   },
+   "weight_womens": {
+    "was": 6.6,
+    "now": null,
+    "source": "https://www.underarmour.com/en-us/p/ua_velociti_elite_3_unisex_running_shoes/6005377.html"
+   },
+   "release_date": {
+    "was": "2025-10-23",
+    "now": "2025-10-09",
+    "why": "Launch day of the new Velociti line.",
+    "source": "https://about.underarmour.com/en/stories/2025/10/under-armour-s-next-generation-of-velociti-is-engineered-for-spe.html"
+   }
+  },
+  "under-armour-velociti-pro": {
+   "stack": {
+    "was": 34,
+    "now": null,
+    "why": "No page states 34/25.5 mm. The five places that list the shoe give only the 8.5 mm drop.",
+    "source": "https://strideindex.com/shoes/under-armour-velociti-pro/"
+   },
+   "weight_womens": {
+    "was": 8.2,
+    "now": null,
+    "source": "https://www.underarmour.com/en-us/p/running/unisex_ua_velociti_pro_running_shoes/3027560.html"
+   }
+  }
+ }
+}

@@ -160,10 +160,13 @@ function choose(pool: ShoeCard[], answers: FinderAnswers): ShoeCard[] {
   return picks;
 }
 
+/** Both heights counted the same way, and neither far from a lab's figure. */
+const sameHeightBasis = (a: ShoeCard, b: ShoeCard) => a.heightBasis === b.heightBasis && a.heightBasis !== "disputed";
+
 /** Same cushion class and support, heels within 4 mm of each other and drops within 2 mm. */
 export const sameRide = (a: ShoeCard, b: ShoeCard) =>
   a.cushion === b.cushion && a.support === b.support &&
-  a.stack !== null && b.stack !== null && Math.abs(a.stack - b.stack) <= 4 &&
+  a.stack !== null && b.stack !== null && sameHeightBasis(a, b) && Math.abs(a.stack - b.stack) <= 4 &&
   a.drop !== null && b.drop !== null && Math.abs(a.drop - b.drop) <= 2;
 
 const CUSHION_PHRASE: Record<string, string> = { maximum: "Max cushion", moderate: "Balanced cushion", minimal: "Firm, low cushion" };
@@ -210,7 +213,7 @@ function reasons(top: ShoeCard[], answers: FinderAnswers): FinderPick[] {
   const only = (beats: (a: ShoeCard, b: ShoeCard) => boolean) => top.find((shoe) => top.every((other) => other === shoe || beats(shoe, other)));
   const cheapest = only((a, b) => Boolean(a.price && b.price && a.price < b.price));
   const lightest = only((a, b) => Boolean(a.weight && b.weight && a.weight < b.weight));
-  const tallest = only((a, b) => Boolean(a.stack && b.stack && a.stack > b.stack));
+  const tallest = only((a, b) => Boolean(a.stack && b.stack && sameHeightBasis(a, b) && a.stack > b.stack));
   const run = RUN_PHRASE[answers.run] ?? "running";
   const group = top.length === 3 ? "three" : "two";
 
@@ -220,6 +223,7 @@ function reasons(top: ShoeCard[], answers: FinderAnswers): FinderPick[] {
     const said: string[] = [];
     const fit = fitLine(shoe, answers);
     if (fit) said.push(fit);
+    if (shoe.womenOnly) said.push("Made in women\u2019s sizes only.");
 
     const main = RUN_PHRASE[shoe.uses[0]];
     const madeFor = shoe.uses[0] === answers.run ? `made for ${run}` : `mainly for ${main}, and it covers ${run} too`;
@@ -238,7 +242,7 @@ function reasons(top: ShoeCard[], answers: FinderAnswers): FinderPick[] {
       } else if (dropGap && shoe.drop) {
         said.push(`${shoe.drop} mm drop, ${oz(Math.abs(dropGap))} mm ${dropGap > 0 ? "more" : "less"} than the top pick.`);
       } else if (shoe.drop) {
-        said.push(`Same drop as the top pick, ${shoe.drop} mm, on a ${shoe.stack} mm heel.`);
+        said.push(`Same drop as the top pick, ${shoe.drop} mm${shoe.stack ? `, on a ${shoe.stack} mm heel` : ""}.`);
       }
       if (quick) said.push(quick);
       // A stand-in for a race or a workout says so.
@@ -256,6 +260,12 @@ function reasons(top: ShoeCard[], answers: FinderAnswers): FinderPick[] {
 
 const ROOM_NAME: Record<string, string> = { sizes: "Ones we\u2019ve checked in wide sizes", toes: "Ones with a toe box we rate wide" };
 const FEEL_NAME: Record<string, string> = { soft: "with max cushion", balanced: "with balanced cushion", fast: "light or built for speed" };
+
+/** Runs that may have no support shoe: what to look at instead. */
+const SUPPORT_STAND_IN: Record<string, { use: string; none: string; instead: string } | undefined> = {
+  race_day: { use: "speed_work", none: "No racing shoe we list has support", instead: "support shoes that also suit faster runs" },
+  long_run: { use: "daily_trainer", none: "No support shoe we list for long runs fits those answers", instead: "everyday support shoes" }
+};
 
 /*
  * A budget is a limit, not a preference: no step below drops it. The feel
@@ -283,6 +293,14 @@ export function runFinder(shoes: ShoeCard[], answers: FinderAnswers): FinderResu
     if (feelAsked) steps.push([{ ...anyFeel, wide: other }, `${swap} The feel varies too.`]);
   }
 
+  // Support is rare in racing shoes and in cheap long-run shoes. Say so, and show the nearest kind of support shoe.
+  const nearest = full.support ? SUPPORT_STAND_IN[full.use] : undefined;
+  if (nearest) {
+    const instead = `${nearest.none}${cap}, so we looked for ${nearest.instead}.`;
+    steps.push([{ ...full, use: nearest.use }, instead]);
+    if (feelAsked) steps.push([{ ...anyFeel, use: nearest.use }, `${instead} The feel varies too.`]);
+  }
+
   // The next budget choice at which this filter set finds a shoe.
   const nextBudget = (set: GridFilters, what: string, wanted: (shoe: ShoeCard) => boolean = () => true): FinderResult["raise"] => {
     if (!budget) return null;
@@ -299,8 +317,9 @@ export function runFinder(shoes: ShoeCard[], answers: FinderAnswers): FinderResu
   for (const [filters, loosened] of steps) {
     const pool = applyFilters(shoes, filters);
     if (!pool.length) continue;
-    const top = choose(pool, answers);
-    const result = { picks: reasons(top, answers), total: pool.length, loosened, gridHref: `/shoes${toQuery(filters)}`, raise: null };
+    const asked = { ...answers, run: filters.use };
+    const top = choose(pool, asked);
+    const result = { picks: reasons(top, asked), total: pool.length, loosened, gridHref: `/shoes${toQuery(filters)}`, raise: null };
     if (loosened) return { ...result, raise: everyAnswer() ?? (filters.wide !== full.wide ? nextBudget(anyFeel, ROOM_NAME[full.wide]) : null) };
     // Only old shoes at this price: say so, and offer the budget that opens up a current one.
     const raise = top.every(isOldPick) ? nextBudget(full, "Current ones", (shoe) => !isOldPick(shoe)) : null;

@@ -371,7 +371,7 @@
   font-stretch: 125%;
   font-weight: 900;
   font-size: 3rem;
-  color: var(--line-strong);
+  color: var(--muted);
 }
 
 .shoe-detail-crumbs {
@@ -670,6 +670,10 @@
   margin: 0 0 14px;
 }
 
+.shoe-detail-head .spec-strip + .version-note {
+  margin-top: 14px;
+}
+
 /* The answer at the top of a comparison, like the one in guides. */
 .short-answer {
   margin: 10px 0 26px;
@@ -766,6 +770,14 @@
 .change-list a {
   color: var(--muted);
   font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+.spec-list td a {
+  margin-left: 8px;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
   text-decoration: underline;
 }
 

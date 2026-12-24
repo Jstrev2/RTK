@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { Fragment } from "react";
+import { plateText, shoeSpecs } from "@/lib/shoe-facts";
 import { shoeSource } from "@/lib/shoe-sources";
 import BuyLinks, { COMMISSION_NOTE } from "@/components/buy-links";
 import FinderNudge from "@/components/finder-nudge";
@@ -66,12 +67,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return found.published ? metadata : { ...metadata, robots: { index: false, follow: true } };
 }
 
+const heightNote = (id: string) => {
+  const specs = shoeSpecs(id);
+  return specs?.measured ? ` (a lab measured ${mm(specs.measured.heel)})` : specs?.noInsole ? " without the insole" : "";
+};
+const forefootText = (id: string) => {
+  const height = shoeSpecs(id)?.forefoot;
+  return height ? mm(height) : "n/a";
+};
+
 const specRows: { label: string; value: (shoe: ContentShoe) => string; better?: (shoe: ContentShoe) => number; /** Smaller gaps are not marked. */ least?: number }[] = [
   { label: "List price", value: (s) => (s.price ? money(s.price) : "n/a"), better: (s) => (s.price ? -s.price : -Infinity) },
   { label: "Weight (M)", value: (s) => (s.weightMens ? oz(s.weightMens) : "n/a"), better: (s) => (s.weightMens ? -s.weightMens : -Infinity), least: 0.2 },
   { label: "Weight (W)", value: (s) => (s.weightWomens ? oz(s.weightWomens) : "n/a"), better: (s) => (s.weightWomens ? -s.weightWomens : -Infinity), least: 0.2 },
-  { label: "Heel stack", value: (s) => mm(s.stack) },
+  { label: "Heel stack", value: (s) => (s.stack ? mm(s.stack) + heightNote(s.id) : "n/a") },
+  { label: "Forefoot stack", value: (s) => forefootText(s.id) },
   { label: "Drop", value: (s) => mm(s.drop) },
+  { label: "Foam", value: (s) => shoeSpecs(s.id)?.midsole ?? "n/a" },
+  { label: "Plate", value: (s) => plateText(shoeSpecs(s.id)) ?? "n/a" },
   { label: "Cushion", value: (s) => cushionLabel(s.cushion) },
   { label: "Support", value: (s) => supportLabel(s.stability) },
   { label: "Toe box, our rating", value: (s) => toeBoxLabel(s.toeBox) + (shoeSource(s.id)?.wideOption ? " · Wide version available" : "") },
@@ -256,7 +269,7 @@ export default async function ComparisonPage({ params }: Props) {
               </tr>
             </thead>
             <tbody>
-              {specRows.map((row) => {
+              {specRows.filter((row) => row.value(a) !== "n/a" || row.value(b) !== "n/a").map((row) => {
                 const [va, vb] = row.better ? [row.better(a), row.better(b)] : [0, 0];
                 // A number never beats a missing one.
                 const counts = Number.isFinite(va) && Number.isFinite(vb) && Math.abs(va - vb) > (row.least ?? 0) - 0.01;

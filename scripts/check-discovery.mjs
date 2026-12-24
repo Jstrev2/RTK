@@ -44,7 +44,9 @@ const dropped = previous.filter((p) => !known.has(p));
 const deadDrops = [];
 for (const path of dropped) {
   const res = await fetch(new URL(path, origin), { redirect: "manual", headers: checkHeaders, signal: AbortSignal.timeout(60000) });
-  const target = res.headers.get("location") ? new URL(res.headers.get("location"), origin) : null;
+  // next start sends the same Location twice the first time it renders a redirect, and fetch joins the two with a comma.
+  const [location, ...copies] = (res.headers.get("location") ?? "").split(", ");
+  const target = location && copies.every((copy) => copy === location) ? new URL(location, origin) : null;
   const landed = target && (known.has(target.pathname) || (await fetch(target, { headers: checkHeaders, signal: AbortSignal.timeout(60000) })).status === 200);
   if (res.status !== 200 && !(res.status >= 300 && res.status < 400 && landed)) deadDrops.push(path + " returned " + res.status);
 }

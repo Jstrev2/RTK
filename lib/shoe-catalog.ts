@@ -1,4 +1,5 @@
-import { shoeSource, wideSizes } from "./shoe-sources";
+import { heightBasis, womenOnly } from "./shoe-facts";
+import { bothWidthsRead, shoeSource, wideSizes } from "./shoe-sources";
 import { versionFamily, type ShoeCard } from "./shoe-card";
 import { unstable_cache } from "next/cache";
 import { getSupabaseAdmin } from "./supabase-admin";
@@ -37,10 +38,13 @@ export const toShoeCard = (row: Row): ShoeCard => ({
   support: row.stability ?? "neutral",
   wideOption: shoeSource(row.item_key)?.wideOption,
   wide: wideSizes(row.item_key),
+  widthsRead: bothWidthsRead(row.item_key),
+  heightBasis: heightBasis(row.item_key),
+  womenOnly: womenOnly(row.item_key),
   toeBox: row.toe_box ?? "standard",
-  drop: shoeSource(row.item_key)?.drop ?? row.drop,
-  stack: shoeSource(row.item_key)?.stack ?? row.stack,
-  weight: shoeSource(row.item_key)?.men ?? row.weight_mens,
+  drop: row.drop,
+  stack: row.stack,
+  weight: row.weight_mens,
   popularity: row.popularity ?? 0,
   released: row.release_date,
   image: row.image_url,
@@ -80,7 +84,7 @@ export const loadShoeCards = unstable_cache(async (): Promise<ShoeCard[]> => {
     .limit(2000);
   if (error) throw new Error(`Failed to load shoes: ${error.message}`);
   return markSuperseded(((data ?? []) as Row[]).map(toShoeCard));
-}, ["shoe-cards-v7"], { revalidate: 21600, tags: ["shoes"] });
+}, ["shoe-cards-v8"], { revalidate: 21600, tags: ["shoes"] });
 
 /** The full Shoe record (detail, collection and comparison pages) as a card. */
 export const shoeToCard = (shoe: Shoe & { current?: object | null }): ShoeCard => ({
@@ -94,6 +98,9 @@ export const shoeToCard = (shoe: Shoe & { current?: object | null }): ShoeCard =
   toeBox: shoe.toeBox,
   wideOption: shoeSource(shoe.id)?.wideOption,
   wide: wideSizes(shoe.id),
+  widthsRead: bothWidthsRead(shoe.id),
+  heightBasis: heightBasis(shoe.id),
+  womenOnly: womenOnly(shoe.id),
   drop: shoe.drop ?? null,
   stack: shoe.stack || null,
   weight: shoe.weightMens || null,

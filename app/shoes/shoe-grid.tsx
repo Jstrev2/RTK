@@ -181,7 +181,7 @@ export default function ShoeGrid({ shoes }: { shoes: ShoeCard[] }) {
       {results.length && notes.length ? <p className="form-message shoe-grid-note url-gated">{notes.join(" ")}</p> : null}
       {filters.wide === "sizes" || filters.wide === "either" ? (
         <p className="form-message shoe-grid-note url-gated">
-          These are the wide sizes we have checked so far. Other shoes may come in wide too.
+          These are the wide sizes we have found on store and brand pages. Other shoes may come in wide too.
         </p>
       ) : null}
 

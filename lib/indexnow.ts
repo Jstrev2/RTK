@@ -16,6 +16,7 @@ export async function submitToIndexNow(urls: string[]): Promise<{ ok: boolean; s
 
   const response = await fetch("https://api.indexnow.org/indexnow", {
     method: "POST",
+    signal: AbortSignal.timeout(8000),
     headers: { "Content-Type": "application/json; charset=utf-8" },
     body: JSON.stringify({
       host: new URL(SITE_URL).host,

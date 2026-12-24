@@ -21,7 +21,9 @@ const nextConfig = {
       { source: "/tools/training-plans", destination: "/rundown", permanent: true },
       // Lists left with fewer than three shoes after the December 2026 spec corrections.
       { source: "/shoes/best/mild-stability-speed-work-shoes", destination: "/shoes/best/mild-stability-running-shoes", permanent: true },
-      { source: "/shoes/best/wide-toe-box-mild-stability-running-shoes", destination: "/shoes/best/wide-toe-box-running-shoes", permanent: true }
+      { source: "/shoes/best/stability-race-day-shoes", destination: "/shoes/best/stability-running-shoes", permanent: true },
+      { source: "/shoes/best/mizuno-stability-running-shoes", destination: "/shoes/best/mizuno-running-shoes", permanent: true },
+      { source: "/shoes/best/mild-stability-long-run-shoes-under-150", destination: "/shoes/best/mild-stability-long-run-shoes", permanent: true }
     ];
   }
 };

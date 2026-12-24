@@ -1,6 +1,6 @@
 import Link from "next/link";
 import JsonLd from "@/components/json-ld";
-import { compareHub, getComparisonIndex, money, oz, shoeName, type ContentShoe, type Pair } from "@/lib/content/shoes";
+import { compareHub, getComparisonIndex, money, oz, shoeName, stackDiff, type ContentShoe, type Pair } from "@/lib/content/shoes";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ComparePicker from "./compare-picker";
 import styles from "./compare.module.css";
@@ -101,7 +101,7 @@ export default async function CompareHubPage() {
               {versions.slice(0, FIRST_VERSIONS).map((pair) => {
                 const [next, last] = pair.a.releasedAt > pair.b.releasedAt ? [pair.a, pair.b] : [pair.b, pair.a];
                 const weight = next.weightMens && last.weightMens ? Math.round((next.weightMens - last.weightMens) * 10) / 10 : null;
-                const stack = Math.round((next.stack - last.stack) * 10) / 10;
+                const stack = stackDiff(next, last);
                 const drop = Math.round((next.drop - last.drop) * 10) / 10;
                 return (
                   <tr key={pair.slug}>
@@ -112,7 +112,7 @@ export default async function CompareHubPage() {
                     </td>
                     <td data-label="Price">{next.price && last.price ? signed(next.price - last.price, money(Math.abs(next.price - last.price))) : "n/a"}</td>
                     <td data-label="Weight (M)">{weight === null ? "n/a" : signed(weight, oz(Math.abs(weight)))}</td>
-                    <td data-label="Heel stack">{signed(stack, `${Math.abs(stack)} mm`)}</td>
+                    <td data-label="Heel stack">{stack === null ? "n/a" : signed(stack, `${Math.abs(stack)} mm`)}</td>
                     <td data-label="Drop">{signed(drop, `${Math.abs(drop)} mm`)}</td>
                   </tr>
                 );

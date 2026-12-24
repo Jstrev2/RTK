@@ -34,9 +34,14 @@ export default function WhatChanged({ older, newer, compare }: { older: ContentS
         ) : null}
         <p>{worthSwitching(older, newer, items.some((item) => item.part === "midsole" || item.part === "support"))}</p>
         {compare ? (
-          <Link className="text-link" href={compare}>
-            Compare the two side by side →
-          </Link>
+          <p>
+            <Link className="text-link" href={compare}>
+              Compare the two side by side →
+            </Link>{" "}
+            <Link className="text-link" href={`/shoes/${older.id}`} style={{ marginLeft: 12 }}>
+              See the {shoeName(older)} →
+            </Link>
+          </p>
         ) : null}
       </div>
     </section>

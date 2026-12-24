@@ -34,7 +34,7 @@ const comparisonRows: [string, (shoe: ShoeCard) => string][] = [
   ["Cushion", s => CUSHION_LABEL[s.cushion]],
   ["Support", s => SUPPORT_LABEL[s.support]],
   ["Toe box, our rating", s => s.toeBox === "extra_wide" ? "Extra wide" : s.toeBox.charAt(0).toUpperCase() + s.toeBox.slice(1)],
-  ["Wide sizes", s => s.wide ? wideText(s.wide) : "Not checked yet"],
+  ["Wide sizes", s => s.wide ? wideText(s.wide) : s.widthsRead ? "None listed" : "Not checked yet"],
   ["Drop", s => s.drop == null ? "Unknown" : s.drop + " mm"],
   ["Heel stack", s => s.stack ? s.stack + " mm" : "Unknown"],
   ["Men’s weight", s => s.weight ? s.weight + " oz" : "Unknown"]
@@ -206,7 +206,7 @@ export default function Finder({ shoes }: { shoes: ShoeCard[] }) {
             )}
             {answers.feet === "wide" && result.picks.some(({ shoe }) => shoe.wide) ? (
               <p className="brand-sub">
-                We&apos;ve checked wide sizes on {checkedWide} shoes so far. Others may come in wide too.{" "}
+                We&apos;ve found wide sizes for {checkedWide} shoes. Others may come in wide too.{" "}
                 <button type="button" className="text-button" onClick={() => set({ feet: "toes" })}>
                   Show roomy toe boxes instead
                 </button>

@@ -15,9 +15,10 @@ import SaveButton from "@/components/save-button";
 import BrooksComparisons from "@/components/brooks-comparisons";
 import ShoeBib from "@/components/shoe-bib";
 import WhatChanged from "@/components/what-changed";
+import FullSpecs from "@/components/full-specs";
 import UpcomingShoePage from "@/components/upcoming-shoe";
 import { dueText, upcomingAfter, upcomingShoe } from "@/lib/upcoming-shoes";
-import { sourceSite, waterproofVersion } from "@/lib/shoe-facts";
+import { shoeSpecs, sourceSite, waterproofVersion, womenOnly } from "@/lib/shoe-facts";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
 import "@/components/shoes.css";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -193,11 +194,13 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
     ],
   };
 
+  const forefoot = shoeSpecs(id)?.forefoot;
   const specs: Array<{ label: string; value: string | number | null; unit?: string }> = [
-    { label: "Weight (M)", value: shoe.weightMens || null, unit: "oz" },
+    ...(shoeSpecs(id)?.only === "women" ? [] : [{ label: "Weight (M)", value: shoe.weightMens || null, unit: "oz" }]),
     { label: "Weight (W)", value: shoe.weightWomens || null, unit: "oz" },
     { label: "Drop", value: shoe.drop ?? null, unit: "mm" },
     { label: "Heel stack", value: shoe.stack || null, unit: "mm" },
+    ...(forefoot ? [{ label: "Forefoot stack", value: forefoot, unit: "mm" }] : []),
     {
       label: "Released",
       value: shoe.releaseDate
@@ -233,6 +236,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           </nav>
           <h1>{title}</h1>
           <div className="shoe-detail-tags">
+            {shoeSpecs(id)?.only === "women" ? <span className="tag">Women&rsquo;s sizes only</span> : null}
             {shoe.usageTypes.map((usage) => (
               <span key={usage} className="tag">
                 {USE_LABEL[usage] ?? prettyLabel(usage)}
@@ -255,7 +259,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
               <Link className="text-link" href={`/shoes/${newer.id}`}>
                 {displayName(newer)}
               </Link>
-              .{" "}
+              {womenOnly(newer.id) && !womenOnly(shoe.id) ? ", in women\u2019s sizes only" : ""}.{" "}
               {newerCompare ? (
                 <Link className="text-link" href={`/shoes/compare/${newerCompare.slug}`}>
                   See what changed →
@@ -368,26 +372,34 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
         </section>
       )}
 
-      {comparisons.length ? (
-        <section className="container shoe-section" data-block="shoe_compare">
-          <h2>Compare it</h2>
-          <div className="compare-links">
-            {comparisons.slice(0, 8).map(compareLink)}
-            <Link className="chip" href={`/shoes/compare?a=${shoe.id}`} rel="nofollow" prefetch={false}>
-              Pick any shoe →
-            </Link>
-          </div>
-          {comparisons.length > 8 && (
-            <details className="fineprint">
-              <summary>See {comparisons.length - 8} more comparisons</summary>
-              <div className="compare-links">{comparisons.slice(8).map(compareLink)}</div>
-            </details>
-          )}
-          {brandList && (
-            <p><Link className="text-link" href={`/shoes/best/${brandList.slug}`}>Best {shoe.brand} running shoes →</Link></p>
-          )}
-        </section>
-      ) : null}
+      <FullSpecs
+        id={shoe.id}
+        stack={shoe.stack}
+        drop={shoe.drop}
+        weightMens={shoe.weightMens}
+        weightWomens={shoe.weightWomens}
+        price={shoe.price}
+        released={shoe.releaseDate}
+      />
+
+      <section className="container shoe-section" data-block="shoe_compare">
+        <h2>Compare it</h2>
+        <div className="compare-links">
+          {comparisons.slice(0, 8).map(compareLink)}
+          <Link className="chip" href={`/shoes/compare?a=${shoe.id}`} rel="nofollow" prefetch={false}>
+            Pick any shoe →
+          </Link>
+        </div>
+        {comparisons.length > 8 && (
+          <details className="fineprint">
+            <summary>See {comparisons.length - 8} more comparisons</summary>
+            <div className="compare-links">{comparisons.slice(8).map(compareLink)}</div>
+          </details>
+        )}
+        {brandList && (
+          <p><Link className="text-link" href={`/shoes/best/${brandList.slug}`}>Best {shoe.brand} running shoes →</Link></p>
+        )}
+      </section>
 
       {alternatives.length ? (
         <section className="container shoe-section" data-block="shoe_similar">

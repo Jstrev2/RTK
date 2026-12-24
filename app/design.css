@@ -508,7 +508,7 @@ a.bib:hover {
   font-stretch: 125%;
   font-weight: 900;
   font-size: 2rem;
-  color: var(--line-strong);
+  color: var(--muted);
 }
 
 .bib-meta {

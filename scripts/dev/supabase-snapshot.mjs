@@ -15,7 +15,8 @@
  *   in is refused with a 403, so a local test can never change production.
  * - With --shoes data/shoe-models-authored.json, values from that file replace
  *   the snapshot's in every shoe row, the way the daily sync will after a
- *   deploy. The saved snapshot itself stays as read. Rows are not re-sorted.
+ *   deploy, and the file's new shoes are there too (without a photo, as on day
+ *   one). The saved snapshot itself stays as read.
  */
 import http from "node:http";
 import fs from "node:fs";
@@ -49,6 +50,68 @@ if (!upstream || !key || upstream.includes("localhost")) {
 
 const shoesFile = arg("shoes", "");
 const authored = shoesFile ? new Map(JSON.parse(fs.readFileSync(path.resolve(shoesFile), "utf8")).map((row) => [row.item_key, row])) : null;
+/**
+ * The shoe table as it will be once the daily sync has run: the saved rows, the
+ * file's values on top, and the file's new shoes. Answers the few kinds of query
+ * the site makes; anything else gets the saved answer with the file's values in it.
+ */
+let table = null;
+const shoeTable = async () => {
+  if (table) return table;
+  const saved = await read("GET", "/rest/v1/shoe_models?select=*&limit=1000", {});
+  const rows = JSON.parse(saved.body);
+  const blank = Object.fromEntries(Object.keys(rows[0]).map((name) => [name, null]));
+  const known = new Set(rows.map((row) => row.item_key));
+  const patch = (row, file) => Object.fromEntries(Object.entries(row).map(([name, value]) => [name, file[name] !== undefined && name in file ? file[name] : value]));
+  const old = rows.map((row) => (authored.has(row.item_key) ? { ...patch(row, authored.get(row.item_key)), is_active: true } : { ...row, is_active: false }));
+  const added = [...authored.values()].filter((file) => !known.has(file.item_key)).map((file) => ({ ...patch(blank, file), id: `new-${file.item_key}`, is_active: true, updated_at: new Date().toISOString() }));
+  console.log(`shoe table: ${old.length} saved, ${added.length} new`);
+  return (table = [...old, ...added]);
+};
+const answerShoes = async (url, accept = "") => {
+  const query = new URL(url, "http://x").searchParams;
+  let rows = await shoeTable();
+  const text = (value) => (value === null || value === undefined ? null : String(value));
+  for (const [name, value] of query) {
+    if (["select", "order", "limit", "offset"].includes(name)) continue;
+    const eq = value.match(/^eq\.(.*)$/s);
+    const list = value.match(/^in\.\((.*)\)$/s);
+    const dated = name === "or" && value.match(/^\(release_date\.is\.null,release_date\.lte\.([\d-]+)\)$/);
+    if (eq) rows = rows.filter((row) => text(row[name]) === eq[1]);
+    else if (list) {
+      const wanted = new Set(list[1].split(",").map((part) => part.replace(/^"|"$/g, "")));
+      rows = rows.filter((row) => wanted.has(text(row[name])));
+    } else if (/^(gte|lte|gt|lt|neq)\./.test(value)) {
+      const [, how, bound] = value.match(/^(\w+)\.(.*)$/s);
+      const holds = { gte: (x) => x >= bound, lte: (x) => x <= bound, gt: (x) => x > bound, lt: (x) => x < bound, neq: (x) => x !== bound }[how];
+      rows = rows.filter((row) => row[name] !== null && row[name] !== undefined && holds(typeof row[name] === "number" ? String(row[name]).padStart(bound.length, "0") : String(row[name])));
+    } else if (dated) rows = rows.filter((row) => !row.release_date || row.release_date <= dated[1]);
+    else return null;
+  }
+  const order = (query.get("order") ?? "").split(",").filter(Boolean).map((part) => part.split("."));
+  rows = [...rows].sort((x, y) => {
+    for (const [name, way] of order) {
+      if (x[name] === y[name]) continue;
+      const up = x[name] === null ? 1 : y[name] === null ? -1 : x[name] < y[name] ? -1 : 1;
+      return way === "desc" ? -up : up;
+    }
+    return 0;
+  });
+  const from = Number(query.get("offset") ?? 0);
+  rows = rows.slice(from, from + Number(query.get("limit") ?? 1000));
+  const columns = query.get("select");
+  if (columns && columns !== "*") {
+    const names = columns.split(",").map((name) => name.trim());
+    if (rows[0] && names.some((name) => !(name in rows[0]))) return null;
+    rows = rows.map((row) => Object.fromEntries(names.map((name) => [name, row[name]])));
+  }
+  if (/pgrst\.object/.test(accept)) {
+    return rows.length === 1
+      ? { status: 200, body: JSON.stringify(rows[0]) }
+      : { status: 406, body: JSON.stringify({ code: "PGRST116", details: `The result contains ${rows.length} rows`, message: "JSON object requested, multiple (or no) rows returned" }) };
+  }
+  return { status: 200, body: JSON.stringify(rows) };
+};
 const withAuthored = (url, saved) => {
   if (!authored || !url.startsWith("/rest/v1/shoe_models") || !saved.body) return saved.body;
   const body = JSON.parse(saved.body);
@@ -109,6 +172,11 @@ http
     const pass = {};
     for (const name of ["range", "range-unit", "prefer", "accept", "accept-profile"]) if (req.headers[name]) pass[name] = req.headers[name];
     try {
+      if (authored && req.method === "GET" && req.url.startsWith("/rest/v1/shoe_models?")) {
+        const answer = await answerShoes(req.url, req.headers.accept);
+        if (answer) return res.writeHead(answer.status, { ...cors, "content-type": "application/json" }).end(answer.body);
+        console.log("answered from the saved rows:", req.url.slice(0, 200));
+      }
       const saved = await read(req.method, req.url, pass);
       res.writeHead(saved.status, { ...cors, ...saved.headers }).end(req.method === "HEAD" ? undefined : withAuthored(req.url, saved));
     } catch (error) {

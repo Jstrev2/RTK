@@ -12,7 +12,7 @@ Before anything: if a pull request from a branch starting with catalog- is still
 You keep Runner Toolkit's road running shoe catalog complete. The catalog is
 `data/shoe-models-authored.json` in the repo `Jstrev2/RTK`. A daily job on the
 site syncs that file into the database and then fetches a product photo for
-any new shoe on its own (`lib/ingest/shoe-images.ts`, three shoes a day), so a
+any new shoe on its own (`lib/ingest/shoe-images.ts`, six shoes a day), so a
 shoe you add here shows up on runnertoolkit.com with its picture within a few
 days. You cannot reach runnertoolkit.com from this sandbox. Use git for the branch
 and `gh api` for the pull request (the GitHub MCP tools are gone):
@@ -31,15 +31,33 @@ gh api -X PATCH repos/Jstrev2/RTK/pulls/<number> -f state=closed
 
 ## 1. Find what is missing
 
-Work from today's date. Look for two kinds of gaps, road running shoes only
+Work from today's date. Start with the waiting list, then look for two kinds of
+gaps, road running shoes only
 (no trail, track spikes, walking, gym, lifestyle, waterproof or kids' versions):
 
+0. **The waiting list**, `data/shoe-waiting-list.json`. `needs` holds shoes we
+   researched but could not finish: `row` and `facts` are what we have, `needs`
+   is what is missing. Look for those details on five shoes a week, newest
+   first. When the last one turns up, move `row` into the catalog and `facts`
+   into `data/shoe-facts.json`, and delete the entry. `named` holds models we
+   know of without enough facts to start a row, with what is missing: try two
+   a week, and delete the ones that turn out not to belong. `upcoming` holds
+   announced shoes: once one is on sale in the US, research it like any new
+   release and delete its entry.
 1. **New releases** since the newest `release_date` in the file: every brand
    already in the catalog plus any road shoe from another established running
    brand that runners are buying.
 2. **Holes in current lineups**: models a major retailer sells today that the
    catalog lacks, including versions we skipped (a Beast GTS 26 when we only
    have the 24) and whole models (a brand's stability or wide-fit shoe).
+3. **Small brands**, in the first run of each month. Big stores don't carry them,
+   so the snapshot can't show them: 361 Degrees, ACT, ANTA, Atreyu, Craft,
+   Diadora, Dynafish, Enda, Hylo, INOV8, Karhu, Kiprun, Li-Ning, Mount to
+   Coast, R.A.D, Rabbit, Salomon, Scott, TYR and Veloci. Search each with
+   "road running shoe US 2027 review" (the current year), and look for new
+   names in results from supwell.com, runningshoedb.com and strideindex.com.
+   In December 2026 those three lists turned up 25 shoes that every store
+   list had missed. A shoe sold only in Asia or Europe doesn't count.
 
 Your sandbox cannot reach retailer, brand or review sites: web fetch to them
 fails, so don't try. A GitHub Action (`.github/workflows/retail-snapshot.yml`)
@@ -107,14 +125,17 @@ and record which rule you used in the evidence file:
 - Stability: `mild` needs a named support part (a frame, rails, a post, a
   raised sidewall sold as guidance) or a brand that files the shoe under
   support. A wide or steady base alone is `neutral`.
-- Unisex shoes (often racers): men's weight from the size 9 figure; women's
-  weight the way the same brand's earlier unisex rows in the file do it.
+- Unisex shoes (often racers): men's weight from the size 9 figure. One stated
+  weight is one weight: `weight_womens` is null with a line in `missing`,
+  unless a page weighs a women's size. Never work it out from the men's.
 - `release_date`: the US date from the brand or a dated review if search
   finds one; else the first of the month the first review or listing
-  appeared; else the Runner's Plus `first_listed` date; else the first of
-  the current month.
-- Stack or weight still missing after search: carry the previous version's
-  value (as below). A brand-new model with no number anywhere waits a week.
+  appeared; else the Runner's Plus `first_listed` date. For the last two add
+  `"release"` to `approx`, so the page says "About". With none of them, the
+  shoe goes on the waiting list.
+- Stack or weight still missing after search: leave it `null` and say where
+  you looked under `missing`. A new shoe missing its price, release date, foam
+  or both weights goes in `data/shoe-waiting-list.json` instead of the catalog.
 
 ## 2. Write each new row
 
@@ -130,9 +151,13 @@ women's US 8, see Weights above),
 the last bullet below sets it), `release_year`, `release_date` (YYYY-MM-DD, the
 US release), `product_url` (null).
 
-- Price, drop and weights come from a retailer or brand product page. If the
-  brand has not published a number, carry the previous version's value and
-  say so in the evidence file.
+- Price, drop and weights come from a retailer or brand product page. If
+  nobody publishes a weight or a height, leave it `null` and say where you
+  looked under `missing` (see "Full details" below). Never carry over the
+  previous version's number.
+- `cushion` is our rating and follows the heel height: `maximum` from 40 mm (from
+  39 mm for a racing shoe), never `minimal` from 30 mm. In between, match the
+  version before and shoes that ride like it.
 - `description`: two or three plain sentences: what the shoe is, what changed,
   who it suits. No em dashes, ever. No hype words. Follow `CONTENT_VOICE.md`.
 - Older versions stay in the file. Remove a row only if it was never a road
@@ -152,7 +177,7 @@ US release), `product_url` (null).
 Record where every new shoe came from in
 `data/catalog-evidence/<today>-shoes.json` (same shape as
 `data/catalog-evidence/2026-11-23-shoes.json`): the product page URL, the date
-it was first listed, and which numbers were carried over.
+it was first listed, and which numbers nobody publishes.
 
 A number that was already in the file and turns out wrong goes in
 `data/catalog-evidence/<today>-corrections.json` (same shape as
@@ -174,8 +199,47 @@ change plainly:
   sentence. No weight, drop, stack or price: the page works those out.
 - Only what a source says, with that page's address. How a shoe feels is an
   opinion: leave it out, or say whose it is.
+- The same goes for `description`, `pros` and `cons`: before you write "RunRepeat
+  found" or "a tester said", reread the result and keep its strength. A
+  breathability score of 3 out of 5 is "below average", not "little airflow".
+  If no result says it, leave the line out.
 - No entry is fine. A page with no entry says nothing about it.
 - Run `node scripts/catalog/check-facts.mjs` before you commit.
+
+### Full details for every shoe
+
+Every shoe page has a "Full specs" table with a source next to each figure. A
+shoe is finished when `node scripts/catalog/check-complete.mjs` says so, and no
+shoe goes in unfinished. In the shoe's entry in `data/shoe-facts.json` write:
+
+- `specs`: `forefoot` (mm; heel minus forefoot is the drop, within 1 mm),
+  `midsole` (the brand's name for the foam, under 60 characters), `plate`
+  (`None`, `Carbon`, `Partial carbon`, `Nylon`, `TPU`, `Glass fiber`,
+  `Plastic`, `Rods`, or `Other` with a `plateNote`), `sources` (the page behind
+  `weight`, `stack`, `midsole`, `price` and `release`) and `checked` (today).
+  Add `approx` (any of `stack`, `weight`, `release`) for a figure you worked
+  out, such as a release month taken from the first store listing: the page
+  then writes "About" before it. Add `"noInsole": true` when the source says its
+  heights leave out the insole (Hoka counted that way until about 2023): the site
+  then never compares them with heights that include it. When a lab's heights
+  are 4 mm or more from the brand's at both ends, keep the brand's and add
+  `"measured": {"heel": 42.3, "forefoot": 32.3, "source": "https://..."}`: the
+  page shows both, and the site never compares that shoe's height.
+  A shoe made only in women's sizes gets `"only": "women"`: then no men's weight
+  or width is expected, and the page says so.
+- `widths`: `men` and `women` as the store lists them (`D`, `2E`; `B`, `D`; or
+  `Standard`, `Wide`), with `source`, `womenSource` if it is another page, and
+  `checked`.
+- `missing`: a value nobody publishes, with where you looked, at least 20
+  characters: `{"forefoot": "Not on the Runner's Plus or Holabird page"}`. The
+  page then says "Not found". Never fill a gap with a guess, and never
+  carry over a foam, plate or width from the version before.
+- The snapshot's Holabird `specs` have `heel height` and `forefoot height`.
+  Runner's Plus spec lines and search results name the foam and the plate.
+- `pros` and `cons`: 2 or 3 each, under 70 characters, each one a fact from the
+  specs ("Comes in 2E and 4E", "10.6 oz, up from 9.9"). A word for how a shoe
+  feels or lasts needs the name of who found it: "RunRepeat measured a firmer
+  heel". We have not worn these shoes.
 
 Sites that ask robots to stay out, or whose terms forbid automated reading,
 are not sources to open: Fleet Feet, Road Runner Sports, Zappos, Saucony's US
@@ -188,7 +252,8 @@ answer normally. Use a RunRepeat figure one shoe at a time and name it.
 1. Save the current file first: `git show origin/main:data/shoe-models-authored.json > /tmp/base.json`.
 2. `node scripts/catalog/check-audit.mjs --base /tmp/base.json --head data/shoe-models-authored.json`
    must pass. It also enforces at most 40 additions: if you found more, add
-   the 40 most popular and list the rest in the PR body for next week.
+   the 40 most popular and list the rest in the PR body for next week. Never
+   raise that limit. `node scripts/catalog/check-complete.mjs` must pass too.
 3. Keep published pages alive. A new shoe or a corrected number changes which
    comparison and best-of pages the site builds, and pages that were already
    indexed can vanish. Run `npm ci` if `node_modules` is missing, then
@@ -199,11 +264,11 @@ answer normally. Use a RunRepeat figure one shoe at a time and name it.
    lists guide sentences that quote a number you just corrected. Fix each figure
    and anything worked out from it ("$15 more", "the lightest of the four"), run
    `node scripts/rundown/check-guides.mjs --write`, and commit the guides too.
-4. `git checkout -b catalog-<today>`, commit the catalog, the evidence file and
-   the two retained files with a plain message
+4. `git checkout -b catalog-<today>`, commit the catalog, `data/shoe-facts.json`, `data/shoe-waiting-list.json`,
+   the evidence file and the two retained files with a plain message
    ("Shoe catalog: add 6 road shoes (Nimbus 29, ...)"), `git push -u origin catalog-<today>`.
 5. Open the PR with `gh api` (base `main`). The body
-   lists each shoe added, its evidence URL and any carried-over numbers.
+   lists each shoe added, its evidence URL and any number we could not find.
 6. Squash-merge it with `gh api`.
    Do not wait for a review: the check in step 2 is the gate.
 7. If nothing is missing, open no PR and say so in your final message.

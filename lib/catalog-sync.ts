@@ -45,9 +45,13 @@ const CATALOG_FIELDS = [
 
 // Guardrails: a bad audit (or a truncated download) must not be able to gut
 // the catalog. Past these limits the sync stops and changes nothing.
+const PAGE = 1000;
 const MIN_ROWS = 250;
 const MAX_REMOVED = 8;
 const MAX_ADDED = 40;
+// One large, reviewed release of the file (December 2026). The higher limit
+// ends by itself, so a bad weekly change can't use it later.
+const REVIEWED_RELEASE = { until: "2027-01-10", added: 400 };
 
 type Row = Record<string, unknown>;
 
@@ -75,6 +79,8 @@ export type CatalogSyncResult = {
    * a refresh.
    */
   reranked: string[];
+  /** Shoes whose row was really written or switched off, also when a later step failed. */
+  written: string[];
 };
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
@@ -110,7 +116,8 @@ export async function syncShoeCatalog(
     updated: [],
     reactivated: [],
     deactivated: [],
-    reranked: []
+    reranked: [],
+    written: []
   };
   const fail = (error: string) => ({ ...result, error });
 
@@ -131,15 +138,19 @@ export async function syncShoeCatalog(
   if (invalid) return fail(invalid);
   result.fileRows = file.length;
 
-  const { data, error } = await supabase
-    .from("shoe_models")
-    .select(["item_key", "is_active", ...CATALOG_FIELDS].join(","))
-    .limit(5000);
-  if (error) return fail(`database read failed: ${error.message}`);
-  const dbRows = (data ?? []) as Row[];
-  // PostgREST caps a response at 1,000 rows; a full page means rows are missing
-  // and "not in the database" can no longer be trusted.
-  if (dbRows.length >= 1000) return fail("shoe_models has 1,000+ rows: sync needs pagination");
+  // PostgREST caps a response at 1,000 rows, so read page by page: with rows
+  // missing, "not in the database" could not be trusted.
+  const dbRows: Row[] = [];
+  for (let from = 0; ; from += PAGE) {
+    const { data, error } = await supabase
+      .from("shoe_models")
+      .select(["item_key", "is_active", ...CATALOG_FIELDS].join(","))
+      .order("item_key")
+      .range(from, from + PAGE - 1);
+    if (error) return fail(`database read failed: ${error.message}`);
+    dbRows.push(...((data ?? []) as Row[]));
+    if ((data ?? []).length < PAGE) break;
+  }
 
   const db = new Map(dbRows.map((row) => [row.item_key as string, row]));
   const fileKeys = new Set(file.map((row) => row.item_key as string));
@@ -172,8 +183,9 @@ export async function syncShoeCatalog(
   if (result.deactivated.length > MAX_REMOVED) {
     return fail(`refusing to deactivate ${result.deactivated.length} shoes in one sync (limit ${MAX_REMOVED})`);
   }
-  if (result.added.length > MAX_ADDED) {
-    return fail(`refusing to add ${result.added.length} shoes in one sync (limit ${MAX_ADDED})`);
+  const maxAdded = new Date().toISOString().slice(0, 10) <= REVIEWED_RELEASE.until ? REVIEWED_RELEASE.added : MAX_ADDED;
+  if (result.added.length > maxAdded) {
+    return fail(`refusing to add ${result.added.length} shoes in one sync (limit ${maxAdded})`);
   }
 
   if (dryRun) return { ...result, ok: true };
@@ -183,6 +195,7 @@ export async function syncShoeCatalog(
       .from("shoe_models")
       .upsert(toWrite.slice(i, i + 100), { onConflict: "item_key" });
     if (upsertError) return fail(`upsert failed: ${upsertError.message}`);
+    result.written.push(...toWrite.slice(i, i + 100).map((row) => row.item_key as string));
   }
   // One update per distinct score: popularity only, updated_at untouched.
   const byScore = new Map<number, string[]>();
@@ -200,6 +213,7 @@ export async function syncShoeCatalog(
       .update({ is_active: false, updated_at: new Date().toISOString() })
       .in("item_key", result.deactivated);
     if (deactivateError) return fail(`deactivate failed: ${deactivateError.message}`);
+    result.written.push(...result.deactivated);
   }
 
   return { ...result, ok: true };

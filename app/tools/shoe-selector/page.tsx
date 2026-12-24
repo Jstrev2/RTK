@@ -51,7 +51,7 @@ export default async function ShoeFinderPage() {
             work or racing, or 8.5 oz and under in men&apos;s.
           </p>
           <p>
-            Wide sizes shows shoes we have found in a wide size on a store or brand page, {checkedWide} so far. A shoe that
+            Wide sizes shows shoes we have found in a wide size on a store or brand page, {checkedWide} in all. A shoe that
             isn&apos;t there may still come in wide. Toe room uses our own rating of the toe box, which is a judgment and not
             a measurement.
           </p>

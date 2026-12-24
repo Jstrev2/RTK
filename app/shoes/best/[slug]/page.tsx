@@ -130,9 +130,11 @@ export default async function CollectionPage({ params }: Props) {
                 {money(st.minPrice)} to {money(st.maxPrice)}
               </b>
             </span>
-            <span className="split">
-              median <b>{oz(st.medianWeight)}</b>
-            </span>
+            {st.medianWeight ? (
+              <span className="split">
+                median <b>{oz(st.medianWeight)}</b>
+              </span>
+            ) : null}
             <span className="split">
               median <b>{mm(st.medianDrop)}</b> drop
             </span>
@@ -257,7 +259,7 @@ export default async function CollectionPage({ params }: Props) {
                   </td>
                   <td>{row.shoe.price ? money(row.shoe.price) : "n/a"}</td>
                   <td>{row.shoe.weightMens ? oz(row.shoe.weightMens) : "n/a"}</td>
-                  <td>{mm(row.shoe.stack)}</td>
+                  <td>{row.shoe.stack ? mm(row.shoe.stack) : "n/a"}</td>
                   <td>{mm(row.shoe.drop)}</td>
                   <td>{supportLabel(row.shoe.stability)}</td>
                 </tr>

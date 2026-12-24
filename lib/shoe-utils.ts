@@ -1,4 +1,3 @@
-import { shoeSource } from "./shoe-sources";
 import type { Shoe } from "./data";
 
 export { modelFamily, versionFamily, wideText } from "./shoe-card";
@@ -44,7 +43,6 @@ const normalizeImageUrl = (value: string): string => {
 
 /** Map a Supabase shoe_models row to the Shoe type used by the UI. */
 export const mapDbShoe = (row: DbShoe): Shoe => {
-  const verified = shoeSource(row.item_key);
   const currentYear = new Date().getFullYear();
   return {
     id: row.item_key,
@@ -59,10 +57,10 @@ export const mapDbShoe = (row: DbShoe): Shoe => {
     stability: (row.stability as Shoe["stability"]) ?? "neutral",
     surfaces: row.surfaces ?? [],
     weightRange: (row.weight_range as Shoe["weightRange"]) ?? "all",
-    stack: verified?.stack ?? row.stack ?? 0,
-    drop: verified?.drop ?? row.drop ?? 0,
-    weightMens: verified?.men ?? row.weight_mens ?? 0,
-    weightWomens: verified?.women ?? row.weight_womens ?? 0,
+    stack: row.stack ?? 0,
+    drop: row.drop ?? 0,
+    weightMens: row.weight_mens ?? 0,
+    weightWomens: row.weight_womens ?? 0,
     description: row.description ?? "",
     pros: row.pros ?? [],
     cons: row.cons ?? [],

@@ -49,6 +49,7 @@ const RW = path.resolve(ROOT, arg("--rw", "") || latest("running-warehouse"));
 // ---------- names to comparable tokens ----------
 
 const BRANDS = {
+  degrees: ["361 degrees", "361"],
   adidas: ["adidas"],
   altra: ["altra"],
   asics: ["asics"],
@@ -56,19 +57,30 @@ const BRANDS = {
   craft: ["craft"],
   diadora: ["diadora"],
   hoka: ["hoka one one", "hoka"],
+  inov: ["inov8", "inov 8"],
+  karhu: ["karhu"],
+  kiprun: ["kiprun"],
+  lululemon: ["lululemon"],
   mizuno: ["mizuno"],
   "mount to coast": ["mount to coast"],
   "new balance": ["new balance", "nb"],
   nike: ["nike"],
+  nobull: ["nobull"],
   on: ["on running", "on cloud", "on"],
   puma: ["puma"],
+  rabbit: ["rabbit"],
   reebok: ["reebok"],
   salomon: ["salomon"],
   saucony: ["saucony"],
   skechers: ["skechers"],
+  speedland: ["speedland"],
   "topo athletic": ["topo athletic", "topo"],
   tracksmith: ["tracksmith"],
-  "under armour": ["under armour", "ua"]
+  tyr: ["tyr"],
+  "under armour": ["under armour", "ua"],
+  veja: ["veja"],
+  "vibram fivefingers": ["vibram fivefingers", "vibram"],
+  "xero shoes": ["xero shoes", "xero"]
 };
 const brandKey = (brand) => brand.toLowerCase().replace(/[^a-z ]/g, "").trim();
 
@@ -132,6 +144,8 @@ const key = (tokens) => [...tokens].sort().join(" ");
 // ---------- catalog ----------
 
 const catalog = JSON.parse(readFileSync(CATALOG, "utf8"));
+// A brand with no line above is known by its own name.
+for (const s of catalog) BRANDS[brandKey(s.brand)] ??= [norm(s.brand)];
 const shoes = catalog.map((s) => {
   const tokens = coreTokens(s.name, s.brand);
   // A model line: the name without its version number ("ghost" for Ghost 18,

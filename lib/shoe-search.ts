@@ -62,6 +62,7 @@ const FILLER = words(
     "pavement road roads run runner runners running runs shoe shoes size sizes sneaker sneakers the to top trainer trainers " +
     "version versions what which with men man mens women woman womens ladies unisex"
 );
+const SHOES = words("shoe shoes sneaker sneakers");
 const TRAIL = words("trail trails hiking speedgoat peregrine cascadia speedcross caldera trabuco hierro");
 const WATERPROOF = words("gtx gore tex goretex waterproof");
 
@@ -82,10 +83,10 @@ const usedFor = (id: string, says: string): Trait => ({ says, test: (shoe) => sh
 // Longest phrase first where one starts another: "wide toe box" before "wide".
 const TRAITS: { phrases: string; trait: Trait }[] = [
   { phrases: "wide toe box|wide toebox|roomy toe box|toe box|toebox|toe room|roomy", trait: { says: "a toe box we rate wide", test: hasRoomyToes } },
-  { phrases: "wide width|wide widths|wide sizes|2 e|4 e", trait: { says: "wide sizes we have checked", test: (shoe) => Boolean(shoe.wideOption), width: true } },
+  { phrases: "wide width|wide widths|wide sizes|2 e|4 e", trait: { says: "wide sizes we have found", test: (shoe) => Boolean(shoe.wideOption), width: true } },
   {
     phrases: "extra wide|wide",
-    trait: { says: "wide sizes we have checked or a toe box we rate wide", test: (shoe) => Boolean(shoe.wideOption) || hasRoomyToes(shoe), width: true }
+    trait: { says: "wide sizes we have found or a toe box we rate wide", test: (shoe) => Boolean(shoe.wideOption) || hasRoomyToes(shoe), width: true }
   },
   { phrases: "motion control|stability|stable", trait: { says: "stability", test: isStability } },
   {
@@ -99,6 +100,7 @@ const TRAITS: { phrases: string; trait: Trait }[] = [
     trait: { says: "max cushion", test: (shoe) => shoe.cushion === "maximum" }
   },
   { phrases: "zero drop|0 mm drop|0 drop|zero", trait: { says: "zero drop", test: (shoe) => shoe.drop === 0 } },
+  { phrases: "cheap|cheapest|budget|affordable", trait: { says: "$100 or less", test: (shoe) => shoe.price > 0 && shoe.price <= 100 } },
   { phrases: "low drop", trait: { says: "a drop of 4 mm or less", test: (shoe) => shoe.drop !== null && shoe.drop <= 4 } },
   { phrases: "race day|racing|race|half marathon|marathon|5 k|10 k", trait: usedFor("race_day", "race day") },
   { phrases: "daily trainer|daily trainers|daily|everyday", trait: usedFor("daily_trainer", "daily miles") },
@@ -219,6 +221,11 @@ function readOne(shoes: ShoeCard[], text: string): ShoeSearch {
     if (brand === "On" && (plainOn || brands.length)) continue;
     if (take(spelling.split(" "))) brands.push(brand);
   }
+  // "Shoes" is what everyone is looking for, not Xero Shoes, and "new shoes" isn't New Balance.
+  if (without(SHOES).length < left.length) {
+    left = without(SHOES);
+    if (left.every((word) => FILLER.has(word))) left = [];
+  }
   const inBrand = brands.length ? shoes.filter((shoe) => brands.includes(shoe.brand)) : shoes;
   const named = (list: string[]) => inBrand.filter((shoe) => matchesShoe(shoe, list));
   const isNameWord = (word: string) => inBrand.some((shoe) => nameOf(shoe).words.includes(word));
@@ -227,10 +234,25 @@ function readOne(shoes: ShoeCard[], text: string): ShoeSearch {
       if ((every || phrase.words.some((word) => !isNameWord(word))) && take(phrase.words)) tests.push(phrase.trait);
   };
 
-  // The words as a name first ("Run Swift", "Endorphin Speed"). Then read
+  // "max cushion" and "daily trainer" with no brand mean the kind of shoe, even
+  // though Skechers sells a Max Cushioning and Atreyu a Daily Trainer.
+  const kindOnly = () => {
+    const [words, count] = [left, tests.length];
+    if (!brands.length) pull(true);
+    if (tests.length > count && left.every((word) => FILLER.has(word))) return true;
+    left = words;
+    tests.length = count;
+    return false;
+  };
+
+  // Otherwise the words as a name first ("Run Swift", "Endorphin Speed"). Then read
   // filters out of them and drop filler, starting with words in no shoe's name.
   let lead: string | undefined;
-  let hits = named(left);
+  let hits: ShoeCard[];
+  if (kindOnly()) {
+    left = [];
+    hits = shoes;
+  } else hits = named(left);
   if (!hits.length) {
     pull(false);
     left = left.filter((word) => !FILLER.has(word) || isNameWord(word));
@@ -268,13 +290,6 @@ function readOne(shoes: ShoeCard[], text: string): ShoeSearch {
     left = without(FILLER);
     hits = named(left);
   }
-  // "speed shoes" with no other name in it means the kind of shoe.
-  const kind = left.length === 1 && !brands.length ? PHRASES.find((phrase) => phrase.words.length === 1 && phrase.words[0] === left[0]) : undefined;
-  if (kind) {
-    tests.push(kind.trait);
-    left = [];
-    hits = shoes;
-  }
   if (!hits.length) {
     // Part of it was understood: say which part wasn't, and show the rest.
     const unknown = left.filter((word) => !inBrand.some((shoe) => matchesWord(shoe, word)));
@@ -297,7 +312,7 @@ function readOne(shoes: ShoeCard[], text: string): ShoeSearch {
       // The runner named a shoe: show it, and be clear about the rest.
       notes.push(
         width && tests.length === 1
-          ? "We haven\u2019t checked which widths these come in. The store\u2019s size list will show them."
+          ? "We haven\u2019t found wide sizes for these. The store\u2019s size list will show what it has."
           : `None of these is listed as ${list(tests.map(({ says }) => says))}, so they match the name only.`
       );
       return { shoes: hits, notes, lead };

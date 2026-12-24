@@ -6,6 +6,7 @@ import type { Shoe } from "@/lib/data";
 import { displayName, mapDbShoe, modelFamily, versionFamily, type DbShoe } from "@/lib/shoe-utils";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { memo } from "@/lib/memo";
+import { heightBasis, plateText, sameBasis, shoeSpecs } from "@/lib/shoe-facts";
 import { OLDER_VERSION_POINTS } from "@/lib/shoe-catalog";
 import { SITE_URL } from "@/lib/seo";
 import retainedComparisons from "@/data/shoe-compare-retained.json";
@@ -52,6 +53,9 @@ const toContentShoe = (shoe: Shoe, updatedAt: string | null): ContentShoe => ({
   updatedAt,
   releasedAt: shoe.releaseDate ? Date.parse(shoe.releaseDate) || 0 : 0
 });
+
+/** "Bondi 9" is 9, "880 v16" is 16 and a first version with no number is 1. */
+const versionNumber = (shoe: ContentShoe) => Number(shoe.name.match(/\d+(?:\.\d+)?(?!.*\d)/)?.[0] ?? 1);
 
 /** Fills in current and nextId from the release dates within each line. */
 const linkVersions = (shoes: ContentShoe[]): ContentShoe[] => {
@@ -117,6 +121,17 @@ const round1 = (value: number) => Math.round(value * 10) / 10;
 /** Twenty shoes have half millimeters, and 3.5 against 4 must not read "4 against 4". */
 export const mm = (value: number) => `${round1(value)} mm`;
 
+/** Heel height with the insole. 0 when no page states it, only without the insole, or a lab disagrees with it. */
+const fullStack = (shoe: { id: string; stack: number }) => (heightBasis(shoe.id) ? 0 : shoe.stack);
+
+/** One height counts the insole and the other leaves it out, or a lab disagrees with one: the gap between them means nothing. */
+export const stackMismatch = (a: { id: string; stack: number }, b: { id: string; stack: number }) =>
+  Boolean(a.stack && b.stack) && !sameBasis(heightBasis(a.id), heightBasis(b.id));
+
+/** Heel height of a minus b, or null when we have no figure for one of them (stored as 0) or they were counted differently. */
+export const stackDiff = (a: { id: string; stack: number }, b: { id: string; stack: number }) =>
+  a.stack && b.stack && !stackMismatch(a, b) ? round1(a.stack - b.stack) : null;
+
 export const median = (values: number[]) => {
   const sorted = values.filter((v) => Number.isFinite(v)).sort((a, b) => a - b);
   if (!sorted.length) return 0;
@@ -169,8 +184,25 @@ export const joinWords = (items: string[]) => {
 /** "Proven guidance system" -> "proven guidance system", but "PWRRUN foam" stays. */
 export const capitalize = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 
+/**
+ * Names that keep their capital inside a sentence: brands, stores, review sites
+ * and materials. "RunRepeat" and "PWRRUN" are known by their shape; the rest are
+ * listed, because "Premium Italian leather" is not a name.
+ */
+const PROPER = new RegExp(
+  "^(?:[A-Z]\\w*[A-Z]\\w*|(?:" +
+    [
+      "Adidas|Altra|Brooks|Craft|Diadora|Hoka|Holabird|Karhu|Mizuno|Nike|Puma|Reebok|Salomon|Saucony|Skechers|Topo|Tracksmith|Vibram|Xero",
+      "New Balance|Under Armour|Mount to Coast|On(?='s|\u2019s| says| lists| rates| calls)",
+      "Running Warehouse|Running Shoes Guru|Fleet Feet|Road Trail Run|Believe in the Run|Doctors of Running|Marathon (?:Handbook|Sports)|Run Oregon|Supwell|Solereview",
+      "Air Zoom|Zoom Air|Fresh Foam|Light Boost|Infinity Wave|Wave plate|Guide Your Ride|Boost|Charged|Continental|Cushlon|Dreamstrike|Enerzy|Floatride|Flyknit|Goodyear|Helion|Lightstrike|Metaspeed|Michelin|Pebax|React|Repetitor|Rollbar|Speedboard|Surreal"
+    ].join("|") +
+    ")(?![a-z]))"
+);
+
 export const lowerFirst = (text: string) => {
   const clean = text.trim().replace(/[.\s]+$/, "");
+  if (PROPER.test(clean)) return clean;
   if (clean.length > 1 && /[A-Z]/.test(clean[0]) && /[a-z\s]/.test(clean[1])) {
     return clean[0].toLowerCase() + clean.slice(1);
   }
@@ -327,7 +359,7 @@ const STATIC_FACETS: Facet[] = [
     definition: "is rated maximum cushion",
     match: (s) => s.cushion === "maximum",
     fit: {
-      points: (s) => clampPoints(s.stack - 40),
+      points: (s) => clampPoints(fullStack(s) - 40),
       note: "1 point per mm of heel stack above 40 mm, up to 5"
     },
     hub: "By cushion and drop"
@@ -900,7 +932,8 @@ export type CollectionStats = {
   minPrice: number;
   maxPrice: number;
   medianPrice: number;
-  medianWeight: number;
+  /** Null when every shoe is made in women's sizes only. */
+  medianWeight: number | null;
   medianDrop: number;
   medianStack: number;
   cheapest: RankedShoe;
@@ -923,14 +956,14 @@ export const collectionStats = (collection: Collection): CollectionStats => {
     minPrice: Math.min(...priced.map((r) => r.shoe.price)),
     maxPrice: Math.max(...priced.map((r) => r.shoe.price)),
     medianPrice: median(priced.map((r) => r.shoe.price)),
-    medianWeight: round1(median(weighed.map((r) => r.shoe.weightMens))),
+    medianWeight: weighed.length ? round1(median(weighed.map((r) => r.shoe.weightMens))) : null,
     medianDrop: median(rows.map((r) => r.shoe.drop)),
-    medianStack: median(rows.map((r) => r.shoe.stack)),
+    medianStack: median(rows.map((r) => fullStack(r.shoe)).filter(Boolean)),
     cheapest: pick(priced, (r) => r.shoe.price, 1),
     priciest: pick(priced, (r) => r.shoe.price, -1),
     lightest: pick(weighed, (r) => r.shoe.weightMens, 1),
     heaviest: pick(weighed, (r) => r.shoe.weightMens, -1),
-    tallest: pick(rows, (r) => r.shoe.stack, -1),
+    tallest: pick(rows, (r) => fullStack(r.shoe), -1),
     lowestDrop: pick(rows, (r) => r.shoe.drop, 1)
   };
 };
@@ -949,7 +982,7 @@ export const collectionIntro = (collection: Collection): string[] => {
     st.minPrice === st.maxPrice
       ? `all list at ${money(st.minPrice)}`
       : `run ${money(st.minPrice)} to ${money(st.maxPrice)}`;
-  let set = `We track ${s(st.count, "model")} that count as ${collection.phrase}. They ${priceSpan}. Median weight is ${oz(st.medianWeight)} in a men's size, median drop ${mm(st.medianDrop)}.`;
+  let set = `We track ${s(st.count, "model")} that count as ${collection.phrase}. They ${priceSpan}. ${st.medianWeight ? `Median weight is ${oz(st.medianWeight)} in a men's size, median drop` : "Median drop is"} ${mm(st.medianDrop)}.`;
   if (collection.definitions.length) {
     set += ` To make the list, a shoe ${joinWords(collection.definitions)}.`;
   }
@@ -958,7 +991,7 @@ export const collectionIntro = (collection: Collection): string[] => {
   }
   paragraphs.push(set);
 
-  let lead = `${The(top)} ranks first: ${money(t.price)}, ${t.weightMens ? `${oz(t.weightMens)}, ` : ""}a ${mm(t.stack)} heel stack and ${mm(t.drop)} of drop.`;
+  let lead = `${The(top)} ranks first: ${money(t.price)}, ${t.weightMens ? `${oz(t.weightMens)}, ` : ""}${t.stack ? `a ${mm(t.stack)} heel stack and ` : ""}${mm(t.drop)} of drop.`;
   const shared = collection.ranked.filter((r) => r.score === top.score).length > 1;
   const points = `${t.popularity} out of 100${t.current ? `, less ${OLDER_VERSION_POINTS} as an older version` : ""}`;
   lead += shared ? ` It shares the list's top popularity score (${points})` : ` It has the list's top popularity score (${points})`;
@@ -968,7 +1001,7 @@ export const collectionIntro = (collection: Collection): string[] => {
       top.fit > second.fit ? "it fits the criteria more squarely" : top.shoe.releasedAt > second.shoe.releasedAt ? "it is newer" : "";
     lead += why ? ` with ${the(second)}, and goes first because ${why}.` : ` with ${the(second)}.`;
   } else lead += `, and ${the(second)} sits ${round1(top.score - second.score)} point${round1(top.score - second.score) === 1 ? "" : "s"} behind.`;
-  if (t.pros.length) lead += ` Its best trait: ${lowerFirst(t.pros[0])}.`;
+  if (t.pros.length) lead += ` In its favor: ${lowerFirst(t.pros[0])}.`;
   paragraphs.push(lead);
 
   const skip: string[] = [];
@@ -1076,12 +1109,13 @@ export const collectionFaq = (collection: Collection): FaqItem[] => {
     });
   }
 
-  const stacks = collection.ranked.map((r) => r.shoe.stack);
-  if (Math.max(...stacks) !== Math.min(...stacks)) {
-    const tall = holders((shoe) => shoe.stack, Math.max(...stacks));
+  const stacks = collection.ranked.map((r) => fullStack(r.shoe)).filter(Boolean);
+  const uncounted = collection.ranked.some((r) => r.shoe.stack && !fullStack(r.shoe));
+  if (stacks.length && Math.max(...stacks) !== Math.min(...stacks)) {
+    const tall = holders(fullStack, Math.max(...stacks));
     faq.push({
       q: `How much cushion do they have?`,
-      a: `Heel stacks run ${mm(Math.min(...stacks))} to ${mm(Math.max(...stacks))}, median ${mm(st.medianStack)}. ${tall.Text} ${tall.tie ? "stand" : "stands"} tallest. More stack means more protection on long or tired runs, and a bit less feel for the ground.`
+      a: `${uncounted ? "With the insole counted, heel" : "Heel"} stacks run ${mm(Math.min(...stacks))} to ${mm(Math.max(...stacks))}, median ${mm(st.medianStack)}. ${tall.Text} ${tall.tie ? "stand" : "stands"} tallest. More stack means more protection on long or tired runs, and a bit less feel for the ground.`
     });
   }
 
@@ -1164,7 +1198,7 @@ export const specDistance = (a: Shoe, b: Shoe) =>
   Math.abs(a.price - b.price) / 40 +
   Math.abs(cushionLevel(a) - cushionLevel(b)) +
   Math.abs(supportLevel(a) - supportLevel(b)) +
-  Math.abs(a.stack - b.stack) / 6 +
+  (stackDiff(a, b) === null ? 1 : Math.abs(stackDiff(a, b)!) / 6) +
   Math.abs(a.drop - b.drop) / 4 +
   (a.weightMens && b.weightMens ? Math.abs(a.weightMens - b.weightMens) / 1.2 : 1);
 
@@ -1443,7 +1477,25 @@ export const comparisonVerdicts = (a: ContentShoe, b: ContentShoe): Verdict[] =>
     }
   }
 
-  if (a.stack === b.stack && a.cushion === b.cushion) {
+  if (stackDiff(a, b) === null) {
+    const more = cushionLevel(a) >= cushionLevel(b) ? a : b;
+    const less = more === a ? b : a;
+    const unknown = a.stack ? `for the ${B}` : b.stack ? `for the ${A}` : "for either shoe";
+    out.push({
+      dimension: "Cushion",
+      edge: null,
+      even: a.cushion === b.cushion ? "Same rating" : `More: ${shoeName(more)}`,
+      text: `${
+        a.cushion === b.cushion
+          ? `We rate both ${cushionLabel(a.cushion).toLowerCase()} cushion.`
+          : `We rate the ${shoeName(more)} ${cushionLabel(more.cushion).toLowerCase()} cushion against ${cushionLabel(less.cushion).toLowerCase()}.`
+      } ${
+        stackMismatch(a, b)
+          ? `The heel heights (${mm(a.stack)} and ${mm(b.stack)}) can't be compared: ${heightBasis(a.id) === "disputed" || heightBasis(b.id) === "disputed" ? `a lab measured the ${heightBasis(a.id) === "disputed" ? A : B} at ${mm(shoeSpecs(heightBasis(a.id) === "disputed" ? a.id : b.id)!.measured!.heel)}` : "one leaves out the insole"}.`
+          : `We found no published heel height ${unknown}.`
+      }`
+    });
+  } else if (a.stack === b.stack && a.cushion === b.cushion) {
     out.push({ dimension: "Cushion", edge: null, text: `Both stand ${mm(a.stack)} at the heel with ${cushionLabel(a.cushion).toLowerCase()} cushion.` });
   } else {
     const [tall, short] = a.stack >= b.stack ? [a, b] : [b, a];
@@ -1552,6 +1604,24 @@ export const comparisonVerdicts = (a: ContentShoe, b: ContentShoe): Verdict[] =>
 const mensOnly = (light: ContentShoe, heavy: ContentShoe) =>
   light.weightWomens && heavy.weightWomens && light.weightWomens > heavy.weightWomens ? " in men's sizes" : "";
 
+/**
+ * The foams of two shoes from one brand, when we have both and they differ.
+ * Between brands every foam has its own name, so a difference says nothing.
+ */
+const foams = (x: ContentShoe, y: ContentShoe) => {
+  const [mine, theirs] = [shoeSpecs(x.id)?.midsole, shoeSpecs(y.id)?.midsole];
+  const plain = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, "");
+  return x.brand === y.brand && mine && theirs && plain(mine) !== plain(theirs) ? { mine, theirs } : null;
+};
+
+/** "a carbon plate" when x has one and we know y has none, and the other way round. */
+const plateReason = (x: ContentShoe, y: ContentShoe) => {
+  const [mine, theirs] = [shoeSpecs(x.id), shoeSpecs(y.id)];
+  if (!mine?.plate || !theirs?.plate || (mine.plate === "None") === (theirs.plate === "None")) return null;
+  if (mine.plate === "None") return "a shoe with no plate";
+  return mine.plate === "Rods" || mine.plateNote ? "a stiffened midsole" : `a ${plateText(mine)!.replace(/^TPU/, "tpu").toLowerCase().replace(/^tpu/, "TPU")}`;
+};
+
 /** What a runner gets from x and not from y, by the specs. It describes the shoe, never how the reader runs. */
 const suitReasons = (x: ContentShoe, y: ContentShoe) => {
   const reasons: string[] = [];
@@ -1559,7 +1629,7 @@ const suitReasons = (x: ContentShoe, y: ContentShoe) => {
   if (x.weightMens && y.weightMens && x.weightMens < y.weightMens && diffOz(x.weightMens, y.weightMens) >= 0.2) {
     reasons.push(`the lighter shoe${mensOnly(x, y)} (${diffOz(x.weightMens, y.weightMens).toFixed(1)} oz less)`);
   }
-  if (x.stack - y.stack >= 3) reasons.push(`more height under your heel (${mm(x.stack)} against ${mm(y.stack)})`);
+  if ((stackDiff(x, y) ?? 0) >= 3) reasons.push(`more height under your heel (${mm(x.stack)} against ${mm(y.stack)})`);
   if (Math.abs(x.drop - y.drop) >= 3) reasons.push(`a ${x.drop < y.drop ? "lower" : "higher"} drop (${mm(x.drop)} against ${mm(y.drop)})`);
   if (supportLevel(x) > supportLevel(y)) reasons.push(y.stability !== "neutral" ? "more support" : supportLevel(x) >= 2 ? "a stability shoe" : "a little support");
   if (supportLevel(x) < supportLevel(y)) reasons.push(x.stability === "neutral" ? "a neutral shoe" : "less support");
@@ -1567,7 +1637,10 @@ const suitReasons = (x: ContentShoe, y: ContentShoe) => {
   if (toeLevel(x) >= 2 && toeLevel(x) > toeLevel(y)) reasons.push("the toe box we rate roomier");
   const onlyX = x.usageTypes.filter((u) => !y.usageTypes.includes(u));
   if (onlyX.length) reasons.push(`a shoe for ${joinWords(onlyX.map(usageWords))}`);
-  if (x.releasedAt - y.releasedAt > 180 * DAY) reasons.push("the newer design");
+  const plate = plateReason(x, y);
+  if (plate) reasons.push(plate);
+  const foam = foams(x, y);
+  if (x.releasedAt - y.releasedAt > 180 * DAY) reasons.push(foam && x.line === y.line ? `the newer foam (${foam.mine})` : "the newer design");
   return reasons;
 };
 
@@ -1600,7 +1673,7 @@ export const comparisonLead = (a: ContentShoe, b: ContentShoe) => {
     const [light, heavy] = a.weightMens < b.weightMens ? [a, b] : [b, a];
     facts.push({ weight: (heavy.weightMens - light.weightMens) / 0.5, shoe: light, text: `is ${diffOz(a.weightMens, b.weightMens).toFixed(1)} oz lighter${mensOnly(light, heavy)}` });
   }
-  if (Math.abs(a.stack - b.stack) >= 2) {
+  if (Math.abs(stackDiff(a, b) ?? 0) >= 2) {
     const [tall, short] = a.stack > b.stack ? [a, b] : [b, a];
     facts.push({ weight: (tall.stack - short.stack) / 3, shoe: tall, text: `has ${mm(tall.stack - short.stack)} more stack` });
   }
@@ -1616,19 +1689,24 @@ export const comparisonLead = (a: ContentShoe, b: ContentShoe) => {
       text: less.stability === "neutral" ? `is the only one with ${supportLabel(more.stability).toLowerCase()}` : "has more support"
     });
   }
+  for (const [x, y] of [[a, b], [b, a]]) {
+    const plate = plateReason(x, y);
+    if (plate && plate !== "a shoe with no plate") facts.push({ weight: 2, shoe: x, text: `has ${plate}` });
+  }
   const strong = facts.filter((f) => f.weight >= 0.5);
   const top = (strong.length ? strong : facts).sort((x, y) => y.weight - x.weight).slice(0, 3);
 
+  // The versions between two we list may be missing here, so only neighbors "replaced" each other.
   let upgrade = "";
   if (a.line === b.line && a.releasedAt && b.releasedAt && a.releasedAt !== b.releasedAt) {
     const [newer, older] = a.releasedAt > b.releasedAt ? [a, b] : [b, a];
     upgrade =
-      older.nextId === newer.id
+      older.nextId === newer.id && versionNumber(newer) - versionNumber(older) <= 1
         ? `The ${shoeName(newer)} replaced the ${shoeName(older)} in ${monthYear(newer)}. `
         : `The ${shoeName(newer)} is a newer version of the ${shoeName(older)}, out since ${monthYear(newer)}. `;
   }
-  const stackGap = Math.abs(a.stack - b.stack);
-  const stackText = stackGap ? `heel stacks within ${mm(stackGap)}` : "the same heel stack";
+  const stackGap = stackDiff(a, b);
+  const stackText = stackGap === null ? (a.drop === b.drop ? "the same drop" : `drops within ${mm(Math.abs(a.drop - b.drop))}`) : stackGap ? `heel stacks within ${mm(Math.abs(stackGap))}` : "the same heel stack";
   // A shoe sold in one gender only has no weight for the other: leave weight out.
   const weightGap = a.weightMens && b.weightMens ? diffOz(a.weightMens, b.weightMens) : null;
   const twins =
@@ -1636,7 +1714,10 @@ export const comparisonLead = (a: ContentShoe, b: ContentShoe) => {
       ? `same support and ${stackText}`
       : `same support, ${stackText} and ${weightGap >= 0.1 ? `weights within ${oz(weightGap)}` : "the same weight"}`;
 
+  const foam = foams(a, b);
+  const foamText = foam && `The foam is different: ${foam.mine} in the ${shoeName(a)}, ${foam.theirs} in the ${shoeName(b)}.`;
   if (!top.length) {
+    if (foamText) return `${upgrade}${foamText} The rest is close: ${twins}.`;
     return `${upgrade}On paper these two are nearly twins: ${twins}. Fit and feel decide this one.`;
   }
   // "The A costs $10 less, is 0.3 oz lighter and has 3 mm less drop, while the B has 2 mm more stack"
@@ -1652,6 +1733,7 @@ export const comparisonLead = (a: ContentShoe, b: ContentShoe) => {
       .join(", while ")
   );
   if (!strong.length && a.stability === b.stability) {
+    if (foamText) return `${upgrade}${sentence}. ${foamText}`;
     return `${upgrade}${sentence}, and that's about it: ${twins}. Fit and feel decide this one.`;
   }
   return `${upgrade}${sentence}.`;
@@ -1668,10 +1750,10 @@ export const shortAnswer = (a: ContentShoe, b: ContentShoe) => {
 /** One piece of advice on moving to the next version, from the specs alone. */
 export const worthSwitching = (older: ContentShoe, newer: ContentShoe, rebuilt = false) => {
   const [was, now] = [shoeName(older), shoeName(newer)];
-  if (Math.abs(newer.drop - older.drop) >= 1 || Math.abs(newer.stack - older.stack) >= 2 || newer.stability !== older.stability) {
+  if (Math.abs(newer.drop - older.drop) >= 1 || Math.abs(stackDiff(newer, older) ?? 0) >= 2 || newer.stability !== older.stability) {
     return `The numbers moved, so don't count on the ${now} feeling like the ${was}. Try it on before you replace a pair you like.`;
   }
-  const same = "Height, drop and support are about the same";
+  const same = `${stackDiff(newer, older) === null ? "Drop" : "Height, drop"} and support are about the same`;
   const gap = older.weightMens && newer.weightMens ? diffOz(older.weightMens, newer.weightMens) : 0;
   if (rebuilt) return `${same}, so it comes down to the changes above. If the ${was} already works for you, look for it on sale first.`;
   if (gap >= 0.3) return `${same}. The difference you can measure is weight: the ${newer.weightMens < older.weightMens ? now : was} is ${oz(gap)} lighter.`;

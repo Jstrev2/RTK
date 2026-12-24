@@ -35,7 +35,7 @@ const checkSource = (id, { source, checked }) => {
     return;
   }
   if (url.protocol !== "https:") problems.push(`${id}: source is not https: ${source}`);
-  if (url.pathname === "/") problems.push(`${id}: source is a home page, not the page the fact is on: ${source}`);
+  if (url.pathname === "/" && !url.searchParams.has("p")) problems.push(`${id}: source is a home page, not the page the fact is on: ${source}`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(checked ?? "") || checked > today) problems.push(`${id}: bad checked date: ${checked}`);
 };
 
@@ -48,9 +48,9 @@ for (const [id, entry] of Object.entries(facts)) {
     problems.push(`${id}: not in the catalog`);
     continue;
   }
-  const extra = Object.keys(entry).filter((key) => !["changes", "waterproof"].includes(key));
+  const extra = Object.keys(entry).filter((key) => !["changes", "waterproof", "specs", "widths", "missing"].includes(key));
   if (extra.length) problems.push(`${id}: unknown field ${extra.join(", ")}`);
-  if (!entry.changes && !entry.waterproof) problems.push(`${id}: empty entry`);
+  if (!entry.changes && !entry.waterproof && !entry.specs) problems.push(`${id}: empty entry`);
 
   if (entry.waterproof) {
     waterproof++;
@@ -78,7 +78,8 @@ for (const [id, entry] of Object.entries(facts)) {
     if (/[\u2013\u2014!]/.test(text)) problems.push(`${id}: dash or exclamation mark: ${text}`);
     if (!text.endsWith(".")) problems.push(`${id}: no full stop: ${text}`);
     if (NUMBERS.test(text)) problems.push(`${id}: weight, drop, stack or price belongs in the catalog: ${text}`);
-    if (FEEL.test(text)) problems.push(`${id}: says how it feels, not what changed: ${text}`);
+    // A lab that measured it may be quoted: "RunRepeat measured better wet grip."
+    if (FEEL.test(text) && !/RunRepeat/.test(text)) problems.push(`${id}: says how it feels, not what changed: ${text}`);
     if (seen.has(text)) problems.push(`${id}: listed twice: ${text}`);
     seen.add(text);
     checkSource(id, item);

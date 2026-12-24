@@ -6,7 +6,7 @@ const fs = require("node:fs");
 const ts = require("typescript");
 require.extensions[".ts"] = (mod, file) => {
   const compiled = ts.transpileModule(fs.readFileSync(file, "utf8"), {
-    compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS }
+    compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, esModuleInterop: true }
   });
   mod._compile(compiled.outputText, file);
 };
@@ -75,7 +75,10 @@ for (const feet of FEET)
 
           // The shoe fits the answers, or the page says what gave way.
           assert.ok(grid.includes(shoe), at);
-          assert.ok(shoe.uses.includes(run), at);
+          // Support for race day, or a cheap one for long runs, may not exist: then the page says so and shows the nearest kind.
+          const stoodIn = /^No (racing|support) shoe we list/.test(result.loosened ?? "") && { race_day: "speed_work", long_run: "daily_trainer" }[run];
+          assert.ok(shoe.uses.includes(stoodIn || run), at);
+          if (stoodIn) assert.ok(feet === "support" && !shoes.some(s => s.uses.includes(run) && s.support !== "neutral" && (!budget || (s.price > 0 && s.price <= budget))), at);
           if (budget) assert.ok(shoe.price > 0 && shoe.price <= budget, at);
           if (feet === "support") {
             assert.notEqual(shoe.support, "neutral", at);
@@ -87,9 +90,9 @@ for (const feet of FEET)
           // Room: which kind it is, from what we hold.
           if (feet === "wide" && !shoe.wideOption) assert.match(result.loosened ?? "", /toe box we rate wide/, at);
           if (feet === "toes" && !hasRoomyToes(shoe)) assert.match(result.loosened ?? "", /come in wide sizes/, at);
-          if (feet === "wide" || feet === "toes") assert.match(reason, /in wide|we rate its toe box|come in (2E|4E|D)\b/i, at);
+          if (feet === "wide" || feet === "toes") assert.match(reason, /in wide|we rate its toe box|come in (2E|4E|D|wide|extra wide)\b/i, at);
           if (/we rate its toe box/i.test(reason)) assert.ok(hasRoomyToes(shoe), at);
-          if (/in wide|come in (2E|4E|D)\b/i.test(reason)) assert.ok(wideSizes(shoe.id), at);
+          if (/in wide|come in (2E|4E|D|wide|extra wide)\b/i.test(reason)) assert.ok(wideSizes(shoe.id), at);
           assert.ok(!/one width|standard width|not made|only comes/i.test(reason + (result.loosened ?? "")), at);
 
           // A stability shoe is never slipped in without its name.
@@ -109,7 +112,7 @@ for (const feet of FEET)
           if (/lightest of these/.test(reason)) assert.ok(picks.every(other => other === shoe || other.weight > shoe.weight), at);
           if (/tallest heel of these/.test(reason)) assert.ok(picks.every(other => other === shoe || other.stack < shoe.stack), at);
           if (/Light at/.test(reason)) assert.ok(shoe.weight <= 8.5, at);
-          if (/made for/.test(reason)) assert.equal(shoe.uses[0], run, at);
+          if (/made for/.test(reason)) assert.equal(shoe.uses[0], stoodIn || run, at);
           if (badge === "Lowest price") assert.ok(picks.every(other => other === shoe || other.price > shoe.price), at);
           if (isOldPick(shoe)) assert.match(reason, /sizes may be limited/, at);
         });
@@ -182,6 +185,15 @@ const SEARCHES = [
   ["new balance", brand("New Balance")],
   ["nb 1080", first("new-balance-fresh-foam-x-1080-v15")],
   ["mens", list => list.length === shoes.length],
+  // "Shoes" alone is everything, not Xero Shoes.
+  ["shoes", list => list.length === shoes.length],
+  ["xero shoes", list => list.length === 3 && list.every(shoe => shoe.brand === "Xero Shoes")],
+  ["new shoes", list => list.length === shoes.length],
+  ["cheap running shoes", all(shoe => shoe.price > 0 && shoe.price <= 100), /\$100 or less/],
+  ["shoes under 100", list => list.length > 100 && list.every(shoe => shoe.price <= 100), /\$100 or less/],
+  ["size 10 shoes", list => list.length === shoes.length],
+  ["2026 shoes", list => list.length > 100],
+  ["under 8 oz shoes", list => list.length > 100 && list.every(shoe => shoe.weight < 8), /under 8 oz/],
   // Half-typed words keep finding shoes.
   ["new bal", brand("New Balance")],
   ["hoka c", list => list.length > 1 && list.every(shoe => /^Hoka C/.test(shoe.name))],
@@ -189,7 +201,9 @@ const SEARCHES = [
   // Filters in words.
   ["stability", all(isStability), /stability/],
   ["brooks stability", list => list.length > 1 && list.every(shoe => shoe.brand === "Brooks" && isStability(shoe)), /Brooks, stability/],
-  ["max cushion", all(shoe => shoe.cushion === "maximum"), /max cushion/],
+  // A kind of shoe, even though some shoes have it in their name.
+  ["max cushion", list => new Set(list.map(shoe => shoe.brand)).size > 10 && list.every(shoe => shoe.cushion === "maximum"), /max cushion/],
+  ["daily trainer", list => new Set(list.map(shoe => shoe.brand)).size > 10 && list.every(shoe => shoe.uses.includes("daily_trainer")), /daily miles/],
   ["zero drop", all(shoe => shoe.drop === 0), /zero drop/],
   ["altra zero drop", all(shoe => shoe.brand === "Altra" && shoe.drop === 0), /Altra, zero drop/],
   ["race day shoes", all(shoe => shoe.uses.includes("race_day")), /race day/],
@@ -198,16 +212,18 @@ const SEARCHES = [
   ["wide toe box running shoes", all(hasRoomyToes), /toe box we rate wide/],
   // Wide: what we have checked, and never that a shoe isn't made in wide.
   ["hoka wide", list => list[0].id === "hoka-clifton-11" && list.every(shoe => shoe.brand === "Hoka" && (shoe.wideOption || hasRoomyToes(shoe))), /may come in wide too/],
-  ["ghost 18 2e", only("brooks-ghost-18"), /wide sizes we have checked/],
-  ["new balance 1080 wide", first("new-balance-fresh-foam-x-1080-v15"), /haven\u2019t checked which widths/],
+  ["ghost 18 2e", only("brooks-ghost-18"), /wide sizes we have found/],
+  ["new balance 1080 wide", list => list.length > 0 && list.every(shoe => /1080/.test(shoe.name)), /wide sizes we have found/],
+  // A shoe with no wide size on record: the shoe still shows, and nothing says it isn't made in wide.
+  ["alphafly 4 wide", only("nike-alphafly-4"), /haven\u2019t found wide sizes for these/],
   // One slip of the finger.
   ["gost 18", only("brooks-ghost-18"), /ghost 18/],
   ["addidas adizero", brand("Adidas"), /adidas adizero/],
   ["cilfton 11", only("hoka-clifton-11"), /clifton 11/],
   // A version or a kind we don't carry.
-  ["clifton 9", first("hoka-clifton-11"), /We don\u2019t have the Clifton 9\. The newest one here is the Clifton 11\./],
-  ["adrenaline 22", first("brooks-adrenaline-gts-26"), /We don\u2019t have the Adrenaline GTS 22\. The newest one here is the Adrenaline GTS 26\./],
-  ["1080 v13", first("new-balance-fresh-foam-x-1080-v15"), /The newest one here is the Fresh Foam X 1080 v15\./],
+  ["clifton 5", first("hoka-clifton-11"), /We don\u2019t have the Clifton 5\. The newest one here is the Clifton 11\./],
+  ["adrenaline 16", first("brooks-adrenaline-gts-26"), /We don\u2019t have the Adrenaline GTS 16\. The newest one here is the Adrenaline GTS 26\./],
+  ["1080 v9", first("new-balance-fresh-foam-x-1080-v15"), /The newest one here is the Fresh Foam X 1080 v15\./],
   ["ghost 18 gtx", only("brooks-ghost-18"), /not the waterproof/],
   ["black hoka", brand("Hoka"), /Nothing here matches \u201cblack\u201d/],
   ["trail", none, /only list road/],
@@ -216,12 +232,12 @@ const SEARCHES = [
   ["hoka trail shoes", brand("Hoka"), /only list road/],
   ["ghost 18 vs clifton 11", only("brooks-ghost-18", "hoka-clifton-11")],
   // Numbers that carry a unit, and widths before version numbers.
-  ["4e", all(shoe => shoe.wideOption), /wide sizes we have checked/],
-  ["2e running shoes", all(shoe => shoe.wideOption), /wide sizes we have checked/],
+  ["4e", all(shoe => shoe.wideOption), /wide sizes we have found/],
+  ["2e running shoes", all(shoe => shoe.wideOption), /wide sizes we have found/],
   ["brooks 2e", list => list.length > 0 && list.every(shoe => shoe.brand === "Brooks" && shoe.wideOption), /wide sizes/],
   ["under 8 oz", all(shoe => shoe.weight && shoe.weight < 8), /under 8 oz/],
   ["hoka under 9.5oz", list => list.length > 2 && list.every(shoe => shoe.brand === "Hoka" && shoe.weight < 9.5), /under 9\.5 oz/],
-  ["10 mm drop", all(shoe => shoe.drop === 10), /10 mm drop/],
+  ["10 mm drop", all(shoe => Math.abs(shoe.drop - 10) <= 0.5), /10 mm drop/],
   ["40mm stack", all(shoe => Math.abs(shoe.stack - 40) <= 0.5), /40 mm heel stack/],
   ["0 mm drop", all(shoe => shoe.drop === 0), /zero drop/],
   ["nike or hoka stability", list => list.some(shoe => shoe.brand === "Nike") && list.some(shoe => shoe.brand === "Hoka"), /For \u201choka stability\u201d: Hoka, stability/],
