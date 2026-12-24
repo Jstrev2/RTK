@@ -219,7 +219,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] real-food-vs-gels-on-long-runs (already covered, skipped): Real food vs gels on a long run | fueling, nutrition | carbs per serving of bananas, dates and bagels against our gel data | 250/mo
 - [ ] How many carbs do you need on a run under two hours | fueling | 30 to 60 g an hour by duration, named research only; link the carbs-per-hour guide | 
 - [x] gel-flavors-how-to-pick-one-for-race-day: Gel flavors: how to pick one you can stomach late in a race | fueling | flavor and concentration from our gel data; no taste claims beyond the label | 
-- [ ] How many gels for a 20-mile long run | fueling, training | carbs per gel from our gel data against run time at 9:00 to 12:00 pace; link the marathon and half marathon gel guides | 
+- [x] how-many-gels-for-a-20-mile-long-run: How many gels for a 20-mile long run | fueling, training | carbs per gel from our gel data against run time at 9:00 to 12:00 pace; link the marathon and half marathon gel guides | 
 - [ ] Should you keep gels in the fridge or freezer | fueling | storage temperatures from maker guidance, what cold does to texture; link the gel expiry guide | 
 - [ ] How to fuel a 10-mile race | fueling, race-day | carbs per hour by finish time and the gel count from our gel data; link the pace chart and the half marathon gel guide | 
 - [ ] How much sodium your gels supply per hour on a long run | fueling | mg of sodium per hour at 2 to 4 gels an hour from our gel data; link the sodium gel pages and the electrolytes guide | 
@@ -236,7 +236,7 @@ guide that touches pain sends the reader to a doctor or physical therapist.
 - [x] boston-qualifying-times-and-the-pace-each-one-takes: Boston qualifying times and the pace each one takes | race-day | the BAA standards by age from the BAA's own page, and the per-mile pace for each; link the marathon goal pages such as /pace-chart/marathon/3-30 | 22,200/mo for "boston marathon qualifying times"
 - [ ] Average race times: 5K, 10K, half marathon and marathon | race-day, beginners | from named race-result studies only; by age and sex where the source gives it | 20,900/mo across distances
 - [x] how-long-is-a-half-marathon: How long is a half marathon, in miles and in time | race-day, beginners | 13.1 miles; typical finish times; link /pace-chart/half-marathon | 18,100/mo
-- [ ] How to run faster | training | the three workouts that do it and how often | 12,100/mo
+- [x] how-to-run-faster: How to run faster | training | the three workouts that do it and how often | 12,100/mo
 - [ ] How to increase your running cadence | training, music | small steps up, metronome or playlists; link the cadence guides | 9,900/mo
 - [ ] How to train for a 10K | training | weeks, long run, one fast session | 8,980/mo across wordings
 - [ ] Running gloves: when you need them and what to look for | gear | the temperature rule, liners vs mittens | 6,600/mo
