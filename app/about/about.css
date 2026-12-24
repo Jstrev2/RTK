@@ -1,0 +1,50 @@
+.about-hero h1 {
+  max-width: 880px;
+}
+
+.about-body {
+  padding-top: 12px;
+  padding-bottom: 28px;
+}
+
+.about-body section + section {
+  margin-top: 44px;
+}
+
+.about-body h2 {
+  margin: 36px 0 14px;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+.about-body .prose-block p {
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.about-body .button-row {
+  margin-top: 22px;
+}
+
+.about-tools {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  column-gap: 32px;
+}
+
+.about-tools li {
+  border-top: 1px solid var(--line);
+  padding: 16px 0 20px;
+}
+
+.about-tools a {
+  font-weight: 800;
+  font-size: 1.12rem;
+}
+
+.about-tools p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
