@@ -15,7 +15,7 @@ The first is Jack Daniels, the running coach and physiologist, who counted the s
 
 The second is a 2011 lab study (Heiderscheit and colleagues). Raising step rate by 5% cut the load the knee absorbed in 45 recreational runners, and 10% cut hip load as well. It was one short lab session, not a season of running.
 
-Put together, 170 lands between what casual runners do and what elites do. That's the whole story behind the number.
+Put together, 170 lands between what casual runners do and what elites do.
 
 ## Count your own cadence before building a playlist
 
@@ -31,7 +31,7 @@ If you count 164, songs at 170 feel like a push. Pick music near your own number
 
 The [170 BPM page](/music/bpm/170) lists songs at that tempo, with neighbors at [168](/music/bpm/168) and [171](/music/bpm/171) for variety. [The pop page](/music/genre/pop), filtered to the 170s, is the deepest genre in this range. The [Music Finder](/tools/music) builds a full playlist at your number.
 
-## When 170 is the wrong target
+## Skip 170 for run-walk, long easy runs and fast racing
 
 - Run-walk beginners. Match the cadence you have, which may be well under 170.
 - Long easy runs where you're keeping heart rate low. A list near 160 keeps you from speeding up.
@@ -39,4 +39,4 @@ The [170 BPM page](/music/bpm/170) lists songs at that tempo, with neighbors at 
 
 Cadence changes don't treat pain. If something hurts, stop and see a doctor or physical therapist.
 
-For a first try, pick a dozen songs within a few BPM of your count and run an easy 30 minutes to them. If the beat feels hurried, drop 5 BPM and try again.
+For a first try, run an easy 30 minutes to a dozen songs within a few BPM of your count. If the beat feels hurried, drop 5 BPM.

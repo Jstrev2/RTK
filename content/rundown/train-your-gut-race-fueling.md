@@ -11,7 +11,7 @@ photo: aid-bananas
 
 ## Practice raises how much your gut can take
 
-Regular carbs during exercise increase how much sugar the gut absorbs. Four weeks of high-carb training raised carb use during exercise in trained cyclists (Cox and colleagues, 2010). Two weeks of repeated carbs during running cut gut symptoms in a small group of runners (Costa and colleagues, 2017).
+Regular carbs during exercise increase how much sugar the gut handles. In a 28-day trial of 16 trained cyclists, the high-carb group's exogenous glucose burned rose from 54.6 to 63.6 g (Cox and colleagues, 2010). In 25 runners, two weeks of repeated carb feeding cut gut symptoms by about 60% (Costa and colleagues, 2017). Both were small studies.
 
 The adaptation is specific to effort. Hard running pulls blood away from the gut, so a gel on an easy jog says little about a gel at marathon pace. Practice some of it at race effort.
 
