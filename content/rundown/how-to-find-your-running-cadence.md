@@ -20,9 +20,9 @@ Cadence rises as you speed up. An easy run in the 160s can turn into the 170s or
 
 ## Small changes are the only ones worth making
 
-A 2011 lab study (Heiderscheit and colleagues, University of Wisconsin) ran 45 recreational runners at their normal step rate and at 5% and 10% above and below it. A 5% rise cut the load the knee absorbed. A 10% rise cut hip load too.
+A 2011 lab study (Heiderscheit and colleagues, University of Wisconsin) ran 45 recreational runners at their normal step rate and at 5% and 10% above and below it. A 5% rise cut the energy the knee absorbed. A 10% rise cut it at the hip too, and a 10% drop raised it at every joint.
 
-The authors also noted that a big change from your natural rate is hard to hold. It was one lab study at a fixed speed, so it doesn't set a target. From a natural 158, a goal of 166 is a reasonable experiment, and 180 is a different way of running.
+It was one lab study at a fixed speed, so it doesn't set a target. From a natural 158, a goal of 166 is a reasonable experiment, and 180 is a different way of running.
 
 ## Songs at your cadence feel like they run with you
 
