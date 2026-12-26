@@ -11,9 +11,9 @@ photo: finish-bottle
 
 ## A half needs 30 to 60 grams of carbs an hour
 
-Sports nutrition guidance puts races of one to two and a half hours at 30 to 60 grams of carbs an hour. Under an hour the benefit is small. A half marathon sits in that middle band for almost everyone, so it needs far less than a marathon plan.
+A 2016 position statement from the American College of Sports Medicine and two dietetics bodies sets 30 to 60 grams of carbs an hour for events of one to two and a half hours. A half marathon sits in that band for almost everyone, so it needs far less than a marathon plan.
 
-Most gels in our [gel table](/fuel) carry 20 to 30 grams. Two 25 g gels in a 1:45 race is 50 grams, about 29 grams an hour, which is the low end of the band. The same two gels over 2:15 is only 22 grams an hour, so a slower finish needs more of them.
+48 of the 67 gels in our [gel table](/fuel) carry 20 to 30 grams. Two 25 g gels in a 1:45 race is 50 grams, about 29 grams an hour, which is the low end of the band. The same two gels over 2:15 is only 22 grams an hour, so a slower finish needs more of them.
 
 ## Gels by finish time
 
@@ -29,14 +29,14 @@ These finish times have a full plan with miles and a packing list: [1:45](/fuel/
 
 ## Choose the gel by caffeine, sodium and thickness
 
-- Caffeine: the [caffeinated gels](/fuel/best/caffeinated-gels) in our table range from 25 to 100 mg. If you don't drink coffee, take half a dose or skip it.
+- Caffeine: the [caffeinated gels](/fuel/best/caffeinated-gels) in our table range from 20 to 200 mg. If you don't drink coffee, skip them or take half a dose.
 - Sodium: our gels carry 0 to 450 mg each. A salty gel helps on a hot day and makes little difference on a cool one.
-- Thickness: the 40 g Maurten Gel 160 is a lot to swallow at once. Thinner gels go down easier. Take any gel with a few sips of water.
+- Thickness: the 40 g Maurten Gel 160 is a lot to swallow at once, and thinner gels go down easier. Take any gel with a few sips of water.
 
-For more carbs per packet, the [30 g gels](/fuel/best/30g-carb-gels) let three packets do the work of four.
+For fewer packets, the nine [30 g gels](/fuel/best/30g-carb-gels) let three do the work of four.
 
-## Try both gels on a long run first
+## Use only a gel you've already taken on a long run
 
-Eat your usual breakfast two to three hours before the start. Use only a gel you've taken in training: race day is a bad time to learn that a flavor or brand upsets your stomach.
+Eat your usual breakfast two to three hours before the start. Race day is a bad time to learn that a flavor or brand upsets your stomach.
 
 If gels have given you trouble before, [training your gut for race fueling](/rundown/train-your-gut-race-fueling) shows how to build up. Carry a spare in your pocket either way, in case you drop one.

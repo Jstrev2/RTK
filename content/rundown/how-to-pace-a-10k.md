@@ -29,9 +29,8 @@ Check the watch at the first mile marker, not before. GPS wanders in the first f
 ## A split plan for a 50:00 10K
 
 - Mile 1: 8:08, controlled.
-- Miles 2 to 5: 8:03 each, steady and a little hard.
-- Mile 6: 8:03, hold on.
-- Last 0.2 mile: whatever you have.
+- Miles 2 to 6: 8:02 each, steady and a little hard. You reach 5K (3.1 miles) near 25:03.
+- Last 0.2 mile: 1:42 at goal pace, or faster if you have it.
 
 Write the numbers on your wrist or set the watch to show average pace for the current mile. Chasing the lap pace on a rolling course wastes effort, so hold the effort on hills and let the splits drift by 10 seconds.
 
@@ -41,12 +40,12 @@ If you reach mile 5 with energy, pick up the pace at mile 5.5 or 6. If you don't
 
 For music, a song in the right range keeps cadence steady. The [8:00 mile playlist](/music/pace/8-00-min-mile) and [10:00 mile playlist](/music/pace/10-00-min-mile) list tracks by pace, and the [music tool](/tools/music) matches any goal.
 
-## Even pacing has three exceptions
+## Run by effort in three cases
 
-Even pacing is the default for runners who have trained 8 or more weeks and know their fitness. Run by effort or by the pack instead in these cases:
+Even pacing suits runners who have trained 8 or more weeks and know their fitness. Run by effort or by the pack instead if you are:
 
-- First-time 10K runners with no recent 5K, who should run by effort and talk in short sentences.
-- Hilly courses, where the effort rule beats the split rule.
-- Runners racing for place, where the pack sets the pace.
+- A first-time 10K runner with no recent 5K: run by effort and talk in short sentences.
+- On a hilly course: the effort rule beats the split rule.
+- Racing for place: the pack sets the pace.
 
 A 10K under an hour needs no gels. If it runs past 75 minutes, see the [10K fuel plans](/fuel/plan/10k/1-15).
