@@ -11,7 +11,7 @@ photo: marathon-road
 
 ## Ten miles is the standard peak
 
-Hal Higdon's Half Marathon Novice 1 plan tops out at a 10-mile long run, according to its TrainingPeaks listing, and it averages 15 miles a week. It is one of the best-known plans for a first half.
+Hal Higdon's Half Marathon Novice 1 plan tops out at a 10-mile long run, climbing from 4 miles in week 1 to 10 in week 11 of 12. It is one of the best-known plans for a first half.
 
 Runners with a time goal can go to 11 or 12 miles. The extra miles build confidence in pace more than fitness, so they're optional.
 
@@ -28,7 +28,7 @@ These caps are our planning ranges, not a research result. Run the long run at a
 
 ## Build the long run by 1 mile a week
 
-Add 1 mile every week or two and drop back by 2 to 3 miles every fourth week. Start from the longest run you've done in the last month, not from the plan's number. If that's 5 miles, a 10-mile peak is a 5 to 8 week build.
+Add 1 mile every week or two and drop back by 2 to 3 miles every fourth week. Start from the longest run you've done in the last month, not from the plan's number. If that's 5 miles, a 10-mile peak is a 5 to 10 week build, plus the easier weeks.
 
 Hold the peak for one or two runs, then cut the distance in the last 2 weeks.
 

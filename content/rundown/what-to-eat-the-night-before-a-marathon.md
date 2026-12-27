@@ -7,7 +7,7 @@ author: Runner Toolkit
 published_at: 2026-11-24T23:05:08Z
 photo: vienna-cup-handoff
 ---
-**Short answer:** Eat a normal-sized dinner of familiar, low-fiber carbs. The carb load is the 2 days before, not one pasta dinner.
+**Short answer:** Eat a normal-sized dinner of familiar, low-fiber carbs. The load is 8 to 10 g of carbs per kg of body weight a day for the 2 days before, so 560 to 700 g for a 70 kg runner.
 
 ## Carb loading is a 2-day job
 
