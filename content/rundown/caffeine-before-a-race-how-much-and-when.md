@@ -11,7 +11,7 @@ photo: night-aid-snack
 
 ## 3 mg per kg is the dose to start with
 
-A 2008 review by Burke in Applied Physiology, Nutrition, and Metabolism found benefits at about 3 mg per kg across endurance events. A 2018 meta-analysis in Sports Medicine (Southward and colleagues) reported a small effect on endurance performance at 3 to 6 mg per kg. The effect is small, and the studies mostly used lab trials, not marathons.
+The International Society of Sports Nutrition's 2010 position stand puts effective doses at about 3 to 6 mg per kg. A 2018 meta-analysis in Sports Medicine (Southward and colleagues, 46 studies) found caffeine improved endurance performance at moderate doses. We use the low end, 3 mg per kg, because the benefit is small and side effects rise with dose.
 
 - 55 kg: 165 mg
 - 65 kg: 195 mg

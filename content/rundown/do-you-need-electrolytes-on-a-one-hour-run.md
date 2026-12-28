@@ -11,7 +11,7 @@ photo: aid-handoff-paris
 
 ## Under an hour, water covers it
 
-The American College of Sports Medicine's 1996 position stand on exercise and fluid replacement found little evidence of a difference in performance between a carbohydrate-electrolyte drink and plain water during exercise under one hour. It recommended adding sodium for exercise lasting longer than an hour. That statement is old, and the 2007 update asked for fluid plans tailored to each runner.
+The American College of Sports Medicine's 1996 position stand recommended adding sodium to fluids for exercise lasting longer than an hour, which implies shorter efforts don't need it. Its 2007 update asked for fluid plans tailored to each runner.
 
 Eat a normal meal, drink to thirst and run. An electrolyte tablet on an easy hour is a purchase, not a training aid.
 
