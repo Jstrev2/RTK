@@ -124,6 +124,7 @@ export default async function HomePage() {
           <div>
             <h2>Start with whatever&apos;s bugging you</h2>
           </div>
+          <Link className="btn" href="/tools">All running tools →</Link>
         </div>
         <div className="tool-tiles">
           {TOOLS.map((tool) => {
@@ -171,7 +172,10 @@ export default async function HomePage() {
               <Link href="/methodology#popularity">How we rank</Link>
             </p>
           </div>
-          <Link className="btn" href="/shoes" prefetch={false}>See every shoe</Link>
+          <div className="home-hero2-actions">
+            <Link className="btn" href="/shoes/compare" prefetch={false}>Compare two shoes</Link>
+            <Link className="btn" href="/shoes" prefetch={false}>See every shoe</Link>
+          </div>
         </div>
         <div className="bib-grid">
           {data.shoes.map((shoe, i) => (

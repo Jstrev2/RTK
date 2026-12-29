@@ -19,7 +19,7 @@ Count your own steps on an easy 10:00 run. The [cadence guide](/rundown/how-to-f
 
 - The [160 BPM songs](/music/bpm/160) page is the low end of the range. The pages for 161 to 164 sit beside it in the same format.
 - The [10:00 mile pace page](/music/pace/10-00-min-mile) lists songs picked for that pace.
-- The [Music Finder](/tools/music) builds a full playlist from a pace of 10:00.
+- [Open a 30-minute mix for three miles](/tools/music?run=easy&pace=10:00&unit=mi&minutes=30#playlist) and preview a few songs before heading out.
 
 If a 162 BPM song feels too quick or slow, go up or down two or three BPM. A song a few BPM off still works as a rhythm.
 

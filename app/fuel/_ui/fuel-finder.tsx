@@ -6,6 +6,7 @@ import { SignupCard } from "@/components/account-gate";
 import Announce from "@/components/announce";
 import { useAuth } from "@/components/auth-provider";
 import { trackEvent } from "@/lib/analytics";
+import { useToolResult } from "@/lib/use-tool-result";
 import { lazySupabase } from "@/lib/lazy-supabase";
 import {
   RACE_DEFS,
@@ -152,6 +153,7 @@ export default function FuelFinder({ products, defaultKey }: { products: FuelPro
     () => (lateOn ? latePlan : product && !invalidDistance ? planFuel({ minutes: time, miles, product, gut }) : null),
     [product, time, miles, gut, lateOn, latePlan, invalidDistance]
   );
+  useToolResult("fuel_plan_built", ready, Boolean(plan), [race, time, miles, product?.key, gut, lateOn].join("|"));
   const picks = useMemo(
     () => picksFor({ minutes: time, miles, products: fuel, defaultKey: fallbackKey, gut }),
     [time, miles, fuel, fallbackKey, gut]

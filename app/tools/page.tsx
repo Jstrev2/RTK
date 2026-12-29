@@ -46,7 +46,7 @@ export default function ToolsPage() {
       <section className="page-hero">
         <div className="container">
           <h1>Running tools</h1>
-          <p className="page-hero-sub">All free, with no account needed.</p>
+          <p className="page-hero-sub">Choose your shoes, dress for the weather or plan a race. All free, with no account needed.</p>
         </div>
       </section>
       {GROUPS.map((group) => (
@@ -65,6 +65,12 @@ export default function ToolsPage() {
         </section>
       ))}
       <section className="container section">
+        <h2>Try a three-mile run</h2>
+        <p>
+          Heading out for 30 minutes at a 10-minute mile?{" "}
+          <a className="text-link" href="/tools/attire-guide?t=45&wind=12&sky=rain#outfit">Dress for 45°F and rain</a>{" "}
+          and <a className="text-link" href="/tools/music?run=easy&pace=10:00&unit=mi&minutes=30#playlist">open the matching mix</a>.
+        </p>
         <p>
           Looking for a finish time? Every one is on the <Link className="text-link" href="/pace-chart">pace charts</Link>. For
           songs by speed, see <Link className="text-link" href="/music">songs by BPM</Link>.

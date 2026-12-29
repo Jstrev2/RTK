@@ -41,6 +41,15 @@ export default function AttirePage() {
       </section>
       <section className="container">
         <Outfit />
+        <aside className={s.example} aria-label="Example forecast" data-block="forecast_example">
+          <div>
+            <span className="eyebrow">An easy run in the rain</span>
+            <h2>45°F with a 12 mph wind</h2>
+            <p>For a dry, calm run at 45°F, start with {outfitWords(at(45, { wind: 0 }))}.</p>
+            <p>With rain and wind, wear {outfitWords(at(45, { wind: 12, sky: "Rain" }))}.</p>
+          </div>
+          <a className="btn btn-volt" href="/tools/attire-guide?t=45&wind=12&sky=rain#tool">Try this forecast →</a>
+        </aside>
       </section>
 
       <section className={`section container ${s.chart}`} id="chart">

@@ -1,4 +1,5 @@
 import merged from "@/lib/guide-redirects.json";
+import { pauseNewPages } from "./publication";
 
 /**
  * Keeps the live articles table in step with the guides on GitHub.
@@ -63,6 +64,7 @@ export type GuideSyncResult = {
   dryRun: boolean;
   total: number;
   added: string[];
+  deferred: string[];
   updated: string[];
   /** Guides whose only change was their photo: refreshed, not re-announced. */
   rephotographed: string[];
@@ -86,7 +88,7 @@ function valid(guide: BundledGuide) {
 }
 
 export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<GuideSyncResult> {
-  const result: GuideSyncResult = { ok: false, dryRun, total: 0, added: [], updated: [], rephotographed: [], retired: [] };
+  const result: GuideSyncResult = { ok: false, dryRun, total: 0, added: [], deferred: [], updated: [], rephotographed: [], retired: [] };
 
   const response = await fetch(await bundleUrl(), { cache: "no-store" });
   if (!response.ok) return { ...result, error: `guide bundle fetch failed: HTTP ${response.status}` };
@@ -116,6 +118,10 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
 
   for (const guide of guides) {
     const current = bySlug.get(guide.slug);
+    if (pauseNewPages && !current?.is_published) {
+      result.deferred.push(guide.slug);
+      continue;
+    }
     const cover = coverFor(guide);
     const row = {
       slug: guide.slug,
@@ -150,7 +156,7 @@ export async function syncGuides(db: GuideDb, { dryRun = false } = {}): Promise<
   result.updated = updates.map((update) => update.slug);
   result.rephotographed = photoUpdates.map((update) => update.slug);
   // Retire a guide only while the one it points to is in the bundle.
-  const live = new Set(guides.map((guide) => guide.slug));
+  const live = new Set(guides.filter((guide) => !result.deferred.includes(guide.slug)).map((guide) => guide.slug));
   const retire = Object.entries(merged as Record<string, string>)
     .filter(([slug, survivor]) => live.has(survivor) && bySlug.get(slug)?.is_published)
     .map(([slug]) => slug);

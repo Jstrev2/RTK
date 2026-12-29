@@ -6,6 +6,8 @@ import { getShoeContentSitemapEntries } from "@/lib/content/shoes";
 import { getMusicContentSitemapEntries } from "@/lib/content/music";
 import { getFuelContentSitemapEntries } from "@/lib/content/fuel";
 import { CHARTS, GOALS, goalPath } from "@/lib/content/pace-chart";
+import { pauseNewPages } from "@/lib/publication";
+import retainedComparisons from "@/data/shoe-compare-retained.json";
 
 export const revalidate = 21600;
 
@@ -21,17 +23,16 @@ const failed = (what: string, error: { message: string }) => new Error(`sitemap:
 export default async function sitemap(): Promise<Entries> {
   const baseUrl = "https://runnertoolkit.com";
 
-  // No lastModified on static pages: stamping new Date() on every build marks
-  // everything "just modified" and trains crawlers to ignore the field.
+  // Date substantive edits only. Rebuilding alone does not change a page.
   const staticPages: Entries = [
-    { url: baseUrl, changeFrequency: "daily", priority: 1.0 },
-    { url: `${baseUrl}/tools`, changeFrequency: "monthly", priority: 0.7 },
+    { url: baseUrl, lastModified: "2026-12-29", changeFrequency: "daily", priority: 1.0 },
+    { url: `${baseUrl}/tools`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/tools/shoe-selector`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/tools/music`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/tools/fueling`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/rundown`, changeFrequency: "daily", priority: 0.9 },
     { url: `${baseUrl}/shoes`, changeFrequency: "weekly", priority: 0.8 },
-    { url: `${baseUrl}/tools/attire-guide`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/tools/attire-guide`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/tools/pace-calculator`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/tools/race-time-predictor`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/tools/zone-2-calculator`, changeFrequency: "monthly", priority: 0.6 },
@@ -115,5 +116,14 @@ export default async function sitemap(): Promise<Entries> {
     getFuelContentSitemapEntries(),
   ]);
 
+  // A cached, successful query can still return the pre-expansion catalog.
+  // Allow individual retirements, but fail a build or keep the last good ISR
+  // response if a whole section disappears during the publishing hold.
+  if (supabase && pauseNewPages) {
+    const pairs = shoeContent.filter(entry => entry.url.startsWith(`${baseUrl}/shoes/compare/`)).length;
+    if (pairs < retainedComparisons.length * 0.9) {
+      throw new Error(`sitemap: only ${pairs} of ${retainedComparisons.length} retained comparisons. Check the shoe query and build fetch cache.`);
+    }
+  }
   return [...staticPages, ...shoePages, ...guidePages, ...shoeContent, ...musicContent, ...fuelContent];
 }

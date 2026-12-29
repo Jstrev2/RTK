@@ -675,6 +675,28 @@
 }
 
 /* The answer at the top of a comparison, like the one in guides. */
+.pair-evidence .verdict-pair {
+  margin: 6px 0 12px;
+}
+.pair-evidence h3 {
+  margin: 0 0 6px;
+}
+.pair-evidence small, .pair-sources {
+  display: block;
+  font-size: .875rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.pair-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 8px 0 16px;
+}
+.pair-evidence a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .short-answer {
   margin: 10px 0 26px;
   padding: 20px 22px;

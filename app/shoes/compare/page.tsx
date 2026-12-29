@@ -3,6 +3,7 @@ import JsonLd from "@/components/json-ld";
 import { compareHub, getComparisonIndex, money, oz, shoeName, stackDiff, type ContentShoe, type Pair } from "@/lib/content/shoes";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import ComparePicker from "./compare-picker";
+import { comparisonNotes } from "@/lib/comparison-notes";
 import styles from "./compare.module.css";
 import "@/components/shoes.css";
 
@@ -68,6 +69,23 @@ export default async function CompareHubPage() {
           </p>
           <ComparePicker shoes={shoes} />
         </div>
+      </section>
+
+      <section className="container shoe-section">
+        <h2>What makes the difference?</h2>
+        <ul className={styles.picks} data-block="comparison_picks">
+          {Array.from(comparisonNotes, ([slug, note]) => {
+            const pair = index.bySlug.get(slug);
+            return pair && (
+              <li key={slug}>
+                <Link href={`/shoes/compare/${slug}`} prefetch={false}>
+                  <strong>{versus(pair.a, pair.b)}</strong>
+                  <span>{note.question} →</span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
       </section>
 
       <section className="container shoe-section">

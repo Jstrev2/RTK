@@ -38,6 +38,14 @@ assert.deepEqual([r.added, r.updated, r.reactivated, r.reranked, r.deactivated],
 assert.equal(db.writes.upserts.length, 3);
 assert.deepEqual([...r.written].sort(), ["shoe-01040", "shoe-01045", "shoe-02000"]);
 
+// A publication hold must still apply corrections and ignore new or withdrawn shoes.
+db = table(rows);
+r = await syncShoeCatalog(db, { rows: file, updatesOnly: true });
+assert.ok(r.ok, r.error);
+assert.deepEqual(r.deferred, ["shoe-01040", "shoe-02000"]);
+assert.deepEqual(r.written, ["shoe-01045"]);
+assert.deepEqual(r.reranked, ["shoe-00003"]);
+
 // The third batch of 100 fails: the 200 rows before it are reported, so their pages still get refreshed.
 db = table(rows, 3);
 r = await syncShoeCatalog(db, { rows: file.map((s) => ({ ...s, price: 130 })) });

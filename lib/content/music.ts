@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { cache } from "react";
 import { getLibrary } from "@/lib/music/library";
+import { pauseNewPages } from "../publication";
+import retainedArtists from "@/data/retained-artists.json";
 import { memo } from "@/lib/memo";
 import { CADENCE_MAX, CADENCE_MIN, CADENCE_SPREAD, GENRES, byRun, genreName, inSeason, isHoliday, mixArtists, offBeatPick, runnable, stepsFor, type LibSong } from "@/lib/music/shared";
 import { SITE_URL } from "@/lib/seo";
@@ -180,7 +182,15 @@ const artistGroups = (songs: LibSong[]) => {
 const coversOf = (songs: LibSong[], n = 4) => [...new Set(songs.map((s) => s.i).filter((c): c is string => Boolean(c)))].slice(0, n);
 
 // Every artist's songs, grouped once per library load instead of on every artist page.
-const getArtistGroups = cache(memo(async () => artistGroups(await getLibrary())));
+const publishedArtists = new Set(retainedArtists);
+const getArtistGroups = cache(memo(async () => {
+  const groups = artistGroups(await getLibrary());
+  // New tracks still reach the finder and existing artist pages.
+  if (pauseNewPages) {
+    for (const slug of groups.keys()) if (!publishedArtists.has(slug)) groups.delete(slug);
+  }
+  return groups;
+}));
 
 /** The genre most of an artist's songs carry. */
 const mainGenre = (songs: LibSong[]) => {

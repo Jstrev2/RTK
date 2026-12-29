@@ -57,6 +57,7 @@ export type FuelSyncResult = {
   fileRows: number;
   activeBefore: number;
   added: string[];
+  deferred: string[];
   updated: string[];
   reactivated: string[];
   deactivated: string[];
@@ -118,9 +119,10 @@ export async function syncFuelCatalog(
   supabase: CatalogDb,
   {
     dryRun = false,
+    updatesOnly = false,
     file: given,
     limits = FUEL_LIMITS
-  }: { dryRun?: boolean; file?: Row[]; limits?: typeof FUEL_LIMITS } = {}
+  }: { dryRun?: boolean; file?: Row[]; limits?: typeof FUEL_LIMITS; updatesOnly?: boolean } = {}
 ): Promise<FuelSyncResult> {
   const result: FuelSyncResult = {
     ok: false,
@@ -128,6 +130,7 @@ export async function syncFuelCatalog(
     fileRows: 0,
     activeBefore: 0,
     added: [],
+    deferred: [],
     updated: [],
     reactivated: [],
     deactivated: [],
@@ -166,6 +169,10 @@ export async function syncFuelCatalog(
   for (const row of file) {
     const key = row.item_key as string;
     const existing = db.get(key);
+    if (updatesOnly && !existing?.is_active) {
+      result.deferred.push(key);
+      continue;
+    }
     // A new official photo in the file replaces the stored one on the next image fill.
     const newImage =
       typeof row.image_source === "string" && row.image_source && (!existing || !same(row.image_source, existing.image_source));

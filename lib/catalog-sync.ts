@@ -69,6 +69,7 @@ export type CatalogSyncResult = {
   fileRows: number;
   activeBefore: number;
   added: string[];
+  deferred: string[];
   updated: string[];
   reactivated: string[];
   deactivated: string[];
@@ -105,7 +106,7 @@ function validate(rows: unknown): string | null {
 
 export async function syncShoeCatalog(
   supabase: CatalogDb,
-  { dryRun = false, rows }: { dryRun?: boolean; rows?: unknown } = {}
+  { dryRun = false, rows, updatesOnly = false }: { dryRun?: boolean; rows?: unknown; updatesOnly?: boolean } = {}
 ): Promise<CatalogSyncResult> {
   const result: CatalogSyncResult = {
     ok: false,
@@ -113,6 +114,7 @@ export async function syncShoeCatalog(
     fileRows: 0,
     activeBefore: 0,
     added: [],
+    deferred: [],
     updated: [],
     reactivated: [],
     deactivated: [],
@@ -161,6 +163,10 @@ export async function syncShoeCatalog(
   for (const row of file) {
     const key = row.item_key as string;
     const existing = db.get(key);
+    if (updatesOnly && !existing?.is_active) {
+      result.deferred.push(key);
+      continue;
+    }
     const differs = existing ? CATALOG_FIELDS.filter((field) => !same(row[field], existing[field])) : [];
     if (existing && existing.is_active && differs.length === 1 && differs[0] === "popularity") {
       result.reranked.push(key);

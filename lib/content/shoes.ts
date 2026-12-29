@@ -10,6 +10,8 @@ import { heightBasis, plateText, sameBasis, shoeSpecs } from "@/lib/shoe-facts";
 import { OLDER_VERSION_POINTS } from "@/lib/shoe-catalog";
 import { SITE_URL } from "@/lib/seo";
 import retainedComparisons from "@/data/shoe-compare-retained.json";
+import { pauseNewPages } from "../publication";
+import { comparisonNotes } from "../comparison-notes";
 import retainedCollections from "@/data/shoe-best-retained.json";
 import shoeRedirects from "@/data/shoe-redirects.json";
 import comparisonSearches from "@/data/shoe-compare-searches.json";
@@ -1246,8 +1248,10 @@ const lineModels = (shoes: ContentShoe[], line: string) => {
 
 const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
   const pairs = new Map<string, Pair>();
+  const published = new Set(retainedComparisons);
   const add = (x: ContentShoe, y: ContentShoe, searched = false) => {
     const slug = pairSlug(x.id, y.id);
+    if (pauseNewPages && !published.has(slug)) return;
     const existing = pairs.get(slug);
     if (existing) {
       if (searched) existing.searched = true;
@@ -1306,7 +1310,7 @@ const buildComparisons = (shoes: ContentShoe[]): ComparisonIndex => {
     for (let i = 1; i < list.length; i++) add(list[i - 1], list[i], true);
   }
 
-  // Every pair published by December 23, 2026, and any the catalog routine
+  // Every pair published by December 29, 2026, and any the catalog routine
   // kept since: a page people may have linked to stays while both shoes do.
   const shoesById = new Map(shoes.map(shoe => [shoe.id, shoe]));
   for (const slug of retainedComparisons) {
@@ -1867,11 +1871,11 @@ export async function getShoeContentSitemapEntries(): Promise<MetadataRoute.Site
     if (!comparisons.shoesById.has(id)) entries.push({ url: `${SITE_URL}/shoes/${id}`, changeFrequency: "weekly", priority: 0.6 });
   }
 
-  entries.push({ url: `${SITE_URL}/shoes/compare`, ...stamp(hubModified), changeFrequency: "weekly", priority: 0.8 });
+  entries.push({ url: `${SITE_URL}/shoes/compare`, ...stamp(latest([hubModified, ...Array.from(comparisonNotes.values(), n => n.checked)])), changeFrequency: "weekly", priority: 0.8 });
   for (const pair of comparisons.pairs) {
     entries.push({
       url: `${SITE_URL}/shoes/compare/${pair.slug}`,
-      ...stamp(latest([pair.a.updatedAt, pair.b.updatedAt])),
+      ...stamp(latest([pair.a.updatedAt, pair.b.updatedAt, comparisonNotes.get(pair.slug)?.checked ?? null])),
       changeFrequency: "monthly",
       priority: 0.5
     });

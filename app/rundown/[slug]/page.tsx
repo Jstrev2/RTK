@@ -11,6 +11,7 @@ import { getGuides, readingMinutes, splitShortAnswer, toRow } from "@/lib/guides
 import { hubSections, placeGuide, RACE_HUBS } from "@/lib/guide-hubs";
 import { guidePhoto } from "@/lib/photos";
 import GuideRows from "../guide-rows";
+import GuideExample, { exampleSlugs } from "../guide-example";
 
 // A day: the guide sync refreshes a guide the moment it changes
 // (lib/guide-publish.ts), so a short window only re-rendered unchanged pages.
@@ -261,9 +262,10 @@ export default async function ArticlePage({
           </aside>
         ) : null}
 
+        <GuideExample slug={slug} />
         <div className="rd-body">{renderBody(rest)}</div>
 
-        {tool ? (
+        {tool && !exampleSlugs.has(slug) ? (
           <div className="panel-dark rd-tool">
             <div>
               <span className="eyebrow">{tool.kicker}</span>

@@ -3,6 +3,7 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import { isAuthorized } from "@/lib/ingest/auth";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { syncShoeCatalog } from "@/lib/catalog-sync";
+import { pauseNewPages } from "@/lib/publication";
 import { syncFuelCatalog } from "@/lib/fuel-sync";
 import { fillFuelImages } from "@/lib/fuel-images";
 import { fillMissingShoeImages } from "@/lib/ingest/shoe-images";
@@ -77,7 +78,7 @@ export async function GET(request: Request) {
   const dryRun = authorized && new URL(request.url).searchParams.get("dry") === "1";
 
   try {
-    const catalog = await syncShoeCatalog(supabase, { dryRun });
+    const catalog = await syncShoeCatalog(supabase, { dryRun, updatesOnly: pauseNewPages });
 
     // Popularity-only changes re-sort the lists but leave each shoe's own page
     // as it was, so refresh the lists without pinging search engines.
@@ -94,7 +95,7 @@ export async function GET(request: Request) {
 
     // Fuel: catalog first, then photos for anything new. A failure here is
     // reported but does not fail the shoe sync or the guides.
-    const fuel = await syncFuelCatalog(supabase, { dryRun }).catch(
+    const fuel = await syncFuelCatalog(supabase, { dryRun, updatesOnly: pauseNewPages }).catch(
       (error) => ({ ok: false, error: (error as Error).message }) as Awaited<ReturnType<typeof syncFuelCatalog>>
     );
     const fuelImages = dryRun

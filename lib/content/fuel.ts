@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { cache } from "react";
 import { memo } from "@/lib/memo";
 import { waterMlFor } from "@/lib/content/fuel-water";
+import { pauseNewPages } from "../publication";
+import retainedFuelPairs from "@/data/retained-fuel-pairs.json";
 import {
   RACE_DEFS,
   exceedsCaffeineLimit,
@@ -216,6 +218,17 @@ export const parsePairSlug = (slug: string) => {
 export const comparePairs = (products: FuelProduct[]) => {
   const pairs = new Map<string, [FuelProduct, FuelProduct]>();
   const fuel = products.filter(isPlannable);
+  if (pauseNewPages) {
+    const byKey = new Map(fuel.map(p => [p.key, p]));
+    for (const slug of retainedFuelPairs) {
+      const ids = parsePairSlug(slug);
+      if (!ids) continue;
+      const a = byKey.get(ids.a);
+      const b = byKey.get(ids.b);
+      if (a && b) pairs.set(slug, [a, b]);
+    }
+    return pairs;
+  }
   for (const product of fuel) {
     for (const other of neighboursOf(product, fuel, 4)) {
       const [first, second] = [product, other].sort((x, y) => x.key.localeCompare(y.key));

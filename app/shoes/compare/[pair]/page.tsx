@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { Fragment } from "react";
 import { plateText, shoeSpecs } from "@/lib/shoe-facts";
+import { comparisonNotes } from "@/lib/comparison-notes";
 import { shoeSource } from "@/lib/shoe-sources";
 import BuyLinks, { COMMISSION_NOTE } from "@/components/buy-links";
 import FinderNudge from "@/components/finder-nudge";
@@ -60,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const lead = comparisonLead(a, b);
   const metadata = pageMetadata({
     title: `${shoeName(a)} vs ${shoeName(b)}`,
-    description: `${shoeName(a)} vs ${shoeName(b)}, compared on price, weight, stack, drop and support. ${lead}`,
+    description: comparisonNotes.get(found.pair.slug)?.lead ?? `${shoeName(a)} vs ${shoeName(b)}, compared on price, weight, stack, drop and support. ${lead}`,
     path: `/shoes/compare/${found.pair.slug}`
   });
   // Any two shoes can be compared, about 76,000 pairs. Search engines get the ones we list.
@@ -145,7 +146,9 @@ export default async function ComparisonPage({ params }: Props) {
   const newer = newerVersions(comparisons, a, b);
   const shared = sharedCollections(collections, a, b);
   const others = (shoe: ContentShoe) => otherComparisons(comparisons, shoe.id, slug).slice(0, OTHER_LINKS);
-  const lead = shortParagraphs([comparisonLead(a, b)], 2)[0];
+  const note = comparisonNotes.get(slug);
+  const lead = note?.lead ?? shortParagraphs([comparisonLead(a, b)], 2)[0];
+  const ariel = note && a.id === "brooks-ariel-gts-24";
 
   // An editorial comparison lists two separate models. Point to their
   // individual pages instead of claiming the comparison sells both shoes.
@@ -220,8 +223,25 @@ export default async function ComparisonPage({ params }: Props) {
 
       <section className="container">
         <div className="short-answer">
-          <h2 className="eyebrow">Short answer</h2>
-          {shortAnswer(a, b).map((line) => (
+          <h2 className="eyebrow">{note?.question ?? "Short answer"}</h2>
+          {note ? (
+            <div className="pair-evidence" data-block="comparison_evidence">
+              <div className="verdict-pair">
+                {note.choices.map(([heading, reason]) => (
+                  <div key={heading}><h3>{heading}</h3><p>{reason}</p></div>
+                ))}
+              </div>
+              <p>{note.limit}</p>
+              <small>
+                Runner Toolkit · AI-assisted source check on <time dateTime={note.checked}>{new Date(note.checked).toLocaleDateString("en-US", { timeZone: "UTC", dateStyle: "long" })}</time>.
+                {" "}We haven’t run in these shoes. Prices are US list prices.
+                {note.lab && <> RunRepeat tests a <a href="https://runrepeat.com/testing-methodology">men’s US 9</a>.</>}
+              </small>
+              <div className="pair-sources">
+                {note.sources.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
+              </div>
+            </div>
+          ) : shortAnswer(a, b).map((line) => (
             <p key={line}>
               {/* "Pick the Brooks Ghost 18 if ...": the name in bold. */}
               {line.split(/(?<=Pick the )(.+?)(?= if )/).map((part, i) => (i === 1 ? <strong key={part}>{part}</strong> : part))}
@@ -246,7 +266,7 @@ export default async function ComparisonPage({ params }: Props) {
         </div>
       </section>
 
-      {older && next ? <WhatChanged older={older} newer={next} /> : null}
+      {!note && older && next ? <WhatChanged older={older} newer={next} /> : null}
 
       <section className="container shoe-section">
         <h2>Side by side</h2>
@@ -269,7 +289,7 @@ export default async function ComparisonPage({ params }: Props) {
               </tr>
             </thead>
             <tbody>
-              {specRows.filter((row) => row.value(a) !== "n/a" || row.value(b) !== "n/a").map((row) => {
+              {specRows.filter((row) => !(ariel && row.label === "Weight (M)") && (row.value(a) !== "n/a" || row.value(b) !== "n/a")).map((row) => {
                 const [va, vb] = row.better ? [row.better(a), row.better(b)] : [0, 0];
                 // A number never beats a missing one.
                 const counts = Number.isFinite(va) && Number.isFinite(vb) && Math.abs(va - vb) > (row.least ?? 0) - 0.01;
@@ -284,14 +304,14 @@ export default async function ComparisonPage({ params }: Props) {
             </tbody>
           </table>
         </div>
-        <details className="fineprint">
+        {!note && <details className="fineprint">
           <summary>The same differences in words</summary>
           {verdicts.map((v) => (
             <p key={v.dimension}>
               <strong>{v.dimension}.</strong> {v.text}
             </p>
           ))}
-        </details>
+        </details>}
         {specPages.length ? (
           <p className="brand-sub">
             Product pages:{" "}

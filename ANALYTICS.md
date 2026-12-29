@@ -36,6 +36,7 @@ Report the number of users as well as event counts. A runner can copy a link sev
 | `pace_band_print` | A request to open the print dialog from pace or fuel. A printout cannot be confirmed. |
 | `race_plan_fuel`, `race_plan_music` | A click to open the prefilled tool. |
 | `fuel_product_select`, `fuel_list_copy` | Product selection or successful copy of a packing list. |
+| `fuel_plan_built`, `music_mix_built` | First changed, valid result after 650 ms on the tool. Initial loads and prefilled results are excluded. No inputs are sent. |
 | `outfit_adjusted` | First adjustment on a clothing calculator visit. |
 | `music_mix_share`, `music_mix_open` | Successful copy of a playlist link or loading a shared mix with at least one available track. |
 | `music_spotify_start`, `music_spotify_saved`, `music_spotify_failed` | Export started, tracks actually added or a failed callback. An empty playlist counts as failed. |
@@ -52,3 +53,13 @@ Report the number of users as well as event counts. A runner can copy a link sev
 2. Verify saves and clipboard events only after the corresponding browser action succeeds.
 3. Compare Google Search Console clicks, impressions and CTR by device over complete 30-day windows. Use the Pages report for landing pages and the site total for overall clicks.
 4. Compare GA4 event users from the first full day of deployment. A missing pre-launch event is unmeasured. GA4 key events are prospective. The older Shoe Finder event also included empty results.
+
+## December 29 comparison review
+
+The five entries in `lib/comparison-notes.ts` are the first group. Keep the five reference pages unchanged. Record each page's last Google crawl, index verdict and trailing seven days of impressions and clicks. Compare groups against their own pre-drop totals. Count organic visitors who used a retailer link, saved a plan or completed a tool separately. A successful live test alone does not show that Google has revisited a page.
+
+Review ten more comparisons only after at least three edited pages return to the index, gain impressions for two full weeks and outperform the reference group relative to baseline. Check discovery first for pages without a fresh crawl. Check again at 30 and 60 days if the evidence is sparse.
+
+`pauseNewPages` in `lib/publication.ts` holds automated additions while allowing corrections. Check deferred sync records and compare the proposed sitemap with the live URL list before lifting it. Keep existing URLs with demonstrated use. Expanding the editorial review does not require resuming automated additions.
+
+Run `node scripts/check-search-recovery.mjs` and `node scripts/check-catalog-sync.mjs` after editing catalog snapshots or publication rules. If a build reports too few retained comparisons, check the source rows and stale fetch cache before publishing.

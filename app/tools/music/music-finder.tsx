@@ -5,6 +5,7 @@ import Link from "next/link";
 import { SignupCard } from "@/components/account-gate";
 import { useAuth } from "@/components/auth-provider";
 import { trackEvent } from "@/lib/analytics";
+import { useToolResult } from "@/lib/use-tool-result";
 import { lazySupabase } from "@/lib/lazy-supabase";
 import {
   CADENCE_MAX,
@@ -153,6 +154,7 @@ export default function MusicFinder({ spotifyClientId, first }: { spotifyClientI
   const typedPace = parsePace(paceText);
   const paceRange = typedPace ? cadenceRange(cadenceForPace(typedPace, inputs.unit)) : null;
   const key = keyOf(inputs, own, clean);
+  useToolResult("music_mix_built", ready && libraryLoaded, !shared && songsIn(phases) > 0, key);
 
   /* The server's mix is the default one: anyone who left another, or came by a link, waits for theirs instead. */
   useEffect(() => {
@@ -233,7 +235,7 @@ export default function MusicFinder({ spotifyClientId, first }: { spotifyClientI
     }
     if (hash && !incoming) setMessage("This mix link is incomplete, or its songs are no longer available. Here is your usual playlist.");
     if (returning) setMessage("Your mix is here. Copy the list or keep it in Saved mixes.");
-    if (returning) scrollToList.current = true;
+    if (returning || (linked && window.location.hash === "#playlist")) scrollToList.current = true;
     // The link has done its job: reloading must not undo the changes made since.
     if (window.location.search || (hash && !incoming)) window.history.replaceState(window.history.state, "", window.location.pathname + (incoming ? hash : ""));
     builtInputs.current = next;
@@ -1017,7 +1019,7 @@ export default function MusicFinder({ spotifyClientId, first }: { spotifyClientI
           </div>
         </aside>
 
-        <section aria-label="Your playlist" ref={playlistRef} className={styles.list}>
+        <section id="playlist" aria-label="Your playlist" ref={playlistRef} className={styles.list}>
           <script dangerouslySetInnerHTML={{ __html: holdDefault }} />
           <div className={styles.listHead}>
             <h2>{shared ? "Opened mix" : "Your playlist"}</h2>

@@ -17,6 +17,7 @@ import ShoeBib from "@/components/shoe-bib";
 import WhatChanged from "@/components/what-changed";
 import FullSpecs from "@/components/full-specs";
 import UpcomingShoePage from "@/components/upcoming-shoe";
+import { comparisonNotes } from "@/lib/comparison-notes";
 import { dueText, upcomingAfter, upcomingShoe } from "@/lib/upcoming-shoes";
 import { shoeSpecs, sourceSite, waterproofVersion, womenOnly } from "@/lib/shoe-facts";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
@@ -138,6 +139,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
   const monthYearOf = (day: string) => new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
   const wide = wideSizes(shoe.id);
   const widths = shoeSource(shoe.id)?.widths;
+  const featured = comparisons.find(({ slug }) => comparisonNotes.has(slug));
   const newerCompare = newer && comparisons.find(({ other }) => other.id === newer.id);
   const title = displayName(shoe);
   const source = shoeSource(id);
@@ -384,6 +386,11 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
 
       <section className="container shoe-section" data-block="shoe_compare">
         <h2>Compare it</h2>
+        {featured && (
+          <p><Link className="text-link" href={`/shoes/compare/${featured.slug}`} prefetch={false}>
+            {comparisonNotes.get(featured.slug)?.question} Compare with the {displayName(featured.other)} →
+          </Link></p>
+        )}
         <div className="compare-links">
           {comparisons.slice(0, 8).map(compareLink)}
           <Link className="chip" href={`/shoes/compare?a=${shoe.id}`} rel="nofollow" prefetch={false}>

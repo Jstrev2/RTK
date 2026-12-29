@@ -9,16 +9,16 @@ photo: aid-cups-berlin
 ---
 **Short answer:** A 2:00 half marathon is 9:09 per mile, or 5:41 per kilometer. A 10K run in about 54:23 predicts it.
 
-## The split table
+## Check the clock at the mile signs
 
-The half marathon is 13.1094 miles. Running 9:09 a mile gives 1:59:57, so you have 3 seconds to spare. Run the first mile at 9:09, not faster.
+The half marathon is 13.1094 miles. A 9:09 mile is a rounded target. The pace band uses the full distance and rounds each clock reading once.
 
-- 5K: 28:26 at even pace.
-- 10K: 56:51 at even pace.
-- 10 miles: 1:31:30.
-- 13.1 miles: 1:59:57.
+- At 5K, look for 28:26 on your watch.
+- At 10K, aim for 56:53.
+- At mile 10, look for 1:31:32.
+- At mile 13, 1:59:00 leaves one minute to the finish.
 
-Every mile and kilometer split is on the [2-hour half marathon pace chart](/pace-chart/half-marathon/2-hours), and the [pace calculator](/tools/pace-calculator) builds a split card for any other goal.
+Use elapsed time from when you crossed the start mat. See every mile and kilometer on the [2-hour half marathon pace chart](/pace-chart/half-marathon/2-hours) or [edit and print the band](/tools/pace-calculator?race=half-marathon&t=120#plan).
 
 ## A 10K near 54:23 predicts a 2-hour half
 
@@ -30,11 +30,11 @@ It's an estimate, not a promise. It assumes you've trained for the longer distan
 
 ## Pace it even, with a slow first mile
 
-Plan 9:15 for mile 1 and 9:09 after. A crowded first mile slows most runners anyway, so don't chase the lost seconds.
+If a crowded start puts you at 9:15 for mile 1, you are six seconds behind. Run the next six miles one second per mile quicker than target to catch up gradually.
 
-- Miles 1 to 3: 9:10 to 9:15, controlled.
-- Miles 4 to 10: 9:09, steady.
-- Miles 11 to 13: hold 9:09, or push if you have energy.
+- Run mile 1 in control.
+- Through mile 7, aim for 9:08 if you started at 9:15.
+- From mile 8, settle back into 9:09 and check the band at mile 10.
 
 A [9:00 mile playlist](/music/pace/9-00-min-mile) is close to your cadence range, and the [music tool](/tools/music) matches songs to any pace.
 
