@@ -40,7 +40,14 @@ export function XrayButton({ where }: { where: "photo" | "section" }) {
   // A browser too old for a full-screen dialog keeps the link.
   useEffect(() => setReady("showModal" in document.createElement("dialog")), []);
   const className = "btn btn-sm btn-volt xray-open";
-  const text = where === "photo" ? "X-ray it" : "Open in 3D";
+  const text = (
+    <>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round">
+        <path d="M12 2 2.8 7.2v9.6L12 22l9.2-5.2V7.2L12 2ZM3 7.3l9 5 9-5M12 12.3V22"/>
+      </svg>
+      {where === "photo" ? "View in 3D" : "Open in 3D"}
+    </>
+  );
   if (!ready) return where === "photo" ? <a className={className} href="#xray">{text}</a> : <span className={className} style={{ visibility: "hidden" }}>{text}</span>;
   return (
     <button type="button" className={className} aria-haspopup="dialog" onClick={(event) => document.dispatchEvent(new CustomEvent(OPEN, { detail: event.currentTarget }))}>

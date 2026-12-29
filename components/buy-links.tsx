@@ -46,7 +46,7 @@ export default function BuyLinks({ id, name, brand, from, compact }: Props) {
           </div>
         );
       })}
-      {exact.length ? <span className="brand-sub">Or search another store:</span> : null}
+      {exact.length ? <span className="brand-sub">Also search</span> : null}
       <div className="tag-grid">
         {search.map((link) => (
           <ShopLink key={link.url} link={link} shoe={name} brand={brand} from={from} className={`btn btn-secondary${exact.length ? " btn-xs" : ""}`}>

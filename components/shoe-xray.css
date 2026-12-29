@@ -13,7 +13,6 @@
 }
 
 .xray-on-photo .xray-open {
-  min-height: 44px;
   border-color: var(--asphalt);
   box-shadow: 0 2px 0 var(--asphalt);
 }
@@ -51,7 +50,6 @@
 
 .xray-head .btn {
   flex: none;
-  min-height: 44px;
 }
 
 .xray-figure {
@@ -394,4 +392,75 @@
   width: fit-content;
   min-height: 44px;
   margin-top: 18px;
+}
+
+.xray-on-photo .xray-open,
+.xray-head .xray-open {
+  display: inline-flex;
+  gap: 8px;
+  font-size: .95rem;
+  padding: 0 16px;
+  min-height: 46px;
+}
+
+.xray-brand {
+  display: block;
+  color: var(--volt);
+  text-transform: uppercase;
+  font: 700 .8rem var(--font-mono);
+  letter-spacing: .1em;
+  margin-bottom: 6px;
+}
+
+.xray-head p.xray-demo {
+  color: #ddd;
+  margin: 6px 0 0;
+  font-size: .95rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 650px) {
+  .xray-on-photo .xray-open,
+  .xray-head .xray-open {
+    font-size: .85rem;
+    min-height: 44px;
+    gap: 6px;
+    padding: 0 12px;
+  }
+
+  .xray-on-photo {
+    top: 7px;
+    right: 7px;
+  }
+
+  .xray-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  .xray-head > div {
+    display: contents;
+  }
+
+  .xray-head .xray-brand {
+    grid-area: 1/1;
+    margin: 0;
+    font-size: .71rem;
+  }
+
+  .xray-head h2 {
+    grid-area: 2/1;
+    font-size: 1.18rem;
+  }
+
+  .xray-head .btn {
+    grid-area: 1/2/3/3;
+  }
+
+  .xray-head p.xray-demo {
+    grid-area: 3/1/4/-1;
+    font-size: .87rem;
+    margin: 0;
+  }
 }

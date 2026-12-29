@@ -1,6 +1,6 @@
 # Shoe X-Ray
 
-On some shoe pages a runner can see where the heel, forefoot and drop numbers come from: a drawing of the sole cut open, and a 3D shoe to turn, pull apart and cut. It opens from "X-ray it" on the photo.
+On some shoe pages a runner can see where the heel, forefoot and drop numbers come from: a drawing of the sole cut open, and a 3D shoe to turn, pull apart and cut. It opens from "View in 3D" on the photo.
 
 ## Finding the models
 
@@ -118,7 +118,7 @@ The first three can run offline. `npm run check:tools` includes the registry and
 
 Not done yet. The browser tests imitate a phone, which is not the same. On an iPhone in Safari and an Android phone in Chrome, on Ghost 18 and Endorphin Speed 5:
 
-1. Tap "X-ray it". The shoe shows within a few seconds, sharp and in the photo's colors.
+1. Tap "View in 3D". The shoe shows within a few seconds, sharp and in the photo's colors.
 2. Turn it with one finger, zoom with two. It stays smooth and the page behind doesn't move.
 3. Whole, Explode, Cut open. Every label can be read and the numbers match the page.
 4. Turn the phone on its side and back in each view. Nothing is cut off, also with the address bar showing.

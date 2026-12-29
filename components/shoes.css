@@ -1019,3 +1019,109 @@
     width: 100%;
   }
 }
+
+.shoe-detail-grid .fit-widths {
+  border-top: 1px solid var(--line);
+  margin: 14px 0 0;
+  padding-top: 12px;
+  font-size: .9rem;
+  line-height: 1.4;
+}
+
+.fit-widths strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.shoe-detail-grid #shop {
+  padding: 21px 24px;
+}
+
+#shop .stack {
+  display: block;
+}
+
+#shop .stack > strong {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+#shop .shop-row {
+  gap: 7px;
+  margin-bottom: 8px;
+}
+
+#shop .shop-row .btn {
+  min-height: 44px;
+  padding: 0 17px;
+  font-size: .93rem;
+}
+
+#shop .stack > span.brand-sub {
+  display: inline;
+  color: var(--muted);
+  font-size: .86rem;
+  margin-right: 10px;
+}
+
+#shop .stack > span + .tag-grid {
+  display: inline-flex;
+  gap: 0 16px;
+  vertical-align: middle;
+  margin: 0;
+}
+
+#shop .stack > span + .tag-grid .btn {
+  min-height: 44px;
+  padding: 0;
+  font-size: .9rem;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--asphalt);
+}
+
+#shop .stack > p.brand-sub {
+  margin: 4px 0 0;
+  line-height: 1.4;
+  font-size: .81rem;
+}
+
+#shop .stack > span + .tag-grid .btn:hover {
+  background: none;
+  color: var(--lane);
+}
+
+.shoe-detail-top + .xray-section {
+  margin-top: 18px;
+}
+
+@media (max-width: 520px) {
+  .shoe-detail-grid #shop {
+    padding: 18px;
+  }
+
+  #shop .shop-row .btn {
+    padding: 0 12px;
+    font-size: .87rem;
+  }
+
+  #shop .shop-row > span {
+    font-size: .87rem;
+  }
+
+  #shop .stack > span.brand-sub {
+    display: block;
+    margin-top: 14px;
+  }
+
+  #shop .stack > span + .tag-grid {
+    gap: 0 12px;
+    flex-wrap: wrap;
+  }
+
+  #shop .stack > span + .tag-grid .btn {
+    font-size: .82rem;
+  }
+}

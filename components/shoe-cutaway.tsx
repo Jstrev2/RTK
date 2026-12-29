@@ -41,7 +41,11 @@ export default function ShoeCutaway({ model, standing }: { model: XrayModel; sta
     <section className="container shoe-section xray-section" id="xray" tabIndex={-1} aria-labelledby={`${id}-h`}>
       <div className="xray-card">
         <div className="xray-head">
-          <h2 id={`${id}-h`}>{profile ? "3D shoe profile" : "Inside the sole"}</h2>
+          <div>
+            <span className="xray-brand">Shoe X-Ray</span>
+            <h2 id={`${id}-h`}>{profile ? "3D shoe profile" : "Inside the sole"}</h2>
+            <p className="xray-demo">{profile ? "Rotate the shoe and separate its layers." : "Rotate the shoe, pull the layers apart and see the heel-to-toe drop."}</p>
+          </div>
           <XrayButton where="section" />
         </div>
         <figure className="xray-figure">

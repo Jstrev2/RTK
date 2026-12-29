@@ -304,6 +304,8 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
         </div>
       </section>
 
+      {xray ? <ShoeCutaway model={xray} standing={xrayStanding(shoe, catalog)} /> : null}
+
       {previous ? (
         <WhatChanged
           older={previous}
@@ -321,7 +323,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
       )}
       <section className="container shoe-detail-grid">
         <div className="panel">
-          <h2 className="eyebrow">How we rate it</h2>
+          <h2 className="eyebrow">Fit and ratings</h2>
           <div className="meter-list">
             {meters.map((meter) => (
               <div key={meter.label} className="meter">
@@ -337,15 +339,15 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
             Toe box: {prettyLabel(shoe.toeBox).toLowerCase()}. Cushion, support and toe box are{" "}
             <Link className="text-link" href="/methodology#ratings">our own ratings</Link>, not measurements.
           </p>
-        </div>
-        <div className="panel" id="shop">
-          <BuyLinks id={shoe.id} name={title} brand={shoe.brand} from="shoe" />
           {wide && widths ? (
-            <p>
-              <strong>Wide sizes:</strong> {wideText(wide)}. Seen on{" "}
+            <p className="fit-widths">
+              <strong>Wide sizes</strong> {wideText(wide)}. Seen on{" "}
               <a className="text-link" href={widths.url} target="_blank" rel="noopener">{sourceSite(widths.url)}</a> in {monthYearOf(widths.read)}.
             </p>
           ) : null}
+        </div>
+        <div className="panel" id="shop">
+          <BuyLinks id={shoe.id} name={title} brand={shoe.brand} from="shoe" />
           {newer ? <p className="brand-sub">Stores often charge less than list price for an older version.</p> : null}
         </div>
         {shoe.pros.length ? (
@@ -378,8 +380,6 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           {source.reference && <p><a href={source.reference.url}>{source.reference.label}</a></p>}
         </section>
       )}
-
-      {xray ? <ShoeCutaway model={xray} standing={xrayStanding(shoe, catalog)} /> : null}
 
       <FullSpecs
         id={shoe.id}

@@ -86,13 +86,17 @@ const tests = {
     const row = rows.get(id);
     const want = { heel: row.stack, forefoot: shoeSpecs(id).forefoot, drop: row.drop };
     const { profile, plate } = shoes[id];
+    assert.equal(await trigger(page).innerText(), "View in 3D");
+    assert.equal(await page.locator(".shoe-detail-top + #xray").count(), 1, "the 3D section follows the shoe overview");
+    assert.equal(await page.locator("#xray .xray-brand").innerText().then((s) => s.toLowerCase()), "shoe x-ray");
+    assert.equal(await page.locator("#shop .fit-widths").count(), 0, "widths belong with fit information");
     if (profile) {
       assert.equal(await page.locator("#xray .xray-measure, #xray .xray-pill, #xray .xray-labels, #xray .xray-ticks").count(), 0);
       assert.ok((await page.locator("#xray figcaption").textContent()).includes(profile));
     } else {
       const said = await page.evaluate(() => {
         const strip = Object.fromEntries([...document.querySelectorAll(".spec-strip .split")].map((cell) => [cell.querySelector("small").textContent, Number(cell.querySelector("b").textContent)]));
-        const svg = document.querySelector("#xray svg");
+        const svg = document.querySelector("#xray .xray-art svg");
         const lines = svg.querySelector(".xray-measure .xray-volt").getAttribute("d").match(/M[\d.]+ ([\d.]+)V([\d.]+)/g).map((part) => { const [, a, b] = part.match(/M[\d.]+ ([\d.]+)V([\d.]+)/); return a - b; });
         const drop = svg.querySelector("[data-drop]")?.getAttribute("d").match(/M[\d.]+ ([\d.]+)V([\d.]+)/);
         return {
@@ -465,7 +469,7 @@ const tests = {
     assert.equal(await link.getAttribute("href"), "#xray");
     await link.click();
     assert.match(page.url(), /#xray$/);
-    assert.ok(await page.locator("#xray svg").isVisible());
+    assert.ok(await page.locator("#xray .xray-art svg").isVisible());
     assert.match(await page.locator("#xray").innerText(), /36 mm heel[\s\S]*26 mm forefoot/);
     assert.equal(await page.locator("button.xray-open").count(), 0, "no dead button");
     assert.equal(await page.locator("#xray .xray-open").isVisible(), false, "nor one that leads to where you are");

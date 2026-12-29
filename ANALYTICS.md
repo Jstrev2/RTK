@@ -46,7 +46,7 @@ Report the number of users as well as event counts. A runner can copy a link sev
 | `buy_link_click` | Retailer click. No purchase is inferred. `link` says whether it opened the shoe's own page (`exact`) or a store search (`search`); `from` is the page type. |
 | `next_step` | A click on a link inside a marked block (`data-block`), for example `compare_more`, `shoe_similar` or `finder_nudge`. Shows whether a visitor goes on to a second page. |
 | `shoe_compare_pick` | Two shoes picked on `/shoes/compare`. |
-| `xray_shown` | The "X-ray it" button came on screen on a shoe page that has one. |
+| `xray_shown` | The "View in 3D" button came on screen on a shoe page that has one. |
 | `xray_open` | The 3D view drew its first picture. `xray_shown` without it is someone who didn't tap, or whose 3D never came. |
 | `xray_mode` | First use of a view: `mode` is `whole`, `explode` or `cut`. The view it opens in isn't counted until someone picks it. |
 | `xray_fallback` | The flat drawing was shown instead: `reason` is `webgl` (this browser gives us no 3D), `load` (the code or the colors didn't arrive, or our own code failed) or `lost` (it stopped halfway). |
