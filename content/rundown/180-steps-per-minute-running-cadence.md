@@ -13,23 +13,23 @@ photo: finish-thumbs
 
 Jack Daniels, the coach and exercise physiologist, counted the steps of distance runners at the 1984 Olympic Games. As the count is usually reported, 46 athletes were counted and only one took fewer than 180 steps a minute, at 176.
 
-Those were Olympians at race speed. The sample was a count of what they did, not a test of what would make anyone faster. Daniels also counted steps, though the number is often quoted as strides.
+Those were Olympians at race speed. The sample describes what they did. It doesn't show that copying it makes anyone faster.
 
 ## Your own rate depends on your speed
 
-Cadence rises with pace. The same runner might take 160 steps on a recovery jog and 175 on a tempo run, so a single number can't fit every day.
-
-- Slower paces: fewer, longer steps.
-- Faster paces: more steps at a similar length.
-- Taller runners: often lower at the same pace.
+Cadence rises with pace, so one number can't fit every day. Slower paces use fewer, longer steps; faster paces use more steps at a similar length.
 
 To find yours, follow [how to find your running cadence](/rundown/how-to-find-your-running-cadence). Count at an easy pace and again at a faster one.
 
-## 180 is a fine target only if you are already near it
+## Raise cadence 3 to 5% at most, and only from your own count
 
-Raising a rate of 175 to 180 is a small change. Raising 155 to 180 is a 16% jump and a different gait. The [170 BPM guide](/rundown/170-bpm-running-songs) covers why 170 became the popular compromise.
+Raising 175 to 180 is a small change. Raising 155 to 180 is a 16% jump and a different gait. Move 3 to 5% from your own easy-pace count and hold it for a few runs. Work out the target from the count you took at an easy pace:
 
-If you want to change cadence, move 3 to 5% from your own count and hold it for a few runs. At 160, that is 165 to 168. The [pace calculator](/tools/pace-calculator) gives the pace to hold while you do it.
+- 150 steps: aim for 155 to 158.
+- 160 steps: aim for 165 to 168.
+- 170 steps: aim for 175 to 178.
+
+The [pace calculator](/tools/pace-calculator) gives the pace to hold while you do it. The [170 BPM guide](/rundown/170-bpm-running-songs) covers why 170 became the popular compromise.
 
 ## Matching music to the number
 
@@ -37,4 +37,4 @@ Songs at your cadence make the beat fall on your footstep. Pick the BPM page tha
 
 Half-time works too. A track at 90 BPM fits 180 steps if one foot lands on each beat and the other falls between.
 
-If forcing 180 slows you down, drop it. If your natural rate at pace is 168, the song should be 168.
+If forcing 180 slows you down, drop it. If your natural rate at pace is 168, pick a 168 BPM song.

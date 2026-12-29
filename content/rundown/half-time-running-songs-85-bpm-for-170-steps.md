@@ -11,7 +11,7 @@ photo: headphones-wood
 
 ## Half-time means one beat for every two steps
 
-Cadence counts steps, and each foot lands once per two steps. A song at 85 BPM has 85 beats a minute, so two steps fit inside each beat. Your right foot lands on the beat and your left lands halfway to the next one.
+Cadence counts steps, and one step is one foot landing. A song at 85 BPM has 85 beats a minute, so two steps fit inside each beat. Your right foot lands on the beat and your left lands halfway to the next one.
 
 The same math runs the other way. Double a song's tempo and you get the cadence it fits. A 78 BPM track suits 156 steps, and a 90 BPM track suits 180.
 
@@ -19,9 +19,9 @@ The same math runs the other way. Double a song's tempo and you get the cadence 
 - 85 BPM songs fit 170 steps.
 - 90 BPM songs fit 180 steps.
 
-## Half-time widens the playlist a lot
+## Half-time doubles the tempos you can search
 
-The [170 BPM page](/music/bpm/170) holds one tempo band. Adding half-time tracks means you can also pull from slower genres. R&B, soul and hip-hop sit in the 80s and 90s far more often than they sit in the 170s, and the [hip-hop page](/music/genre/hip-hop) and [R&B page](/music/genre/r-and-b) are the places to start.
+The [170 BPM page](/music/bpm/170) holds one tempo band. Half-time tracks let you also pull from slower styles such as hip-hop and R&B, and the [hip-hop page](/music/genre/hip-hop) and [R&B page](/music/genre/r-and-b) are the places to start.
 
 Check your own cadence first with [how to find your running cadence](/rundown/how-to-find-your-running-cadence). Then halve the number and search that BPM in the [Music Finder](/tools/music).
 
@@ -39,6 +39,6 @@ Some tracks are tagged at 85 BPM when the real feel is 170, and some are tagged 
 - Run 2 minutes and count whether a foot lands on every hit or every other hit.
 - Keep the song if you can hold either pattern without thinking.
 
-## Use full-time songs when you want the beat to push
+## Use full-time songs for tempo runs and finish kicks
 
-Skip it when you want the beat to push you. On a tempo run or a finish kick, a beat on every step is clearer, and the [tempo run playlist](/music/workout/tempo-run) and [finish kick playlist](/music/workout/finish-kick) list full-time tracks. Half-time also fails if you drift between beat patterns every few minutes.
+On a tempo run or a finish kick, a beat on every step is clearer, and the [tempo run playlist](/music/workout/tempo-run) and [finish kick playlist](/music/workout/finish-kick) list full-time tracks. Half-time also fails if you drift between beat patterns every few minutes.
