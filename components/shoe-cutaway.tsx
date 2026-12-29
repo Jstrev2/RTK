@@ -50,7 +50,7 @@ export default function ShoeCutaway({ model, standing }: { model: XrayModel; sta
             <span className="sr-only">{heightsText(model)}. </span>
             {profile ? profile : drop > 0 ? `The orange part is the drop: the sole is ${drop} mm thicker under your heel than under the ball of your foot.` : "Zero drop: the sole is as thick under your heel as under the ball of your foot."}
             {/* In the figure, so the copy the viewer shows without 3D has it too. */}
-            <small className="xray-cue">{profile ? "The layers are illustrative. Heights aren?t shown to scale." : CUE.join(" ")}</small>
+            <small className="xray-cue">{profile ? "The layers are illustrative. Heights are not to scale." : CUE.join(" ")}</small>
           </figcaption>
         </figure>
         <div className="xray-side">

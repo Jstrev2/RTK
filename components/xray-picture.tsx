@@ -14,7 +14,7 @@ export default function XrayPicture({ card, now }: { card: Parameters<typeof xra
   return (
     <figure className="xray-figure xray-picture">
       <CutawayArt model={model} />
-      <figcaption><small className="xray-cue">{model.profile ? "Illustrative 3D profile. Heights aren?t shown to scale." : CUE.join(" ")}</small></figcaption>
+      <figcaption><small className="xray-cue">{model.profile ? "Illustrative 3D profile. Heights are not to scale." : CUE.join(" ")}</small></figcaption>
     </figure>
   );
 }

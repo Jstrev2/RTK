@@ -34,7 +34,7 @@ const results = await Promise.all(ids.map(async (id) => {
     if (!references) throw new Error(`${id}: supply --references with the original side view from ${entry.photo.reference.source}`);
     const original = fs.readFileSync(path.join(references, `${id}.image`));
     if (crypto.createHash("sha256").update(original).digest("hex") !== entry.photo.reference.sha256) throw new Error(`${id}: side view changed`);
-    // Same 900 ? 600 registration as the reviewed box. Keep the catalog image unchanged.
+    // Same 900 by 600 registration as the reviewed box. Keep the catalog image unchanged.
     const side = await sharp(original).flatten({ background: "#fff" }).trim({ threshold: 21 }).png().toBuffer();
     fileOrBuffer = await sharp(side).resize(800, 510, { fit: "contain", background: "#fff" })
       .extend({ left: 50, right: 50, top: 45, bottom: 45, background: "#fff" }).png().toBuffer();
