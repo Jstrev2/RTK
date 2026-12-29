@@ -23,10 +23,12 @@ export type GridFilters = {
   brand: string;
   /** Only the shoes this runner saved (lib/saved-shoes.ts). The grid applies it, because only the browser knows them. */
   saved: boolean;
+  /** The grid knows which pages have a working 3D view. */
+  view3d?: boolean;
   sort: string;
 };
 
-export const EMPTY_FILTERS: GridFilters = { q: "", use: "", cushion: "", support: "", fast: false, wide: "", max: 0, brand: "", saved: false, sort: "popular" };
+export const EMPTY_FILTERS: GridFilters = { q: "", use: "", cushion: "", support: "", fast: false, wide: "", max: 0, brand: "", saved: false, view3d: false, sort: "popular" };
 
 export const USES = [
   { id: "daily_trainer", label: "Daily miles" },
@@ -76,6 +78,7 @@ export function filtersFromParams(params: Record<string, string | string[] | und
     max: Number.isFinite(max) && max > 0 ? max : 0,
     brand: one("brand").slice(0, 40),
     saved: one("saved") === "1",
+    view3d: one("3d") === "1",
     sort: SORTS.some((s) => s.id === one("sort")) ? one("sort") : "popular"
   };
 }
@@ -90,6 +93,7 @@ export function toQuery(filters: GridFilters) {
   if (filters.wide) params.set("wide", filters.wide === "either" ? "1" : filters.wide);
   if (filters.max) params.set("max", String(filters.max));
   if (filters.brand) params.set("brand", filters.brand);
+  if (filters.view3d) params.set("3d", "1");
   if (filters.saved) params.set("saved", "1");
   if (filters.sort !== "popular") params.set("sort", filters.sort);
   const query = params.toString();

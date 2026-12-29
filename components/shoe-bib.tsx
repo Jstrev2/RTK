@@ -11,10 +11,12 @@ type Props = {
   reason?: string;
   /** Load the photo eagerly (first row). */
   eager?: boolean;
+  /** The shoe's page has a 3D view right now: the server's own answer (xrayCardIds in lib/shoe-xray.ts), never a guess here. */
+  view3d?: boolean;
 };
 
 /** A shoe as a race bib: photo, name, two numbers, price. */
-export default function ShoeBib({ shoe, number, badge, reason, eager }: Props) {
+export default function ShoeBib({ shoe, number, badge, reason, eager, view3d }: Props) {
   return (
     <Link prefetch={false} href={`/shoes/${shoe.id}`} className="bib shoe-bib">
       <span className="bib-pins" />
@@ -33,6 +35,7 @@ export default function ShoeBib({ shoe, number, badge, reason, eager }: Props) {
         ) : (
           <span className="bib-photo-fallback">{shoe.brand}</span>
         )}
+        {view3d ? <span className="bib-3d">3D<span className="sr-only"> view on its page</span></span> : null}
       </span>
       <span className="bib-meta">
         {shoe.brand}

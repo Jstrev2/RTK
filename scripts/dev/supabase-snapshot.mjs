@@ -2,7 +2,7 @@
  * A read-only, cached stand-in for Supabase on localhost, for building and
  * testing without touching production more than once per query.
  *
- *   node scripts/dev/supabase-snapshot.mjs [--port 54400] [--dir .tmp/supabase-snapshot] [--env ../../../.env.local] [--offline]
+ *   node scripts/dev/supabase-snapshot.mjs [--port 54400] [--dir .tmp/supabase-snapshot] [--env ../../../.env.local] [--host 127.0.0.1] [--offline]
  *
  * Run it, then build or start the site with
  *   NEXT_PUBLIC_SUPABASE_URL=http://localhost:54400
@@ -30,6 +30,7 @@ const arg = (name, fallback) => {
 const port = Number(arg("port", "54400"));
 const dir = path.resolve(arg("dir", ".tmp/supabase-snapshot"));
 const envFile = path.resolve(arg("env", ".env.local"));
+const host = arg("host", "");
 const offline = process.argv.includes("--offline");
 fs.mkdirSync(dir, { recursive: true });
 
@@ -183,4 +184,4 @@ http
       res.writeHead(502, { ...cors, "content-type": "application/json" }).end(JSON.stringify({ message: String(error) }));
     }
   })
-  .listen(port, () => console.log(`Supabase snapshot on http://localhost:${port} (${offline ? "offline" : "reads production once per new query"}), saved in ${dir}`));
+  .listen(port, host || undefined, () => console.log(`Supabase snapshot on http://${host || "localhost"}:${port} (${offline ? "offline" : "reads production once per new query"}), saved in ${dir}`));

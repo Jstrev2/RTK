@@ -30,7 +30,11 @@ const toggleRoom = (current: Room, id: Room): Room => {
   return current === other ? "either" : id;
 };
 
-export default function ShoeGrid({ shoes }: { shoes: ShoeCard[] }) {
+export default function ShoeGrid({ shoes, view3d }: {
+  shoes: ShoeCard[];
+  /** The ids of the shoes whose page has a 3D view right now. */
+  view3d: string[];
+}) {
   const { value: filters, change, watch } = useUrlState<GridFilters>(EMPTY_FILTERS, filtersFromParams, toQuery);
   const [shown, setShown] = useState(PAGE);
   // Show the actual budget handed over by the finder, including a $130 cap.
@@ -44,7 +48,11 @@ export default function ShoeGrid({ shoes }: { shoes: ShoeCard[] }) {
     const ids = new Set(savedList.map((shoe) => shoe.id));
     return shoes.filter((shoe) => ids.has(shoe.id));
   }, [shoes, savedList]);
-  const pool = filters.saved ? saved : shoes;
+  const available = useMemo(() => new Set(view3d), [view3d]);
+  const pool = useMemo(() => {
+    const list = filters.saved ? saved : shoes;
+    return filters.view3d ? list.filter((shoe) => available.has(shoe.id)) : list;
+  }, [filters.saved, filters.view3d, shoes, saved, available]);
   const { shoes: results, notes } = useMemo(() => filterShoes(pool, filters), [pool, filters]);
   const pair = filters.saved && results.length > 1 ? [results[0], results[1]].sort((a, b) => (a.id < b.id ? -1 : 1)) : null;
 
@@ -66,7 +74,7 @@ export default function ShoeGrid({ shoes }: { shoes: ShoeCard[] }) {
   const set = (patch: Partial<GridFilters>) => apply({ ...filters, ...patch });
   const toggle = (key: "use" | "cushion" | "support", value: string) => set({ [key]: filters[key] === value ? "" : value });
   const narrowed = Boolean(
-    filters.use || filters.cushion || filters.support || filters.fast || filters.wide || filters.max || filters.brand || filters.saved
+    filters.use || filters.cushion || filters.support || filters.fast || filters.wide || filters.max || filters.brand || filters.saved || filters.view3d
   );
   const active = Boolean(filters.q || narrowed);
   const searchOnly: GridFilters = { ...EMPTY_FILTERS, q: filters.q, sort: filters.sort };
@@ -116,12 +124,17 @@ export default function ShoeGrid({ shoes }: { shoes: ShoeCard[] }) {
       </div>
 
       <div className="shoe-filters url-gated">
-        <div className="chips" role="group" aria-label="Run type">
+        <div className="chips" role="group" aria-label="Run type and 3D availability">
           {USES.map((use) => (
             <Chip key={use.id} on={filters.use === use.id} onClick={() => toggle("use", use.id)}>
               {use.label}
             </Chip>
           ))}
+          {view3d.length ? (
+            <Chip on={Boolean(filters.view3d)} onClick={() => set({ view3d: !filters.view3d })}>
+              3D only
+            </Chip>
+          ) : null}
         </div>
         <div className="chips" role="group" aria-label="Feel, support, room and price">
           {CUSHIONS.map((cushion) => (
@@ -189,7 +202,7 @@ export default function ShoeGrid({ shoes }: { shoes: ShoeCard[] }) {
         <>
           <div className="bib-grid url-gated">
             {results.slice(0, shown).map((shoe, i) => (
-              <ShoeBib key={shoe.id} shoe={shoe} number={i + 1} eager={i < 4} />
+              <ShoeBib key={shoe.id} shoe={shoe} number={i + 1} eager={i < 4} view3d={available.has(shoe.id)} />
             ))}
           </div>
           {results.length > shown ? (
@@ -206,7 +219,7 @@ export default function ShoeGrid({ shoes }: { shoes: ShoeCard[] }) {
       ) : (
         <div className="empty url-gated">
           <p>
-            {!pool.length
+            {filters.saved && !saved.length
               ? "No saved shoes yet. Open a shoe you like and tap Save."
               : notes.length
                 ? notes.join(" ")

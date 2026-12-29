@@ -46,6 +46,21 @@ Report the number of users as well as event counts. A runner can copy a link sev
 | `buy_link_click` | Retailer click. No purchase is inferred. `link` says whether it opened the shoe's own page (`exact`) or a store search (`search`); `from` is the page type. |
 | `next_step` | A click on a link inside a marked block (`data-block`), for example `compare_more`, `shoe_similar` or `finder_nudge`. Shows whether a visitor goes on to a second page. |
 | `shoe_compare_pick` | Two shoes picked on `/shoes/compare`. |
+| `xray_shown` | The "X-ray it" button came on screen on a shoe page that has one. |
+| `xray_open` | The 3D view drew its first picture. `xray_shown` without it is someone who didn't tap, or whose 3D never came. |
+| `xray_mode` | First use of a view: `mode` is `whole`, `explode` or `cut`. The view it opens in isn't counted until someone picks it. |
+| `xray_fallback` | The flat drawing was shown instead: `reason` is `webgl` (this browser gives us no 3D), `load` (the code or the colors didn't arrive, or our own code failed) or `lost` (it stopped halfway). |
+
+## Shoe X-Ray: what to look at after 30 days
+
+Each `xray_` event is sent once per shoe until the site is loaded afresh, however often it is opened. A reload can send it again, so always count users, never events. No shoe name, address or personal detail is added. In GA4, mark `mode` and `reason` as event-scoped custom dimensions first; they only fill from that day on.
+
+1. **Do people open it?** Explore, free form, last 30 full days, users by event name: users with `xray_open` divided by users with `xray_shown`. Both are people, not taps. `xray_shown` is the only fair bottom number: all shoe page visitors would include pages without a button.
+2. **What do they use?** Users with `xray_mode` by `mode`, as a share of `xray_open` users.
+3. **Does it work?** Users with `xray_fallback` by `reason`, as a share of `xray_shown`. Above 3%, fix that first.
+4. **Does it help?** Compare people with `xray_open` and people with `xray_shown` but no open: `buy_link_click` and `next_step` users. People who tap things tap more things, so this can't prove a cause.
+
+Compare pages are worth building when at least 200 people saw the button, at least 8% of them opened it, and at least a third of openers used "Cut open", the view a comparison would be about. With fewer than 200, wait another 30 days. Under 3%, move or reword the button before adding shoes. These lines were picked before any result, and no result exists yet.
 
 ## Release checks
 

@@ -1,6 +1,6 @@
 /*
  * Bundle one of the site's own lib/ files so a Node script can call the real
- * code (not a copy). React's cache() and next/cache are stubbed.
+ * code (not a copy). React's cache(), next/cache and server-only are stubbed.
  *
  *   import { loadLib } from "./bundle-lib.mjs";
  *   const music = await loadLib("lib/music/shared.ts");
@@ -12,7 +12,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", ".
 const stub = {
   name: "stubs",
   setup(b) {
-    b.onResolve({ filter: /^(react|next\/cache)$/ }, (a) => ({ path: a.path, namespace: "stub" }));
+    b.onResolve({ filter: /^(react|next\/cache|server-only)$/ }, (a) => ({ path: a.path, namespace: "stub" }));
     b.onLoad({ filter: /.*/, namespace: "stub" }, (a) => ({
       contents: a.path === "react" ? "export const cache = (f) => f;" : "export const unstable_cache = (f) => f; export const revalidatePath = () => {}; export const revalidateTag = () => {};",
       loader: "js"

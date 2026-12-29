@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ShoeGrid from "./shoe-grid";
+import { xrayCardIds } from "@/lib/shoe-xray";
 import { UrlGate } from "@/components/url-state";
 import { loadShoeCards, modelName } from "@/lib/shoe-catalog";
 import { pageMetadata } from "@/lib/seo";
@@ -44,7 +45,7 @@ export default async function ShoeIndexPage() {
       </section>
       <section className="container shoe-index-body">
         <UrlGate keys={["q", "use", "cushion", "support", "fast", "wide", "max", "brand", "saved", "sort"]} />
-        <ShoeGrid shoes={shoes} />
+        <ShoeGrid shoes={shoes} view3d={xrayCardIds(shoes)} />
         {/* The grid shows 48 at a time. This keeps a link to every shoe in the page. */}
         <details className="fineprint shoe-names url-gated">
           <summary>All {shoes.length} shoes by name</summary>

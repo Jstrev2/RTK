@@ -16,10 +16,13 @@ import BrooksComparisons from "@/components/brooks-comparisons";
 import ShoeBib from "@/components/shoe-bib";
 import WhatChanged from "@/components/what-changed";
 import FullSpecs from "@/components/full-specs";
+import ShoeCutaway from "@/components/shoe-cutaway";
+import XrayLauncher from "@/components/shoe-xray/open";
 import UpcomingShoePage from "@/components/upcoming-shoe";
 import { comparisonNotes } from "@/lib/comparison-notes";
 import { dueText, upcomingAfter, upcomingShoe } from "@/lib/upcoming-shoes";
 import { shoeSpecs, sourceSite, waterproofVersion, womenOnly } from "@/lib/shoe-facts";
+import { xrayModel, xrayPage, xrayStanding } from "@/lib/shoe-xray";
 import { CUSHION_LABEL, SUPPORT_LABEL, USE_LABEL, shoeToCard } from "@/lib/shoe-catalog";
 import "@/components/shoes.css";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -197,6 +200,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
   };
 
   const forefoot = shoeSpecs(id)?.forefoot;
+  const xray = xrayModel({ ...shoe, name: title });
   const specs: Array<{ label: string; value: string | number | null; unit?: string }> = [
     ...(shoeSpecs(id)?.only === "women" ? [] : [{ label: "Weight (M)", value: shoe.weightMens || null, unit: "oz" }]),
     { label: "Weight (W)", value: shoe.weightWomens || null, unit: "oz" },
@@ -230,6 +234,7 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           ) : (
             <span className="bib-photo-fallback">{shoe.brand}</span>
           )}
+          {xray ? <XrayLauncher model={xrayPage(xray)} /> : null}
         </div>
         <div className="shoe-detail-head">
           <nav className="shoe-detail-crumbs" aria-label="Breadcrumb">
@@ -373,6 +378,8 @@ export default async function ShoeDetailPage({ params }: { params: Promise<{ id:
           {source.reference && <p><a href={source.reference.url}>{source.reference.label}</a></p>}
         </section>
       )}
+
+      {xray ? <ShoeCutaway model={xray} standing={xrayStanding(shoe, catalog)} /> : null}
 
       <FullSpecs
         id={shoe.id}

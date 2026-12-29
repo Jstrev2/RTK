@@ -1,0 +1,397 @@
+/* The cutaway on a shoe page, the buttons that open the 3D viewer, and the viewer's empty shell. */
+
+.xray-open {
+  text-decoration: none;
+}
+
+/* Every traced photo has its toe or collar low in this corner, so the button never sits on the shoe. */
+.xray-on-photo {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+}
+
+.xray-on-photo .xray-open {
+  min-height: 44px;
+  border-color: var(--asphalt);
+  box-shadow: 0 2px 0 var(--asphalt);
+}
+
+.xray-section {
+  scroll-margin-top: 84px;
+}
+
+.xray-section:focus {
+  outline: none;
+}
+
+.xray-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 14px 32px;
+  padding: 24px;
+  border-radius: var(--r-lg);
+  background: var(--asphalt);
+  color: #f1f1f1;
+}
+
+.xray-head {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.xray-head h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.xray-head .btn {
+  flex: none;
+  min-height: 44px;
+}
+
+.xray-figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.xray-art {
+  position: relative;
+}
+
+.xray-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: radial-gradient(ellipse at 50% 60%, #7d8288 0%, #4a4e53 45%, #26282b 100%);
+}
+
+.xray-art path {
+  stroke-linejoin: round;
+}
+
+.xray-ground {
+  stroke: #fff;
+  stroke-width: 0.8;
+}
+
+.xray-ticks {
+  stroke: #fff;
+  stroke-opacity: 0.6;
+  stroke-width: 0.7;
+}
+
+.xray-edge {
+  fill: none;
+  stroke: #0c0c0d;
+  stroke-width: 0.7;
+}
+
+.xray-case,
+.xray-volt,
+.xray-flare {
+  fill: none;
+}
+
+.xray-case {
+  stroke: #0c0c0d;
+  stroke-width: 4.2;
+  stroke-linecap: square;
+}
+
+.xray-volt {
+  stroke: var(--volt);
+  stroke-width: 2;
+}
+
+.xray-flare {
+  stroke: var(--flare);
+  stroke-width: 2.6;
+}
+
+.xray-pill,
+.xray-tag > span {
+  display: block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--flare);
+  color: var(--asphalt);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.xray-pill b,
+.xray-tag b,
+.xray-labels b {
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.xray-pill {
+  position: absolute;
+  transform: translate(-50%, calc(-100% - 8px));
+}
+
+/* Heel at the drawing's edge, forefoot centered under its line. With large text they move apart, then onto two lines. */
+.xray-labels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 8px;
+  margin-top: 6px;
+  font-size: 0.95rem;
+}
+
+.xray-labels span {
+  color: var(--volt);
+  white-space: nowrap;
+}
+
+.xray-labels span:last-child {
+  margin-right: max(0px, calc(26% - 4.2em));
+}
+
+.xray-labels b {
+  font-size: 1.1em;
+}
+
+.xray-figure figcaption {
+  margin-top: 4px;
+  font-size: 1rem;
+}
+
+.xray-cue {
+  display: block;
+  text-wrap: balance;
+  margin-top: 4px;
+  font-size: 0.86rem;
+  color: #c9ccd0;
+}
+
+/* The drawing on a page of its own background. */
+.xray-picture {
+  padding: 16px;
+  border-radius: var(--r-lg);
+  background: var(--asphalt);
+  color: #f1f1f1;
+}
+
+.xray-side {
+  display: grid;
+  align-content: center;
+  gap: 18px;
+  min-width: 0;
+}
+
+.xray-key {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+.xray-key li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.xray-key i {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid #cfd2d6;
+  border-radius: 4px;
+}
+
+.xray-among {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.xray-among > div {
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1fr);
+  gap: 10px;
+}
+
+.xray-among dt {
+  font-size: 0.95rem;
+}
+
+.xray-among dt span {
+  display: block;
+  font-size: 0.82rem;
+  color: #c9ccd0;
+}
+
+.xray-among dd {
+  margin: 0;
+}
+
+.xray-among dt b {
+  font-family: var(--font-mono);
+}
+
+.xray-among small {
+  display: block;
+  font-size: 0.82rem;
+  color: #c9ccd0;
+}
+
+.xray-track {
+  position: relative;
+  display: block;
+  height: 4px;
+  margin: 8px 5px 7px;
+  border-radius: 2px;
+  background: #55585c;
+}
+
+.xray-track i {
+  position: absolute;
+  top: -3px;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: var(--volt);
+}
+
+.xray-scale {
+  grid-column: 1 / -1;
+  font-size: 0.86rem;
+  color: #c9ccd0;
+}
+
+.xray-scale summary,
+.xray-truth summary {
+  width: fit-content;
+  padding: 6px 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.xray-scale p,
+.xray-truth p {
+  max-width: 70ch;
+  margin: 4px 0 0;
+}
+
+.xray-card :focus-visible,
+.xray :focus-visible {
+  outline: 3px solid var(--volt);
+  outline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+  .xray-card {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
+  }
+
+  .xray-head h2 {
+    font-size: clamp(1.2rem, 6vw, 1.6rem);
+  }
+}
+
+@media (min-width: 861px) {
+  .xray-pill,
+  .xray-tag > span {
+    padding: 4px 12px;
+    font-size: 0.98rem;
+  }
+}
+
+/* ---------- The viewer: shell, loading and fallback ---------- */
+
+.xray {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: var(--asphalt);
+  color: #f1f1f1;
+}
+
+.xray[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.xray-bar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: calc(8px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) 8px calc(16px + env(safe-area-inset-left));
+}
+
+.xray-bar h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.05rem, 4.6vw, 1.5rem);
+  line-height: 1.15;
+}
+
+.xray-close {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.xray-close:hover {
+  background: #fff;
+  color: var(--asphalt);
+}
+
+.xray-flat {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px 16px calc(24px + env(safe-area-inset-bottom));
+}
+
+.xray-flat[hidden] {
+  display: none;
+}
+
+.xray-flat > * {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.xray-flat > p {
+  margin-block: 0 14px;
+  font-weight: 700;
+}
+
+.xray-flat > .btn {
+  display: flex;
+  width: fit-content;
+  min-height: 44px;
+  margin-top: 18px;
+}

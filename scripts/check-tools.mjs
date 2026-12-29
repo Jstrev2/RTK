@@ -31,6 +31,8 @@ const steps = [
   { id: "logic", name: "Store links", args: ["scripts/check-store-links.mjs"] },
   { id: "logic", name: "Version change facts", args: ["scripts/catalog/check-facts.mjs"] },
   { id: "logic", name: "Every shoe finished", args: ["scripts/catalog/check-complete.mjs"] },
+  { id: "logic", name: "Shoe X-Ray: listed shoes still match their pages", args: ["scripts/xray/check.mjs"] },
+  { id: "logic", name: "Shoe X-Ray: heights, rules and cards", args: ["scripts/xray/test.mjs"] },
   { id: "logic", name: "Spotify export logic", args: ["scripts/check-spotify-export.mjs"] },
   { id: "catalog", name: "Catalog, shoe, compare, music, fuel and pace pages on production", args: ["scripts/check-live.mjs", origin] },
   { id: "ui", name: "Tools in Chrome on production", args: ["scripts/check-tools-ui.mjs", origin] },

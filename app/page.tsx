@@ -6,6 +6,7 @@ import { DEFAULT_KEY, findProduct, getFuelProducts, toClient } from "@/lib/conte
 import { GUIDE_HUBS } from "@/lib/guide-hubs";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { PHOTOS } from "@/lib/photos";
+import { hasXray } from "@/lib/shoe-xray";
 import { loadShoeCards, rankPopularity } from "@/lib/shoe-catalog";
 import RaceBibs from "./rundown/race-bibs";
 import "./rundown/rundown.css";
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" }
 };
 
-type Shoe = { item_key: string; name: string; brand: string; price: number | null; image_url: string | null; weight_mens: number | null; drop: number | null };
+type Shoe = { view3d: boolean; item_key: string; name: string; brand: string; price: number | null; image_url: string | null; weight_mens: number | null; drop: number | null };
 type Fresh = { label: string; href: string };
 
 /** "Nov" for a YYYY-MM-DD date. Release dates are often only right to the month. */
@@ -60,7 +61,7 @@ async function getHomeData() {
     .slice(0, 24)
     .sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)))
     .slice(0, 8)
-    .map((c) => ({ item_key: c.id, name: c.name, brand: c.brand, price: c.price, image_url: c.image, weight_mens: c.weight, drop: c.drop }));
+    .map((c) => ({ item_key: c.id, view3d: hasXray(c, now), name: c.name, brand: c.brand, price: c.price, image_url: c.image, weight_mens: c.weight, drop: c.drop }));
   const fresh: Fresh[] = ((newest.data as { item_key: string; name: string; release_date: string }[]) ?? []).map((s) => ({
     label: `New in ${releaseMonth(s.release_date)}: ${s.name}`,
     href: `/shoes/${s.item_key}`
@@ -183,6 +184,7 @@ export default async function HomePage() {
               <span className="bib-pins" />
               <span className="bib-number">{String(i + 1).padStart(2, "0")}</span>
               <span className="bib-photo">
+                {shoe.view3d ? <span className="bib-3d">3D<span className="sr-only"> view on its page</span></span> : null}
                 {shoe.image_url ? (
                   <img src={shoe.image_url} alt={shoe.name} loading="lazy" />
                 ) : (

@@ -1,0 +1,338 @@
+/* The running 3D viewer. Loaded with it. */
+
+.xray-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 56%, #7d8288 0%, #4a4e53 42%, #212326 100%);
+}
+
+.xray[data-state="loading"] .xray-stage,
+.xray[data-state="loading"] .xray-panel {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+}
+
+.xray-view {
+  position: absolute;
+  inset: 0;
+}
+
+.xray-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+
+.xray-stage canvas:active {
+  cursor: grabbing;
+}
+
+.xray-view:focus-visible {
+  outline-offset: -4px;
+}
+
+.xray-tags {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.xray-tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+
+.xray-tag.is-heel > span,
+.xray-tag.is-forefoot > span {
+  background: var(--asphalt);
+  color: var(--volt);
+}
+
+.xray-tag.is-layer {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.xray-tag.is-layer > span {
+  max-width: min(64vw, 260px);
+  border: 1.5px solid #fff;
+  border-radius: 17px;
+  background: var(--asphalt);
+  color: #fff;
+  line-height: 1.2;
+  text-align: left;
+  white-space: normal;
+}
+
+.xray-tag.is-on > span {
+  border-color: var(--volt);
+  background: var(--volt);
+  color: var(--asphalt);
+}
+
+.xray-leads {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* White in a dark edge, so a pointer shows on white foam and on black. */
+.xray-leads path {
+  fill: none;
+  stroke: var(--asphalt);
+  stroke-width: 3.6;
+}
+
+.xray-leads path + path {
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+.xray-panel {
+  flex: none;
+  padding: 10px calc(16px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+}
+
+.xray-line {
+  min-height: 1.5em;
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.xray-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 20px;
+}
+
+.xray-modes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(min-content, 1fr));
+  width: min(100%, max(380px, 24em));
+  padding: 3px;
+  border-radius: 28px;
+  background: #2b2d30;
+}
+
+.xray-modes button,
+.xray-moves button {
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.xray-modes button {
+  padding: 0 6px;
+  border-radius: 25px;
+  line-height: 1.1;
+}
+
+.xray-modes button[aria-pressed="true"] {
+  background: var(--volt);
+  color: var(--asphalt);
+}
+
+.xray-moves {
+  display: flex;
+  gap: 4px;
+}
+
+.xray-moves button {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  border-radius: 999px;
+}
+
+@media (hover: hover) {
+  .xray-moves button:hover {
+    background: #2b2d30;
+  }
+}
+
+.xray-moves .xray-reset {
+  padding: 0 14px;
+}
+
+.xray-truth {
+  margin-top: 4px;
+  font-size: 0.86rem;
+  color: #c9ccd0;
+}
+
+.xray-truth summary {
+  margin-inline: auto;
+  text-wrap: balance;
+}
+
+.xray-truth p {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.xray-truth br {
+  display: none;
+}
+
+/* Two lines kept free on a phone, so a longer note doesn't make the shoe jump. */
+@media (max-width: 540px) {
+  .xray-line {
+    display: grid;
+    min-height: 3em;
+    margin-bottom: 4px;
+    place-content: center;
+    line-height: 1.5;
+  }
+}
+
+/* A phone on its side, or a zoomed-in window: the shoe keeps the height. The words move over the shoe's name and into the free corner above the toe. Where even that is too low, the viewer scrolls. */
+@media (max-height: 480px) {
+  .xray {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    /* Whatever gets the keyboard comes out from under the bar. */
+    scroll-padding-top: 60px;
+  }
+
+  .xray-bar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding-block: 4px;
+    background: var(--asphalt);
+  }
+
+  .xray-stage {
+    min-height: 200px;
+  }
+
+  .xray-tag.is-layer {
+    min-height: 28px;
+  }
+
+  .xray-panel {
+    padding-block: 4px;
+  }
+
+  .xray-controls {
+    gap: 4px 12px;
+  }
+
+  .xray-line {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .xray-line.is-note {
+    position: fixed;
+    top: 0;
+    right: calc(64px + env(safe-area-inset-right));
+    left: 0;
+    z-index: 3;
+    display: grid;
+    width: auto;
+    height: 52px;
+    padding-left: calc(16px + env(safe-area-inset-left));
+    place-content: center start;
+    background: var(--asphalt);
+    clip-path: none;
+    font-size: 0.86rem;
+    line-height: 1.25;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .xray-truth {
+    position: absolute;
+    top: 52px;
+    right: calc(14px + env(safe-area-inset-right));
+    z-index: 1;
+    margin: 0;
+  }
+
+  .xray-truth summary {
+    padding: 1px 0;
+    font-size: 0.8rem;
+    line-height: 1.15;
+  }
+
+  .xray-truth br {
+    display: inline;
+  }
+
+  .xray-truth p {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: min(520px, calc(100vw - 28px));
+    max-height: calc(100vh - 104px);
+    margin: 0;
+    padding: 10px 14px;
+    overflow-y: auto;
+    border-radius: 10px;
+    background: var(--asphalt);
+    text-align: left;
+  }
+}
+
+/* Layer names on both sides must not meet. */
+@media (max-height: 480px) and (min-width: 460px) {
+  .xray-tag.is-layer > span {
+    max-width: min(40vw, 260px);
+  }
+}
+
+/* Wide enough for all the controls on one line, unless the browser's text is set larger. */
+@media (max-height: 480px) and (min-width: 31.25em) {
+  .xray-stage {
+    min-height: 120px;
+  }
+
+  .xray-controls {
+    flex-wrap: nowrap;
+  }
+}
+
+@media (max-height: 480px) and (min-width: 31.25em) and (max-width: 40em) {
+  .xray-modes button {
+    padding: 0 2px;
+    font-size: 0.86rem;
+  }
+
+  .xray-moves {
+    gap: 0;
+  }
+
+  .xray-moves .xray-reset {
+    padding: 0 8px;
+    font-size: 0.86rem;
+  }
+}

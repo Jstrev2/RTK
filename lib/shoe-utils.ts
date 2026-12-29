@@ -34,7 +34,7 @@ export type DbShoe = {
 };
 
 /** Absolute URLs pass through; site-relative and bare paths get the origin. */
-const normalizeImageUrl = (value: string): string => {
+export const normalizeImageUrl = (value: string): string => {
   if (value.startsWith("http") || value.startsWith("//")) {
     return value;
   }
