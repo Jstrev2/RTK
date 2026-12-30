@@ -38,11 +38,11 @@ Late in a long run form slips and the beat helps. Move to higher-energy songs, a
 - Songs 26 to 30 (100 to 120 minutes): higher energy, BPM up 3 to 5% only if the plan has a faster finish.
 - Songs 31 and 32: spares, in case a track gets skipped.
 
-For a 90 minute run, drop the middle block to 14 songs. For three hours, add 15 songs to the middle and leave the first and last blocks alone.
+For a 90 minute run, drop the middle block to 13 songs (23 in all). For three hours, add 15 songs to the middle and leave the first and last blocks alone.
 
 ## What the research supports
 
-A 2012 review by Karageorghis and Priest (International Review of Sport and Exercise Psychology) found music lowers perceived effort during repetitive endurance work. That fits easy and long runs. The studies say nothing about two-hour runs specifically.
+A 2012 review by Karageorghis and Priest (International Review of Sport and Exercise Psychology, first of two parts) found self-selected, motivational music lowers perceived effort during repetitive endurance work. That fits easy and long runs. The studies say nothing about two-hour runs specifically.
 
 ## Leave the headphones off near traffic
 

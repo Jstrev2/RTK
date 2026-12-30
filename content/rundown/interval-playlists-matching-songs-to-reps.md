@@ -1,7 +1,7 @@
 ---
 slug: interval-playlists-matching-songs-to-reps
 title: Interval Playlists: Matching Songs to Reps and Recovery
-excerpt: Match song length to the rep: one song per 3 to 4 minute rep, a fast track for work and a slow one for recovery. For 400 meter reps, use a timer, not a song.
+excerpt: Match song length to the rep: one song per 3 to 4 minute rep, a fast track for work and a slow one for recovery. For reps under 2 minutes, like 400s, use your watch, not a song.
 tags: music, training
 author: Runner Toolkit
 published_at: 2026-11-29T23:05:11Z
@@ -11,11 +11,11 @@ photo: stage-band-runners
 
 ## One song is one rep
 
-A typical pop song runs 3 to 4 minutes, which is about the length of a 1000 meter rep for runners at 6:00 to 7:00 a mile. Pair a high-BPM, high-energy song with each rep. Pair a slow song with each jog recovery.
+A typical pop song runs 3 to 4 minutes. A 1000 meter rep takes 3:45 at a 6:00 mile pace and 4:20 at 7:00, so a song covers it with a little to spare. Pair a high-BPM, high-energy song with each rep. Pair a slow song with each jog recovery.
 
 - 6 x 1000 meters: 12 songs, alternating fast and slow.
 - 5 x 3 minutes: 10 songs, alternating fast and slow.
-- 4 x 1 mile: 8 songs, alternating fast and slow.
+- 4 x 1 mile: 1 mile takes 6 to 7 minutes at that pace, so queue two fast songs per rep and one slow song per recovery, 12 songs in all.
 
 Check song length in your music app first. A 2 minute song ends mid-rep and a 6 minute song runs through recovery.
 
@@ -31,11 +31,11 @@ Pick songs near your easy jog cadence, which is lower than your rep cadence. Hal
 
 ## Short reps need a watch
 
-Reps of 200 meters last well under 90 seconds, which is shorter than any song. Set the watch to run the intervals and play one steady playlist, or use none. Use [the pace calculator](/tools/pace-calculator) to set rep splits.
+Reps of 200 meters last well under 90 seconds, and 400s run about 1:20 to 2:00, all shorter than a song. Set the watch to run the intervals and play one steady playlist, or use none. Use [the pace calculator](/tools/pace-calculator) to set rep splits.
 
 ## What the research says about hard effort
 
-A 2012 review by Karageorghis and Priest (International Review of Sport and Exercise Psychology) found music seems ineffective at reducing exertion past the anaerobic threshold. Hard reps are above that line, so music will not make them feel easier. It can still help the recovery jogs and the warm-up.
+A 2012 review by Karageorghis and Priest (International Review of Sport and Exercise Psychology, second of two parts) found music appears ineffective at reducing perceived exertion past the anaerobic threshold. Hard reps are above that line, so music will not make them feel easier. It can still help the recovery jogs and the warm-up.
 
 ## A watch beep beats a song for exact reps
 
