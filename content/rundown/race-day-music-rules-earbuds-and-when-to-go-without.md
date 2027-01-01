@@ -13,7 +13,7 @@ photo: night-street-race
 
 USATF Rule 144.3 once banned headphones in long-distance races. The federation amended it in 2008 to allow headphones and music players in non-championship races, at the race director's discretion. Championship races keep the ban.
 
-Some events also restrict headphones for runners chasing awards or prizes. Rules change, so read the athlete guide for your race. It takes two minutes and avoids a disqualification.
+Some events also restrict headphones for runners chasing awards or prizes. Rules change, so read the athlete guide for your race. If the text is unclear and you plan to race for prizes, leave the headphones home.
 
 ## Open-ear options keep you aware
 
@@ -27,14 +27,17 @@ Test the exact setup on a long run first. A new pair on race day can slip, and s
 
 ## Go without when the course is crowded
 
-Start corrals, narrow trails and the first mile of a big marathon put hundreds of runners within arm's reach. Music adds little there, and you need to hear. Many runners start without music and add it at mile 10.
+Start corrals, narrow trails and the first mile of a big marathon put hundreds of runners within arm's reach. Music adds little there, and you need to hear.
 
 Music also helps less at hard efforts. A 2012 review by Karageorghis and Priest (International Review of Sport and Exercise Psychology) found music seems ineffective at lowering exertion past the anaerobic threshold. That is why [the research](/rundown/running-with-music-vs-without-what-studies-found) favors easy and long runs.
 
 ## Download everything and charge the night before
 
-Streaming drops out in a crowd, and a dead phone ends the playlist. Download the list, set the phone to airplane mode and fully charge it the night before. The [Music Finder](/tools/music) builds a list from your goal pace, and the [pace calculator](/tools/pace-calculator) gives that pace.
+Streaming drops out in a crowd, and a dead phone ends the playlist. Do these the night before:
 
-## Racing for prizes means leaving the headphones home
+- Download the list so streaming can't drop out.
+- Set the phone to airplane mode.
+- Charge the phone and the earbuds to full.
+- Pack a spare pair or skip the music if either fails.
 
-Anyone who plans to race for prizes should read the rule text and skip headphones if it is unclear. Runners who race by feel on tight courses are also better without them.
+The [Music Finder](/tools/music) builds a list from your goal pace, and the [pace calculator](/tools/pace-calculator) gives that pace. The [headphone safety guide](/rundown/running-with-headphones-safely) covers open-ear setups.

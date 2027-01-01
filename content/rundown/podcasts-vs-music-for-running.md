@@ -11,9 +11,9 @@ photo: misty-park-run
 
 ## Music has the evidence, podcasts do not
 
-A 2019 meta-analysis in Psychological Bulletin (Terry, Karageorghis and colleagues) pooled 139 studies and found small gains from music in performance and perceived effort. We found no peer-reviewed trial that compares podcasts and music on runners' effort ratings. Any claim for podcasts rests on distraction alone.
+A 2020 meta-analysis in Psychological Bulletin (Terry, Karageorghis and colleagues) pooled 139 studies and found small gains from music in physical performance (g = 0.31) and a lower perceived effort. We found no peer-reviewed trial that compares podcasts and music on runners' effort ratings. Any claim for podcasts rests on distraction alone.
 
-Edworthy and Waring (2006, Ergonomics) tested 30 volunteers on a treadmill and found that fast music changed running speed and heart rate. That is the case for music when you want a beat to follow. Speech offers no beat.
+Edworthy and Waring (2006, Ergonomics) tested 30 volunteers on a treadmill and found that fast music went with higher running speeds. That is the case for music when you want a beat to follow. Speech offers no beat.
 
 ## Podcasts suit slow runs you want to forget
 
