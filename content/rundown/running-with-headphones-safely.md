@@ -21,8 +21,6 @@ It was a case series with no comparison group, so it can't say how much riskier 
 - One earbud in, the traffic side free: cheapest, and works with any pair.
 - Sealed earbuds with transparency mode: fine on a track or treadmill, weaker near cars.
 
-Whichever you pick, test it on a long run first. A pair that slips or rubs at mile 6 is a problem at mile 12.
-
 ## Under 80 dB is the number to remember
 
 The WHO and ITU safe listening guidance treats listening below 80 dB for up to 40 hours a week as safe. NIOSH, a workplace standard, sets 85 dBA for 8 hours and cuts the time in half for every 3 dBA above that. These are exposure limits, not running advice, but they show that loud and long adds up.

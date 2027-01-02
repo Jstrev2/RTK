@@ -17,7 +17,7 @@ Count your steps with the [cadence guide](/rundown/how-to-find-your-running-cade
 
 ## Energy and variety carry the run
 
-A 2012 review in the International Review of Sport and Exercise Psychology (Karageorghis and Priest) found music lowers perceived effort during repetitive endurance exercise. A treadmill run is that kind of work: the same view and the same motion for 30 minutes. A 2019 Psychological Bulletin meta-analysis (Terry and colleagues, 139 studies) found faster music beat slow-to-medium music.
+A 2012 review in the International Review of Sport and Exercise Psychology (Karageorghis and Priest) found music lowers perceived effort during repetitive endurance exercise. A treadmill run is that kind of work: the same view and the same motion for 30 minutes. A 2020 Psychological Bulletin meta-analysis (Terry and colleagues, 139 studies) found faster music beat slow-to-medium music.
 
 Both are averages across many activities, not treadmill trials. They support the plan: fast, high-energy songs, and enough change to keep the minutes moving.
 
