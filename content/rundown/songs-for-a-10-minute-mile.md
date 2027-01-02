@@ -17,6 +17,9 @@ Count your own steps on an easy 10:00 run. The [cadence guide](/rundown/how-to-f
 
 ## Where to find the songs
 
+Neighboring paces in our chart: 9:00 is 165 steps a minute and 11:00 is 160. The [9:00 pace page](/music/pace/9-00-min-mile) covers the faster side.
+
+
 - The [160 BPM songs](/music/bpm/160) page is the low end of the range. The pages for 161 to 164 sit beside it in the same format.
 - The [10:00 mile pace page](/music/pace/10-00-min-mile) lists songs picked for that pace.
 - [Open a 30-minute mix for three miles](/tools/music?run=easy&pace=10:00&unit=mi&minutes=30#playlist) and preview a few songs before heading out.
@@ -25,7 +28,7 @@ If a 162 BPM song feels too quick or slow, go up or down two or three BPM. A son
 
 ## Half-time songs widen the pool
 
-A song at 81 BPM matches 162 steps if one foot lands on each beat, so slower songs fit too. R&B and hip-hop have many tracks near that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting, and the [genre guide](/rundown/best-running-songs-by-genre) shows which styles to try.
+A song at 81 BPM matches 162 steps if one foot lands on each beat, so slower songs fit too. R&B and hip-hop have many tracks near that tempo. The [half-time guide](/rundown/half-time-running-songs-85-bpm-for-170-steps) explains the counting.
 
 ## Keep the 10:00 pace easy
 
@@ -35,4 +38,4 @@ At this pace many runners are on an easy or long run, where a steady beat is eno
 
 Runners whose natural cadence is far from 162 should use their own count, not ours. If you run 10:00 miles at 175, the [170 BPM songs](/rundown/170-bpm-running-songs) are your range.
 
-A song list is a rhythm aid and cannot set your pace. Run the first mile by feel, then check your watch against the music. If the two disagree, trust the watch and swap the song, not the pace.
+Run the first mile by feel, then check your watch against the music. If the two disagree, trust the watch and swap the song, not the pace.
